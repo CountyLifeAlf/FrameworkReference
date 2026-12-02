@@ -1,0 +1,132 @@
+ButtonWidgetClass {
+ Name "ListBoxElement"
+ Slot AlignableSlot "{554ADB1D2D5974C0}" {
+  HorizontalAlign 3
+  Padding 0 0 0 5
+ }
+ components {
+  SCR_ListBoxElementComponent "{65F1161256448FC5}" {
+   m_aEffects {
+    SCR_ButtonEffectOpacity "{65F135CC0A8584CF}" {
+     m_eEvents 6144
+     m_sWidgetName "Border"
+     m_fAnimationTime 0.1
+     m_fDefault 0
+     m_fHovered 0
+     m_fActivated 0
+     m_fActivatedHovered 0
+     m_fDisabled 0
+     m_fDisabledActivated 0
+     m_fClicked 0
+     m_fFocusGained 1
+     m_fFocusLost 0
+     m_fToggledOn 0
+     m_fToggledOff 0
+     m_fMouseEnter 0
+     m_fMouseLeave 0
+    }
+    SCR_ButtonEffectOpacity "{65F135CD4C6E06B3}" {
+     m_eEvents 6144
+     m_sWidgetName "MarkerIcon"
+     m_fAnimationTime 0.1
+     m_fDefault 1
+     m_fHovered 0
+     m_fActivated 0
+     m_fActivatedHovered 0
+     m_fDisabled 0
+     m_fDisabledActivated 0
+     m_fClicked 0
+     m_fFocusGained 1
+     m_fFocusLost 0.8
+     m_fToggledOn 0
+     m_fToggledOff 0
+     m_fMouseEnter 0
+     m_fMouseLeave 0
+    }
+    SCR_ButtonEffectColor "{65F135CD43F92207}" {
+     m_eEvents 24576
+     m_sWidgetName "Text"
+     m_fAnimationTime 0.1
+     m_cDefault 0 0 0 0
+     m_cHovered 0 0 0 0
+     m_cActivated 0 0 0 0
+     m_cActivatedHovered 0 0 0 0
+     m_cDisabled 0 0 0 0
+     m_cDisabledActivated 0 0 0 0
+     m_cClicked 0 0 0 0
+     m_cFocusGained 0 0 0 0
+     m_cFocusLost 0 0 0 0
+     m_cToggledOn 0.76 0.392 0.08 1
+     m_cToggledOff 1 1 1 1
+    }
+   }
+   m_sWidgetImageName "MarkerIcon"
+  }
+ }
+ style blank
+ {
+  SizeLayoutWidgetClass "{64A108B98958995A}" {
+   Name "SizeLayout"
+   Slot ButtonWidgetSlot "{5548E6E7E6AEDDC1}" {
+    HorizontalAlign 3
+   }
+   AllowHeightOverride 1
+   HeightOverride 33
+   {
+    OverlayWidgetClass "{64A108B989589944}" {
+     Name "Overlay"
+     Slot ButtonWidgetSlot "{5548E6E7F213FB11}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     Clipping False
+     {
+      ImageWidgetClass "{64A108BD70326718}" {
+       Name "Border"
+       Slot OverlayWidgetSlot "{64A1089B767DD993}" {
+        HorizontalAlign 3
+        VerticalAlign 2
+       }
+       Color 0.7608 0.3922 0.0784 1
+       Tiling None
+       Mask "{099C73E0F66A5F28}UI/Textures/Common/gradientTexture_Dither_down_512.edds"
+       "Transition width" 0.83
+       Progress 0.1
+      }
+      HorizontalLayoutWidgetClass "{65F1161228DFD2C6}" {
+       Name "HorizontalLayout0"
+       Slot OverlayWidgetSlot "{65F1161228DFD297}" {
+        HorizontalAlign 0
+        VerticalAlign 0
+        Padding 0 0 0 0
+       }
+       {
+        ImageWidgetClass "{65F116122FB80681}" {
+         Name "MarkerIcon"
+         Slot LayoutSlot "{65F116122FB80762}" {
+          HorizontalAlign 0
+          VerticalAlign 1
+          Padding 5 0 5 0
+         }
+         Size 28 28
+        }
+        TextWidgetClass "{6598B577B47BC664}" : "{E64DA8292CD7DBDD}UI/layouts/WidgetLibrary/TextWidgets/Text_InteractiveSmall.layout" {
+         Name "Text"
+         Slot LayoutSlot "{65F135C85E069BE0}" {
+          VerticalAlign 1
+          Padding 5 0 0 0
+         }
+         "Z Order" 8
+         "Font Size" 28
+         "Min Font Size" 28
+         FontProperties FontProperties "{546AF489DFD25402}" {
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

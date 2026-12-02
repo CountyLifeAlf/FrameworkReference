@@ -1,0 +1,17 @@
+FrameWidgetClass {
+ {
+  OverlayWidgetClass "{5E2F07B1370DF35E}" {
+   Prefab "{5E2F07B1370DF35E}"
+   {
+    VerticalLayoutWidgetClass "{5E2CC7AB4F910563}" {
+     Prefab "{5E2CC7AB4F910563}"
+     Slot OverlayWidgetSlot "{65A011959189CB4E}" {
+      HorizontalAlign 0
+      VerticalAlign 2
+      Padding 500 0 0 6
+     }
+    }
+   }
+  }
+ }
+}

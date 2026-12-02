@@ -1,0 +1,21 @@
+ButtonWidgetClass {
+ components {
+  SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+   m_ActionDefault 0.45 0.4 0.85 1
+   m_ActionHovered 0.55 0.5 0.92 1
+  }
+ }
+ {
+  HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+   Prefab "{5DB89B776AA9CEFF}"
+   {
+    RichTextWidgetClass "{5DB89B776317E2A7}" {
+     Prefab "{5DB89B776317E2A7}"
+     FontProperties FontProperties "{5DB89B745BD8FFD2}" {
+      Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+     }
+    }
+   }
+  }
+ }
+}

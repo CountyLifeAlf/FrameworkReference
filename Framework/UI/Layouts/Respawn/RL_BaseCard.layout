@@ -1,0 +1,90 @@
+OverlayWidgetClass {
+ Name "cardRoot"
+ {
+  BlurWidgetClass "{AA01BC01DE010001}" {
+   Name "cardBlur"
+   Slot OverlayWidgetSlot "{AA01BC01DE010002}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   Intensity 0.2
+  }
+  ImageWidgetClass "{AA01BC01DE010003}" {
+   Name "cardBg"
+   Slot OverlayWidgetSlot "{AA01BC01DE010004}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   Color 0.08 0.08 0.09 0.85
+   Texture "{E43CF2DB8771E3F2}Assets/UI/rounded_rect_mask.edds"
+  }
+  VerticalLayoutWidgetClass "{AA01BC01DE010005}" {
+   Name "cardContent"
+   Slot OverlayWidgetSlot "{AA01BC01DE010006}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+    Padding 24 24 24 24
+   }
+   {
+    HorizontalLayoutWidgetClass "{AA01BC01DE010007}" {
+     Name "cardHeader"
+     Slot LayoutSlot "{AA01BC01DE010008}" {
+      Padding 0 0 0 16
+     }
+     {
+      ImageWidgetClass "{AA01BC01DE010009}" {
+       Name "cardIcon"
+       Slot LayoutSlot "{AA01BC01DE01000A}" {
+        VerticalAlign 1
+        Padding 0 0 12 0
+       }
+       Color 0.2 0.5 1 1
+       Texture "{6980E83C053C9B5D}UI/Textures/Icons/icons_wrapperUI-128-glow.imageset"
+       Image "detailsCircle"
+       Size 36 36
+      }
+      TextWidgetClass "{AA01BC01DE01000B}" {
+       Name "cardTitle"
+       Slot LayoutSlot "{AA01BC01DE01000C}" {
+        VerticalAlign 1
+        SizeMode Fill
+       }
+       Text "TITLE"
+       "Font Size" 32
+       "Min Font Size" 32
+       FontProperties FontProperties "{AA01BC01DE01000D}" {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+     }
+    }
+    SizeLayoutWidgetClass "{AA01BC01DE01000E}" {
+     Name "cardDividerSizer"
+     Slot LayoutSlot "{AA01BC01DE01000F}" {
+      HorizontalAlign 3
+      Padding 0 0 0 16
+     }
+     AllowHeightOverride 1
+     HeightOverride 2
+     {
+      ImageWidgetClass "{AA01BC01DE010010}" {
+       Name "cardDivider"
+       Slot AlignableSlot "{AA01BC01DE010011}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Opacity 0.25
+       Color 1 1 1 1
+      }
+     }
+    }
+    FrameWidgetClass "{AA01BC01DE010012}" {
+     Name "cardBody"
+     Slot LayoutSlot "{AA01BC01DE010013}" {
+      SizeMode Fill
+     }
+    }
+   }
+  }
+ }
+}

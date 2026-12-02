@@ -1,0 +1,119 @@
+ButtonWidgetClass {
+ Name "ListBoxElement"
+ Slot AlignableSlot "{554ADB1D2D5974C0}" {
+  HorizontalAlign 3
+ }
+ components {
+  RL_ConversationListBoxElementComponent "{56CB58E7628E6533}" : "{2D2F81F501855B34}Configs/UI/ListBoxElement_ModularButtonComponent.conf" {
+  }
+ }
+ style blank
+ {
+  SizeLayoutWidgetClass "{64E741B43562318F}" {
+   Name "SizeLayout"
+   Slot ButtonWidgetSlot "{5548E6E7E6AEDDC1}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   {
+    OverlayWidgetClass "{64E741B435623189}" {
+     Name "Overlay"
+     Slot ButtonWidgetSlot "{5548E6E7F213FB11}" {
+      HorizontalAlign 3
+     }
+     Clipping False
+     {
+      PanelWidgetClass "{64E741B43562318B}" {
+       Name "Border"
+       Slot OverlayWidgetSlot "{5548E6E7D859FCD2}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       "Is Enabled" 0
+       "Is Visible" 0
+       Color 0.761 0.386 0.08 1
+       style outline_2px
+      }
+      HorizontalLayoutWidgetClass "{64E741B43562318A}" {
+       Name "HorizontalLayout"
+       Slot OverlayWidgetSlot "{64DA0B48C2CEF99C}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 8 8 8 8
+       }
+       {
+        OverlayWidgetClass "{64E741B5E46127D5}" {
+         Name "Overlay1"
+         Slot LayoutSlot "{64D6015A84EB118A}" {
+          VerticalAlign 1
+          SizeMode Fill
+          FillWeight 0.2
+         }
+        }
+        VerticalLayoutWidgetClass {
+         Name "BubbleColumn"
+         Slot LayoutSlot "{64D6015AC903D127}" {
+          VerticalAlign 1
+          SizeMode Fill
+          FillWeight 0.8
+         }
+         {
+          OverlayWidgetClass "{64E741B5E46138E9}" {
+           Name "Overlay0"
+           Slot LayoutSlot {
+            HorizontalAlign 3
+           }
+           {
+            ImageWidgetClass "{64E741B5E46138E8}" {
+             Name "Image0"
+             Slot OverlayWidgetSlot "{64D6015ADEF2ED64}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 0.0194 0.0185 0.0231 1
+             Range 0.55
+            }
+            RichTextWidgetClass "{64E741B5E46138EB}" {
+             Name "Text"
+             Slot OverlayWidgetSlot "{64D62979E4F5F989}" {
+              HorizontalAlign 3
+              Padding 10 10 10 10
+             }
+             "Z Order" 10
+             Clipping Ancestor
+             Text ""
+             "Font Size" 20
+             "Min Font Size" 20
+             Wrap 1
+             FontProperties FontProperties "{546AF489DFD25402}" {
+              Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+             }
+             "Line Spacing" 10
+            }
+           }
+          }
+          TextWidgetClass {
+           Name "TimestampText"
+           Slot LayoutSlot {
+            HorizontalAlign 2
+            Padding 6 3 6 0
+           }
+           "Is Visible" 0
+           Color 1 1 1 0.85
+           Text ""
+           "Font Size" 14
+           "Min Font Size" 14
+           FontProperties FontProperties {
+            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

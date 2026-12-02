@@ -1,0 +1,88 @@
+ButtonWidgetClass {
+ Name "ListBoxElement"
+ Slot AlignableSlot "{554ADB1D2D5974C0}" {
+  HorizontalAlign 3
+ }
+ components {
+  RL_ItemShopListBoxElementComponent "{56CB58E7628E6533}" : "{2D2F81F501855B34}Configs/UI/ListBoxElement_ModularButtonComponent.conf" {
+  }
+ }
+ style blank
+ {
+  SizeLayoutWidgetClass "{64A108B98958995A}" {
+   Name "SizeLayout"
+   Slot ButtonWidgetSlot "{5548E6E7E6AEDDC1}" {
+    HorizontalAlign 3
+   }
+   AllowHeightOverride 1
+   HeightOverride 36
+   {
+    OverlayWidgetClass "{64A108B989589944}" {
+     Name "Overlay"
+     Slot ButtonWidgetSlot "{5548E6E7F213FB11}" {
+      HorizontalAlign 3
+     }
+     Clipping False
+     {
+      ImageWidgetClass "{64A108BD70326718}" {
+       Name "Border"
+       Slot OverlayWidgetSlot "{64A1089B767DD993}" {
+        HorizontalAlign 3
+       }
+       Color 0.912 0.912 0.912 1
+       Tiling None
+       Mask "{099C73E0F66A5F28}UI/Textures/Common/gradientTexture_Dither_down_512.edds"
+       "Transition width" 0.83
+       Progress 0.06
+      }
+      HorizontalLayoutWidgetClass "{64A108B960220979}" {
+       Name "HorizontalLayout0"
+       Slot OverlayWidgetSlot "{64A108B960220941}" {
+        HorizontalAlign 3
+        Padding 8 8 8 8
+       }
+       {
+        TextWidgetClass "{64A108B989589946}" : "{E64DA8292CD7DBDD}UI/layouts/WidgetLibrary/TextWidgets/Text_InteractiveSmall.layout" {
+         Name "Text"
+         Slot LayoutSlot "{64A1089B767DDAF9}" {
+          SizeMode Fill
+          FillWeight 0.5
+         }
+         "Z Order" 8
+         "Min Font Size" 20
+         FontProperties FontProperties "{546AF489DFD25402}" {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+         }
+        }
+        TextWidgetClass "{64A108B963725A86}" : "{E64DA8292CD7DBDD}UI/layouts/WidgetLibrary/TextWidgets/Text_InteractiveSmall.layout" {
+         Name "Text1"
+         Slot LayoutSlot "{64A108B963725AB0}" {
+          SizeMode Fill
+          FillWeight 0.25
+         }
+         "Z Order" 8
+         "Min Font Size" 20
+         FontProperties FontProperties "{546AF489DFD25402}" {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+         }
+        }
+        TextWidgetClass "{64A108B968787246}" : "{E64DA8292CD7DBDD}UI/layouts/WidgetLibrary/TextWidgets/Text_InteractiveSmall.layout" {
+         Name "Text2"
+         Slot LayoutSlot "{64A108B963725AB0}" {
+          SizeMode Fill
+          FillWeight 0.25
+         }
+         "Z Order" 8
+         "Min Font Size" 20
+         FontProperties FontProperties "{546AF489DFD25402}" {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

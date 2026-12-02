@@ -1,0 +1,838 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  SizeLayoutWidgetClass "{BB02CC04DE050001}" {
+   Name "cardSizer"
+   Slot FrameWidgetSlot "{BB02CC04DE050002}" {
+    Anchor 0.5 0.5 0.5 0.5
+    OffsetLeft 0
+    OffsetTop 0
+    SizeX 100
+    OffsetRight -100
+    SizeY 30
+    OffsetBottom -30
+    Alignment 0.5 0.5
+    SizeToContent 1
+   }
+   "Z Order" 2
+   AllowWidthOverride 1
+   WidthOverride 720
+   AllowHeightOverride 1
+   HeightOverride 420
+   {
+    OverlayWidgetClass "{BB02CC04DE050003}" {
+     Name "cardRoot"
+     Slot AlignableSlot "{BB02CC04DE050004}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      BlurWidgetClass "{BB02CC04DE050005}" {
+       Name "cardBlur"
+       Slot OverlayWidgetSlot "{BB02CC04DE050006}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Intensity 0.3
+      }
+      ImageWidgetClass "{BB02CC04DE050007}" {
+       Name "cardBg"
+       Slot OverlayWidgetSlot "{BB02CC04DE050008}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.008 0.007 0.016 0.98
+       Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+      }
+      VerticalLayoutWidgetClass "{BB02CC04DE050009}" {
+       Name "cardContent"
+       Slot OverlayWidgetSlot "{BB02CC04DE05000A}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 24 22 24 24
+       }
+       {
+        HorizontalLayoutWidgetClass "{BB02CC04DE05000B}" {
+         Name "headerRow"
+         Slot LayoutSlot "{BB02CC04DE05000C}" {
+          HorizontalAlign 3
+          Padding 0 0 0 16
+         }
+         {
+          ImageWidgetClass "{BB02CC04DE05000D}" {
+           Name "headerIcon"
+           Slot LayoutSlot "{BB02CC04DE05000E}" {
+            VerticalAlign 1
+            Padding 0 0 12 0
+           }
+           Color 1 0.18 0.545 1
+           Texture "{33085BD0FB0DDA37}UI/Layouts/HUD/dollar_sign.edds"
+           Size 32 32
+          }
+          TextWidgetClass "{BB02CC04DE05000F}" {
+           Name "headerTitle"
+           Slot LayoutSlot "{BB02CC04DE050010}" {
+            VerticalAlign 1
+            SizeMode Fill
+           }
+           Color 1 0.18 0.545 1
+           Text "GANG ATM"
+           "Font Size" 20
+           "Min Font Size" 20
+           FontProperties FontProperties "{BB02CC04DE050011}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          VerticalLayoutWidgetClass "{BB02CC04DE050012}" {
+           Name "welcomeStack"
+           Slot LayoutSlot "{BB02CC04DE050013}" {
+            VerticalAlign 1
+           }
+           {
+            TextWidgetClass "{BB02CC04DE050014}" {
+             Name "welcomeLabel"
+             Slot LayoutSlot "{BB02CC04DE050015}" {
+              HorizontalAlign 2
+             }
+             Opacity 0.55
+             Color 0.78 0.93 1 1
+             Text "WELCOME"
+             "Font Size" 10
+             "Min Font Size" 10
+             FontProperties FontProperties "{BB02CC04DE050016}" {
+              Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+             }
+            }
+            TextWidgetClass "{BB02CC04DE050017}" {
+             Name "welcomeContent"
+             Slot LayoutSlot "{BB02CC04DE050018}" {
+              HorizontalAlign 2
+              Padding 0 2 0 0
+             }
+             Color 0.78 0.93 1 1
+             Text " "
+             "Font Size" 13
+             "Min Font Size" 13
+             FontProperties FontProperties "{BB02CC04DE050019}" {
+              Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+             }
+            }
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass "{BB02CC04DE05001A}" {
+         Name "headerDividerSizer"
+         Slot LayoutSlot "{BB02CC04DE05001B}" {
+          HorizontalAlign 3
+          Padding 0 0 0 16
+         }
+         AllowHeightOverride 1
+         HeightOverride 1
+         {
+          ImageWidgetClass "{BB02CC04DE05001C}" {
+           Name "headerDivider"
+           Slot AlignableSlot "{BB02CC04DE05001D}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Opacity 0.07
+           Color 1 1 1 1
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{BB02CC04DE05001E}" {
+         Name "balanceRow"
+         Slot LayoutSlot "{BB02CC04DE05001F}" {
+          HorizontalAlign 3
+          Padding 0 0 0 16
+         }
+         {
+          OverlayWidgetClass "{BB02CC04DE050020}" {
+           Name "cashCard"
+           Slot LayoutSlot "{BB02CC04DE050021}" {
+            SizeMode Fill
+            FillWeight 1
+            Padding 0 0 5 0
+           }
+           {
+            ImageWidgetClass "{BB02CC04DE050022}" {
+             Name "cashCardBg"
+             Slot OverlayWidgetSlot "{BB02CC04DE050023}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 0 0 0 0.4
+            }
+            SizeLayoutWidgetClass "{BB02CC04DE050024}" {
+             Name "cashCardAccentSize"
+             Slot OverlayWidgetSlot "{BB02CC04DE050025}" {
+              HorizontalAlign 0
+              VerticalAlign 3
+             }
+             AllowWidthOverride 1
+             WidthOverride 2
+             {
+              ImageWidgetClass "{BB02CC04DE050026}" {
+               Name "cashCardAccent"
+               Slot AlignableSlot "{BB02CC04DE050027}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 0.45 0.4 0.85 1
+              }
+             }
+            }
+            VerticalLayoutWidgetClass "{BB02CC04DE050028}" {
+             Name "cashCardContent"
+             Slot OverlayWidgetSlot "{BB02CC04DE050029}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 14 12 14 12
+             }
+             {
+              TextWidgetClass "{BB02CC04DE05002A}" {
+               Name "cashBalanceLabel"
+               Slot LayoutSlot "{BB02CC04DE05002B}" {
+                Padding 0 0 0 4
+               }
+               Opacity 0.45
+               Color 1 1 1 1
+               Text "YOUR CASH"
+               "Font Size" 10
+               "Min Font Size" 10
+               FontProperties FontProperties "{BB02CC04DE05002C}" {
+                Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+               }
+              }
+              TextWidgetClass "{BB02CC04DE05002D}" {
+               Name "cashBalanceValue"
+               Slot LayoutSlot "{BB02CC04DE05002E}" {
+               }
+               Color 0.78 0.93 1 1
+               Text "$0"
+               "Font Size" 20
+               "Min Font Size" 20
+               FontProperties FontProperties "{BB02CC04DE05002F}" {
+                Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+               }
+              }
+             }
+            }
+           }
+          }
+          OverlayWidgetClass "{BB02CC04DE050030}" {
+           Name "bankCard"
+           Slot LayoutSlot "{BB02CC04DE050031}" {
+            SizeMode Fill
+            FillWeight 1
+            Padding 5 0 5 0
+           }
+           {
+            ImageWidgetClass "{BB02CC04DE050032}" {
+             Name "bankCardBg"
+             Slot OverlayWidgetSlot "{BB02CC04DE050033}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 0 0 0 0.4
+            }
+            SizeLayoutWidgetClass "{BB02CC04DE050034}" {
+             Name "bankCardAccentSize"
+             Slot OverlayWidgetSlot "{BB02CC04DE050035}" {
+              HorizontalAlign 0
+              VerticalAlign 3
+             }
+             AllowWidthOverride 1
+             WidthOverride 2
+             {
+              ImageWidgetClass "{BB02CC04DE050036}" {
+               Name "bankCardAccent"
+               Slot AlignableSlot "{BB02CC04DE050037}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 0 0.85 1 1
+              }
+             }
+            }
+            VerticalLayoutWidgetClass "{BB02CC04DE050038}" {
+             Name "bankCardContent"
+             Slot OverlayWidgetSlot "{BB02CC04DE050039}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 14 12 14 12
+             }
+             {
+              TextWidgetClass "{BB02CC04DE05003A}" {
+               Name "bankBalanceLabel"
+               Slot LayoutSlot "{BB02CC04DE05003B}" {
+                Padding 0 0 0 4
+               }
+               Opacity 0.45
+               Color 1 1 1 1
+               Text "YOUR BANK"
+               "Font Size" 10
+               "Min Font Size" 10
+               FontProperties FontProperties "{BB02CC04DE05003C}" {
+                Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+               }
+              }
+              TextWidgetClass "{BB02CC04DE05003D}" {
+               Name "bankBalanceValue"
+               Slot LayoutSlot "{BB02CC04DE05003E}" {
+               }
+               Color 0 0.85 1 1
+               Text "$0"
+               "Font Size" 20
+               "Min Font Size" 20
+               FontProperties FontProperties "{BB02CC04DE05003F}" {
+                Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+               }
+              }
+             }
+            }
+           }
+          }
+          OverlayWidgetClass "{BB02CC04DE0500F0}" {
+           Name "gangCard"
+           Slot LayoutSlot "{BB02CC04DE0500F1}" {
+            SizeMode Fill
+            FillWeight 1
+            Padding 5 0 0 0
+           }
+           {
+            ImageWidgetClass "{BB02CC04DE0500F2}" {
+             Name "gangCardBg"
+             Slot OverlayWidgetSlot "{BB02CC04DE0500F3}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 0 0 0 0.4
+            }
+            SizeLayoutWidgetClass "{BB02CC04DE0500F4}" {
+             Name "gangCardAccentSize"
+             Slot OverlayWidgetSlot "{BB02CC04DE0500F5}" {
+              HorizontalAlign 0
+              VerticalAlign 3
+             }
+             AllowWidthOverride 1
+             WidthOverride 2
+             {
+              ImageWidgetClass "{BB02CC04DE0500F6}" {
+               Name "gangCardAccent"
+               Slot AlignableSlot "{BB02CC04DE0500F7}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 1 0.18 0.545 1
+              }
+             }
+            }
+            VerticalLayoutWidgetClass "{BB02CC04DE0500F8}" {
+             Name "gangCardContent"
+             Slot OverlayWidgetSlot "{BB02CC04DE0500F9}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 14 12 14 12
+             }
+             {
+              TextWidgetClass "{BB02CC04DE0500FA}" {
+               Name "gangBalanceLabel"
+               Slot LayoutSlot "{BB02CC04DE0500FB}" {
+                Padding 0 0 0 4
+               }
+               Opacity 0.45
+               Color 1 1 1 1
+               Text "GANG TREASURY"
+               "Font Size" 10
+               "Min Font Size" 10
+               FontProperties FontProperties "{BB02CC04DE0500FC}" {
+                Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+               }
+              }
+              TextWidgetClass "{BB02CC04DE0500FD}" {
+               Name "bankBalanceValueGang"
+               Slot LayoutSlot "{BB02CC04DE0500FE}" {
+               }
+               Color 1 0.18 0.545 1
+               Text "$0"
+               "Font Size" 20
+               "Min Font Size" 20
+               FontProperties FontProperties "{BB02CC04DE0500FF}" {
+                Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        TextWidgetClass "{BB02CC04DE050040}" {
+         Name "amountLabel"
+         Slot LayoutSlot "{BB02CC04DE050041}" {
+          Padding 0 0 0 6
+         }
+         Opacity 0.45
+         Color 1 1 1 1
+         Text "TRANSACTION AMOUNT"
+         "Font Size" 10
+         "Min Font Size" 10
+         FontProperties FontProperties "{BB02CC04DE050042}" {
+          Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+         }
+        }
+        HorizontalLayoutWidgetClass "{BB02CC04DE050043}" {
+         Name "amountInputRow"
+         Slot LayoutSlot "{BB02CC04DE050044}" {
+          HorizontalAlign 3
+          Padding 0 0 0 10
+         }
+         {
+          ButtonWidgetClass "{BB02CC04DE050045}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+           Name "AmountDownButton"
+           Slot LayoutSlot "{BB02CC04DE050046}" {
+            VerticalAlign 3
+           }
+           components {
+            SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+             m_sActionName "MenuNavLeft_NoScroll"
+             m_sLabel ""
+             m_ActionDefault 0.3 0.28 0.5 1
+             m_ActionHovered 0.4 0.38 0.6 1
+             m_iHeightInPixel 56
+            }
+           }
+           {
+            HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+             Prefab "{5DB89B776AA9CEFF}"
+             {
+              HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+               Prefab "{5D8A71797D491473}"
+               Slot LayoutSlot "{5DB89B74C13DF965}" {
+               }
+              }
+             }
+            }
+           }
+          }
+          ButtonWidgetClass "{BB02CC04DE050047}" : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+           Name "AmountEditBox"
+           Slot LayoutSlot "{BB02CC04DE050048}" {
+            HorizontalAlign 3
+            SizeMode Fill
+            FillWeight 1
+            Padding 8 0 8 0
+           }
+           Color 0.0078 0.0118 0.0157 0
+           components {
+            SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+             m_bUseLabel 0
+             m_sLabel ""
+             m_fSizeWithoutLabel 100
+             m_BackgroundDefault 0 0 0 1
+             m_BackgroundInteracting 0.109 0.109 0.109 1
+            }
+            SCR_ModularButtonComponent "{BB02CC04DE050049}" {
+             m_aEffects {
+              SCR_ButtonEffectColor "{BB02CC04DE05004A}" : "{E2EDEE30988DF7D9}Configs/WLib/ModularButtonEffects/ModularButtonEffect_Color_LineHighlight.conf" {
+               m_cFocusGained 0.45 0.4 0.85 1
+              }
+             }
+            }
+           }
+           {
+            VerticalLayoutWidgetClass "{5AA4D27F39EB2514}" {
+             Prefab "{5AA4D27F39EB2514}"
+             {
+              SizeLayoutWidgetClass "{5538C205B27B0F5D}" {
+               Prefab "{5538C205B27B0F5D}"
+               {
+                OverlayWidgetClass "{55367D8E531FD623}" {
+                 Prefab "{55367D8E531FD623}"
+                 {
+                  HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+                   Prefab "{55367D8E4592BC6E}"
+                   Slot OverlayWidgetSlot "{55367D8E4592B383}" {
+                    Padding 0 8 0 8
+                   }
+                   {
+                    OverlayWidgetClass "{5538C2059A570E94}" {
+                     Prefab "{5538C2059A570E94}"
+                     {
+                      HorizontalLayoutWidgetClass "{58D095EE846E2B93}" {
+                       Prefab "{58D095EE846E2B93}"
+                       {
+                        EditBoxWidgetClass "{5538C2058B18F877}" {
+                         Prefab "{5538C2058B18F877}"
+                         components {
+                          EditBoxFilterComponent "{5538D70DF38310BC}" {
+                           m_iCharacterLimit 8
+                           m_bPunctuation 0
+                           m_bASCIIchars 0
+                           m_bUTFMultibyte 0
+                          }
+                         }
+                         text "0"
+                         "Font Size" 26
+                         "Placeholder text" "0"
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+          ButtonWidgetClass "{BB02CC04DE05004B}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+           Name "AmountUpButton"
+           Slot LayoutSlot "{BB02CC04DE05004C}" {
+            VerticalAlign 3
+           }
+           components {
+            SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+             m_sActionName "MenuNavRight_NoScroll"
+             m_sLabel ""
+             m_ActionDefault 0.3 0.28 0.5 1
+             m_ActionHovered 0.4 0.38 0.6 1
+             m_iHeightInPixel 56
+            }
+           }
+           {
+            HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+             Prefab "{5DB89B776AA9CEFF}"
+             {
+              HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+               Prefab "{5D8A71797D491473}"
+               Slot LayoutSlot "{5DB89B74C13DF965}" {
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{BB02CC04DE05004D}" {
+         Name "quickChipsRow"
+         Slot LayoutSlot "{BB02CC04DE05004E}" {
+          HorizontalAlign 3
+          Padding 0 0 0 16
+         }
+         {
+          ButtonWidgetClass "{BB02CC04DE050050}" {
+           Name "ChipMinus1000"
+           Slot LayoutSlot "{BB02CC04DE050051}" {
+            SizeMode Fill
+            FillWeight 1
+            Padding 0 0 4 0
+           }
+           components {
+            SCR_ModularButtonComponent "{BB02CC04DE050052}" {
+             m_bFocusOnMouseEnter 1
+             m_aEffects {
+              SCR_ButtonEffectColor "{BB02CC04DE050053}" {
+               m_eEvents 6144
+               m_sWidgetName "ChipMinus1000FocusFill"
+               m_fAnimationTime 0.1
+               m_cFocusGained 0.7 0.65 0.95 0.18
+               m_cFocusLost 0 0 0 0
+              }
+             }
+            }
+           }
+           style blank
+           {
+            SizeLayoutWidgetClass "{BB02CC04DE050054}" {
+             Slot ButtonWidgetSlot "{BB02CC04DE050055}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             AllowHeightOverride 1
+             HeightOverride 40
+             {
+              OverlayWidgetClass "{BB02CC04DE050056}" {
+               Slot AlignableSlot "{BB02CC04DE050057}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               {
+                ImageWidgetClass "{BB02CC04DE050058}" {
+                 Name "ChipMinus1000Bg"
+                 Slot OverlayWidgetSlot "{BB02CC04DE050059}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0.006 0.005 0.012 0.6
+                }
+                ImageWidgetClass "{BB02CC04DE05005A}" {
+                 Name "ChipMinus1000FocusFill"
+                 Slot OverlayWidgetSlot "{BB02CC04DE05005B}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0 0 0 0
+                }
+                TextWidgetClass "{BB02CC04DE05005C}" {
+                 Name "ChipMinus1000Label"
+                 Slot OverlayWidgetSlot "{BB02CC04DE05005D}" {
+                  HorizontalAlign 1
+                  VerticalAlign 1
+                 }
+                 Color 0.78 0.93 1 1
+                 Text "- $1,000"
+                 "Font Size" 14
+                 "Min Font Size" 14
+                 FontProperties FontProperties "{BB02CC04DE05005E}" {
+                  Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+          ButtonWidgetClass "{BB02CC04DE050060}" {
+           Name "ChipPlus1000"
+           Slot LayoutSlot "{BB02CC04DE050061}" {
+            SizeMode Fill
+            FillWeight 1
+            Padding 4 0 4 0
+           }
+           components {
+            SCR_ModularButtonComponent "{BB02CC04DE050062}" {
+             m_bFocusOnMouseEnter 1
+             m_aEffects {
+              SCR_ButtonEffectColor "{BB02CC04DE050063}" {
+               m_eEvents 6144
+               m_sWidgetName "ChipPlus1000FocusFill"
+               m_fAnimationTime 0.1
+               m_cFocusGained 0.7 0.65 0.95 0.18
+               m_cFocusLost 0 0 0 0
+              }
+             }
+            }
+           }
+           style blank
+           {
+            SizeLayoutWidgetClass "{BB02CC04DE050064}" {
+             Slot ButtonWidgetSlot "{BB02CC04DE050065}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             AllowHeightOverride 1
+             HeightOverride 40
+             {
+              OverlayWidgetClass "{BB02CC04DE050066}" {
+               Slot AlignableSlot "{BB02CC04DE050067}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               {
+                ImageWidgetClass "{BB02CC04DE050068}" {
+                 Name "ChipPlus1000Bg"
+                 Slot OverlayWidgetSlot "{BB02CC04DE050069}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0.006 0.005 0.012 0.6
+                }
+                ImageWidgetClass "{BB02CC04DE05006A}" {
+                 Name "ChipPlus1000FocusFill"
+                 Slot OverlayWidgetSlot "{BB02CC04DE05006B}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0 0 0 0
+                }
+                TextWidgetClass "{BB02CC04DE05006C}" {
+                 Name "ChipPlus1000Label"
+                 Slot OverlayWidgetSlot "{BB02CC04DE05006D}" {
+                  HorizontalAlign 1
+                  VerticalAlign 1
+                 }
+                 Color 0.78 0.93 1 1
+                 Text "+ $1,000"
+                 "Font Size" 14
+                 "Min Font Size" 14
+                 FontProperties FontProperties "{BB02CC04DE05006E}" {
+                  Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+          ButtonWidgetClass "{BB02CC04DE050070}" {
+           Name "ChipMax"
+           Slot LayoutSlot "{BB02CC04DE050071}" {
+            SizeMode Fill
+            FillWeight 1
+            Padding 4 0 0 0
+           }
+           components {
+            SCR_ModularButtonComponent "{BB02CC04DE050072}" {
+             m_bFocusOnMouseEnter 1
+             m_aEffects {
+              SCR_ButtonEffectColor "{BB02CC04DE050073}" {
+               m_eEvents 6144
+               m_sWidgetName "ChipMaxFocusFill"
+               m_fAnimationTime 0.1
+               m_cFocusGained 0.7 0.65 0.95 0.18
+               m_cFocusLost 0 0 0 0
+              }
+             }
+            }
+           }
+           style blank
+           {
+            SizeLayoutWidgetClass "{BB02CC04DE050074}" {
+             Slot ButtonWidgetSlot "{BB02CC04DE050075}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             AllowHeightOverride 1
+             HeightOverride 40
+             {
+              OverlayWidgetClass "{BB02CC04DE050076}" {
+               Slot AlignableSlot "{BB02CC04DE050077}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               {
+                ImageWidgetClass "{BB02CC04DE050078}" {
+                 Name "ChipMaxBg"
+                 Slot OverlayWidgetSlot "{BB02CC04DE050079}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0.006 0.005 0.012 0.6
+                }
+                ImageWidgetClass "{BB02CC04DE05007A}" {
+                 Name "ChipMaxFocusFill"
+                 Slot OverlayWidgetSlot "{BB02CC04DE05007B}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0 0 0 0
+                }
+                TextWidgetClass "{BB02CC04DE05007C}" {
+                 Name "ChipMaxLabel"
+                 Slot OverlayWidgetSlot "{BB02CC04DE05007D}" {
+                  HorizontalAlign 1
+                  VerticalAlign 1
+                 }
+                 Color 0.78 0.93 1 1
+                 Text "MAX"
+                 "Font Size" 14
+                 "Min Font Size" 14
+                 FontProperties FontProperties "{BB02CC04DE05007E}" {
+                  Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{BB02CC04DE050090}" {
+         Name "primaryActionRow"
+         Slot LayoutSlot "{BB02CC04DE050091}" {
+          HorizontalAlign 3
+          Padding 0 0 0 8
+         }
+         {
+          OverlayWidgetClass "{BB02CC04DE050092}" : "{C001D00DCAFE1000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Primary.layout" {
+           Name "DepositButtonRoot"
+           Slot LayoutSlot "{BB02CC04DE050093}" {
+            SizeMode Fill
+            FillWeight 0.5
+            Padding 0 0 4 0
+           }
+           {
+            ButtonWidgetClass "{C001D00DCAFE0020}" {
+             Prefab "{C001D00DCAFE0020}"
+             Name "DepositButton"
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuFavourite"
+               m_sLabel "Deposit"
+               m_iHeightInPixel 44
+              }
+             }
+            }
+           }
+          }
+          OverlayWidgetClass "{BB02CC04DE050094}" : "{C001D00DCAFE1000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Primary.layout" {
+           Name "WithdrawButtonRoot"
+           Slot LayoutSlot "{BB02CC04DE050095}" {
+            SizeMode Fill
+            FillWeight 0.5
+            Padding 4 0 0 0
+           }
+           {
+            ButtonWidgetClass "{C001D00DCAFE0020}" {
+             Prefab "{C001D00DCAFE0020}"
+             Name "WithdrawButton"
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuSelectHold"
+               m_sLabel "Withdraw"
+               m_iHeightInPixel 44
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{BB02CC04DE0500A0}" {
+         Name "secondaryActionRow"
+         Slot LayoutSlot "{BB02CC04DE0500A1}" {
+          HorizontalAlign 3
+         }
+         {
+          OverlayWidgetClass "{BB02CC04DE0500A2}" : "{C001D00DCAFE2000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Secondary.layout" {
+           Name "DepositAllButtonRoot"
+           Slot LayoutSlot "{BB02CC04DE0500A3}" {
+            SizeMode Fill
+            FillWeight 1
+           }
+           {
+            ButtonWidgetClass "{C001D00DCAFE0020}" {
+             Prefab "{C001D00DCAFE0020}"
+             Name "DepositAllButton"
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuRefresh"
+               m_sLabel "Deposit All Cash"
+               m_iHeightInPixel 44
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

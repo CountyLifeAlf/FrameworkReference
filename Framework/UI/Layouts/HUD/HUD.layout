@@ -1,0 +1,656 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  VerticalLayoutWidgetClass "{660603582123009B}" {
+   Name "waypoint"
+   Slot FrameWidgetSlot "{660603582123027A}" {
+    OffsetLeft 0
+    OffsetTop 0
+    SizeX 120
+    OffsetRight -120
+    SizeY 120
+    OffsetBottom -120
+   }
+   "Is Visible" 0
+   "Fill Origin" Center
+   {
+    ImageWidgetClass "{66060358329EE26C}" {
+     Name "Image0"
+     Slot LayoutSlot "{66060358329EE234}" {
+      HorizontalAlign 1
+      VerticalAlign 1
+     }
+     Texture "{0A09C46D79C6D698}UI/Imagesets/MapMarkers/mapMarkerIcons.imageset"
+     Image "WAYPOINT"
+     Size 42 42
+    }
+    TextWidgetClass "{660603582B2B03FF}" {
+     Name "waypointText"
+     Slot LayoutSlot "{660603582B2B03D2}" {
+      Padding 0 10 0 0
+     }
+     Text ""
+     "Font Size" 12
+     "Min Font Size" 12
+     "Horizontal Alignment" Center
+    }
+   }
+  }
+  VerticalLayoutWidgetClass "{653807B4A41632D0}" {
+   Name "notificationContainer"
+   Slot FrameWidgetSlot "{653807B4A41632B5}" {
+    Anchor 1 0 1 0
+    PositionX -722.865
+    OffsetLeft -722.865
+    PositionY 20
+    OffsetTop 20
+    SizeX 700
+    OffsetRight 22.865
+    SizeY 1080
+    OffsetBottom -1078.58
+   }
+  }
+  VerticalLayoutWidgetClass "{62FAD4C3A7C92D73}" {
+   Name "progressContainer"
+   Slot FrameWidgetSlot "{62FAD4C3A7C92D26}" {
+    Anchor 0 1 1 1
+    PositionX 0.422
+    OffsetLeft 0.422
+    PositionY -119.578
+    OffsetTop -119.578
+    SizeX 0
+    OffsetRight -0.422
+    SizeY 110
+    OffsetBottom 9.578
+   }
+   "Fill Origin" Bottom
+  }
+  VerticalLayoutWidgetClass "{65DC95D566C5FBBC}" {
+   Name "adminWarningContainer"
+   Slot FrameWidgetSlot "{62FAD4C3A7C92D26}" {
+    Anchor 0 1 1 1
+    PositionX 198.167
+    OffsetLeft 198.167
+    PositionY -750.917
+    OffsetTop -750.917
+    SizeX -400
+    OffsetRight 201.833
+    SizeY 600
+    OffsetBottom 150.917
+   }
+   "Fill Origin" Bottom
+  }
+  HorizontalLayoutWidgetClass "{64D2B8DD937E6E37}" {
+   Name "jailContainer"
+   Slot FrameWidgetSlot "{62FAD4C3A7C92D26}" {
+    PositionX 50
+    OffsetLeft 50
+    PositionY 50
+    OffsetTop 50
+    OffsetRight -150
+    OffsetBottom -80
+    SizeToContent 1
+   }
+   "Is Visible" 0
+   "Fill Origin" Center
+   {
+    VerticalLayoutWidgetClass "{64D2B8DD4A9DDB81}" {
+     Name "VerticalLayout0"
+     Slot LayoutSlot "{64D2B8DD4A9DDC6A}" {
+     }
+     {
+      TextWidgetClass "{64D2B8DD229726A7}" {
+       Name "jailTitle"
+       Slot LayoutSlot "{64D2B8DCAA7AC162}" {
+       }
+       Text "JAIL SENTENCE"
+       "Font Size" 40
+       "Min Font Size" 40
+       FontProperties FontProperties "{62FCD09A06F8CBB6}" {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+      TextWidgetClass "{64D2B8DD30A359CA}" {
+       Name "jailTime"
+       Slot LayoutSlot "{64D2B8DD30A3592C}" {
+        Padding 0 10 0 0
+       }
+       Text "5 MONTHS"
+       "Font Size" 40
+       "Min Font Size" 40
+       FontProperties FontProperties "{62FCD09A06F8CBB6}" {
+        Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+       }
+      }
+     }
+    }
+   }
+  }
+  VerticalLayoutWidgetClass "{653AB007BCFC5C76}" {
+   Name "playerStatsHUDv1"
+   Slot FrameWidgetSlot "{653AB007BCFC5C4E}" {
+    Anchor 0 1 0 1
+    PositionX 20
+    OffsetLeft 20
+    PositionY -75
+    OffsetTop -75
+    SizeX 700
+    OffsetRight -720
+    SizeY 60
+    OffsetBottom 15
+   }
+   {
+    HorizontalLayoutWidgetClass "{A1B2C3D4E5F60099}" {
+     Name "mainHudRow"
+     Slot LayoutSlot "{A1B2C3D4E5F60098}" {
+      VerticalAlign 1
+     }
+     {
+      HorizontalLayoutWidgetClass "{A1B2C3D4E5F60011}" {
+       Name "circlesRow"
+       Slot LayoutSlot "{A1B2C3D4E5F60012}" {
+        VerticalAlign 1
+        Padding 0 0 10 0
+       }
+       {
+        OverlayWidgetClass "{A1B2C3D4E5F60013}" : "{FAB2995DB8E6D789}UI/layouts/Common/ProgressBars/RadialProgressBar.layout" {
+         Name "healthCircle"
+         Slot LayoutSlot "{A1B2C3D4E5F60014}" {
+          Padding 0 0 6 0
+         }
+         {
+          ImageWidgetClass "{A1B2C3D4E5F60022}" {
+           Name "healthFill"
+           Slot OverlayWidgetSlot "{A1B2C3D4E5F60023}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 1 0.18 0.545 1
+           Texture "{A7F3B2C4D8E61059}UI/Layouts/HUD/circle_fill.edds"
+          }
+          ImageWidgetClass "{A1B2C3D4E5F60015}" {
+           Name "healthIcon"
+           Slot OverlayWidgetSlot "{A1B2C3D4E5F60016}" {
+            HorizontalAlign 1
+            VerticalAlign 1
+           }
+           Color 1 0.18 0.545 1
+           Texture "{007D6503CBF3257F}UI/Layouts/HUD/heart-pulse.edds"
+           Size 18 18
+          }
+         }
+        }
+        OverlayWidgetClass "{A1B2C3D4E5F60017}" : "{FAB2995DB8E6D789}UI/layouts/Common/ProgressBars/RadialProgressBar.layout" {
+         Name "hungerCircle"
+         Slot LayoutSlot "{A1B2C3D4E5F60018}" {
+          Padding 0 0 6 0
+         }
+         {
+          ImageWidgetClass "{A1B2C3D4E5F60032}" {
+           Name "hungerFill"
+           Slot OverlayWidgetSlot "{A1B2C3D4E5F60033}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 1 0.45 0.4 1
+           Texture "{A7F3B2C4D8E61059}UI/Layouts/HUD/circle_fill.edds"
+          }
+          ImageWidgetClass "{A1B2C3D4E5F60019}" {
+           Name "hungerIcon"
+           Slot OverlayWidgetSlot "{A1B2C3D4E5F6001A}" {
+            HorizontalAlign 1
+            VerticalAlign 1
+           }
+           Color 1 0.45 0.4 1
+           Texture "{287ADFE4DCD36AC9}UI/Layouts/HUD/drumstick.edds"
+           Size 18 18
+          }
+         }
+        }
+        OverlayWidgetClass "{A1B2C3D4E5F6001B}" : "{FAB2995DB8E6D789}UI/layouts/Common/ProgressBars/RadialProgressBar.layout" {
+         Name "thirstCircle"
+         Slot LayoutSlot "{A1B2C3D4E5F6001C}" {
+          Padding 0 0 6 0
+         }
+         {
+          ImageWidgetClass "{A1B2C3D4E5F60042}" {
+           Name "thirstFill"
+           Slot OverlayWidgetSlot "{A1B2C3D4E5F60043}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 0 0.85 1 1
+           Texture "{A7F3B2C4D8E61059}UI/Layouts/HUD/circle_fill.edds"
+          }
+          ImageWidgetClass "{A1B2C3D4E5F6001D}" {
+           Name "thirstIcon"
+           Slot OverlayWidgetSlot "{A1B2C3D4E5F6001E}" {
+            HorizontalAlign 1
+            VerticalAlign 1
+           }
+           Color 0 0.85 1 1
+           Texture "{DDC35BD56417800A}UI/Layouts/HUD/cup_soda.edds"
+           Size 18 18
+          }
+         }
+        }
+       }
+      }
+      OverlayWidgetClass "{B1A2C3D4E5F60011}" {
+       Name "infoBarPanel"
+       Slot LayoutSlot "{B1A2C3D4E5F60012}" {
+        VerticalAlign 1
+       }
+       {
+        BlurWidgetClass "{B1A2C3D4E5F60013}" {
+         Name "infoBarBlur"
+         Slot OverlayWidgetSlot "{B1A2C3D4E5F60014}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Intensity 0.3
+        }
+        ImageWidgetClass "{B1A2C3D4E5F60015}" {
+         Name "infoBarDarkBg"
+         Slot OverlayWidgetSlot "{B1A2C3D4E5F60016}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 1 1 1 1
+         Texture "{47F709F60C319E85}Assets/UI/HUD/NLR_HudGlassGradient.edds"
+        }
+        ImageWidgetClass "{4E4C524800000005}" {
+         Name "NLR_InfoBarSheen"
+         Slot OverlayWidgetSlot "{4E4C524800000006}" {
+          HorizontalAlign 3
+          VerticalAlign 0
+         }
+         Opacity 0.22
+         Color 1 1 1 1
+         Size 1 1
+        }
+        ImageWidgetClass "{4E4C524800000007}" {
+         Name "NLR_InfoBarAccent"
+         Slot OverlayWidgetSlot "{4E4C524800000008}" {
+          HorizontalAlign 3
+          VerticalAlign 2
+         }
+         Color 1 1 1 1
+         Texture "{166E0B91F7651AD8}UI/Textures/Inventory/NLR_InvGradientStrip.edds"
+         Size 1 2
+        }
+        HorizontalLayoutWidgetClass "{B1A2C3D4E5F60017}" {
+         Name "infoBar"
+         Slot OverlayWidgetSlot "{B1A2C3D4E5F60018}" {
+         }
+         {
+          TextWidgetClass "{A1B2C3D4E5F6000A}" {
+           Name "moneyIcon"
+           Slot LayoutSlot "{A1B2C3D4E5F6000B}" {
+            VerticalAlign 1
+            Padding 8 9 2 9
+           }
+           Opacity 0.85
+           Color 0.9047 0.6308 0.159 1
+           Text "$"
+           "Font Size" 19
+           "Min Font Size" 19
+           FontProperties FontProperties "{A1B2C3D4E5F6AA01}" {
+            Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+            Bold 1
+           }
+          }
+          TextWidgetClass "{A1B2C3D4E5F6000C}" {
+           Name "m_moneyIndicator"
+           Slot LayoutSlot "{A1B2C3D4E5F6000D}" {
+            VerticalAlign 1
+            Padding 0 2 10 2
+           }
+           Opacity 0.9
+           Color 0.9047 0.6308 0.159 1
+           Text "0"
+           "Font Size" 19
+           "Min Font Size" 19
+           FontProperties FontProperties "{A1B2C3D4E5F6000E}" {
+            Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+            Bold 1
+           }
+          }
+          ImageWidgetClass "{B1A2C3D4E5F60021}" {
+           Name "divider1"
+           Slot LayoutSlot "{B1A2C3D4E5F60022}" {
+            VerticalAlign 1
+            Padding 0 0 10 0
+           }
+           Opacity 0.6
+           Color 0.9047 0.6308 0.159 1
+           Size 2 16
+          }
+          ImageWidgetClass "{A1B2C3D4E5F60070}" {
+           Name "micVocalIcon"
+           Slot LayoutSlot "{A1B2C3D4E5F60071}" {
+            VerticalAlign 1
+            Padding 0 0 4 0
+           }
+           Opacity 0.85
+           Color 0.807 0.8388 0.8796 1
+           Texture "{56D318218A5B1842}UI/Layouts/HUD/mic_vocal.edds"
+           Size 18 18
+          }
+          SizeLayoutWidgetClass "{A1B2C3D4E5F60080}" {
+           Name "vonRangeContainer"
+           Slot LayoutSlot "{A1B2C3D4E5F60081}" {
+            VerticalAlign 1
+            Padding 0 2 10 2
+           }
+           AllowWidthOverride 1
+           WidthOverride 44
+           AllowHeightOverride 1
+           HeightOverride 24
+           {
+            OverlayWidgetClass "{A1B2C3D4E5F60082}" {
+             Name "vonRangeOverlay"
+             Slot AlignableSlot "{A1B2C3D4E5F60083}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              TextWidgetClass "{A1B2C3D4E5F60003}" {
+               Name "vonRange"
+               Slot OverlayWidgetSlot "{A1B2C3D4E5F60004}" {
+                HorizontalAlign 1
+                VerticalAlign 1
+               }
+               Opacity 0.85
+               Color 0.807 0.8388 0.8796 1
+               Text "30m"
+               "Font Size" 18
+               "Min Font Size" 18
+               "Horizontal Alignment" Center
+               FontProperties FontProperties "{A1B2C3D4E5F60005}" {
+                Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+                Bold 1
+               }
+              }
+             }
+            }
+           }
+          }
+          ImageWidgetClass "{B1A2C3D4E5F60031}" {
+           Name "divider2"
+           Slot LayoutSlot "{B1A2C3D4E5F60032}" {
+            VerticalAlign 1
+            Padding 0 0 10 0
+           }
+           Opacity 0.6
+           Color 0.9047 0.6308 0.159 1
+           Size 2 16
+          }
+          ImageWidgetClass "{A1B2C3D4E5F60006}" {
+           Name "Earplug"
+           Slot LayoutSlot "{A1B2C3D4E5F60007}" {
+            VerticalAlign 1
+            Padding 0 0 10 0
+           }
+           Opacity 0.25
+           Color 0.0844 0.0844 0.1046 1
+           Texture "{F3344B5ED27E1764}UI/Layouts/HUD/ear_off.edds"
+           Size 20 20
+          }
+          ImageWidgetClass "{B1A2C3D4E5F60041}" {
+           Name "divider3"
+           Slot LayoutSlot "{B1A2C3D4E5F60042}" {
+            VerticalAlign 1
+            Padding 0 0 10 0
+           }
+           Opacity 0.6
+           Color 0.9047 0.6308 0.159 1
+           Size 2 16
+          }
+          ImageWidgetClass "{A1B2C3D4E5F6000F}" {
+           Name "Recording"
+           Slot LayoutSlot "{A1B2C3D4E5F60010}" {
+            VerticalAlign 1
+            Padding 0 9 8 9
+           }
+           Opacity 0.25
+           Color 0.0844 0.0844 0.1046 1
+           Texture "{7D29B65A6027C471}UI/Layouts/HUD/video.edds"
+           Size 18 18
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  HorizontalLayoutWidgetClass "{688C20B8CD007F01}" {
+   Name "bottomRightCluster"
+   Slot FrameWidgetSlot "{688C20B8CD007F02}" {
+    Anchor 1 1 1 1
+    PositionX -20
+    OffsetLeft -20
+    PositionY -59
+    OffsetTop -59
+    Alignment 1 0
+    SizeToContent 1
+   }
+   {
+    OverlayWidgetClass "{7A3C91D2E1F40100}" {
+     Name "safeZonePanel"
+     Slot LayoutSlot "{7A3C91D2E1F40101}" {
+      VerticalAlign 1
+      Padding 0 0 8 0
+     }
+     "Is Visible" 0
+     {
+      BlurWidgetClass "{7A3C91D2E1F40102}" {
+       Name "safeZoneBlur"
+       Slot OverlayWidgetSlot "{7A3C91D2E1F40103}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Intensity 0.3
+      }
+      ImageWidgetClass "{7A3C91D2E1F40104}" {
+       Name "safeZoneDarkBg"
+       Slot OverlayWidgetSlot "{7A3C91D2E1F40105}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 1 1 1 1
+       Texture "{47F709F60C319E85}Assets/UI/HUD/NLR_HudGlassGradient.edds"
+      }
+      ImageWidgetClass "{4E4C524A00000009}" {
+       Name "NLR_SafeZoneSheen"
+       Slot OverlayWidgetSlot "{4E4C524A0000000A}" {
+        HorizontalAlign 3
+        VerticalAlign 0
+       }
+       Opacity 0.22
+       Color 1 1 1 1
+       Size 1 1
+      }
+      ImageWidgetClass "{4E4C524A0000000B}" {
+       Name "NLR_SafeZoneAccent"
+       Slot OverlayWidgetSlot "{4E4C524A0000000C}" {
+        HorizontalAlign 3
+        VerticalAlign 2
+       }
+       Color 1 1 1 1
+       Texture "{166E0B91F7651AD8}UI/Textures/Inventory/NLR_InvGradientStrip.edds"
+       Size 1 2
+      }
+      TextWidgetClass "{7A3C91D2E1F40106}" {
+       Name "safeZoneText"
+       Slot OverlayWidgetSlot "{7A3C91D2E1F40107}" {
+        Padding 8 9 8 9
+       }
+       Color 1 1 1 1
+       Text "In Safe Zone"
+       "Font Size" 18
+       "Min Font Size" 18
+       FontProperties FontProperties "{7A3C91D2E1F40108}" {
+        Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+        Bold 1
+       }
+      }
+     }
+    }
+    OverlayWidgetClass "{688C20B8B03B5100}" {
+     Name "alertLevelPanel"
+     Slot LayoutSlot "{688C20B8B03B505D}" {
+      VerticalAlign 1
+      Padding 0 0 8 0
+     }
+     "Is Visible" 0
+     {
+      BlurWidgetClass "{688C20B8B03B5101}" {
+       Name "alertBarBlur"
+       Slot OverlayWidgetSlot "{688C20B8B03B5102}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Intensity 0.3
+      }
+      ImageWidgetClass "{688C20B8B03B5103}" {
+       Name "alertBarDarkBg"
+       Slot OverlayWidgetSlot "{688C20B8B03B5104}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 1 1 1 1
+       Texture "{47F709F60C319E85}Assets/UI/HUD/NLR_HudGlassGradient.edds"
+      }
+      ImageWidgetClass "{4E4C524A0000000D}" {
+       Name "NLR_AlertSheen"
+       Slot OverlayWidgetSlot "{4E4C524A0000000E}" {
+        HorizontalAlign 3
+        VerticalAlign 0
+       }
+       Opacity 0.22
+       Color 1 1 1 1
+       Size 1 1
+      }
+      ImageWidgetClass "{4E4C524A0000000F}" {
+       Name "NLR_AlertAccent"
+       Slot OverlayWidgetSlot "{4E4C524A00000010}" {
+        HorizontalAlign 3
+        VerticalAlign 2
+       }
+       Color 1 1 1 1
+       Texture "{166E0B91F7651AD8}UI/Textures/Inventory/NLR_InvGradientStrip.edds"
+       Size 1 2
+      }
+      TextWidgetClass "{688C20B8B03B507B}" {
+       Name "alertLevel"
+       Slot OverlayWidgetSlot "{688C20B8B03B5105}" {
+        Padding 8 9 8 9
+       }
+       Text "Code Green"
+       "Font Size" 18
+       "Min Font Size" 18
+       FontProperties FontProperties "{690755F3585DACA9}" {
+        Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+        Bold 1
+       }
+      }
+     }
+    }
+    OverlayWidgetClass "{688C20B8CD007E75}" {
+     Name "timestampPanel"
+     Slot LayoutSlot "{688C20B8CD007E56}" {
+      VerticalAlign 1
+     }
+     {
+      BlurWidgetClass "{688C20B8CD007E71}" {
+       Name "timestampBlur"
+       Slot OverlayWidgetSlot "{688C20B8CD007E72}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Intensity 0.3
+      }
+      ImageWidgetClass "{688C20B8CD007E73}" {
+       Name "timestampDarkBg"
+       Slot OverlayWidgetSlot "{688C20B8CD007E74}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 1 1 1 1
+       Texture "{47F709F60C319E85}Assets/UI/HUD/NLR_HudGlassGradient.edds"
+      }
+      ImageWidgetClass "{4E4C524800000001}" {
+       Name "NLR_TimestampSheen"
+       Slot OverlayWidgetSlot "{4E4C524800000002}" {
+        HorizontalAlign 3
+        VerticalAlign 0
+       }
+       Opacity 0.22
+       Color 1 1 1 1
+       Size 1 1
+      }
+      ImageWidgetClass "{4E4C524800000003}" {
+       Name "NLR_TimestampAccent"
+       Slot OverlayWidgetSlot "{4E4C524800000004}" {
+        HorizontalAlign 3
+        VerticalAlign 2
+       }
+       Color 1 1 1 1
+       Texture "{166E0B91F7651AD8}UI/Textures/Inventory/NLR_InvGradientStrip.edds"
+       Size 1 2
+      }
+      HorizontalLayoutWidgetClass "{65F763338DF03266}" {
+       Name "timestampBar"
+       Slot OverlayWidgetSlot "{688C20B98E6CA1C2}" {
+       }
+       {
+        TextWidgetClass "{65F763338DF03267}" {
+         Name "timestampId"
+         Slot LayoutSlot "{65F763338DF03268}" {
+          VerticalAlign 1
+          Padding 8 9 0 9
+         }
+         Color 0.9047 0.6308 0.159 1
+         Text "1"
+         "Font Size" 18
+         "Min Font Size" 18
+         FontProperties FontProperties "{690755F350440215}" {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+          Bold 1
+         }
+        }
+        ImageWidgetClass "{65F763338DF03269}" {
+         Name "timestampDivider"
+         Slot LayoutSlot "{65F763338DF0326A}" {
+          VerticalAlign 1
+          Padding 8 0 8 0
+         }
+         Opacity 0.6
+         Color 0.9047 0.6308 0.159 1
+         Size 2 16
+        }
+        TextWidgetClass "{65F763338DF0326B}" {
+         Name "timestampDateTime"
+         Slot LayoutSlot "{65F763338DF0326C}" {
+          VerticalAlign 1
+          Padding 0 9 8 9
+         }
+         Text "2025-07-28 14:37 UTC"
+         "Font Size" 18
+         "Min Font Size" 18
+         FontProperties FontProperties "{690755F350440216}" {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+          Bold 1
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

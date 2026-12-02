@@ -1,0 +1,670 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  BlurWidgetClass "{BB02CC03DE050001}" {
+   Name "atmBlur"
+   Slot FrameWidgetSlot "{BB02CC03DE050002}" {
+    Anchor 0 0 1 1
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Intensity 0.3
+  }
+  ImageWidgetClass "{BB02CC03DE050003}" {
+   Name "atmDim"
+   Slot FrameWidgetSlot "{BB02CC03DE050004}" {
+    Anchor 0 0 1 1
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Color 0 0 0 0.55
+  }
+  FrameWidgetClass "{BB02CC03DE050005}" {
+   Name "atmMachine"
+   Slot FrameWidgetSlot "{BB02CC03DE050006}" {
+    Anchor 0.5 0.5 0.5 0.5
+    OffsetLeft 0
+    OffsetTop 0
+    SizeX 1280
+    OffsetRight -1280
+    SizeY 960
+    OffsetBottom -960
+    Alignment 0.5 0.5
+   }
+   "Z Order" 2
+   {
+    ImageWidgetClass "{BB02CC03DE050007}" {
+     Name "atmMachineArt"
+     Slot FrameWidgetSlot "{BB02CC03DE050008}" {
+      Anchor 0.0000 0.0000 1.0000 1.0000
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     Color 1 1 1 1
+     Texture "{22EFAA87CF2FDC58}UI/Textures/ATM/NLR_AtmMachine.edds"
+     Image ""
+    }
+    HorizontalLayoutWidgetClass "{BB02CC03DE050009}" {
+     Name "welcomeStack"
+     Slot FrameWidgetSlot "{BB02CC03DE05000A}" {
+      Anchor 0.4282 0.1952 0.7113 0.2302
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      OverlayWidgetClass "{BB02CC03DE05000B}" {
+       Name "welcomeFiller"
+       Slot LayoutSlot "{BB02CC03DE05000C}" {
+        VerticalAlign 1
+        SizeMode Fill
+       }
+      }
+      TextWidgetClass "{BB02CC03DE05000E}" {
+       Name "welcomeLabel"
+       Slot LayoutSlot "{BB02CC03DE05000D}" {
+        VerticalAlign 1
+        Padding 0 0 8 0
+       }
+       Color 0.571 0.644 0.791 1
+       Text "WELCOME,"
+       "Font Size" 14
+       "Min Font Size" 14
+       FontProperties FontProperties "{BB02CC03DE05000F}" {
+        Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+       }
+      }
+      TextWidgetClass "{BB02CC03DE050011}" {
+       Name "welcomeContent"
+       Slot LayoutSlot "{BB02CC03DE050010}" {
+        VerticalAlign 1
+       }
+       Color 1 1 1 1
+       Text " "
+       "Font Size" 20
+       "Min Font Size" 20
+       FontProperties FontProperties "{BB02CC03DE050012}" {
+        Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+        Bold 1
+       }
+      }
+     }
+    }
+    OverlayWidgetClass "{BB02CC03DE050013}" {
+     Name "cashBalanceValueField"
+     Slot FrameWidgetSlot "{BB02CC03DE050014}" {
+      Anchor 0.1436 0.2974 0.4026 0.3471
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      TextWidgetClass "{BB02CC03DE050016}" {
+       Name "cashBalanceValue"
+       Slot OverlayWidgetSlot "{BB02CC03DE050015}" {
+        HorizontalAlign 0
+        VerticalAlign 1
+        Padding 16 0 16 0
+       }
+       Color 0.485 0.0116 0.0116 1
+       Text "$0"
+       "Font Size" 30
+       "Min Font Size" 30
+       FontProperties FontProperties "{BB02CC03DE050017}" {
+        Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+        Bold 1
+       }
+      }
+     }
+    }
+    OverlayWidgetClass "{BB02CC03DE050018}" {
+     Name "bankBalanceValueField"
+     Slot FrameWidgetSlot "{BB02CC03DE050019}" {
+      Anchor 0.4434 0.2974 0.6989 0.3471
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      TextWidgetClass "{BB02CC03DE05001B}" {
+       Name "bankBalanceValue"
+       Slot OverlayWidgetSlot "{BB02CC03DE05001A}" {
+        HorizontalAlign 0
+        VerticalAlign 1
+        Padding 16 0 16 0
+       }
+       Color 0.0033 0.0232 0.147 1
+       Text "$0"
+       "Font Size" 30
+       "Min Font Size" 30
+       FontProperties FontProperties "{BB02CC03DE05001C}" {
+        Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+        Bold 1
+       }
+      }
+     }
+    }
+    ButtonWidgetClass "{BB02CC03DE05001D}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+     Name "AmountDownButton"
+     Slot FrameWidgetSlot "{BB02CC03DE05001E}" {
+      Anchor 0.1326 0.3987 0.1678 0.4429
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     components {
+      SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+       m_sActionName "MenuNavLeft_NoScroll"
+       m_sLabel ""
+       m_iHeightInPixel 34
+       m_ActionDefault 0.86 0.9 1 1
+       m_ActionHovered 0.957 0.816 0.435 1
+      }
+     }
+     {
+      HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+       Prefab "{5DB89B776AA9CEFF}"
+       Slot ButtonWidgetSlot "{5DB89B776AA9CEBD}" {
+        HorizontalAlign 1
+        VerticalAlign 1
+       }
+       {
+        HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+         Prefab "{5D8A71797D491473}"
+         Slot LayoutSlot "{5DB89B74C13DF965}" {
+         }
+        }
+       }
+      }
+     }
+    }
+    EditBoxWidgetClass "{BB02CC03DE05001F}" {
+     Name "AmountEditBox"
+     Slot FrameWidgetSlot "{BB02CC03DE050020}" {
+      Anchor 0.1906 0.4024 0.6146 0.4374
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     "Ignore Cursor" 0
+     Color 0.0033 0.0232 0.147 1
+     components {
+      EditBoxFilterComponent "{BB02CC03DE050021}" {
+       m_iCharacterLimit 9
+       m_bPunctuation 0
+       m_bASCIIchars 0
+       m_bUTFMultibyte 0
+      }
+     }
+     text "0"
+     "Font Size" 28
+     "Placeholder text" "0"
+     FontProperties FontProperties "{BB02CC03DE050022}" {
+      Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+      Bold 1
+     }
+    }
+    ButtonWidgetClass "{BB02CC03DE050023}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+     Name "AmountUpButton"
+     Slot FrameWidgetSlot "{BB02CC03DE050024}" {
+      Anchor 0.6720 0.3987 0.7079 0.4429
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     components {
+      SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+       m_sActionName "MenuNavRight_NoScroll"
+       m_sLabel ""
+       m_iHeightInPixel 34
+       m_ActionDefault 0.86 0.9 1 1
+       m_ActionHovered 0.957 0.816 0.435 1
+      }
+     }
+     {
+      HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+       Prefab "{5DB89B776AA9CEFF}"
+       Slot ButtonWidgetSlot "{5DB89B776AA9CEBD}" {
+        HorizontalAlign 1
+        VerticalAlign 1
+       }
+       {
+        HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+         Prefab "{5D8A71797D491473}"
+         Slot LayoutSlot "{5DB89B74C13DF965}" {
+         }
+        }
+       }
+      }
+     }
+    }
+    ButtonWidgetClass "{BB02CC03DE050025}" {
+     Name "ChipMinus1000"
+     Slot FrameWidgetSlot "{BB02CC03DE050026}" {
+      Anchor 0.1326 0.4576 0.3204 0.5064
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     components {
+      SCR_ModularButtonComponent "{BB02CC03DE050027}" {
+       m_aEffects {
+        SCR_ButtonEffectColor "{BB02CC03DE050028}" {
+         m_eEvents 6144
+         m_sWidgetName "ChipMinus1000FocusFill"
+         m_fAnimationTime 0.1
+         m_cFocusGained 1 1 1 0.18
+         m_cFocusLost 0 0 0 0
+        }
+       }
+       m_bFocusOnMouseEnter 1
+      }
+     }
+     style blank
+     {
+      OverlayWidgetClass "{BB02CC03DE050029}" {
+       Slot ButtonWidgetSlot "{BB02CC03DE05002A}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        ImageWidgetClass "{BB02CC03DE05002B}" {
+         Name "ChipMinus1000Bg"
+         Slot OverlayWidgetSlot "{BB02CC03DE05002C}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 0 0 0 0
+        }
+        ImageWidgetClass "{BB02CC03DE05002D}" {
+         Name "ChipMinus1000FocusFill"
+         Slot OverlayWidgetSlot "{BB02CC03DE05002E}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 0 0 0 0
+        }
+        TextWidgetClass "{BB02CC03DE050030}" {
+         Name "ChipMinus1000Label"
+         Slot OverlayWidgetSlot "{BB02CC03DE05002F}" {
+          HorizontalAlign 1
+          VerticalAlign 1
+         }
+         Color 1 1 1 1
+         Text "- $1,000"
+         "Font Size" 26
+         "Min Font Size" 26
+         FontProperties FontProperties "{BB02CC03DE050031}" {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+          Bold 1
+         }
+        }
+       }
+      }
+     }
+    }
+    ButtonWidgetClass "{BB02CC03DE050032}" {
+     Name "ChipPlus1000"
+     Slot FrameWidgetSlot "{BB02CC03DE050033}" {
+      Anchor 0.3273 0.4576 0.5152 0.5064
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     components {
+      SCR_ModularButtonComponent "{BB02CC03DE050034}" {
+       m_aEffects {
+        SCR_ButtonEffectColor "{BB02CC03DE050035}" {
+         m_eEvents 6144
+         m_sWidgetName "ChipPlus1000FocusFill"
+         m_fAnimationTime 0.1
+         m_cFocusGained 1 1 1 0.18
+         m_cFocusLost 0 0 0 0
+        }
+       }
+       m_bFocusOnMouseEnter 1
+      }
+     }
+     style blank
+     {
+      OverlayWidgetClass "{BB02CC03DE050036}" {
+       Slot ButtonWidgetSlot "{BB02CC03DE050037}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        ImageWidgetClass "{BB02CC03DE050038}" {
+         Name "ChipPlus1000Bg"
+         Slot OverlayWidgetSlot "{BB02CC03DE050039}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 0 0 0 0
+        }
+        ImageWidgetClass "{BB02CC03DE05003A}" {
+         Name "ChipPlus1000FocusFill"
+         Slot OverlayWidgetSlot "{BB02CC03DE05003B}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 0 0 0 0
+        }
+        TextWidgetClass "{BB02CC03DE05003D}" {
+         Name "ChipPlus1000Label"
+         Slot OverlayWidgetSlot "{BB02CC03DE05003C}" {
+          HorizontalAlign 1
+          VerticalAlign 1
+         }
+         Color 1 1 1 1
+         Text "+ $1,000"
+         "Font Size" 26
+         "Min Font Size" 26
+         FontProperties FontProperties "{BB02CC03DE05003E}" {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+          Bold 1
+         }
+        }
+       }
+      }
+     }
+    }
+    ButtonWidgetClass "{BB02CC03DE05003F}" {
+     Name "ChipMax"
+     Slot FrameWidgetSlot "{BB02CC03DE050040}" {
+      Anchor 0.5235 0.4576 0.7086 0.5064
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     components {
+      SCR_ModularButtonComponent "{BB02CC03DE050041}" {
+       m_aEffects {
+        SCR_ButtonEffectColor "{BB02CC03DE050042}" {
+         m_eEvents 6144
+         m_sWidgetName "ChipMaxFocusFill"
+         m_fAnimationTime 0.1
+         m_cFocusGained 1 1 1 0.18
+         m_cFocusLost 0 0 0 0
+        }
+       }
+       m_bFocusOnMouseEnter 1
+      }
+     }
+     style blank
+     {
+      OverlayWidgetClass "{BB02CC03DE050043}" {
+       Slot ButtonWidgetSlot "{BB02CC03DE050044}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        ImageWidgetClass "{BB02CC03DE050045}" {
+         Name "ChipMaxBg"
+         Slot OverlayWidgetSlot "{BB02CC03DE050046}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 0 0 0 0
+        }
+        ImageWidgetClass "{BB02CC03DE050047}" {
+         Name "ChipMaxFocusFill"
+         Slot OverlayWidgetSlot "{BB02CC03DE050048}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 0 0 0 0
+        }
+        TextWidgetClass "{BB02CC03DE05004A}" {
+         Name "ChipMaxLabel"
+         Slot OverlayWidgetSlot "{BB02CC03DE050049}" {
+          HorizontalAlign 1
+          VerticalAlign 1
+         }
+         Color 1 1 1 1
+         Text "MAX"
+         "Font Size" 26
+         "Min Font Size" 26
+         FontProperties FontProperties "{BB02CC03DE05004B}" {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+          Bold 1
+         }
+        }
+       }
+      }
+     }
+    }
+    ButtonWidgetClass "{BB02CC03DE040083}" : "{4B5AE6E64037FFB4}UI/layouts/WidgetLibrary/ComboBox/WLib_ComboBox.layout" {
+     Name "playerList"
+     Slot FrameWidgetSlot "{BB02CC03DE05004C}" {
+      Anchor 0.1340 0.5451 0.7065 0.5838
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     components {
+      SCR_ComboBoxComponent "{546B1D464BC32853}" {
+       m_bUseLabel 0
+       m_fSizeWithoutLabel 40
+       m_BackgroundDefault 0.075 0.227 0.486 1
+      }
+      SCR_ModularButtonComponent "{BB02CC03DE040085}" {
+       m_aEffects {
+        SCR_ButtonEffectColor "{BB02CC03DE040086}" : "{E2EDEE30988DF7D9}Configs/WLib/ModularButtonEffects/ModularButtonEffect_Color_LineHighlight.conf" {
+         m_cFocusGained 0.784 0.063 0.18 1
+        }
+       }
+      }
+     }
+    }
+    OverlayWidgetClass "{BB02CC03DE040092}" : "{C001D00DCAFE1000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Primary.layout" {
+     Name "DepositButtonRoot"
+     Slot FrameWidgetSlot "{BB02CC03DE05004D}" {
+      Anchor 0.1326 0.5994 0.4157 0.6483
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      ImageWidgetClass "{C001D00DCAFE0010}" {
+       Prefab "{C001D00DCAFE0010}"
+       Color 0 0 0 0
+      }
+      ImageWidgetClass "{C001D00DCAFE0012}" {
+       Prefab "{C001D00DCAFE0012}"
+       Color 1 1 1 0.12
+      }
+      ButtonWidgetClass "{C001D00DCAFE0020}" {
+       Prefab "{C001D00DCAFE0020}"
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuFavourite"
+         m_sLabel "Deposit"
+         m_iHeightInPixel 44
+         m_ActionDefault 1 1 1 1
+         m_ActionHovered 0.957 0.816 0.435 1
+        }
+       }
+       {
+        HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+         Prefab "{5DB89B776AA9CEFF}"
+         {
+          RichTextWidgetClass "{5DB89B776317E2A7}" {
+           Prefab "{5DB89B776317E2A7}"
+           "Font Size" 32
+           "Min Font Size" 32
+           FontProperties FontProperties "{5DB89B745BD8FFD2}" {
+            Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+            Bold 1
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+    OverlayWidgetClass "{BB02CC03DE040094}" : "{C001D00DCAFE1000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Primary.layout" {
+     Name "WithdrawButtonRoot"
+     Slot FrameWidgetSlot "{BB02CC03DE05004E}" {
+      Anchor 0.4268 0.5994 0.7093 0.6483
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      ImageWidgetClass "{C001D00DCAFE0010}" {
+       Prefab "{C001D00DCAFE0010}"
+       Color 0 0 0 0
+      }
+      ImageWidgetClass "{C001D00DCAFE0012}" {
+       Prefab "{C001D00DCAFE0012}"
+       Color 1 1 1 0.12
+      }
+      ButtonWidgetClass "{C001D00DCAFE0020}" {
+       Prefab "{C001D00DCAFE0020}"
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuSelectHold"
+         m_sLabel "Withdraw"
+         m_iHeightInPixel 44
+         m_ActionDefault 1 1 1 1
+         m_ActionHovered 0.957 0.816 0.435 1
+        }
+       }
+       {
+        HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+         Prefab "{5DB89B776AA9CEFF}"
+         {
+          RichTextWidgetClass "{5DB89B776317E2A7}" {
+           Prefab "{5DB89B776317E2A7}"
+           "Font Size" 32
+           "Min Font Size" 32
+           FontProperties FontProperties "{5DB89B745BD8FFD2}" {
+            Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+            Bold 1
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+    OverlayWidgetClass "{BB02CC03DE0400A2}" : "{C001D00DCAFE2000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Secondary.layout" {
+     Name "DepositAllButtonRoot"
+     Slot FrameWidgetSlot "{BB02CC03DE05004F}" {
+      Anchor 0.1326 0.6602 0.4157 0.7145
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      ImageWidgetClass "{C001D00DCAFE0010}" {
+       Prefab "{C001D00DCAFE0010}"
+       Color 0 0 0 0
+      }
+      ImageWidgetClass "{C001D00DCAFE0012}" {
+       Prefab "{C001D00DCAFE0012}"
+       Color 1 1 1 0.12
+      }
+      ButtonWidgetClass "{C001D00DCAFE0020}" {
+       Prefab "{C001D00DCAFE0020}"
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuRefresh"
+         m_sLabel "Deposit All"
+         m_iHeightInPixel 44
+         m_ActionDefault 1 1 1 1
+         m_ActionHovered 0.957 0.816 0.435 1
+        }
+       }
+       {
+        HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+         Prefab "{5DB89B776AA9CEFF}"
+         {
+          RichTextWidgetClass "{5DB89B776317E2A7}" {
+           Prefab "{5DB89B776317E2A7}"
+           "Font Size" 32
+           "Min Font Size" 32
+           FontProperties FontProperties "{5DB89B745BD8FFD2}" {
+            Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+            Bold 1
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+    OverlayWidgetClass "{BB02CC03DE0400A4}" : "{C001D00DCAFE2000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Secondary.layout" {
+     Name "TransferButtonRoot"
+     Slot FrameWidgetSlot "{BB02CC03DE050050}" {
+      Anchor 0.4268 0.6602 0.7093 0.7145
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      ImageWidgetClass "{C001D00DCAFE0010}" {
+       Prefab "{C001D00DCAFE0010}"
+       Color 0 0 0 0
+      }
+      ImageWidgetClass "{C001D00DCAFE0012}" {
+       Prefab "{C001D00DCAFE0012}"
+       Color 1 1 1 0.12
+      }
+      ButtonWidgetClass "{C001D00DCAFE0020}" {
+       Prefab "{C001D00DCAFE0020}"
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuTabLeft"
+         m_sLabel "Transfer (5% Fee)"
+         m_iHeightInPixel 44
+         m_ActionDefault 1 1 1 1
+         m_ActionHovered 0.957 0.816 0.435 1
+        }
+       }
+       {
+        HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+         Prefab "{5DB89B776AA9CEFF}"
+         {
+          RichTextWidgetClass "{5DB89B776317E2A7}" {
+           Prefab "{5DB89B776317E2A7}"
+           "Font Size" 32
+           "Min Font Size" 32
+           FontProperties FontProperties "{5DB89B745BD8FFD2}" {
+            Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+            Bold 1
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,14 @@
+FrameWidgetClass {
+ {
+  HorizontalLayoutWidgetClass "{00000000149932AE}" {
+   Prefab "{00000000149932AE}"
+   Slot FrameWidgetSlot "{50E6EB981C1AAEDE}" {
+    PositionX 470
+    OffsetLeft 470
+    OffsetTop -16
+    OffsetRight -370
+    OffsetBottom 16
+   }
+  }
+ }
+}

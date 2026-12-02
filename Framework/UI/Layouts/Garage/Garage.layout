@@ -1,0 +1,1524 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  BlurWidgetClass "{C0CDC3B25BE63522}" {
+   Name "BackgroundBlur"
+   Slot FrameWidgetSlot "{D50AD0B0EA9BE4A6}" {
+    Anchor 0 0 1 1
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   "Z Order" -9
+   Intensity 0.35
+  }
+  ImageWidgetClass "{178A0ADE6CF3434F}" {
+   Name "BaseDim"
+   Slot FrameWidgetSlot "{8CC6B3C1F76B5422}" {
+    Anchor 0 0 1 1
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Color 0.0037 0.004 0.0052 0.82
+   "Z Order" -8
+  }
+  ImageWidgetClass "{C6B8C6A51B6572AC}" {
+   Name "BaseGradient"
+   Slot FrameWidgetSlot "{BB13F9878647B159}" {
+    Anchor 0 0 1 1
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Color 0.55 0.55 0.6 0.6
+   Texture "{0DBC7A36A29A4225}Assets/UI/Shops/shop_bg_gradient.edds"
+   "Z Order" -7
+  }
+  ImageWidgetClass "{02B098E109B2104E}" {
+   Name "SpotlightBeam"
+   Slot FrameWidgetSlot "{0EDFAD281C59D8BE}" {
+    Anchor 0.39 -0.03 0.61 0.62
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Color 1 0.84 0.63 0.22
+   Texture "{3D2EC335686B9EBC}Assets/UI/Shops/shop_spotlight_beam.edds"
+   "Z Order" -6
+  }
+  ImageWidgetClass "{E561E9D443A37E1F}" {
+   Name "SpotlightGlow"
+   Slot FrameWidgetSlot "{E48F90CC240A6FC7}" {
+    Anchor 0.15 0.0 0.85 0.8
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Color 1 0.62 0.2 0.5
+   Texture "{CB8587B6CCCFCA1D}Assets/UI/Shops/shop_spotlight_glow.edds"
+   "Z Order" -6
+  }
+  ImageWidgetClass "{C615D33CD3ED6059}" {
+   Name "SpotlightCore"
+   Slot FrameWidgetSlot "{3C3D23D803ACE005}" {
+    Anchor 0.31 0.2 0.69 0.6
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Color 1 0.94 0.86 0.3
+   Texture "{CB8587B6CCCFCA1D}Assets/UI/Shops/shop_spotlight_glow.edds"
+   "Z Order" -6
+  }
+  ImageWidgetClass "{3AA033CCC9F88ACE}" {
+   Name "SpotlightFloor"
+   Slot FrameWidgetSlot "{7D2DB0D48E399933}" {
+    Anchor 0.3 0.56 0.7 0.68
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Color 1 0.72 0.4 0.42
+   Texture "{CB8587B6CCCFCA1D}Assets/UI/Shops/shop_spotlight_glow.edds"
+   "Z Order" -6
+  }
+  ImageWidgetClass "{6DFC2D64168D6099}" {
+   Name "Vignette"
+   Slot FrameWidgetSlot "{F76CF529614586DF}" {
+    Anchor 0 0 1 1
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Color 1 1 1 1
+   Texture "{90ABB5977332E3E2}Assets/UI/Shops/shop_vignette.edds"
+   "Z Order" -5
+  }
+  OverlayWidgetClass "{F65E6C26A5724909}" {
+   Name "ItemPreviewContainer"
+   Slot FrameWidgetSlot "{DEA2047186F15F5C}" {
+    Anchor 0.2 0.20 0.8 0.72
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   components {
+    RL_PreviewComponent "{DBECC1B5278521D3}" {
+    }
+   }
+   "Z Order" -2
+   "Ignore Cursor" 1
+   {
+    RenderTargetWidgetClass "{D9213B80BA93BB20}" {
+     Name "ItemPreview"
+     Slot OverlayWidgetSlot "{7BD72934F868B9D6}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     "Z Order" 1
+     Format "HDR Low"
+    }
+   }
+  }
+  FrameWidgetClass "{89B83BD1FE61D29A}" {
+   Name "TopBar"
+   Slot FrameWidgetSlot "{8066F431697BF83D}" {
+    Anchor 0.02 0.025 0.98 0.19
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   "Z Order" 20
+   {
+    HorizontalLayoutWidgetClass "{EA53AD2A07FFE59D}" {
+     Name "TopBarRow"
+     Slot FrameWidgetSlot "{59B7EB663DDCC2D5}" {
+      Anchor 0 0 1 0.38
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      HorizontalLayoutWidgetClass "{87BFC65FE78DE77D}" {
+       Name "TitleGroup"
+       Slot LayoutSlot "{89D502848A321131}" {
+        VerticalAlign 1
+        SizeMode Fill
+        FillWeight 1
+       }
+       {
+        SizeLayoutWidgetClass "{CF322597B18D8708}" {
+         Name "TitleAccentSize"
+         Slot LayoutSlot "{83A305E242D7708A}" {
+          VerticalAlign 3
+          Padding 0 6 14 6
+         }
+         AllowWidthOverride 1
+         WidthOverride 4
+         {
+          ImageWidgetClass "{C379396B6859A25E}" {
+           Name "TitleAccent"
+           Slot AlignableSlot "{7124256A0C06FD1F}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 0.9131 0.3813 0.0168 1
+          }
+         }
+        }
+        VerticalLayoutWidgetClass "{4F52BFA0D9F6F359}" {
+         Name "TitleStack"
+         Slot LayoutSlot "{67E4F223F7DE3192}" {
+          VerticalAlign 1
+         }
+         {
+          TextWidgetClass "{6E9B1BEBAF041AB0}" {
+           Name "shopTitle"
+           Slot LayoutSlot "{4FDB3090CEB86EFC}" {
+           }
+           Color 0.8469 0.8632 0.8963 1
+           Text "VEHICLE GARAGE"
+           "Font Size" 30
+           "Min Font Size" 30
+           FontProperties FontProperties "{1B5AC927290D8662}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{94654939AC4ABE71}" {
+           Name "shopSubtitle"
+           Slot LayoutSlot "{D0A1386B0F650CE3}" {
+            Padding 1 0 0 0
+           }
+           Color 0.3419 0.3763 0.4342 0.9
+           Text "YOUR OWNED VEHICLES"
+           "Font Size" 11
+           "Min Font Size" 11
+           FontProperties FontProperties "{CEF59B1DC8F7F555}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+    FrameWidgetClass "{F51B2C6062045A21}" {
+     Name "CategoryTabs"
+     Slot FrameWidgetSlot "{C06BD790EE240234}" {
+      Anchor 0 0.42 1 1
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+    }
+   }
+  }
+  FrameWidgetClass "{9FA65BF6855A5393}" {
+   Name "SearchGroup"
+   Slot FrameWidgetSlot "{622E16925ABBCFB9}" {
+    Anchor 0.34 0.035 0.66 0.08
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   "Z Order" 20
+   {
+    OverlayWidgetClass "{114FC46C4014D4A4}" {
+     Name "SearchCard"
+     Slot FrameWidgetSlot "{CD3A1E71ED3AD60A}" {
+      Anchor 0 0 1 1
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      BlurWidgetClass "{F17768DD0A642107}" {
+       Name "searchBlur"
+       Slot OverlayWidgetSlot "{8EDD6E0487B329F6}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Intensity 0.25
+      }
+      ImageWidgetClass "{71E7C3E46B57C301}" {
+       Name "searchBg"
+       Slot OverlayWidgetSlot "{C349081EC2833B4C}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.0056 0.0065 0.0086 0.9
+       Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+      }
+      SizeLayoutWidgetClass "{F215E43D5307BA4E}" {
+       Name "SearchAccentSize"
+       Slot OverlayWidgetSlot "{45A790D1F803BA4D}" {
+        HorizontalAlign 3
+        VerticalAlign 2
+        Padding 14 0 14 0
+       }
+       AllowHeightOverride 1
+       HeightOverride 2
+       {
+        ImageWidgetClass "{0B6BA9845125E739}" {
+         Name "SearchAccent"
+         Slot AlignableSlot "{3EF0C37A4000491D}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 0.9131 0.3813 0.0168 0.85
+        }
+       }
+      }
+      HorizontalLayoutWidgetClass "{76259A28A5840520}" {
+       Name "SearchRow"
+       Slot OverlayWidgetSlot "{71A33C69FA852405}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 14 6 14 6
+       }
+       {
+        ButtonWidgetClass "{57E0D8F5693351D2}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+         Name "SearchHint"
+         Slot LayoutSlot "{27F35C1C8CD7C6C5}" {
+          VerticalAlign 1
+          Padding 0 0 8 0
+         }
+         components {
+          SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+           m_sActionName "MenuFilter"
+           m_sLabel ""
+           m_iHeightInPixel 26
+          }
+         }
+        }
+        TextWidgetClass "{8815BAF83ED5C6DA}" {
+         Name "SearchLabel"
+         Slot LayoutSlot "{F8327C816F5518D9}" {
+          VerticalAlign 1
+          Padding 0 0 10 0
+         }
+         Color 0.9131 0.3813 0.0168 1
+         Text "SEARCH"
+         "Font Size" 11
+         "Min Font Size" 11
+         FontProperties FontProperties "{CE848E6717006264}" {
+          Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+         }
+        }
+        OverlayWidgetClass "{368C76F7E313B5E0}" {
+         Name "SearchBoxHolder"
+         Slot LayoutSlot "{6450FBD7AFA5EC2C}" {
+          VerticalAlign 3
+          SizeMode Fill
+          FillWeight 1
+         }
+         {
+                                                    ButtonWidgetClass "{CCC0397A2E2FF8FB}" : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+                                                     Name "SearchEditBox"
+                                                     Slot OverlayWidgetSlot "{7968AD3DB7B6002B}" {
+           HorizontalAlign 3
+           VerticalAlign 3
+          }
+                                                     Color 0.0078 0.0118 0.0157 0
+                                                     components {
+                                                      SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+                                                       m_bUseLabel 0
+                                                       m_sLabel ""
+                                                       m_fSizeWithoutLabel 100
+                                                       m_BackgroundDefault 0 0 0 1
+                                                      }
+                                                     }
+                                                     {
+                                                      VerticalLayoutWidgetClass "{5AA4D27F39EB2514}" {
+                                                       Prefab "{5AA4D27F39EB2514}"
+                                                       {
+                                                        SizeLayoutWidgetClass "{5538C205B27B0F5D}" {
+                                                         Prefab "{5538C205B27B0F5D}"
+                                                         {
+                                                          OverlayWidgetClass "{55367D8E531FD623}" {
+                                                           Prefab "{55367D8E531FD623}"
+                                                           {
+                                                            HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+                                                             Prefab "{55367D8E4592BC6E}"
+                                                             Slot OverlayWidgetSlot "{55367D8E4592B383}" {
+                                                              Padding 0 8 0 8
+                                                             }
+                                                             {
+                                                              OverlayWidgetClass "{5538C2059A570E94}" {
+                                                               Prefab "{5538C2059A570E94}"
+                                                               {
+                                                                HorizontalLayoutWidgetClass "{58D095EE846E2B93}" {
+                                                                 Prefab "{58D095EE846E2B93}"
+                                                                 {
+                                                                  EditBoxWidgetClass "{5538C2058B18F877}" {
+                                                                   Prefab "{5538C2058B18F877}"
+                                                                   components {
+                                                                    EditBoxFilterComponent "{5538D70DF38310BC}" {
+                                                                     m_iCharacterLimit 32
+                                                                     m_bPunctuation 1
+                                                                     m_bASCIIchars 1
+                                                                     m_bUTFMultibyte 0
+                                                                    }
+                                                                   }
+                                                                   text ""
+                                                                   "Font Size" 18
+                                                                  }
+                                                                 }
+                                                                }
+                                                               }
+                                                              }
+                                                             }
+                                                            }
+                                                           }
+                                                          }
+                                                         }
+                                                        }
+                                                       }
+                                                      }
+                                                     }
+                                                    }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  FrameWidgetClass "{F83C408CE1D4D307}" {
+   Name "VehiclePanel"
+   Slot FrameWidgetSlot "{A16E51AC0982BC4F}" {
+    Anchor 0.02 0.20 0.23 0.705
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   "Z Order" 10
+   {
+    OverlayWidgetClass "{C31EF00DA1BB7EE9}" {
+     Name "DetailsCard"
+     Slot FrameWidgetSlot "{481A194F964DA888}" {
+      Anchor 0 0 1 1
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      BlurWidgetClass "{270211C6402CF3B2}" {
+       Name "detailsBlur"
+       Slot OverlayWidgetSlot "{99F45B9AC58D624D}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Intensity 0.25
+      }
+      ImageWidgetClass "{A87F227C69F27947}" {
+       Name "detailsBg"
+       Slot OverlayWidgetSlot "{CDA1FA13B882095A}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.0056 0.0065 0.0086 0.9
+       Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+      }
+      VerticalLayoutWidgetClass "{C640FD3B7860C250}" {
+       Name "DetailsContent"
+       Slot OverlayWidgetSlot "{7F8912D29B3A7AC4}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 22 20 22 20
+       }
+       {
+        TextWidgetClass "{F5E97501A29E7B76}" {
+         Name "selectedStatusPill"
+         Slot LayoutSlot "{EE5D7843B43AD3D4}" {
+          Padding 0 0 0 4
+         }
+         Color 0.9131 0.3813 0.0168 1
+         Text "VEHICLE"
+         "Font Size" 11
+         "Min Font Size" 11
+         FontProperties FontProperties "{0CC02B956E2BA90B}" {
+          Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+         }
+        }
+        HorizontalLayoutWidgetClass "{0A391946C5BD364B}" {
+         Name "SelectedNameRow"
+         Slot LayoutSlot "{AC22CF48AD3202E6}" {
+          HorizontalAlign 3
+         }
+         {
+          TextWidgetClass "{5F7954B600AFBE9B}" {
+           Name "selectedName"
+           Slot LayoutSlot "{F6680E9C992E6F7C}" {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           Color 0.8469 0.8632 0.8963 1
+           Text "Select a vehicle"
+           "Font Size" 24
+           "Min Font Size" 24
+           Wrap 1
+           FontProperties FontProperties "{8725070F138701A4}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass "{0FDB05129780CCEE}" {
+         Name "detailsDivider1Size"
+         Slot LayoutSlot "{8ADAE37F61B54C28}" {
+          HorizontalAlign 3
+          Padding 0 10 0 10
+         }
+         AllowHeightOverride 1
+         HeightOverride 1
+         {
+          ImageWidgetClass "{EC790AA50612DE3A}" {
+           Name "detailsDivider1"
+           Slot AlignableSlot "{417C09B73994FCD1}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 1 1 1 0.08
+          }
+         }
+        }
+        TextWidgetClass "{096A4C3977915C76}" {
+         Name "specsLabel"
+         Slot LayoutSlot "{227D66C9D718F5B2}" {
+          Padding 0 0 0 6
+         }
+         Color 0.3419 0.3763 0.4342 0.9
+         Text "SPECS"
+         "Font Size" 10
+         "Min Font Size" 10
+         FontProperties FontProperties "{FF585B51A524C7FF}" {
+          Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+         }
+        }
+        HorizontalLayoutWidgetClass "{91F3FF0ECD962129}" {
+         Name "statSeatsRow"
+         Slot LayoutSlot "{782D8929C9A1F62F}" {
+          HorizontalAlign 3
+          Padding 0 3 0 3
+         }
+         {
+          TextWidgetClass "{78B0471942106D89}" {
+           Name "statSeatsLabel"
+           Slot LayoutSlot "{0C996B71195F9528}" {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           Color 0.3419 0.3763 0.4342 0.9
+           Text "SEATS"
+           "Font Size" 11
+           "Min Font Size" 11
+           FontProperties FontProperties "{C5981B9A91C4BB4F}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{67DF58CEAA66E005}" {
+           Name "statSeats"
+           Slot LayoutSlot "{5B742EB5C1F43BB3}" {
+            VerticalAlign 1
+           }
+           Color 0.8469 0.8632 0.8963 0.95
+           Text "-"
+           "Font Size" 14
+           "Min Font Size" 14
+           FontProperties FontProperties "{AF8B38A1E441435B}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{E96EEBCA1B7769FF}" {
+         Name "statHorsepowerRow"
+         Slot LayoutSlot "{240199C379AC91AE}" {
+          HorizontalAlign 3
+          Padding 0 3 0 3
+         }
+         {
+          TextWidgetClass "{C03D7F7F42C04519}" {
+           Name "statHorsepowerLabel"
+           Slot LayoutSlot "{33EF819B542EC332}" {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           Color 0.3419 0.3763 0.4342 0.9
+           Text "POWER"
+           "Font Size" 11
+           "Min Font Size" 11
+           FontProperties FontProperties "{352FFDBD4A8DCA7A}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{4D90770948503D12}" {
+           Name "statHorsepower"
+           Slot LayoutSlot "{F13E52DF3F06DC55}" {
+            VerticalAlign 1
+           }
+           Color 0.8469 0.8632 0.8963 0.95
+           Text "-"
+           "Font Size" 14
+           "Min Font Size" 14
+           FontProperties FontProperties "{CDA0DF7E5590CF73}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{865543DD7AF9E7A0}" {
+         Name "statTorqueRow"
+         Slot LayoutSlot "{9C7E60ECE93A810A}" {
+          HorizontalAlign 3
+          Padding 0 3 0 3
+         }
+         {
+          TextWidgetClass "{96A1BC94C7EBEE3A}" {
+           Name "statTorqueLabel"
+           Slot LayoutSlot "{9FF7BEEC77435FF5}" {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           Color 0.3419 0.3763 0.4342 0.9
+           Text "TORQUE"
+           "Font Size" 11
+           "Min Font Size" 11
+           FontProperties FontProperties "{D5ACBAAE1BC7BC9C}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{3635601F75B9027E}" {
+           Name "statTorque"
+           Slot LayoutSlot "{1F32213A1D0CE77C}" {
+            VerticalAlign 1
+           }
+           Color 0.8469 0.8632 0.8963 0.95
+           Text "-"
+           "Font Size" 14
+           "Min Font Size" 14
+           FontProperties FontProperties "{0794D62FA37B34AC}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{721181D2D80F4941}" {
+         Name "statRedlineRow"
+         Slot LayoutSlot "{F3E0801562D723A9}" {
+          HorizontalAlign 3
+          Padding 0 3 0 3
+         }
+         {
+          TextWidgetClass "{DB02D7E23A819E4A}" {
+           Name "statRedlineLabel"
+           Slot LayoutSlot "{3A92AFF68FBBE636}" {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           Color 0.3419 0.3763 0.4342 0.9
+           Text "REDLINE"
+           "Font Size" 11
+           "Min Font Size" 11
+           FontProperties FontProperties "{0741E8B4A1ECB48B}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{4DA09FA9036FEE99}" {
+           Name "statRedline"
+           Slot LayoutSlot "{E509D635679B24A9}" {
+            VerticalAlign 1
+           }
+           Color 0.8469 0.8632 0.8963 0.95
+           Text "-"
+           "Font Size" 14
+           "Min Font Size" 14
+           FontProperties FontProperties "{993A4111C70542FA}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{ED3A71CAE64DF7E1}" {
+         Name "statGearsRow"
+         Slot LayoutSlot "{BB93F4725F08C6CA}" {
+          HorizontalAlign 3
+          Padding 0 3 0 3
+         }
+         {
+          TextWidgetClass "{FA0A92B6571C56F6}" {
+           Name "statGearsLabel"
+           Slot LayoutSlot "{BF736540B77F045E}" {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           Color 0.3419 0.3763 0.4342 0.9
+           Text "GEARS"
+           "Font Size" 11
+           "Min Font Size" 11
+           FontProperties FontProperties "{0AE43C9B5EEE18A5}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{0FBE5C90A1A93686}" {
+           Name "statGears"
+           Slot LayoutSlot "{59B12537629EC26B}" {
+            VerticalAlign 1
+           }
+           Color 0.8469 0.8632 0.8963 0.95
+           Text "-"
+           "Font Size" 14
+           "Min Font Size" 14
+           FontProperties FontProperties "{8E3232BC6BC2AB37}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{1B418289A467BA97}" {
+         Name "statFuelTankRow"
+         Slot LayoutSlot "{9197E56E9E9A0147}" {
+          HorizontalAlign 3
+          Padding 0 3 0 3
+         }
+         {
+          TextWidgetClass "{59D20C434A668A49}" {
+           Name "statFuelTankLabel"
+           Slot LayoutSlot "{4DF6A0DE8B5069A2}" {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           Color 0.3419 0.3763 0.4342 0.9
+           Text "FUEL TANK"
+           "Font Size" 11
+           "Min Font Size" 11
+           FontProperties FontProperties "{8EBB23B43CBC057E}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{3CE886F52DBEC675}" {
+           Name "statFuelTank"
+           Slot LayoutSlot "{252B8F6D44A1FB4D}" {
+            VerticalAlign 1
+           }
+           Color 0.8469 0.8632 0.8963 0.95
+           Text "-"
+           "Font Size" 14
+           "Min Font Size" 14
+           FontProperties FontProperties "{D22128D254E4A2D3}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass "{FF5FCA29253EB0C7}" {
+         Name "DetailsSpacer"
+         Slot LayoutSlot "{0A33FEC7D1657511}" {
+          HorizontalAlign 3
+          SizeMode Fill
+          FillWeight 1
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  FrameWidgetClass "{665534EB47927E8B}" {
+   Name "GaragePanel"
+   Slot FrameWidgetSlot "{4E163E35D6DC8461}" {
+    Anchor 0.77 0.20 0.98 0.705
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   "Z Order" 10
+   {
+    OverlayWidgetClass "{6AB8C400BF306085}" {
+     Name "GarageCard"
+     Slot FrameWidgetSlot "{6FB836E87D2F1D24}" {
+      Anchor 0 0 1 1
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      BlurWidgetClass "{86475101BE38F152}" {
+       Name "garageBlur"
+       Slot OverlayWidgetSlot "{1C1A4120651A1C4C}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Intensity 0.25
+      }
+      ImageWidgetClass "{C1B741B310E12513}" {
+       Name "garageBg"
+       Slot OverlayWidgetSlot "{6C3E13023F69F50E}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.0056 0.0065 0.0086 0.9
+       Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+      }
+      VerticalLayoutWidgetClass "{96109A9C7CAC060E}" {
+       Name "GarageContent"
+       Slot OverlayWidgetSlot "{2A2261983B5CD103}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 22 20 22 20
+       }
+       {
+        TextWidgetClass "{0614C1C53F311AB2}" {
+         Name "garageTitle"
+         Slot LayoutSlot "{CEFE22C15EAE5B07}" {
+          Padding 0 0 0 8
+         }
+         Color 0.8469 0.8632 0.8963 1
+         Text "VEHICLE DETAILS"
+         "Font Size" 16
+         "Min Font Size" 16
+         FontProperties FontProperties "{E3F10215D0F979D4}" {
+          Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+         }
+        }
+        HorizontalLayoutWidgetClass "{0FE12924A2A80079}" {
+         Name "plateRow"
+         Slot LayoutSlot "{0FE12924A2A8007A}" {
+          Padding 0 4 0 4
+         }
+         {
+          TextWidgetClass "{0FE12924A2A8007B}" {
+           Name "plateLabel"
+           Slot LayoutSlot "{0FE12924A2A8007C}" {
+            VerticalAlign 1
+            SizeMode Fill
+           }
+           Opacity 0.45
+           Color 1 1 1 1
+           Text "LICENSE PLATE"
+           "Font Size" 11
+           "Min Font Size" 11
+           FontProperties FontProperties "{0FE12924A2A8007D}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{0FE12924A2A8007E}" {
+           Name "selectedPlate"
+           Slot LayoutSlot "{0FE12924A2A8007F}" {
+            VerticalAlign 1
+            HorizontalAlign 2
+           }
+           Color 0.8469 0.8632 0.8963 1
+           Text "—"
+           "Font Size" 12
+           "Min Font Size" 12
+           FontProperties FontProperties "{0FE12924A2A80080}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass "{0FE12924A2A80081}" {
+         Name "detailsRowDivider1"
+         Slot LayoutSlot "{0FE12924A2A80082}" {
+          HorizontalAlign 3
+         }
+         AllowHeightOverride 1
+         HeightOverride 1
+         {
+          ImageWidgetClass "{0FE12924A2A80083}" {
+           Slot AlignableSlot "{0FE12924A2A80084}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Opacity 0.04
+           Color 1 1 1 1
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{0FE12924A2A80085}" {
+         Name "plateTypeRow"
+         Slot LayoutSlot "{0FE12924A2A80086}" {
+          Padding 0 4 0 4
+         }
+         {
+          TextWidgetClass "{0FE12924A2A80087}" {
+           Name "plateTypeLabel"
+           Slot LayoutSlot "{0FE12924A2A80088}" {
+            VerticalAlign 1
+            SizeMode Fill
+           }
+           Opacity 0.45
+           Color 1 1 1 1
+           Text "PLATE TYPE"
+           "Font Size" 11
+           "Min Font Size" 11
+           FontProperties FontProperties "{0FE12924A2A80089}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{0FE12924A2A8008A}" {
+           Name "selectedPlateType"
+           Slot LayoutSlot "{0FE12924A2A8008B}" {
+            VerticalAlign 1
+            HorizontalAlign 2
+           }
+           Color 0.8469 0.8632 0.8963 1
+           Text "—"
+           "Font Size" 12
+           "Min Font Size" 12
+           FontProperties FontProperties "{0FE12924A2A8008C}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass "{0FE12924A2A8008D}" {
+         Name "detailsRowDivider2"
+         Slot LayoutSlot "{0FE12924A2A8008E}" {
+          HorizontalAlign 3
+         }
+         AllowHeightOverride 1
+         HeightOverride 1
+         {
+          ImageWidgetClass "{0FE12924A2A8008F}" {
+           Slot AlignableSlot "{0FE12924A2A80090}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Opacity 0.04
+           Color 1 1 1 1
+          }
+         }
+        }
+        VerticalLayoutWidgetClass "{0FE12924A2A80091}" {
+         Name "fuelGroup"
+         Slot LayoutSlot "{0FE12924A2A80092}" {
+          Padding 0 6 0 4
+         }
+         {
+          HorizontalLayoutWidgetClass "{0FE12924A2A80093}" {
+           Name "fuelTopRow"
+           Slot LayoutSlot "{0FE12924A2A80094}" {
+            Padding 0 0 0 4
+           }
+           {
+            TextWidgetClass "{0FE12924A2A80095}" {
+             Name "fuelLabel"
+             Slot LayoutSlot "{0FE12924A2A80096}" {
+              VerticalAlign 1
+              SizeMode Fill
+             }
+             Opacity 0.45
+             Color 1 1 1 1
+             Text "FUEL"
+             "Font Size" 11
+             "Min Font Size" 11
+             FontProperties FontProperties "{0FE12924A2A80097}" {
+              Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+             }
+            }
+            TextWidgetClass "{0FE12924A2A80098}" {
+             Name "fuelText"
+             Slot LayoutSlot "{0FE12924A2A80099}" {
+              VerticalAlign 1
+              HorizontalAlign 2
+              Padding 0 0 6 0
+             }
+             Color 0.9131 0.3813 0.0168 1
+             Text "—"
+             "Font Size" 12
+             "Min Font Size" 12
+             FontProperties FontProperties "{0FE12924A2A8009A}" {
+              Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+             }
+            }
+            TextWidgetClass "{0FE12924A2A8009B}" {
+             Name "fuelPctText"
+             Slot LayoutSlot "{0FE12924A2A8009C}" {
+              VerticalAlign 1
+              HorizontalAlign 2
+             }
+             Opacity 0.5
+             Color 0.8469 0.8632 0.8963 1
+             Text "0%"
+             "Font Size" 11
+             "Min Font Size" 11
+             FontProperties FontProperties "{0FE12924A2A8009D}" {
+              Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+             }
+            }
+           }
+          }
+          SizeLayoutWidgetClass "{0FE12924A2A8009E}" {
+           Name "fuelBarSize"
+           Slot LayoutSlot "{0FE12924A2A8009F}" {
+            HorizontalAlign 3
+           }
+           AllowHeightOverride 1
+           HeightOverride 6
+           {
+            OverlayWidgetClass "{0FE12924A2A800A0}" {
+             Name "fuelBarTrack"
+             Slot AlignableSlot "{0FE12924A2A800A1}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              ImageWidgetClass "{0FE12924A2A800A2}" {
+               Name "fuelBarBg"
+               Slot OverlayWidgetSlot "{0FE12924A2A800A3}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 0 0 0 0.5
+              }
+              HorizontalLayoutWidgetClass "{0FE12924A2A800D0}" {
+               Name "fuelBarFillRow"
+               Slot OverlayWidgetSlot "{0FE12924A2A800D1}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               {
+                ImageWidgetClass "{0FE12924A2A800A4}" {
+                 Name "fuelBarFill"
+                 Slot LayoutSlot "{0FE12924A2A800A5}" {
+                  SizeMode Fill
+                  FillWeight 1
+                 }
+                 Color 0.9131 0.3813 0.0168 1
+                }
+                SizeLayoutWidgetClass "{0FE12924A2A800D2}" {
+                 Name "fuelBarSpacer"
+                 Slot LayoutSlot "{0FE12924A2A800D3}" {
+                  SizeMode Fill
+                  FillWeight 0.0001
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass "{0FE12924A2A800A6}" {
+         Name "detailsRowDivider3"
+         Slot LayoutSlot "{0FE12924A2A800A7}" {
+          HorizontalAlign 3
+          Padding 0 6 0 0
+         }
+         AllowHeightOverride 1
+         HeightOverride 1
+         {
+          ImageWidgetClass "{0FE12924A2A800A8}" {
+           Slot AlignableSlot "{0FE12924A2A800A9}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Opacity 0.04
+           Color 1 1 1 1
+          }
+         }
+        }
+        VerticalLayoutWidgetClass "{0FE12924A2A800AA}" {
+         Name "conditionGroup"
+         Slot LayoutSlot "{0FE12924A2A800AB}" {
+          Padding 0 6 0 0
+         }
+         {
+          HorizontalLayoutWidgetClass "{0FE12924A2A800AC}" {
+           Name "conditionTopRow"
+           Slot LayoutSlot "{0FE12924A2A800AD}" {
+            Padding 0 0 0 4
+           }
+           {
+            TextWidgetClass "{0FE12924A2A800AE}" {
+             Name "conditionLabel"
+             Slot LayoutSlot "{0FE12924A2A800AF}" {
+              VerticalAlign 1
+              SizeMode Fill
+             }
+             Opacity 0.45
+             Color 1 1 1 1
+             Text "CONDITION"
+             "Font Size" 11
+             "Min Font Size" 11
+             FontProperties FontProperties "{0FE12924A2A800B0}" {
+              Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+             }
+            }
+            TextWidgetClass "{0FE12924A2A800B1}" {
+             Name "conditionText"
+             Slot LayoutSlot "{0FE12924A2A800B2}" {
+              VerticalAlign 1
+              HorizontalAlign 2
+             }
+             Color 0.9131 0.3813 0.0168 1
+             Text "100%"
+             "Font Size" 12
+             "Min Font Size" 12
+             FontProperties FontProperties "{0FE12924A2A800B3}" {
+              Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+             }
+            }
+           }
+          }
+          SizeLayoutWidgetClass "{0FE12924A2A800B4}" {
+           Name "conditionBarSize"
+           Slot LayoutSlot "{0FE12924A2A800B5}" {
+            HorizontalAlign 3
+           }
+           AllowHeightOverride 1
+           HeightOverride 6
+           {
+            OverlayWidgetClass "{0FE12924A2A800B6}" {
+             Name "conditionBarTrack"
+             Slot AlignableSlot "{0FE12924A2A800B7}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              ImageWidgetClass "{0FE12924A2A800B8}" {
+               Name "conditionBarBg"
+               Slot OverlayWidgetSlot "{0FE12924A2A800B9}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 0 0 0 0.5
+              }
+              HorizontalLayoutWidgetClass "{0FE12924A2A800BC}" {
+               Name "conditionBarFillRow"
+               Slot OverlayWidgetSlot "{0FE12924A2A800BD}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               {
+                ImageWidgetClass "{0FE12924A2A800BA}" {
+                 Name "conditionBarFill"
+                 Slot LayoutSlot "{0FE12924A2A800BB}" {
+                  SizeMode Fill
+                  FillWeight 1
+                 }
+                 Color 0.9131 0.3813 0.0168 1
+                }
+                SizeLayoutWidgetClass "{0FE12924A2A800BE}" {
+                 Name "conditionBarSpacer"
+                 Slot LayoutSlot "{0FE12924A2A800BF}" {
+                  SizeMode Fill
+                  FillWeight 0.0001
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass "{A1CD5ABCAB9B3547}" {
+         Name "GarageSpacer"
+         Slot LayoutSlot "{3D4310758C907552}" {
+          HorizontalAlign 3
+          SizeMode Fill
+          FillWeight 1
+         }
+        }
+        TextWidgetClass "{3A9C2E43F92B830B}" {
+         Name "SelectionNote"
+         Slot LayoutSlot "{B04167519CB7D171}" {
+          Padding 0 0 0 8
+         }
+         Color 0.3419 0.3763 0.4342 0.8
+         Text "Select a vehicle to view its garage details."
+         "Font Size" 11
+         "Min Font Size" 11
+         Wrap 1
+         FontProperties FontProperties "{0A8C5A2360A778EE}" {
+          Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+         }
+        }
+        OverlayWidgetClass "{8C813760D90D4215}" : "{C001D00DCAFE1000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Primary.layout" {
+         Name "RetrieveButtonRoot"
+         Slot LayoutSlot "{EE6DBEDB4840AADE}" {
+          HorizontalAlign 3
+         }
+         {
+          ImageWidgetClass "{C001D00DCAFE0010}" {
+           Prefab "{C001D00DCAFE0010}"
+           Color 0.0467 0.402 0.1046 1
+          }
+          ImageWidgetClass "{C001D00DCAFE0012}" {
+           Prefab "{C001D00DCAFE0012}"
+           Color 0.0723 0.5395 0.1529 1
+          }
+          ButtonWidgetClass "{C001D00DCAFE0020}" {
+           Prefab "{C001D00DCAFE0020}"
+           Name "RetrieveButton"
+           components {
+            SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+             m_sActionName "MenuSelectHold"
+             m_sLabel "Retrieve - Hold"
+             m_iHeightInPixel 40
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  FrameWidgetClass "{762EF271D4D84D8B}" {
+   Name "ItemRail"
+   Slot FrameWidgetSlot "{F385CF424FA34191}" {
+    Anchor 0.02 0.72 0.98 0.975
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   "Z Order" 10
+   {
+    OverlayWidgetClass "{7BDC8826B2221BF8}" {
+     Name "RailCard"
+     Slot FrameWidgetSlot "{149859BA37A64598}" {
+      Anchor 0 0 1 1
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      BlurWidgetClass "{3D0EEF378C52A88E}" {
+       Name "railBlur"
+       Slot OverlayWidgetSlot "{EE45E7078844D356}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Intensity 0.25
+      }
+      ImageWidgetClass "{D8EA29B6A8EF1EC9}" {
+       Name "railBg"
+       Slot OverlayWidgetSlot "{0B49C302E019CE63}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.0056 0.0065 0.0086 0.9
+       Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+      }
+      VerticalLayoutWidgetClass "{6572E7068A02D753}" {
+       Name "RailContent"
+       Slot OverlayWidgetSlot "{E7DF07B035AEF7F0}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 18 14 18 14
+       }
+       {
+        HorizontalLayoutWidgetClass "{9E007E0051B808F2}" {
+         Name "RailHeader"
+         Slot LayoutSlot "{8AD2AEB6929AA0AD}" {
+          HorizontalAlign 3
+          Padding 0 0 0 10
+         }
+         {
+          TextWidgetClass "{C04428DC2518846E}" {
+           Name "RailTitle"
+           Slot LayoutSlot "{CD2197ED8BEE58DB}" {
+            VerticalAlign 1
+            Padding 0 0 10 0
+           }
+           Color 0.9131 0.3813 0.0168 1
+           Text "VEHICLES"
+           "Font Size" 15
+           "Min Font Size" 15
+           FontProperties FontProperties "{28973BF625E1385D}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{78EE038E63D40A19}" {
+           Name "RailCount"
+           Slot LayoutSlot "{DFF97525246D55F7}" {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           Color 0.3419 0.3763 0.4342 0.9
+           Text ""
+           "Font Size" 12
+           "Min Font Size" 12
+           FontProperties FontProperties "{62DD5CBFB30A8C46}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          HorizontalLayoutWidgetClass "{FAFEA2A57FA4A5DD}" {
+           Name "RailHints"
+           Slot LayoutSlot "{3827892A02F5F854}" {
+            VerticalAlign 1
+           }
+           {
+            ButtonWidgetClass "{926884275F58F07B}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+             Name "TabLeftHint"
+             Slot LayoutSlot "{573B8FF69FD907BF}" {
+              VerticalAlign 1
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuTabLeft"
+               m_sLabel ""
+               m_iHeightInPixel 26
+              }
+             }
+            }
+            ButtonWidgetClass "{D06E912BCB3E4F64}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+             Name "TabRightHint"
+             Slot LayoutSlot "{6819196003FFDF0F}" {
+              VerticalAlign 1
+              Padding 0 0 14 0
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuTabRight"
+               m_sLabel "Category"
+               m_iHeightInPixel 26
+              }
+             }
+            }
+            ButtonWidgetClass "{8E53E609FED30EED}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+             Name "InspectHint"
+             Slot LayoutSlot "{0D6D188D8951EB6E}" {
+              VerticalAlign 1
+              Padding 0 0 14 0
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuConnectManual"
+               m_sLabel "Inspect"
+               m_iHeightInPixel 26
+              }
+             }
+            }
+            ButtonWidgetClass "{2DBA8D45BF0FCA53}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+             Name "BackHint"
+             Slot LayoutSlot "{DE30083A014E5618}" {
+              VerticalAlign 1
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuBack"
+               m_sLabel "Close"
+               m_iHeightInPixel 26
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        OverlayWidgetClass "{0029E96BC6102BC8}" {
+         Name "RailBody"
+         Slot LayoutSlot "{75EC4C34B22472A8}" {
+          HorizontalAlign 3
+          SizeMode Fill
+          FillWeight 1
+         }
+         {
+          ScrollLayoutWidgetClass "{C758A5BB752F4692}" {
+           Name "RailScroll"
+           Slot OverlayWidgetSlot "{6DEEF64666344F2B}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           style Blank
+           ScrollDirection Horizontal
+           {
+            HorizontalLayoutWidgetClass "{574DC3E645DD10C8}" {
+             Name "RailList"
+             Slot AlignableSlot "{AA9D2AC064D009C6}" {
+              HorizontalAlign 0
+              VerticalAlign 3
+             }
+            }
+           }
+          }
+          TextWidgetClass "{C5B07D45FE77057F}" {
+           Name "RailEmpty"
+           Slot OverlayWidgetSlot "{CDA0956934FB525A}" {
+            HorizontalAlign 1
+            VerticalAlign 1
+           }
+           Color 0.3419 0.3763 0.4342 0.9
+           Text "No vehicles match this view."
+           "Font Size" 14
+           "Min Font Size" 14
+           "Is Visible" 0
+           FontProperties FontProperties "{2F459AD55298FBE6}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass "{45E135C8234A7A6E}" {
+         Name "RailScrollTrackSize"
+         Slot LayoutSlot "{153C46A1853F7077}" {
+          HorizontalAlign 3
+          Padding 0 8 0 0
+         }
+         AllowHeightOverride 1
+         HeightOverride 8
+         {
+          OverlayWidgetClass "{BFB5FAC1BA98580E}" {
+           Name "RailScrollTrack"
+           Slot AlignableSlot "{C2B1C4F72A8D77DE}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           {
+            ImageWidgetClass "{9EC51FA2E07AB688}" {
+             Name "RailScrollTrackBg"
+             Slot OverlayWidgetSlot "{942C9F843C456752}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 1 1 1 0.08
+             Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+            }
+            HorizontalLayoutWidgetClass "{2B515D922D1AE3C4}" {
+             Name "RailScrollThumbRow"
+             Slot OverlayWidgetSlot "{36BF76AF70BC3924}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              SizeLayoutWidgetClass "{C0BC4ECB2ED49795}" {
+               Name "RailScrollSpacer"
+               Slot LayoutSlot "{914BE4228D6F39E0}" {
+                VerticalAlign 3
+               }
+               AllowWidthOverride 1
+               WidthOverride 0
+              }
+              SizeLayoutWidgetClass "{06EB0C30ED7775AF}" {
+               Name "RailScrollThumbSize"
+               Slot LayoutSlot "{CFFF5150A93E6349}" {
+                VerticalAlign 3
+               }
+               AllowWidthOverride 1
+               WidthOverride 80
+               {
+                ImageWidgetClass "{3DE7B2B0B7297E14}" {
+                 Name "RailScrollThumb"
+                 Slot AlignableSlot "{7494EBC6D16FF37B}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0.9131 0.3813 0.0168 0.9
+                 Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  OverlayWidgetClass "{E8459D2CBC9A764E}" {
+   Name "StatusOverlay"
+   Slot FrameWidgetSlot "{7890E0894A0B9EEA}" {
+    Anchor 0 0.36 1 0.44
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   "Z Order" 30
+   "Ignore Cursor" 1
+   {
+    TextWidgetClass "{3D1F2A511EA5DF4B}" {
+     Name "StatusText"
+     Slot OverlayWidgetSlot "{DD9BC2260A71FFEE}" {
+      HorizontalAlign 1
+      VerticalAlign 1
+     }
+     Color 0.8469 0.8632 0.8963 0.9
+     Text "Loading garage..."
+     "Font Size" 18
+     "Min Font Size" 18
+     FontProperties FontProperties "{2B43DD1579461FF0}" {
+      Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+     }
+    }
+   }
+  }
+  OverlayWidgetClass "{EFCFC155E8965967}" {
+   Name "ShowUiHintOverlay"
+   Slot FrameWidgetSlot "{F245CAD875B658F1}" {
+    Anchor 0 0.93 1 0.975
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   "Z Order" 30
+   "Ignore Cursor" 1
+   {
+    TextWidgetClass "{215C0BBEA27DA95C}" {
+     Name "ShowUiHint"
+     Slot OverlayWidgetSlot "{01C90021843C33E9}" {
+      HorizontalAlign 1
+      VerticalAlign 1
+     }
+     Color 0.3419 0.3763 0.4342 0.85
+     Text "INSPECT   -   DRAG OR RIGHT STICK TO ROTATE   -   WHEEL OR TRIGGERS TO ZOOM"
+     "Font Size" 12
+     "Min Font Size" 12
+     "Is Visible" 0
+     FontProperties FontProperties "{B21A9504855F651F}" {
+      Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+     }
+    }
+   }
+  }
+ }
+}

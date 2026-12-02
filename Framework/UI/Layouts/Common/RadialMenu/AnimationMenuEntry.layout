@@ -1,0 +1,67 @@
+FrameWidgetClass {
+ Name "Entry"
+ components {
+  SCR_SelectionMenuEntryAnimationComponent "{66B6E4D914CACE19}" {
+   m_fDisabledOpacity 0.25
+  }
+ }
+ {
+  VerticalLayoutWidgetClass "{66A80CB49FAFCDE9}" {
+   Name "VerticalLayout0"
+   Slot FrameWidgetSlot "{60D8A3EBBD1E5829}" {
+    Anchor 0.5 0.5 0.5 0.5
+    PositionX 0
+    OffsetLeft 0
+    PositionY -4
+    OffsetTop -4
+    SizeX 96
+    OffsetRight -96
+    SizeY 45
+    OffsetBottom -41
+    Alignment 0.5 0.5
+   }
+   {
+    FrameWidgetClass "{66A80CB49FAFCDD6}" {
+     Name "Frame0"
+     Slot LayoutSlot "{614E83358EA9103D}" {
+      HorizontalAlign 1
+      Padding 0 4 0 0
+     }
+     {
+      SizeLayoutWidgetClass "{66A80CB49FAFCDD7}" {
+       Name "Size"
+       Slot FrameWidgetSlot "{614E83358EA15CF6}" {
+        Anchor 0.5 0.5 0.5 0.5
+        OffsetLeft 0
+        PositionY 0
+        OffsetTop 0
+        SizeX 96
+        OffsetRight -96
+        SizeY 45
+        OffsetBottom -45
+        Alignment 0.5 0.5
+       }
+       WidthOverride 64
+       HeightOverride 64
+       {
+        TextWidgetClass "{66A80CB49FAE757C}" : "{3132F64DB8B4CB44}UI/layouts/WidgetLibrary/TextWidgets/Text_Body.layout" {
+         Name "EntryText"
+         Slot AlignableSlot "{66B2D6FE973AF740}" {
+         }
+         "Font Size" 24
+         "Min Font Size" 24
+         "Horizontal Alignment" Center
+         FontProperties FontProperties "{546AF489DFD25402}" {
+          OutlineColor 0 0 0 0.769
+          ShadowSize 10
+          ShadowOffset 0 0
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

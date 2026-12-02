@@ -1,0 +1,92 @@
+ButtonWidgetClass {
+ Name "PlaceRoot"
+ Slot LayoutSlot {
+  HorizontalAlign 3
+ }
+ components {
+  RL_MapLegendItemComponent {
+  }
+ }
+ style blank
+ {
+  SizeLayoutWidgetClass {
+   Name "PlaceSizer"
+   Slot ButtonWidgetSlot {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   AllowHeightOverride 1
+   HeightOverride 34
+   {
+    OverlayWidgetClass {
+     Name "PlaceContent"
+     Slot AlignableSlot {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      ImageWidgetClass {
+       Name "PlaceFocus"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       "Is Visible" 0
+       Color 1 1 1 1
+       Texture "{1970E17FC8199104}UI/Textures/MapLegend/legend_focus_row.edds"
+       Image ""
+      }
+      HorizontalLayoutWidgetClass {
+       Name "PlaceLine"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 10 0 12 0
+       }
+       {
+        ImageWidgetClass {
+         Name "PlaceIcon"
+         Slot LayoutSlot {
+          VerticalAlign 1
+          Padding 0 0 10 0
+         }
+         Color 1 1 1 1
+         Image ""
+         Size 20 20
+        }
+        TextWidgetClass {
+         Name "PlaceName"
+         Slot LayoutSlot {
+          VerticalAlign 1
+          SizeMode Fill
+         }
+         Color 0.8070 0.8388 0.8796 1
+         Text "Place"
+         "Font Size" 15
+         "Min Font Size" 15
+         FontProperties FontProperties {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+         }
+        }
+        TextWidgetClass {
+         Name "PlaceDist"
+         Slot LayoutSlot {
+          VerticalAlign 1
+          Padding 8 0 0 0
+         }
+         Color 0.3325 0.3663 0.4287 1
+         Text "0 m"
+         "Font Size" 13
+         "Min Font Size" 13
+         FontProperties FontProperties {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,319 @@
+OverlayWidgetClass {
+ Name "GroupRoot"
+ Slot LayoutSlot {
+  HorizontalAlign 3
+  Padding 0 0 0 7
+ }
+ {
+  VerticalLayoutWidgetClass {
+   Name "CardBg"
+   Slot OverlayWidgetSlot {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   {
+    ImageWidgetClass {
+     Name "CardBgTop"
+     Slot LayoutSlot {
+      HorizontalAlign 3
+     }
+     Color 1 1 1 1
+     Texture "{9A0EAC96FF839368}UI/Textures/MapLegend/legend_card_top.edds"
+     Image ""
+     Size 1 12
+    }
+    ImageWidgetClass {
+     Name "CardBgMid"
+     Slot LayoutSlot {
+      HorizontalAlign 3
+      SizeMode Fill
+     }
+     Color 1 1 1 1
+     Texture "{37806F8F041ECF93}UI/Textures/MapLegend/legend_card_mid.edds"
+     Image ""
+     Size 1 1
+    }
+    ImageWidgetClass {
+     Name "CardBgBot"
+     Slot LayoutSlot {
+      HorizontalAlign 3
+     }
+     Color 1 1 1 1
+     Texture "{8261B4F62FEE51D7}UI/Textures/MapLegend/legend_card_bot.edds"
+     Image ""
+     Size 1 12
+    }
+   }
+  }
+  VerticalLayoutWidgetClass {
+   Name "CardContent"
+   Slot OverlayWidgetSlot {
+    HorizontalAlign 3
+    VerticalAlign 0
+   }
+   {
+    ButtonWidgetClass {
+     Name "GroupHeader"
+     Slot LayoutSlot {
+      HorizontalAlign 3
+     }
+     components {
+      RL_MapLegendItemComponent {
+      }
+     }
+     style blank
+     {
+      SizeLayoutWidgetClass {
+       Name "HeaderSizer"
+       Slot ButtonWidgetSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       AllowHeightOverride 1
+       HeightOverride 64
+       {
+        OverlayWidgetClass {
+         Name "HeaderContent"
+         Slot AlignableSlot {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         {
+          ImageWidgetClass {
+           Name "HeaderFocus"
+           Slot OverlayWidgetSlot {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           "Is Visible" 0
+           Color 1 1 1 1
+           Texture "{10E9599D210F260A}UI/Textures/MapLegend/legend_focus_card.edds"
+           Image ""
+          }
+          HorizontalLayoutWidgetClass {
+           Name "HeaderRow"
+           Slot OverlayWidgetSlot {
+            HorizontalAlign 3
+            VerticalAlign 3
+            Padding 14 0 12 0
+           }
+           {
+            ImageWidgetClass {
+             Name "Diamond"
+             Slot LayoutSlot {
+              VerticalAlign 1
+              Padding 0 0 12 0
+             }
+             Color 1 1 1 1
+             Texture "{2B48256F40C7B64C}UI/Textures/MapLegend/legend_diamond.edds"
+             Image ""
+             Size 8 8
+            }
+            VerticalLayoutWidgetClass {
+             Name "GroupTitles"
+             Slot LayoutSlot {
+              VerticalAlign 1
+              SizeMode Fill
+             }
+             {
+              TextWidgetClass {
+               Name "GroupName"
+               Slot LayoutSlot {
+               }
+               Color 0.9047 0.6308 0.1590 1
+               Text "GROUP"
+               "Font Size" 14
+               "Min Font Size" 14
+               FontProperties FontProperties {
+                Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+               }
+              }
+              HorizontalLayoutWidgetClass {
+               Name "Strip"
+               Slot LayoutSlot {
+                Padding 0 7 0 0
+               }
+               {
+                ImageWidgetClass {
+                 Name "Strip0"
+                 Slot LayoutSlot {
+                  VerticalAlign 1
+                  Padding 0 0 5 0
+                 }
+                 "Is Visible" 0
+                 Color 1 1 1 1
+                 Image ""
+                 Size 19 19
+                }
+                ImageWidgetClass {
+                 Name "Strip1"
+                 Slot LayoutSlot {
+                  VerticalAlign 1
+                  Padding 0 0 5 0
+                 }
+                 "Is Visible" 0
+                 Color 1 1 1 1
+                 Image ""
+                 Size 19 19
+                }
+                ImageWidgetClass {
+                 Name "Strip2"
+                 Slot LayoutSlot {
+                  VerticalAlign 1
+                  Padding 0 0 5 0
+                 }
+                 "Is Visible" 0
+                 Color 1 1 1 1
+                 Image ""
+                 Size 19 19
+                }
+                ImageWidgetClass {
+                 Name "Strip3"
+                 Slot LayoutSlot {
+                  VerticalAlign 1
+                  Padding 0 0 5 0
+                 }
+                 "Is Visible" 0
+                 Color 1 1 1 1
+                 Image ""
+                 Size 19 19
+                }
+                ImageWidgetClass {
+                 Name "Strip4"
+                 Slot LayoutSlot {
+                  VerticalAlign 1
+                  Padding 0 0 5 0
+                 }
+                 "Is Visible" 0
+                 Color 1 1 1 1
+                 Image ""
+                 Size 19 19
+                }
+                ImageWidgetClass {
+                 Name "Strip5"
+                 Slot LayoutSlot {
+                  VerticalAlign 1
+                  Padding 0 0 5 0
+                 }
+                 "Is Visible" 0
+                 Color 1 1 1 1
+                 Image ""
+                 Size 19 19
+                }
+                ImageWidgetClass {
+                 Name "Strip6"
+                 Slot LayoutSlot {
+                  VerticalAlign 1
+                  Padding 0 0 5 0
+                 }
+                 "Is Visible" 0
+                 Color 1 1 1 1
+                 Image ""
+                 Size 19 19
+                }
+                ImageWidgetClass {
+                 Name "Strip7"
+                 Slot LayoutSlot {
+                  VerticalAlign 1
+                  Padding 0 0 5 0
+                 }
+                 "Is Visible" 0
+                 Color 1 1 1 1
+                 Image ""
+                 Size 19 19
+                }
+               }
+              }
+             }
+            }
+            TextWidgetClass {
+             Name "GroupCount"
+             Slot LayoutSlot {
+              VerticalAlign 1
+              Padding 8 0 10 0
+             }
+             Color 0.3325 0.3663 0.4287 1
+             Text "0/0"
+             "Font Size" 13
+             "Min Font Size" 13
+             FontProperties FontProperties {
+              Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+             }
+            }
+            ImageWidgetClass {
+             Name "Chevron"
+             Slot LayoutSlot {
+              VerticalAlign 1
+              Padding 0 0 12 0
+             }
+             Color 0.3325 0.3663 0.4287 1
+             Texture "{D0E6227FF62E1CF1}UI/Textures/MapLegend/legend_chevron.edds"
+             Image ""
+             Size 16 16
+            }
+            ButtonWidgetClass {
+             Name "GroupCheckButton"
+             Slot LayoutSlot {
+              VerticalAlign 1
+             }
+             components {
+              RL_MapLegendItemComponent {
+              }
+             }
+             style blank
+             {
+              SizeLayoutWidgetClass {
+               Name "GroupCheckSizer"
+               Slot ButtonWidgetSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               AllowWidthOverride 1
+               WidthOverride 28
+               AllowHeightOverride 1
+               HeightOverride 28
+               {
+                OverlayWidgetClass {
+                 Name "GroupCheckBox"
+                 Slot AlignableSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 {
+                  ImageWidgetClass {
+                   Name "GroupCheck"
+                   Slot OverlayWidgetSlot {
+                    HorizontalAlign 1
+                    VerticalAlign 1
+                   }
+                   Color 1 1 1 1
+                   Texture "{C83B0150CE5493A9}UI/Textures/MapLegend/legend_check_off.edds"
+                   Image ""
+                   Size 20 20
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+    VerticalLayoutWidgetClass {
+     Name "Rows"
+     Slot LayoutSlot {
+      HorizontalAlign 3
+      Padding 6 0 6 8
+     }
+     "Is Visible" 0
+    }
+   }
+  }
+ }
+}

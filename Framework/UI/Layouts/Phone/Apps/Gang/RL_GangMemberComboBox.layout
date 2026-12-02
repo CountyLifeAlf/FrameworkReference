@@ -1,0 +1,209 @@
+ButtonWidgetClass {
+ Name "ComboRoot"
+ Slot AlignableSlot "{553AE28F9DFAE746}" {
+  Padding 4 4 4 4
+ }
+ Clipping False
+ Color 1 1 1 0
+ components {
+  SCR_ComboBoxComponent "{546B1D464BC32853}" {
+   m_sSoundClicked "SOUND_FE_BUTTON_SELECT"
+   m_fDisabledOpacity 0.3
+   m_bUseLabel 0
+   m_bForceSize 0
+   m_fSizeWithLabel 56
+   m_fSizeWithoutLabel 40
+   m_iSelectedItem 0
+   m_sElementLayout "{F84B269BBA680B3E}UI/layouts/WidgetLibrary/ComboBox/Elements/WLib_ComboBoxElement.layout"
+   m_fItemsGap 8
+   m_fExtraPaddingLeft -100
+   m_fArrowDefaultAngle 180
+   m_bForceListWidth 1
+   m_fListForcedWidth 80
+  }
+ }
+ {
+  SizeLayoutWidgetClass "{6546F1F4331888F0}" : "{37F2B4CB4DDDD310}UI/layouts/WidgetLibrary/BaseElements/WLib_Base.layout" {
+   Name "SizeLayout0"
+   Slot ButtonWidgetSlot "{553AE28F8D0EA018}" {
+   }
+   AllowHeightOverride 0
+   HeightOverride 24
+   {
+    OverlayWidgetClass "{55367D8E531FD623}" {
+     Prefab "{55367D8E531FD623}"
+     Slot AlignableSlot "{55367D8E531FD640}" {
+     }
+     {
+      ImageWidgetClass "{55367D8E48B5ED75}" {
+       Prefab "{55367D8E48B5ED75}"
+       "Is Visible" 0
+      }
+      PanelWidgetClass "{55367D8E4A135500}" {
+       Prefab "{55367D8E4A135500}"
+       "Is Visible" 0
+       Color 0.761 0.386 0.078 0
+      }
+      HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+       Prefab "{55367D8E4592BC6E}"
+       {
+        ButtonWidgetClass "{6546F1F4331888FE}" {
+         Name "ComboButton"
+         Slot LayoutSlot "{553AE2894447E1D1}" {
+          SizeMode Fill
+         }
+         Color 1 1 1 0
+         components {
+          SCR_EventHandlerComponent "{553AFBFBE2CDCEB6}" {
+          }
+          SCR_ModularButtonComponent "{5AA28B340F13DEEF}" {
+           m_aEffects {
+            SCR_ButtonEffectOpacity "{5AA28B35FA173C0B}" : "{531C4A1D513A3880}Configs/WLib/ModularButtonEffects/ModularButtonEffect_Opacity_IconBackground.conf" {
+             m_sWidgetName "IconBg"
+             m_fDefault 0
+            }
+           }
+          }
+         }
+         style blank
+         {
+          HorizontalLayoutWidgetClass "{6546F1F433172BC2}" {
+           Name "ContentLayout"
+           Slot ButtonWidgetSlot "{553AE289445CDD20}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           {
+            OverlayWidgetClass "{6546F1F433172BC7}" {
+             Name "OverlayText"
+             Slot LayoutSlot "{553AE28B995C2A1A}" {
+              SizeMode Fill
+             }
+             {
+              SizeLayoutWidgetClass "{6546F1F433172BC6}" {
+               Name "SizeLayout0"
+               Slot OverlayWidgetSlot "{5AB09213414CA01A}" {
+               }
+               AllowWidthOverride 1
+               WidthOverride 28
+               AllowHeightOverride 1
+               HeightOverride 28
+               {
+                OverlayWidgetClass "{6546F1F43317C7D0}" {
+                 Name "OverlayArrow"
+                 Slot AlignableSlot "{5A6AF209753AC54C}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                  Padding 0 0 0 0
+                 }
+                 {
+                  ScaleWidgetClass "{6546F1F43317C7D3}" {
+                   Name "Scale0"
+                   Slot OverlayWidgetSlot "{553AE28CCF6D99B7}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   "Scale Mode" "Scale to fill"
+                   {
+                    ImageWidgetClass "{6546F1F4331662A1}" {
+                     Name "IconBg"
+                     Slot AlignableSlot "{553AE28CEB485074}" {
+                     }
+                     Opacity 0
+                     Color 1 1 1 0.294
+                     Size 1 1
+                    }
+                   }
+                  }
+                  ScaleWidgetClass "{6546F1F4331662A0}" {
+                   Name "Scale1"
+                   Slot OverlayWidgetSlot "{553AE28CCF6D99B7}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   "Scale Mode" "User defined"
+                   {
+                    ImageWidgetClass "{6546F1F433161DA9}" {
+                     Name "Image"
+                     Slot AlignableSlot "{5A6B01898A1AF1E8}" {
+                     }
+                     Rotation 0
+                     Texture "{D17288006833490F}UI/Textures/Icons/icons_wrapperUI-32.imageset"
+                     Image "dotsMenu"
+                     Size 32 32
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+              FrameWidgetClass "{6546F1F433161D96}" {
+               Name "VotingNotification"
+               Slot OverlayWidgetSlot "{59907C8F89520264}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               "Z Order" 1
+               "Is Visible" 0
+               {
+                ImageWidgetClass "{6546F1F433161D97}" {
+                 Name "NotificationImage"
+                 Slot FrameWidgetSlot "{59907C8F89275F23}" {
+                  Anchor 1 0 1 0
+                  PositionX -12
+                  OffsetLeft -12
+                  PositionY -8
+                  OffsetTop -8
+                  SizeX 24
+                  OffsetRight -12
+                  SizeY 24
+                  OffsetBottom -16
+                 }
+                 Color 1 0.417 0 1
+                 Texture "{53A7D5E6BF331FD8}UI/Textures/Notifications/Notification_Voting_Election.edds"
+                 Size 64 64
+                }
+               }
+              }
+              ImageWidgetClass "{6546F1F43316F060}" {
+               Name "Background"
+               Slot OverlayWidgetSlot "{553AE28BE775AE88}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               "Is Visible" 0
+               Color 1 1 1 0.098
+              }
+              ImageWidgetClass "{6546F1F43316F063}" {
+               Name "Border"
+               Slot OverlayWidgetSlot "{553AE28C9D819BF0}" {
+                HorizontalAlign 3
+                VerticalAlign 2
+               }
+               "Is Visible" 0
+               Size 2 2
+              }
+              RichTextWidgetClass "{6546F1F43316B8B8}" : "{45BA2EA46F09C0FF}UI/layouts/WidgetLibrary/RichTextWidgets/RichText_InteractiveSmall.layout" {
+               Name "Content"
+               Slot OverlayWidgetSlot "{553AE28C87F7783B}" {
+                HorizontalAlign 0
+                Padding 8 0 0 0
+               }
+               "Is Visible" 0
+               Text "Selected element"
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

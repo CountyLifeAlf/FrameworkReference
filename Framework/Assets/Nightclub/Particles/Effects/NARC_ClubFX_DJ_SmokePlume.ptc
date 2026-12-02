@@ -1,0 +1,101 @@
+EffectDef {
+ Version 2
+ Emitters {
+  EmitterDef jet_core {
+   ShapeType Sphere
+   ShapeSize 0.32 0.18 0.32
+   ConeAngle 360 0 12
+   ConeAngleMinDist 8
+   MaxNum 160
+   BirthRate 36
+   BirthRateRND 4
+   Angles 0 0 0
+   LocalTransform 0
+   LodMin 0
+   LodMax 2
+   Material "{959B2BA2112FB9C5}Particles/_Materials/Smoke_loop_dense_01.emat"
+   SizeMultiplier 1.5
+   SizeRND 0.35
+   RotMultiplier 7
+   RotRND 12
+   RandomRotDir 1
+   RandomAngle 1
+   BillboardingType Full
+   FlipU Random
+   FlipV Random
+   Velocity 7.5
+   VelocityRND 0.8
+   AirResistance 1.7
+   AirResistanceRND 0.15
+   WindInfluence 0.02
+   GravityMultiply -0.015
+   AnimFPS 40
+   LifetimeByAnim 0
+   Lifetime 3.8
+   LifetimeRND 0.4
+   Color {
+    0 0.88 0.9 0.95
+   }
+   Alpha {
+    0 0 0.05 0.75 0.6 0.55 0.85 0.2 1 0
+   }
+   Size {
+    0 0.28 0.35 0.8 0.75 1.15 1 1.35
+   }
+   EmittingTime 9
+   Repeat 1
+   BRateMast {
+    0 1 0.38 1 0.44 0 1 0
+   }
+  }
+  EmitterDef jet_billow {
+   ShapeType Sphere
+   Offset 0 0.9 0
+   ShapeSize 0.5 0.3 0.5
+   ConeAngle 360 0 28
+   MaxNum 96
+   BirthRate 16
+   BirthRateRND 2
+   LocalTransform 0
+   LodMin 0
+   LodMax 2
+   Material "{6F3B3B621B6B6137}Particles/_Materials/Gas/Smoke_Cloud_Anim.emat"
+   SizeMultiplier 2
+   SizeRND 0.6
+   RotMultiplier 4
+   RotRND 8
+   RandomRotDir 1
+   RandomAngle 1
+   BillboardingType Full
+   FlipU Random
+   FlipV Random
+   Velocity 4.2
+   VelocityRND 0.6
+   AirResistance 1.2
+   AirResistanceRND 0.15
+   WindInfluence 0.035
+   GravityMultiply -0.015
+   AnimFPS 24
+   LifetimeByAnim 0
+   Lifetime 5.2
+   LifetimeRND 0.6
+   Color {
+    0 0.88 0.9 0.95
+   }
+   Alpha {
+    0 0 0.12 0.42 0.6 0.3 0.85 0.12 1 0
+   }
+   Size {
+    0 0.45 0.35 0.95 0.75 1.3 1 1.5
+   }
+   EmittingTime 9
+   Repeat 1
+   BRateMast {
+    0 0.4 0.08 1 0.42 1 0.5 0 1 0
+   }
+  }
+ }
+ MinFPS 30
+ LightClipEV -16
+ LightRadius 26
+}

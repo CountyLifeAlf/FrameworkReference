@@ -1,0 +1,68 @@
+SCR_EditorModeEntity : "{E56F54E533ACE527}Prefabs/Editor/Modes/EditorModeBase.et" {
+ ID "54F0A77282A3AA3B"
+ components {
+  SCR_ContentBrowserEditorComponent "{54C6F7C266552E9F}" {
+   Enabled 0
+   m_bShowFactionOnContentBrowserCards 0
+  }
+  SCR_ContextActionsEditorComponent "{518AEC2A62FE8325}" {
+   m_ActionsLists {
+    SCR_EditorActionList "{54B2A6144BDB41FE}" {
+     m_Actions {
+      SCR_PingContextAction "{597CD5ADE9EDB78A}" {
+       m_bEnabled 0
+      }
+      SCR_PingContextAction "{54C8D2191343E82A}" {
+       m_bEnabled 0
+      }
+     }
+    }
+    SCR_EditorActionList "{54B2AA71F32674BE}" {
+     m_Actions {
+      SCR_TaskStateContextAction "{529C95F2EC089C45}" {
+       m_bEnabled 0
+      }
+      SCR_TaskStateContextAction "{529C95F2E217B7B2}" {
+       m_bEnabled 0
+      }
+     }
+    }
+   }
+  }
+  SCR_LayersEditorComponent "{512B612B875671A6}" {
+   Enabled 0
+  }
+  SCR_ToolbarActionsEditorComponent "{52B49285C6A78700}" {
+   m_ActionsLists {
+    SCR_EditorActionList "{54B2AA70DFF7C75B}" {
+     m_Actions {
+      SCR_NewSessionToolbarAction "{5DBADA96314C8279}" {
+       m_bEnabled 0
+      }
+      SCR_LoadSessionToolbarAction "{5D1723A6D3E98EC6}" {
+       m_bEnabled 0
+      }
+      SCR_SaveSessionToolbarAction "{58F0D698C807B1EB}" {
+       m_bEnabled 0
+      }
+      SCR_SaveSessionToolbarAction "{5DBB21B9A8518EC8}" {
+       m_bEnabled 0
+      }
+     }
+    }
+    SCR_EditorActionList "{5D6EB31700B66A9E}" {
+     m_Actions {
+      SCR_PauseGameTimeToolbarAction "{5B2C94727A9D9856}" {
+       m_bEnabled 0
+      }
+      SCR_RewindToolbarAction "{5DBA9B825F742F6D}" {
+       m_bEnabled 0
+      }
+      SCR_RewindToolbarAction "{5DBCA9E830942CC4}" {
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,72 @@
+OverlayWidgetClass {
+ Name "Overlay"
+ Slot AlignableSlot "{64F0BD84AFF1A83B}" {
+  HorizontalAlign 3
+  VerticalAlign 0
+  Padding 0 0 0 10
+ }
+ components {
+  RL_SkillsEntryWidget "{6546E05AE2EC3B79}" {
+  }
+ }
+ {
+  HorizontalLayoutWidgetClass "{64F0BD84C996299D}" {
+   Name "HorizontalLayout"
+   Slot OverlayWidgetSlot "{64F0BD849CBB1ABF}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   {
+    VerticalLayoutWidgetClass "{64F0BD84C996299E}" {
+     Name "VerticalLayout"
+     Slot LayoutSlot "{62C4C1FCFC07167C}" {
+      SizeMode Fill
+      FillWeight 0.75
+     }
+     {
+      TextWidgetClass "{64F0BD84C996299C}" {
+       Name "title"
+       Slot LayoutSlot "{62C4C1E35D5A9D49}" {
+        Padding 0 0 0 5
+       }
+       Text "Category Name"
+       FontProperties FontProperties "{6546FE394C142E4B}" {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+      TextWidgetClass "{6546FE3F0340293E}" {
+       Name "xpAmount"
+       Slot LayoutSlot "{62C4C1E35D5A9D49}" {
+        Padding 0 0 0 5
+       }
+       Text "-"
+      }
+     }
+    }
+    VerticalLayoutWidgetClass "{6546E059BBB67384}" {
+     Name "VerticalLayout0"
+     Slot LayoutSlot "{6546E059BBB6746E}" {
+      SizeMode Fill
+      FillWeight 0.25
+     }
+     {
+      OverlayWidgetClass "{6546E059BE71A1B6}" : "{FAB2995DB8E6D789}UI/layouts/Common/ProgressBars/RadialProgressBar.layout" {
+       Name "RadialProgressBar"
+       Slot LayoutSlot "{6546E059BE71A1A1}" {
+        HorizontalAlign 2
+       }
+       {
+        TextWidgetClass "{6546FE3F2589B8D9}" {
+         Name "levelNumber"
+         Slot OverlayWidgetSlot "{6546FE3F2589B8AD}" {
+         }
+         Text "100"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

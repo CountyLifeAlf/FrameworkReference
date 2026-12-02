@@ -1,0 +1,108 @@
+ButtonWidgetClass {
+ Name "CartLineRoot"
+ components {
+  RL_ItemShopCartLineComponent "{23E1D540E203AA17}" {
+  }
+ }
+ style blank
+ {
+  OverlayWidgetClass "{863DDC70E8A53ABD}" {
+   Name "CartLineMargin"
+   Slot ButtonWidgetSlot "{5AF52139513D8C98}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   {
+    OverlayWidgetClass "{B97D8CD5C6E8065E}" {
+     Name "CartLineBody"
+     Slot OverlayWidgetSlot "{DBCD4059DCB2F37D}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+      Padding 0 0 0 6
+     }
+     {
+      ImageWidgetClass "{5918F23D9C40E95E}" {
+       Name "CartLineBg"
+       Slot OverlayWidgetSlot "{EE50078C36F6F3D7}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.0103 0.0123 0.016 0.9
+       Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+      }
+      ImageWidgetClass "{2263111DD601E1AB}" {
+       Name "CartLineHover"
+       Slot OverlayWidgetSlot "{E6B6E28822E96AD9}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 1 1 1 0.07
+       Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+      }
+      HorizontalLayoutWidgetClass "{0D587E87E9FA91AF}" {
+       Name "CartLineContent"
+       Slot OverlayWidgetSlot "{DAD48804CAF6A9CE}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 10 7 10 7
+       }
+       {
+        VerticalLayoutWidgetClass "{80336F22734A5EAC}" {
+         Name "CartLineText"
+         Slot LayoutSlot "{A2287ED2BB8334D3}" {
+          VerticalAlign 1
+          SizeMode Fill
+          FillWeight 1
+         }
+         {
+          TextWidgetClass "{6AADEC26C777FE4B}" {
+           Name "CartLineName"
+           Slot LayoutSlot "{AFA2051F9556C895}" {
+           }
+           Color 0.8469 0.8632 0.8963 1
+           Text "Item"
+           "Font Size" 13
+           "Min Font Size" 13
+           Wrap 1
+           FontProperties FontProperties "{76C0A01B96A2CD2B}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{B028836D189CC7C0}" {
+           Name "CartLineDetail"
+           Slot LayoutSlot "{CD3F1DEBFF5FA56A}" {
+            Padding 0 2 0 0
+           }
+           Color 0.3419 0.3763 0.4342 0.9
+           Text ""
+           "Font Size" 10
+           "Min Font Size" 10
+           Wrap 1
+           FontProperties FontProperties "{1FAD91383D95CB76}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        TextWidgetClass "{A163C5A4FB3D514C}" {
+         Name "CartLinePrice"
+         Slot LayoutSlot "{F72DB5822DC69428}" {
+          VerticalAlign 1
+          Padding 8 0 0 0
+         }
+         Color 0.9131 0.3813 0.0168 1
+         Text "$0"
+         "Font Size" 13
+         "Min Font Size" 13
+         FontProperties FontProperties "{679500A91FB68CA7}" {
+          Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

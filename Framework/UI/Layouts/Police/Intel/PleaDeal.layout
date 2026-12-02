@@ -1,0 +1,2365 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  ImageWidgetClass {
+   Name "dimBg"
+   Slot FrameWidgetSlot {
+    Anchor 0 0 1 1
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Color 0 0.0009 0.0024 0.55
+  }
+  SizeLayoutWidgetClass {
+   Name "windowSizer"
+   Slot FrameWidgetSlot {
+    Anchor 0.5 0.5 0.5 0.5
+    OffsetLeft 0
+    OffsetTop 0
+    SizeX 100
+    OffsetRight -100
+    SizeY 30
+    OffsetBottom -30
+    Alignment 0.5 0.5
+    SizeToContent 1
+   }
+   "Z Order" 2
+   AllowWidthOverride 1
+   WidthOverride 980
+   AllowHeightOverride 1
+   HeightOverride 760
+   {
+    OverlayWidgetClass {
+     Name "window"
+     Slot AlignableSlot {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      ImageWidgetClass {
+       Name "windowBorder"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.016 0.0409 0.1022 1
+      }
+      ImageWidgetClass {
+       Name "windowBg"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 2 2 2 2
+       }
+       Color 0.0024 0.007 0.016 0.98
+      }
+      VerticalLayoutWidgetClass {
+       Name "windowContent"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 2 2 2 2
+       }
+       {
+        SizeLayoutWidgetClass {
+         Name "headerSizer"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+         }
+         AllowHeightOverride 1
+         HeightOverride 128
+         {
+          OverlayWidgetClass {
+           Name "header"
+           Slot AlignableSlot {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           {
+            ImageWidgetClass {
+             Name "headerBg"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 0.0015 0.0037 0.008 1
+            }
+            HorizontalLayoutWidgetClass {
+             Name "headerRow"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 22 12 18 12
+             }
+             {
+              SizeLayoutWidgetClass {
+               Name "sealSizer"
+               Slot LayoutSlot {
+                VerticalAlign 1
+               }
+               AllowWidthOverride 1
+               WidthOverride 104
+               AllowHeightOverride 1
+               HeightOverride 104
+               {
+                ImageWidgetClass {
+                 Name "seal"
+                 Slot AlignableSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 1 1 1 1
+                 Texture "{8EBEE776FD34C688}UI/Layouts/Identity/Assets/DPSCLEEAR.edds"
+                 Image ""
+                 Size 1 1
+                }
+               }
+              }
+              VerticalLayoutWidgetClass {
+               Name "titleBlock"
+               Slot LayoutSlot {
+                VerticalAlign 1
+                Padding 22 0 0 0
+                SizeMode Fill
+                FillWeight 1
+               }
+               {
+                TextWidgetClass {
+                 Name "headerTitle"
+                 Slot LayoutSlot {
+                 }
+                 Color 1 1 1 1
+                 Text "PLEA DEAL OFFER"
+                 "Font Size" 48
+                 "Min Font Size" 48
+                 FontProperties FontProperties {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+                TextWidgetClass {
+                 Name "headerSubtitle"
+                 Slot LayoutSlot {
+                  Padding 0 2 0 0
+                 }
+                 Color 0.8879 0.5395 0.0296 1
+                 Text "LAKESIDE VALLEY SHERIFF'S OFFICE  -  INVESTIGATIONS"
+                 "Font Size" 23
+                 "Min Font Size" 23
+                 FontProperties FontProperties {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+               }
+              }
+              VerticalLayoutWidgetClass {
+               Name "headerRight"
+               Slot LayoutSlot {
+                VerticalAlign 1
+                Padding 0 0 18 0
+               }
+               {
+                TextWidgetClass {
+                 Name "headerMotto"
+                 Slot LayoutSlot {
+                  HorizontalAlign 2
+                 }
+                 Color 0.2623 0.3372 0.4621 1
+                 Text "INTEGRITY    KNOWLEDGE    COURAGE"
+                 "Font Size" 16
+                 "Min Font Size" 16
+                 FontProperties FontProperties {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+                TextWidgetClass {
+                 Name "headerTagline"
+                 Slot LayoutSlot {
+                  HorizontalAlign 2
+                  Padding 0 12 0 0
+                 }
+                 Color 0.2623 0.3372 0.4621 1
+                 Text "SERVING A SAFER LAKESIDE VALLEY"
+                 "Font Size" 17
+                 "Min Font Size" 17
+                 FontProperties FontProperties {
+                  Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                 }
+                }
+               }
+              }
+              SizeLayoutWidgetClass {
+               Name "PleaCloseButtonSizer"
+               Slot LayoutSlot {
+                VerticalAlign 0
+               }
+               AllowWidthOverride 1
+               WidthOverride 42
+               AllowHeightOverride 1
+               HeightOverride 42
+               {
+                ButtonWidgetClass {
+                 Name "PleaCloseButton"
+                 Slot AlignableSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 components {
+                  SCR_ModularButtonComponent {
+                   m_aEffects {
+                    SCR_ButtonEffectColor {
+                     m_eEvents 6144
+                     m_sWidgetName "PleaCloseButtonFocusFill"
+                     m_fAnimationTime 0.1
+                     m_cFocusGained 1 1 1 0.22
+                     m_cFocusLost 0 0 0 0
+                    }
+                   }
+                   m_bFocusOnMouseEnter 1
+                  }
+                 }
+                 style blank
+                 "no focus" 1
+                 {
+                  OverlayWidgetClass {
+                   Slot ButtonWidgetSlot {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   {
+                    ImageWidgetClass {
+                     Name "PleaCloseButtonBg"
+                     Slot OverlayWidgetSlot {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     Color 0.0056 0.016 0.0423 1
+                     Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                     Image ""
+                     Size 1 1
+                    }
+                    ImageWidgetClass {
+                     Name "PleaCloseButtonFocusFill"
+                     Slot OverlayWidgetSlot {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     Color 0 0 0 0
+                     Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                     Image ""
+                     Size 1 1
+                    }
+                    TextWidgetClass {
+                     Name "PleaCloseButtonText"
+                     Slot OverlayWidgetSlot {
+                      HorizontalAlign 1
+                      VerticalAlign 1
+                     }
+                     Color 1 1 1 1
+                     Text "X"
+                     "Font Size" 22
+                     "Min Font Size" 22
+                     FontProperties FontProperties {
+                      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass {
+         Name "headerLineSizer"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+         }
+         AllowHeightOverride 1
+         HeightOverride 2
+         {
+          ImageWidgetClass {
+           Name "headerLine"
+           Slot AlignableSlot {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Opacity 0.7
+           Color 0.8879 0.5395 0.0296 1
+          }
+         }
+        }
+        SizeLayoutWidgetClass {
+         Name "bannerSizer"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+         }
+         AllowHeightOverride 1
+         HeightOverride 58
+         {
+          OverlayWidgetClass {
+           Name "banner"
+           Slot AlignableSlot {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           {
+            ImageWidgetClass {
+             Name "bannerLine"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 0.1946 0.013 0.0097 1
+            }
+            ImageWidgetClass {
+             Name "bannerBg"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 0 0 0 1
+             }
+             Color 0.0232 0.0033 0.003 1
+            }
+            HorizontalLayoutWidgetClass {
+             Name "bannerRow"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 22 8 22 8
+             }
+             {
+              TextWidgetClass {
+               Name "bannerHead"
+               Slot LayoutSlot {
+                VerticalAlign 1
+                Padding 0 0 18 0
+               }
+               Color 0.7835 0.0865 0.0704 1
+               Text "GUILTY PLEA"
+               "Font Size" 17
+               "Min Font Size" 17
+               FontProperties FontProperties {
+                Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+               }
+              }
+              TextWidgetClass {
+               Name "bannerText"
+               Slot LayoutSlot {
+                VerticalAlign 1
+                SizeMode Fill
+                FillWeight 1
+               }
+               Color 0.7157 0.7682 0.8388 1
+               Text "Accepting this plea deal is a plea of guilty to the charges against you. What you tell the investigators is recorded with your name and the officer's."
+               "Font Size" 15
+               "Min Font Size" 15
+               Wrap 1
+               FontProperties FontProperties {
+                Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        VerticalLayoutWidgetClass {
+         Name "pages"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+          VerticalAlign 3
+          Padding 14 14 14 0
+          SizeMode Fill
+          FillWeight 1
+         }
+         {
+          VerticalLayoutWidgetClass {
+           Name "termsPage"
+           Slot LayoutSlot {
+            HorizontalAlign 3
+            VerticalAlign 3
+            SizeMode Fill
+            FillWeight 1
+           }
+           {
+            OverlayWidgetClass {
+             Name "termsPanel"
+             Slot LayoutSlot {
+              VerticalAlign 3
+              Padding 0 0 0 0
+              SizeMode Fill
+              FillWeight 1
+             }
+             {
+              ImageWidgetClass {
+               Name "termsPanelBorder"
+               Slot OverlayWidgetSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 0.011 0.0273 0.0648 1
+              }
+              ImageWidgetClass {
+               Name "termsPanelBg"
+               Slot OverlayWidgetSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+                Padding 1 1 1 1
+               }
+               Color 0.0033 0.0103 0.0252 1
+              }
+              VerticalLayoutWidgetClass {
+               Name "termsPanelContent"
+               Slot OverlayWidgetSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+                Padding 18 12 18 14
+               }
+               {
+                HorizontalLayoutWidgetClass {
+                 Name "termsPanelTitleRow"
+                 Slot LayoutSlot {
+                  HorizontalAlign 3
+                 }
+                 {
+                  TextWidgetClass {
+                   Name "termsPanelTitle"
+                   Slot LayoutSlot {
+                    VerticalAlign 1
+                    SizeMode Fill
+                    FillWeight 1
+                   }
+                   Color 1 1 1 1
+                   Text "TERMS"
+                   "Font Size" 26
+                   "Min Font Size" 26
+                   FontProperties FontProperties {
+                    Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                   }
+                  }
+                 }
+                }
+                SizeLayoutWidgetClass {
+                 Name "termsPanelDividerSizer"
+                 Slot LayoutSlot {
+                  HorizontalAlign 3
+                  Padding 0 8 0 12
+                 }
+                 AllowHeightOverride 1
+                 HeightOverride 1
+                 {
+                  ImageWidgetClass {
+                   Name "termsPanelDivider"
+                   Slot AlignableSlot {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.011 0.0273 0.0648 1
+                  }
+                 }
+                }
+                TextWidgetClass {
+                 Name "offerFrom"
+                 Slot LayoutSlot {
+                  HorizontalAlign 3
+                  Padding 0 0 0 10
+                 }
+                 Color 0.8879 0.5395 0.0296 1
+                 Text ""
+                 "Font Size" 21
+                 "Min Font Size" 21
+                 Wrap 1
+                 FontProperties FontProperties {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+                RichTextWidgetClass {
+                 Name "termsBody"
+                 Slot LayoutSlot {
+                  HorizontalAlign 3
+                 }
+                 Color 1 1 1 1
+                 Text ""
+                 "Font Size" 19
+                 "Min Font Size" 19
+                 Wrap 1
+                 FontProperties FontProperties {
+                  Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+          VerticalLayoutWidgetClass {
+           Name "pickPage"
+           Slot LayoutSlot {
+            HorizontalAlign 3
+            VerticalAlign 3
+            SizeMode Fill
+            FillWeight 1
+           }
+           "Is Visible" 0
+           {
+            OverlayWidgetClass {
+             Name "pickPanel"
+             Slot LayoutSlot {
+              VerticalAlign 3
+              Padding 0 0 0 0
+              SizeMode Fill
+              FillWeight 1
+             }
+             {
+              ImageWidgetClass {
+               Name "pickPanelBorder"
+               Slot OverlayWidgetSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 0.011 0.0273 0.0648 1
+              }
+              ImageWidgetClass {
+               Name "pickPanelBg"
+               Slot OverlayWidgetSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+                Padding 1 1 1 1
+               }
+               Color 0.0033 0.0103 0.0252 1
+              }
+              VerticalLayoutWidgetClass {
+               Name "pickPanelContent"
+               Slot OverlayWidgetSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+                Padding 18 12 18 14
+               }
+               {
+                HorizontalLayoutWidgetClass {
+                 Name "pickPanelTitleRow"
+                 Slot LayoutSlot {
+                  HorizontalAlign 3
+                 }
+                 {
+                  TextWidgetClass {
+                   Name "pickPanelTitle"
+                   Slot LayoutSlot {
+                    VerticalAlign 1
+                    SizeMode Fill
+                    FillWeight 1
+                   }
+                   Color 1 1 1 1
+                   Text "WHAT DO YOU GIVE UP?"
+                   "Font Size" 26
+                   "Min Font Size" 26
+                   FontProperties FontProperties {
+                    Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                   }
+                  }
+                 }
+                }
+                SizeLayoutWidgetClass {
+                 Name "pickPanelDividerSizer"
+                 Slot LayoutSlot {
+                  HorizontalAlign 3
+                  Padding 0 8 0 12
+                 }
+                 AllowHeightOverride 1
+                 HeightOverride 1
+                 {
+                  ImageWidgetClass {
+                   Name "pickPanelDivider"
+                   Slot AlignableSlot {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.011 0.0273 0.0648 1
+                  }
+                 }
+                }
+                TextWidgetClass {
+                 Name "pickIntro"
+                 Slot LayoutSlot {
+                  HorizontalAlign 3
+                  Padding 0 0 0 10
+                 }
+                 Color 0.2623 0.3372 0.4621 1
+                 Text "Pick one location. It is shown to every deputy as soon as you choose."
+                 "Font Size" 17
+                 "Min Font Size" 17
+                 Wrap 1
+                 FontProperties FontProperties {
+                  Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                 }
+                }
+                ScrollLayoutWidgetClass {
+                 Name "pickScroll"
+                 Slot LayoutSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                  SizeMode Fill
+                  FillWeight 1
+                 }
+                 style Blank
+                 {
+                  VerticalLayoutWidgetClass {
+                   Name "pickList"
+                   Slot AlignableSlot {
+                    HorizontalAlign 3
+                    VerticalAlign 0
+                    Padding 0 0 8 0
+                   }
+                   {
+                    SizeLayoutWidgetClass {
+                     Name "PlaceRow0Sizer"
+                     Slot LayoutSlot {
+                      HorizontalAlign 3
+                      Padding 0 0 0 4
+                     }
+                     "Is Visible" 0
+                     AllowHeightOverride 1
+                     HeightOverride 46
+                     {
+                      ButtonWidgetClass {
+                       Name "PlaceRow0"
+                       Slot AlignableSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       components {
+                        SCR_ModularButtonComponent {
+                         m_aEffects {
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow0FocusFill"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 1 1 1 0.22
+                           m_cFocusLost 0 0 0 0
+                          }
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow0Border"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 0.8879 0.5395 0.0296 1
+                           m_cFocusLost 0.0194 0.0513 0.1144 1
+                          }
+                         }
+                         m_bFocusOnMouseEnter 1
+                        }
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass {
+                         Slot ButtonWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass {
+                           Name "PlaceRow0Border"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0.0194 0.0513 0.1144 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow0Bg"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           Color 0.0015 0.0044 0.0097 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow0FocusFill"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0 0 0 0
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          TextWidgetClass {
+                           Name "PlaceRowText0"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 1
+                            Padding 12 4 12 4
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 18
+                           "Min Font Size" 18
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                    SizeLayoutWidgetClass {
+                     Name "PlaceRow1Sizer"
+                     Slot LayoutSlot {
+                      HorizontalAlign 3
+                      Padding 0 0 0 4
+                     }
+                     "Is Visible" 0
+                     AllowHeightOverride 1
+                     HeightOverride 46
+                     {
+                      ButtonWidgetClass {
+                       Name "PlaceRow1"
+                       Slot AlignableSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       components {
+                        SCR_ModularButtonComponent {
+                         m_aEffects {
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow1FocusFill"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 1 1 1 0.22
+                           m_cFocusLost 0 0 0 0
+                          }
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow1Border"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 0.8879 0.5395 0.0296 1
+                           m_cFocusLost 0.0194 0.0513 0.1144 1
+                          }
+                         }
+                         m_bFocusOnMouseEnter 1
+                        }
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass {
+                         Slot ButtonWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass {
+                           Name "PlaceRow1Border"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0.0194 0.0513 0.1144 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow1Bg"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           Color 0.0015 0.0044 0.0097 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow1FocusFill"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0 0 0 0
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          TextWidgetClass {
+                           Name "PlaceRowText1"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 1
+                            Padding 12 4 12 4
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 18
+                           "Min Font Size" 18
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                    SizeLayoutWidgetClass {
+                     Name "PlaceRow2Sizer"
+                     Slot LayoutSlot {
+                      HorizontalAlign 3
+                      Padding 0 0 0 4
+                     }
+                     "Is Visible" 0
+                     AllowHeightOverride 1
+                     HeightOverride 46
+                     {
+                      ButtonWidgetClass {
+                       Name "PlaceRow2"
+                       Slot AlignableSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       components {
+                        SCR_ModularButtonComponent {
+                         m_aEffects {
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow2FocusFill"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 1 1 1 0.22
+                           m_cFocusLost 0 0 0 0
+                          }
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow2Border"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 0.8879 0.5395 0.0296 1
+                           m_cFocusLost 0.0194 0.0513 0.1144 1
+                          }
+                         }
+                         m_bFocusOnMouseEnter 1
+                        }
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass {
+                         Slot ButtonWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass {
+                           Name "PlaceRow2Border"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0.0194 0.0513 0.1144 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow2Bg"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           Color 0.0015 0.0044 0.0097 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow2FocusFill"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0 0 0 0
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          TextWidgetClass {
+                           Name "PlaceRowText2"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 1
+                            Padding 12 4 12 4
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 18
+                           "Min Font Size" 18
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                    SizeLayoutWidgetClass {
+                     Name "PlaceRow3Sizer"
+                     Slot LayoutSlot {
+                      HorizontalAlign 3
+                      Padding 0 0 0 4
+                     }
+                     "Is Visible" 0
+                     AllowHeightOverride 1
+                     HeightOverride 46
+                     {
+                      ButtonWidgetClass {
+                       Name "PlaceRow3"
+                       Slot AlignableSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       components {
+                        SCR_ModularButtonComponent {
+                         m_aEffects {
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow3FocusFill"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 1 1 1 0.22
+                           m_cFocusLost 0 0 0 0
+                          }
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow3Border"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 0.8879 0.5395 0.0296 1
+                           m_cFocusLost 0.0194 0.0513 0.1144 1
+                          }
+                         }
+                         m_bFocusOnMouseEnter 1
+                        }
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass {
+                         Slot ButtonWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass {
+                           Name "PlaceRow3Border"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0.0194 0.0513 0.1144 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow3Bg"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           Color 0.0015 0.0044 0.0097 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow3FocusFill"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0 0 0 0
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          TextWidgetClass {
+                           Name "PlaceRowText3"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 1
+                            Padding 12 4 12 4
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 18
+                           "Min Font Size" 18
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                    SizeLayoutWidgetClass {
+                     Name "PlaceRow4Sizer"
+                     Slot LayoutSlot {
+                      HorizontalAlign 3
+                      Padding 0 0 0 4
+                     }
+                     "Is Visible" 0
+                     AllowHeightOverride 1
+                     HeightOverride 46
+                     {
+                      ButtonWidgetClass {
+                       Name "PlaceRow4"
+                       Slot AlignableSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       components {
+                        SCR_ModularButtonComponent {
+                         m_aEffects {
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow4FocusFill"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 1 1 1 0.22
+                           m_cFocusLost 0 0 0 0
+                          }
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow4Border"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 0.8879 0.5395 0.0296 1
+                           m_cFocusLost 0.0194 0.0513 0.1144 1
+                          }
+                         }
+                         m_bFocusOnMouseEnter 1
+                        }
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass {
+                         Slot ButtonWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass {
+                           Name "PlaceRow4Border"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0.0194 0.0513 0.1144 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow4Bg"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           Color 0.0015 0.0044 0.0097 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow4FocusFill"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0 0 0 0
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          TextWidgetClass {
+                           Name "PlaceRowText4"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 1
+                            Padding 12 4 12 4
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 18
+                           "Min Font Size" 18
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                    SizeLayoutWidgetClass {
+                     Name "PlaceRow5Sizer"
+                     Slot LayoutSlot {
+                      HorizontalAlign 3
+                      Padding 0 0 0 4
+                     }
+                     "Is Visible" 0
+                     AllowHeightOverride 1
+                     HeightOverride 46
+                     {
+                      ButtonWidgetClass {
+                       Name "PlaceRow5"
+                       Slot AlignableSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       components {
+                        SCR_ModularButtonComponent {
+                         m_aEffects {
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow5FocusFill"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 1 1 1 0.22
+                           m_cFocusLost 0 0 0 0
+                          }
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow5Border"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 0.8879 0.5395 0.0296 1
+                           m_cFocusLost 0.0194 0.0513 0.1144 1
+                          }
+                         }
+                         m_bFocusOnMouseEnter 1
+                        }
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass {
+                         Slot ButtonWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass {
+                           Name "PlaceRow5Border"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0.0194 0.0513 0.1144 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow5Bg"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           Color 0.0015 0.0044 0.0097 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow5FocusFill"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0 0 0 0
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          TextWidgetClass {
+                           Name "PlaceRowText5"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 1
+                            Padding 12 4 12 4
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 18
+                           "Min Font Size" 18
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                    SizeLayoutWidgetClass {
+                     Name "PlaceRow6Sizer"
+                     Slot LayoutSlot {
+                      HorizontalAlign 3
+                      Padding 0 0 0 4
+                     }
+                     "Is Visible" 0
+                     AllowHeightOverride 1
+                     HeightOverride 46
+                     {
+                      ButtonWidgetClass {
+                       Name "PlaceRow6"
+                       Slot AlignableSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       components {
+                        SCR_ModularButtonComponent {
+                         m_aEffects {
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow6FocusFill"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 1 1 1 0.22
+                           m_cFocusLost 0 0 0 0
+                          }
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow6Border"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 0.8879 0.5395 0.0296 1
+                           m_cFocusLost 0.0194 0.0513 0.1144 1
+                          }
+                         }
+                         m_bFocusOnMouseEnter 1
+                        }
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass {
+                         Slot ButtonWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass {
+                           Name "PlaceRow6Border"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0.0194 0.0513 0.1144 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow6Bg"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           Color 0.0015 0.0044 0.0097 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow6FocusFill"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0 0 0 0
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          TextWidgetClass {
+                           Name "PlaceRowText6"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 1
+                            Padding 12 4 12 4
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 18
+                           "Min Font Size" 18
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                    SizeLayoutWidgetClass {
+                     Name "PlaceRow7Sizer"
+                     Slot LayoutSlot {
+                      HorizontalAlign 3
+                      Padding 0 0 0 4
+                     }
+                     "Is Visible" 0
+                     AllowHeightOverride 1
+                     HeightOverride 46
+                     {
+                      ButtonWidgetClass {
+                       Name "PlaceRow7"
+                       Slot AlignableSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       components {
+                        SCR_ModularButtonComponent {
+                         m_aEffects {
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow7FocusFill"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 1 1 1 0.22
+                           m_cFocusLost 0 0 0 0
+                          }
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow7Border"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 0.8879 0.5395 0.0296 1
+                           m_cFocusLost 0.0194 0.0513 0.1144 1
+                          }
+                         }
+                         m_bFocusOnMouseEnter 1
+                        }
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass {
+                         Slot ButtonWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass {
+                           Name "PlaceRow7Border"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0.0194 0.0513 0.1144 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow7Bg"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           Color 0.0015 0.0044 0.0097 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow7FocusFill"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0 0 0 0
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          TextWidgetClass {
+                           Name "PlaceRowText7"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 1
+                            Padding 12 4 12 4
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 18
+                           "Min Font Size" 18
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                    SizeLayoutWidgetClass {
+                     Name "PlaceRow8Sizer"
+                     Slot LayoutSlot {
+                      HorizontalAlign 3
+                      Padding 0 0 0 4
+                     }
+                     "Is Visible" 0
+                     AllowHeightOverride 1
+                     HeightOverride 46
+                     {
+                      ButtonWidgetClass {
+                       Name "PlaceRow8"
+                       Slot AlignableSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       components {
+                        SCR_ModularButtonComponent {
+                         m_aEffects {
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow8FocusFill"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 1 1 1 0.22
+                           m_cFocusLost 0 0 0 0
+                          }
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow8Border"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 0.8879 0.5395 0.0296 1
+                           m_cFocusLost 0.0194 0.0513 0.1144 1
+                          }
+                         }
+                         m_bFocusOnMouseEnter 1
+                        }
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass {
+                         Slot ButtonWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass {
+                           Name "PlaceRow8Border"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0.0194 0.0513 0.1144 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow8Bg"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           Color 0.0015 0.0044 0.0097 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow8FocusFill"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0 0 0 0
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          TextWidgetClass {
+                           Name "PlaceRowText8"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 1
+                            Padding 12 4 12 4
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 18
+                           "Min Font Size" 18
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                    SizeLayoutWidgetClass {
+                     Name "PlaceRow9Sizer"
+                     Slot LayoutSlot {
+                      HorizontalAlign 3
+                      Padding 0 0 0 4
+                     }
+                     "Is Visible" 0
+                     AllowHeightOverride 1
+                     HeightOverride 46
+                     {
+                      ButtonWidgetClass {
+                       Name "PlaceRow9"
+                       Slot AlignableSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       components {
+                        SCR_ModularButtonComponent {
+                         m_aEffects {
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow9FocusFill"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 1 1 1 0.22
+                           m_cFocusLost 0 0 0 0
+                          }
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow9Border"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 0.8879 0.5395 0.0296 1
+                           m_cFocusLost 0.0194 0.0513 0.1144 1
+                          }
+                         }
+                         m_bFocusOnMouseEnter 1
+                        }
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass {
+                         Slot ButtonWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass {
+                           Name "PlaceRow9Border"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0.0194 0.0513 0.1144 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow9Bg"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           Color 0.0015 0.0044 0.0097 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow9FocusFill"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0 0 0 0
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          TextWidgetClass {
+                           Name "PlaceRowText9"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 1
+                            Padding 12 4 12 4
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 18
+                           "Min Font Size" 18
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                    SizeLayoutWidgetClass {
+                     Name "PlaceRow10Sizer"
+                     Slot LayoutSlot {
+                      HorizontalAlign 3
+                      Padding 0 0 0 4
+                     }
+                     "Is Visible" 0
+                     AllowHeightOverride 1
+                     HeightOverride 46
+                     {
+                      ButtonWidgetClass {
+                       Name "PlaceRow10"
+                       Slot AlignableSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       components {
+                        SCR_ModularButtonComponent {
+                         m_aEffects {
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow10FocusFill"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 1 1 1 0.22
+                           m_cFocusLost 0 0 0 0
+                          }
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow10Border"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 0.8879 0.5395 0.0296 1
+                           m_cFocusLost 0.0194 0.0513 0.1144 1
+                          }
+                         }
+                         m_bFocusOnMouseEnter 1
+                        }
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass {
+                         Slot ButtonWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass {
+                           Name "PlaceRow10Border"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0.0194 0.0513 0.1144 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow10Bg"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           Color 0.0015 0.0044 0.0097 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow10FocusFill"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0 0 0 0
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          TextWidgetClass {
+                           Name "PlaceRowText10"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 1
+                            Padding 12 4 12 4
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 18
+                           "Min Font Size" 18
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                    SizeLayoutWidgetClass {
+                     Name "PlaceRow11Sizer"
+                     Slot LayoutSlot {
+                      HorizontalAlign 3
+                      Padding 0 0 0 4
+                     }
+                     "Is Visible" 0
+                     AllowHeightOverride 1
+                     HeightOverride 46
+                     {
+                      ButtonWidgetClass {
+                       Name "PlaceRow11"
+                       Slot AlignableSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       components {
+                        SCR_ModularButtonComponent {
+                         m_aEffects {
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow11FocusFill"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 1 1 1 0.22
+                           m_cFocusLost 0 0 0 0
+                          }
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow11Border"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 0.8879 0.5395 0.0296 1
+                           m_cFocusLost 0.0194 0.0513 0.1144 1
+                          }
+                         }
+                         m_bFocusOnMouseEnter 1
+                        }
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass {
+                         Slot ButtonWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass {
+                           Name "PlaceRow11Border"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0.0194 0.0513 0.1144 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow11Bg"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           Color 0.0015 0.0044 0.0097 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow11FocusFill"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0 0 0 0
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          TextWidgetClass {
+                           Name "PlaceRowText11"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 1
+                            Padding 12 4 12 4
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 18
+                           "Min Font Size" 18
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                    SizeLayoutWidgetClass {
+                     Name "PlaceRow12Sizer"
+                     Slot LayoutSlot {
+                      HorizontalAlign 3
+                      Padding 0 0 0 4
+                     }
+                     "Is Visible" 0
+                     AllowHeightOverride 1
+                     HeightOverride 46
+                     {
+                      ButtonWidgetClass {
+                       Name "PlaceRow12"
+                       Slot AlignableSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       components {
+                        SCR_ModularButtonComponent {
+                         m_aEffects {
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow12FocusFill"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 1 1 1 0.22
+                           m_cFocusLost 0 0 0 0
+                          }
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow12Border"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 0.8879 0.5395 0.0296 1
+                           m_cFocusLost 0.0194 0.0513 0.1144 1
+                          }
+                         }
+                         m_bFocusOnMouseEnter 1
+                        }
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass {
+                         Slot ButtonWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass {
+                           Name "PlaceRow12Border"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0.0194 0.0513 0.1144 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow12Bg"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           Color 0.0015 0.0044 0.0097 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow12FocusFill"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0 0 0 0
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          TextWidgetClass {
+                           Name "PlaceRowText12"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 1
+                            Padding 12 4 12 4
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 18
+                           "Min Font Size" 18
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                    SizeLayoutWidgetClass {
+                     Name "PlaceRow13Sizer"
+                     Slot LayoutSlot {
+                      HorizontalAlign 3
+                      Padding 0 0 0 4
+                     }
+                     "Is Visible" 0
+                     AllowHeightOverride 1
+                     HeightOverride 46
+                     {
+                      ButtonWidgetClass {
+                       Name "PlaceRow13"
+                       Slot AlignableSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       components {
+                        SCR_ModularButtonComponent {
+                         m_aEffects {
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow13FocusFill"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 1 1 1 0.22
+                           m_cFocusLost 0 0 0 0
+                          }
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow13Border"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 0.8879 0.5395 0.0296 1
+                           m_cFocusLost 0.0194 0.0513 0.1144 1
+                          }
+                         }
+                         m_bFocusOnMouseEnter 1
+                        }
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass {
+                         Slot ButtonWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass {
+                           Name "PlaceRow13Border"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0.0194 0.0513 0.1144 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow13Bg"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           Color 0.0015 0.0044 0.0097 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow13FocusFill"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0 0 0 0
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          TextWidgetClass {
+                           Name "PlaceRowText13"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 1
+                            Padding 12 4 12 4
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 18
+                           "Min Font Size" 18
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                    SizeLayoutWidgetClass {
+                     Name "PlaceRow14Sizer"
+                     Slot LayoutSlot {
+                      HorizontalAlign 3
+                      Padding 0 0 0 4
+                     }
+                     "Is Visible" 0
+                     AllowHeightOverride 1
+                     HeightOverride 46
+                     {
+                      ButtonWidgetClass {
+                       Name "PlaceRow14"
+                       Slot AlignableSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       components {
+                        SCR_ModularButtonComponent {
+                         m_aEffects {
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow14FocusFill"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 1 1 1 0.22
+                           m_cFocusLost 0 0 0 0
+                          }
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow14Border"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 0.8879 0.5395 0.0296 1
+                           m_cFocusLost 0.0194 0.0513 0.1144 1
+                          }
+                         }
+                         m_bFocusOnMouseEnter 1
+                        }
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass {
+                         Slot ButtonWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass {
+                           Name "PlaceRow14Border"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0.0194 0.0513 0.1144 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow14Bg"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           Color 0.0015 0.0044 0.0097 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow14FocusFill"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0 0 0 0
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          TextWidgetClass {
+                           Name "PlaceRowText14"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 1
+                            Padding 12 4 12 4
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 18
+                           "Min Font Size" 18
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                    SizeLayoutWidgetClass {
+                     Name "PlaceRow15Sizer"
+                     Slot LayoutSlot {
+                      HorizontalAlign 3
+                      Padding 0 0 0 4
+                     }
+                     "Is Visible" 0
+                     AllowHeightOverride 1
+                     HeightOverride 46
+                     {
+                      ButtonWidgetClass {
+                       Name "PlaceRow15"
+                       Slot AlignableSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       components {
+                        SCR_ModularButtonComponent {
+                         m_aEffects {
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow15FocusFill"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 1 1 1 0.22
+                           m_cFocusLost 0 0 0 0
+                          }
+                          SCR_ButtonEffectColor {
+                           m_eEvents 6144
+                           m_sWidgetName "PlaceRow15Border"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 0.8879 0.5395 0.0296 1
+                           m_cFocusLost 0.0194 0.0513 0.1144 1
+                          }
+                         }
+                         m_bFocusOnMouseEnter 1
+                        }
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass {
+                         Slot ButtonWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass {
+                           Name "PlaceRow15Border"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0.0194 0.0513 0.1144 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow15Bg"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           Color 0.0015 0.0044 0.0097 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass {
+                           Name "PlaceRow15FocusFill"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0 0 0 0
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          TextWidgetClass {
+                           Name "PlaceRowText15"
+                           Slot OverlayWidgetSlot {
+                            HorizontalAlign 3
+                            VerticalAlign 1
+                            Padding 12 4 12 4
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 18
+                           "Min Font Size" 18
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass {
+         Name "footer"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+          Padding 14 12 14 14
+         }
+         {
+          TextWidgetClass {
+           Name "footerText"
+           Slot LayoutSlot {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           Color 0.7157 0.7682 0.8388 1
+           Text ""
+           "Font Size" 16
+           "Min Font Size" 16
+           FontProperties FontProperties {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+          SizeLayoutWidgetClass {
+           Name "declineSizer"
+           Slot LayoutSlot {
+            VerticalAlign 1
+            Padding 0 0 12 0
+           }
+           AllowWidthOverride 1
+           WidthOverride 200
+           AllowHeightOverride 1
+           HeightOverride 48
+           {
+            OverlayWidgetClass : "{C001D00DCAFE2000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Secondary.layout" {
+             Name "DeclineRoot"
+             Slot AlignableSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              ImageWidgetClass "{C001D00DCAFE0010}" {
+               Prefab "{C001D00DCAFE0010}"
+               Color 0.0056 0.016 0.0423 1
+              }
+              ImageWidgetClass "{C001D00DCAFE0012}" {
+               Prefab "{C001D00DCAFE0012}"
+               Color 0.0116 0.0331 0.0844 1
+              }
+              ButtonWidgetClass "{C001D00DCAFE0020}" {
+               Prefab "{C001D00DCAFE0020}"
+               components {
+                SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+                 m_sActionName "MenuBack"
+                 m_sLabel "Decline"
+                 m_iHeightInPixel 48
+                 m_ActionDefault 0.0015 0.0044 0.0097 0.45
+                 m_ActionHovered 0.003 0.008 0.0194 0.55
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+          SizeLayoutWidgetClass {
+           Name "acceptSizer"
+           Slot LayoutSlot {
+            VerticalAlign 1
+           }
+           AllowWidthOverride 1
+           WidthOverride 330
+           AllowHeightOverride 1
+           HeightOverride 48
+           {
+            OverlayWidgetClass : "{C001D00DCAFE1000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Primary.layout" {
+             Name "AcceptRoot"
+             Slot AlignableSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              ImageWidgetClass "{C001D00DCAFE0010}" {
+               Prefab "{C001D00DCAFE0010}"
+               Color 0.6939 0.3419 0.006 1
+              }
+              ImageWidgetClass "{C001D00DCAFE0012}" {
+               Prefab "{C001D00DCAFE0012}"
+               Color 0.8879 0.5395 0.0296 1
+              }
+              ButtonWidgetClass "{C001D00DCAFE0020}" {
+               Prefab "{C001D00DCAFE0020}"
+               components {
+                SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+                 m_sActionName "MenuSelect"
+                 m_sLabel "Accept and plead guilty"
+                 m_iHeightInPixel 48
+                 m_ActionDefault 0.0437 0.0232 0.0015 0.45
+                 m_ActionHovered 0.0685 0.0356 0.0021 0.55
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,657 @@
+AudioClass {
+ signals {
+  SignalClass "29709" {
+   id 29709
+   name "Signal 29"
+   tl -236.782 -315.064
+   res "{9F377F4BA714DDF9}Sounds/Weapons/Grenades/RGD5/Weapons_RGD5_Fuze.sig"
+   conns {
+    IOPConnectionClass "iop:30" {
+     port 30
+     conn {
+      ConnectionsClass connections {
+       id 8
+       links {
+        ConnectionClass "1036:1" {
+         id 1036
+         port 1
+        }
+       }
+      }
+     }
+    }
+   }
+   inputsport {
+    3 11 15 18 22 30 32
+   }
+   outputsport {
+    5 10 21 25 34 41
+   }
+   inputvalues {
+    0 0 1 0 0 0 0
+   }
+   inputvaluesmin {
+    0 0 0 0 0 0 0
+   }
+   inputvaluesmax {
+    1 1 1 1 1 1 1
+   }
+  }
+  SignalClass "33805" {
+   id 33805
+   name "Signal 30"
+   tl 368 -912
+   res "{A45B14CDEA2D5DCD}Sounds/_SharedData/Signals/Props/Props_Occlusion.sig"
+   inputsport {
+    23 52
+   }
+   outputsport {
+    37
+   }
+   inputvalues {
+    0 1000
+   }
+   inputvaluesmin {
+    0 0
+   }
+   inputvaluesmax {
+    1 10000
+   }
+  }
+  SignalClass "36877" {
+   id 36877
+   name "Signal Reverb"
+   tl 861.051 -434.268
+   res "{76CBB40EF7F227B6}Sounds/_SharedData/Signals/Reverb/Reverb_Base.sig"
+   inputsport {
+    1 35 112
+   }
+   outputsport {
+    39 105 107 106 110
+   }
+   inputvalues {
+    40 0 0
+   }
+   inputvaluesmin {
+    0 0 0
+   }
+   inputvaluesmax {
+    100 1 16000
+   }
+  }
+ }
+ sounds {
+  SoundClass "14345" {
+   id 14345
+   name "SOUND_THROWN"
+   version 5
+   tl 637.917 -507.138
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "18450:65" {
+       id 18450
+       port 65
+      }
+      ConnectionClass "17426:65" {
+       id 17426
+       port 65
+      }
+     }
+    }
+   }
+   volume_dB -1
+   outState 35851
+   outStatePort 6151
+   delayTime 20
+   speedOfSoundSimulation 1
+  }
+ }
+ mixers {
+  MixerClass "35851" {
+   id 35851
+   name "OutputState 10"
+   version 4
+   tl 1093.673 -507.346
+   res "{B764D803219C775E}Sounds/FinalMix.afm"
+   ins {
+    ConnectionsClass "con:6151" {
+     id 6151
+     links {
+      ConnectionClass "14345:65" {
+       id 14345
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:300039" {
+     id 300039
+     links {
+      ConnectionClass "38941:65" {
+       id 38941
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:301063" {
+     id 301063
+     links {
+      ConnectionClass "34845:65" {
+       id 34845
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:302087" {
+     id 302087
+     links {
+      ConnectionClass "37917:65" {
+       id 37917
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    234881025 0
+   }
+   inputs {
+    "WPN_Handling" "WPN_Shots" "WPN_Explosions" "WNP_BulletHits" "CHAR" "ENV_AMB_2D" "VEH_Animations" "Impacts" "Dialog" "ENV_Doors" "VEH_Engine" "VEH_Tires" "VON" "SFX" "SFX_Reverb_OBSOLETE" "VON_Reverb_Small" "Dialog_Reverb" "Impacts_EXT" "ENV_AMB_3D" "WPN_SonicCracks" "CHAR_Gear" "PA" "SFX_Reverb_Exterior" "ENV_AMB_3D_Reverb_Exterior" "SFX_Direct" "SFX_Reverb_Small" "SFX_Reverb_Medium" "SFX_Reverb_Large" "WPN_Shots_Player" "Dialog_Reverb_Small" "Dialog_Reverb_Medium" "Dialog_Reverb_Large" "WPN_TravelingProjectile" "Dialog_Delay_Exterior" "SFX_Reverb_InCabin" "VON_Reverb_Medium" "VON_Reverb_Large"
+   }
+  }
+ }
+ constants {
+  ConstantClass "1036" {
+   id 1036
+   name "Constant 76"
+   version 5
+   tl -428.474 -197.518
+   "Constant values" {
+    IOPConstantsValueClass CLOSE_MAX {
+     Key "CLOSE_MAX"
+     Value 30
+     Port 1
+    }
+   }
+  }
+ }
+ shaders {
+  ShaderClass "17426" {
+   id 17426
+   name "Tail Shader"
+   version 5
+   tl 362.778 -151.875
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "20508:65" {
+       id 20508
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "16403:65" {
+       id 16403
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "19477:65" {
+       id 19477
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "8196:65" {
+       id 8196
+       port 65
+      }
+      ConnectionClass "5124:65" {
+       id 5124
+       port 65
+      }
+      ConnectionClass "7172:65" {
+       id 7172
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    7 0
+   }
+  }
+  ShaderClass "18450" {
+   id 18450
+   name "Body Shader"
+   version 5
+   tl 362.778 -508.429
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "21532:65" {
+       id 21532
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "16403:65" {
+       id 16403
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "19477:65" {
+       id 19477
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "6148:65" {
+       id 6148
+       port 65
+      }
+      ConnectionClass "3076:65" {
+       id 3076
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    7 0
+   }
+  }
+ }
+ amplitudes {
+  AmplitudeClass "16403" {
+   id 16403
+   name "Amplitude"
+   version 5
+   tl 364.596 -733.266
+   curve "1/r"
+   outerRange 160
+   slopeFactor 25
+  }
+ }
+ frequency {
+  FrequencyClass "19477" : "{CA912C59A9267045}Sounds/_SharedData/Configs/Frequency/_SharedData/Frequency_Base.conf" {
+   id 19477
+   version 5
+   tl 362.778 -583.429
+   parent "{CA912C59A9267045}Sounds/_SharedData/Configs/Frequency/_SharedData/Frequency_Base.conf"
+   ins {
+    ConnectionsClass "con:4" {
+     id 4
+     links {
+      ConnectionClass "33805:37" {
+       id 33805
+       port 37
+      }
+     }
+    }
+   }
+   pi {
+    16 0
+   }
+   terrainEffects 1
+  }
+ }
+ banks_local {
+  BankLocalClass "3076" {
+   id 3076
+   name "Fuze Popp Close"
+   version 7
+   tl -13.447 -506.025
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "29709:25" {
+       id 29709
+       port 25
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   Selection SequenceFromFirst
+   Samples {
+    AudioBankSampleClass Sample {
+     Filename "{9EBE3384AF4C5EB2}Sounds/Weapons/Grenades/RGD5/hauntedbox.wav"
+    }
+   }
+  }
+  BankLocalClass "5124" {
+   id 5124
+   name "Popp Tail Forest"
+   version 7
+   tl -14.447 -37.98
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "29709:5" {
+       id 29709
+       port 5
+      }
+     }
+    }
+    ConnectionsClass "con:4" {
+     id 4
+     links {
+      ConnectionClass "29709:41" {
+       id 29709
+       port 41
+      }
+     }
+    }
+   }
+   pi {
+    17 0
+   }
+   Volume -7.8
+   "Volume variance" 1
+   "Pitch variance" 1
+   Samples {
+    AudioBankSampleClass Sample {
+     Filename "{811CA96B1E59F501}Sounds/Weapons/Grenades/RGD5/Samples/RGD5_Fuze_Popp_Tail_Forest_01.wav"
+    }
+    AudioBankSampleClass Sample {
+     Filename "{180210F203BEC491}Sounds/Weapons/Grenades/RGD5/Samples/RGD5_Fuze_Popp_Tail_Forest_02.wav"
+     Index 1
+    }
+   }
+  }
+  BankLocalClass "6148" {
+   id 6148
+   name "Fuze Popp Far"
+   version 7
+   tl -14.447 -396.843
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "29709:34" {
+       id 29709
+       port 34
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   "Pitch variance" 1
+   Samples {
+    AudioBankSampleClass Sample {
+     Filename "{3F6795A222ECD4FC}Sounds/Weapons/Grenades/RGD5/Samples/RGD5_Fuze_Popp_Far_01.wav"
+    }
+    AudioBankSampleClass Sample {
+     Filename "{A6792C3B3F0BE56C}Sounds/Weapons/Grenades/RGD5/Samples/RGD5_Fuze_Popp_Far_02.wav"
+     Index 1
+    }
+    AudioBankSampleClass Sample {
+     Filename "{D17344B3CBA90A1C}Sounds/Weapons/Grenades/RGD5/Samples/RGD5_Fuze_Popp_Far_03.wav"
+     Index 2
+    }
+   }
+  }
+  BankLocalClass "7172" {
+   id 7172
+   name "Popp Tail Houses"
+   version 7
+   tl -14.447 80.506
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "29709:21" {
+       id 29709
+       port 21
+      }
+     }
+    }
+    ConnectionsClass "con:4" {
+     id 4
+     links {
+      ConnectionClass "29709:41" {
+       id 29709
+       port 41
+      }
+     }
+    }
+   }
+   pi {
+    17 0
+   }
+   Volume -5
+   "Volume variance" 1
+   "Pitch variance" 1
+   Samples {
+    AudioBankSampleClass Sample {
+     Filename "{458373CE97CAF4DB}Sounds/Weapons/Grenades/RGD5/Samples/RGD5_Fuze_Popp_Tail_Houses_01.wav"
+    }
+    AudioBankSampleClass Sample {
+     Filename "{DC9DCA578A2DC54B}Sounds/Weapons/Grenades/RGD5/Samples/RGD5_Fuze_Popp_Tail_Houses_02.wav"
+     Index 1
+    }
+   }
+  }
+  BankLocalClass "8196" {
+   id 8196
+   name "Popp Tail Meadows"
+   version 7
+   tl -14.447 -152.07
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "29709:10" {
+       id 29709
+       port 10
+      }
+     }
+    }
+    ConnectionsClass "con:4" {
+     id 4
+     links {
+      ConnectionClass "29709:41" {
+       id 29709
+       port 41
+      }
+     }
+    }
+   }
+   pi {
+    17 0
+   }
+   Volume -3
+   "Volume variance" 1
+   Pitch 1
+   "Pitch variance" 1
+   Samples {
+    AudioBankSampleClass Sample {
+     Filename "{BCC38B36146C4998}Sounds/Weapons/Grenades/RGD5/Samples/RGD5_Fuze_Popp_Tail_Meadows_01.wav"
+    }
+    AudioBankSampleClass Sample {
+     Filename "{25DD32AF098B7808}Sounds/Weapons/Grenades/RGD5/Samples/RGD5_Fuze_Popp_Tail_Meadows_02.wav"
+     Index 1
+    }
+   }
+  }
+ }
+ spatialities {
+  SpatialityClass "20508" {
+   id 20508
+   name "Spatiality 74"
+   version 5
+   tl 362.778 -214.875
+   SpatialFactorSource Curve
+   SFCurve {
+    CurvePoint "1" {
+    }
+    CurvePoint "2" {
+     X 5.76636
+     Y 0.00289
+     Shape Exponential
+     Modifier 0.7
+    }
+    CurvePoint "3" {
+     X 40
+     Y 1
+    }
+   }
+  }
+  SpatialityClass "21532" {
+   id 21532
+   name "Spatiality"
+   version 5
+   tl 363.687 -658.348
+   spatialFactor 1
+  }
+ }
+ auxOuts {
+  AuxOutClass "34845" {
+   id 34845
+   name "AuxOut Rev Medium"
+   version 5
+   tl 855.758 -109.128
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "14345:5" {
+       id 14345
+       port 5
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "36877:106" {
+       id 36877
+       port 106
+      }
+     }
+    }
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "36877:39" {
+       id 36877
+       port 39
+      }
+     }
+    }
+   }
+   pi {
+    7 0
+   }
+   OSPort 301063
+  }
+  AuxOutClass "37917" {
+   id 37917
+   name "AuxOut Rev Large"
+   version 5
+   tl 855.758 18.872
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "14345:5" {
+       id 14345
+       port 5
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "36877:110" {
+       id 36877
+       port 110
+      }
+     }
+    }
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "36877:39" {
+       id 36877
+       port 39
+      }
+     }
+    }
+   }
+   pi {
+    7 0
+   }
+   OSPort 302087
+  }
+  AuxOutClass "38941" {
+   id 38941
+   name "AuxOut Rev Small"
+   version 5
+   tl 855.758 -237.128
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "14345:5" {
+       id 14345
+       port 5
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "36877:107" {
+       id 36877
+       port 107
+      }
+     }
+    }
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "36877:39" {
+       id 36877
+       port 39
+      }
+     }
+    }
+   }
+   pi {
+    7 0
+   }
+   OSPort 300039
+  }
+ }
+ version 2
+}

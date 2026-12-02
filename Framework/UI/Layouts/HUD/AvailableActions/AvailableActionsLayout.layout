@@ -1,0 +1,14 @@
+FrameWidgetClass {
+ {
+  VerticalLayoutWidgetClass "{0000000038197785}" {
+   Prefab "{0000000038197785}"
+   Slot FrameWidgetSlot "{51A0CD3BFAA3F636}" {
+    OffsetLeft 8
+    PositionY -100
+    OffsetTop -100
+    OffsetRight -108
+    OffsetBottom 70
+   }
+  }
+ }
+}

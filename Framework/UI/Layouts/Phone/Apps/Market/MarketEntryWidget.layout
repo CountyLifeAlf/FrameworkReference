@@ -1,0 +1,88 @@
+OverlayWidgetClass {
+ Name "Overlay"
+ Slot AlignableSlot "{64F0BD84AFF1A83B}" {
+  HorizontalAlign 3
+  VerticalAlign 0
+  Padding 0 0 0 4
+ }
+ components {
+  RL_MarketEntryWidget "{6546E05AE2EC3B79}" {
+  }
+ }
+ {
+  ImageWidgetClass "{6546E05AE2EC3B80}" {
+   Name "RowBackground"
+   Slot OverlayWidgetSlot "{6546E05AE2EC3B81}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   Color 0.06 0.06 0.06 0.8
+  }
+  HorizontalLayoutWidgetClass "{64F0BD84C996299D}" {
+   Name "HorizontalLayout"
+   Slot OverlayWidgetSlot "{64F0BD849CBB1ABF}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+    Padding 8 6 8 6
+   }
+   {
+    TextWidgetClass "{64F0BD84C996299C}" {
+     Name "title"
+     Slot LayoutSlot "{62C4C1FCFC07167C}" {
+      SizeMode Fill
+      FillWeight 0.35
+     }
+     Text "Item Name"
+     "Font Size" 15
+     "Min Font Size" 15
+     "Vertical Alignment" Center
+     FontProperties FontProperties "{6546FE394C142E4B}" {
+      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+     }
+    }
+    TextWidgetClass "{6546FE3F03402940}" {
+     Name "basePrice"
+     Slot LayoutSlot "{6546FE3F03402941}" {
+      SizeMode Fill
+      FillWeight 0.2
+     }
+     Color 0.7 0.7 0.7 1
+     Text "$0"
+     "Font Size" 15
+     "Min Font Size" 15
+     "Horizontal Alignment" Center
+     "Vertical Alignment" Center
+    }
+    TextWidgetClass "{6546FE3F0340293E}" {
+     Name "supplyFactor"
+     Slot LayoutSlot "{62C4C1E35D5A9D49}" {
+      SizeMode Fill
+      FillWeight 0.2
+     }
+     Color 0.8 0.6 0.2 1
+     Text "1.00"
+     "Font Size" 15
+     "Min Font Size" 15
+     "Horizontal Alignment" Center
+     "Vertical Alignment" Center
+    }
+    TextWidgetClass "{6874112EF43E5108}" {
+     Name "currentPrice"
+     Slot LayoutSlot "{6546E059BBB6746E}" {
+      SizeMode Fill
+      FillWeight 0.25
+     }
+     Color 0.5 0.8 0.5 1
+     Text "$0"
+     "Font Size" 15
+     "Min Font Size" 15
+     "Horizontal Alignment" Right
+     "Vertical Alignment" Center
+     FontProperties FontProperties "{6874112EF43E5109}" {
+      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+     }
+    }
+   }
+  }
+ }
+}

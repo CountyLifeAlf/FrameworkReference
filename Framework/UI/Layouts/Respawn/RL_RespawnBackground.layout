@@ -1,0 +1,158 @@
+OverlayWidgetClass {
+ Name "backgroundRoot"
+ {
+  ImageWidgetClass "{BB01BC01DE010001}" {
+   Name "bgBase"
+   Slot OverlayWidgetSlot "{BB01BC01DE010002}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   Color 0.02 0.02 0.025 1
+  }
+  ImageWidgetClass "{BB01BC01DE010003}" {
+   Name "slideshowImageA"
+   Slot OverlayWidgetSlot "{BB01BC01DE010004}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   Opacity 0
+   Texture "{8705B5F8D8CD9820}banner.edds"
+   Size 1920 1080
+  }
+  ImageWidgetClass "{BB01BC01DE010005}" {
+   Name "slideshowImageB"
+   Slot OverlayWidgetSlot "{BB01BC01DE010006}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   Opacity 0
+   Size 1920 1080
+  }
+  ImageWidgetClass "{BB01BC01DE010007}" {
+   Name "bgVignette"
+   Slot OverlayWidgetSlot "{BB01BC01DE010008}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   Color 0 0 0 1
+   Opacity 0.6
+   Texture "{099C73E0F66A5F28}UI/Textures/Common/gradientTexture_Dither_down_512.edds"
+  }
+  FrameWidgetClass "{BB01BC01DE010009}" {
+   Name "bottomBar"
+   Slot OverlayWidgetSlot "{BB01BC01DE01000A}" {
+    HorizontalAlign 3
+    VerticalAlign 2
+    Padding 0 0 0 30
+   }
+   {
+    VerticalLayoutWidgetClass "{BB01BC01DE01000B}" {
+     Name "bottomBarContent"
+     Slot FrameWidgetSlot "{BB01BC01DE01000C}" {
+      Anchor 0.5 1 0.5 1
+      OffsetLeft 0
+      OffsetTop 0
+      SizeToContent 1
+      Alignment 0.5 1
+     }
+     "Fill Origin" Center
+     {
+      HorizontalLayoutWidgetClass "{BB01BC01DE01000D}" {
+       Name "hintRow"
+       Slot LayoutSlot "{BB01BC01DE01000E}" {
+        HorizontalAlign 1
+        Padding 0 0 0 12
+       }
+       {
+        ImageWidgetClass "{BB01BC01DE01000F}" {
+         Name "hintIcon"
+         Slot LayoutSlot "{BB01BC01DE010010}" {
+          VerticalAlign 1
+          Padding 0 0 8 0
+         }
+         Opacity 0.7
+         Color 0 0.91 0.69 1
+         Texture "{6980E83C053C9B5D}UI/Textures/Icons/icons_wrapperUI-128-glow.imageset"
+         Image "detailsCircle"
+         Size 20 20
+        }
+        TextWidgetClass "{BB01BC01DE010011}" {
+         Name "hintText"
+         Slot LayoutSlot "{BB01BC01DE010012}" {
+          VerticalAlign 1
+         }
+         Opacity 0.7
+         Color 0.85 0.85 0.85 1
+         Text "Press V to use voice chat"
+         "Font Size" 18
+         "Min Font Size" 18
+         FontProperties FontProperties "{BB01BC01DE010013}" {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+         }
+        }
+       }
+      }
+      HorizontalLayoutWidgetClass "{BB01BC01DE010014}" {
+       Name "progressDots"
+       Slot LayoutSlot "{BB01BC01DE010015}" {
+        HorizontalAlign 1
+       }
+       {
+        ImageWidgetClass "{BB01BC01DE010016}" {
+         Name "dot0"
+         Slot LayoutSlot "{BB01BC01DE010017}" {
+          Padding 0 0 6 0
+         }
+         Opacity 1
+         Color 1 1 1 1
+         Texture "{A7F3B2C4D8E61059}UI/Layouts/HUD/circle_fill.edds"
+         Size 10 10
+        }
+        ImageWidgetClass "{BB01BC01DE010018}" {
+         Name "dot1"
+         Slot LayoutSlot "{BB01BC01DE010019}" {
+          Padding 0 0 6 0
+         }
+         Opacity 0.25
+         Color 1 1 1 1
+         Texture "{A7F3B2C4D8E61059}UI/Layouts/HUD/circle_fill.edds"
+         Size 10 10
+        }
+        ImageWidgetClass "{BB01BC01DE01001A}" {
+         Name "dot2"
+         Slot LayoutSlot "{BB01BC01DE01001B}" {
+          Padding 0 0 6 0
+         }
+         Opacity 0.25
+         Color 1 1 1 1
+         Texture "{A7F3B2C4D8E61059}UI/Layouts/HUD/circle_fill.edds"
+         Size 10 10
+        }
+        ImageWidgetClass "{BB01BC01DE01001C}" {
+         Name "dot3"
+         Slot LayoutSlot "{BB01BC01DE01001D}" {
+         }
+         Opacity 0.25
+         Color 1 1 1 1
+         Texture "{A7F3B2C4D8E61059}UI/Layouts/HUD/circle_fill.edds"
+         Size 10 10
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  ImageWidgetClass "{BB01BC01DE01001E}" {
+   Name "serverLogo"
+   Slot OverlayWidgetSlot "{BB01BC01DE01001F}" {
+    HorizontalAlign 1
+    VerticalAlign 0
+    Padding 0 30 0 0
+   }
+   Opacity 0.9
+   Texture "{8705B5F8D8CD9820}banner.edds"
+   Size 200 60
+  }
+ }
+}

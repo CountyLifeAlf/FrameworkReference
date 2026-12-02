@@ -1,0 +1,2941 @@
+AudioClass {
+ sounds {
+  SoundClass "146441" {
+   id 146441
+   name "SOUND_HAUNTED_KNOCK"
+   version 5
+   tl 250 2800
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "147474:65" {
+       id 147474
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "128009" {
+   id 128009
+   name "SOUND_HAUNTED_ENTRY"
+   version 5
+   tl 250 2800
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "129042:65" {
+       id 129042
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "131081" {
+   id 131081
+   name "SOUND_HAUNTED_LETHAL"
+   version 5
+   tl 250 2870
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "132114:65" {
+       id 132114
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "134153" {
+   id 134153
+   name "SOUND_HAUNTED_TELEPORT"
+   version 5
+   tl 250 2940
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "135186:65" {
+       id 135186
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "140297" {
+   id 140297
+   name "SOUND_HAUNTED_MAZEFAIL"
+   version 5
+   tl 250 3080
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "141330:65" {
+       id 141330
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "143369" {
+   id 143369
+   name "SOUND_HAUNTED_MAZECOMPLETE"
+   version 5
+   tl 250 3150
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "144402:65" {
+       id 144402
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "113673" {
+   id 113673
+   name "SOUND_IMPACTGUN"
+   version 5
+   tl 250 -2530
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "114706:65" {
+       id 114706
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "110601" {
+   id 110601
+   name "SOUND_STINGRAYSCAN"
+   version 5
+   tl 250 -2320
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "111634:65" {
+       id 111634
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "107529" {
+   id 107529
+   name "SOUND_PHONEPINGBUZZ"
+   version 5
+   tl 250 -2110
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "108562:65" {
+       id 108562
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "2057" {
+   id 2057
+   name "SOUND_SEATBELT"
+   version 5
+   tl 256 0.85
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "4114:65" {
+       id 4114
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "6153" {
+   id 6153
+   name "SOUND_PHONERINGTONE"
+   version 5
+   tl 257.15 -318
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "7186:65" {
+       id 7186
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "10249" {
+   id 10249
+   name "SOUND_SMOKEDETECTOR"
+   version 5
+   tl 256 -161
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "13330:65" {
+       id 13330
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "14345" {
+   id 14345
+   name "SOUND_PHONEENDCALL"
+   version 5
+   tl 249 -493
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "17426:65" {
+       id 17426
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "18441" {
+   id 18441
+   name "SOUND_PHONEOUTGOINGCALL"
+   version 5
+   tl 250 -651
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "21522:65" {
+       id 21522
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "25609" {
+   id 25609
+   name "SOUND_ATMBEEP"
+   version 5
+   tl 254 168
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "23570:65" {
+       id 23570
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "122889" {
+   id 122889
+   name "SOUND_SHOP_CHECKOUT"
+   version 5
+   tl 254 2400
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "122898:65" {
+       id 122898
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "26633" {
+   id 26633
+   name "SOUND_BANKALARM"
+   version 5
+   tl 250.985 335.855
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "28690:65" {
+       id 28690
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "32777" {
+   id 32777
+   name "SOUND_SLOTSWIN"
+   version 5
+   tl 246.351 500.173
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "31762:65" {
+       id 31762
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "35849" {
+   id 35849
+   name "SOUND_SAHUR"
+   version 5
+   tl 251.275 622.898
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "34834:65" {
+       id 34834
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "37897" {
+   id 37897
+   name "SOUND_EAT"
+   version 5
+   tl 253.375 766.882
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "38930:65" {
+       id 38930
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "41993" {
+   id 41993
+   name "SOUND_DRINK"
+   version 5
+   tl 251.861 898.11
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "39954:65" {
+       id 39954
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "45065" {
+   id 45065
+   name "SOUND_DOORLOCK"
+   version 5
+   tl 248.678 1038.098
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "44050:65" {
+       id 44050
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "47113" {
+   id 47113
+   name "SOUND_FISHSPLASH"
+   version 5
+   tl 249.19 1180.575
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "48146:65" {
+       id 48146
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "50185" {
+   id 50185
+   name "SOUND_CARALARM"
+   version 5
+   tl 256.466 1330.367
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "51218:65" {
+       id 51218
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "59401" {
+   id 59401
+   name "SOUND_STEAM_BUILDUP"
+   version 5
+   tl 248.15 1829.162
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "60434:65" {
+       id 60434
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "61449" {
+   id 61449
+   name "SOUND_STEAM_RELEASE"
+   version 5
+   tl 241.585 1984.202
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "63506:65" {
+       id 63506
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "66569" {
+   id 66569
+   name "SOUND_VALVE"
+   version 5
+   tl 242.907 2141.58
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "64530:65" {
+       id 64530
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "68617" {
+   id 68617
+   name "SOUND_BOILING"
+   version 5
+   tl 235.044 2284.712
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "69650:65" {
+       id 69650
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "71689" {
+   id 71689
+   name "SOUND_FLASHBANG"
+   version 5
+   tl 253.657 -779.314
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "72722:65" {
+       id 72722
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "74761" {
+   id 74761
+   name "SOUND_SPEEDRADAR"
+   version 5
+   tl 255.045 -916.562
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "75794:65" {
+       id 75794
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "77833" {
+   id 77833
+   name "SOUND_PANIC"
+   version 5
+   tl 255.569 -1047.789
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "78866:65" {
+       id 78866
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "80905" {
+   id 80905
+   name "SOUND_LASERCLICK"
+   version 5
+   tl 272.651 -1211.378
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "79890:65" {
+       id 79890
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "82953" {
+   id 82953
+   name "SOUND_PRISON"
+   version 5
+   tl 265.921 -1363.06
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "85010:65" {
+       id 85010
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "88073" {
+   id 88073
+   name "SOUND_DISPATCHPTT"
+   version 5
+   tl 275.029 -1506.67
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "86034:65" {
+       id 86034
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "89097" {
+   id 89097
+   name "SOUND_DRINK_BEER"
+   version 5
+   tl 276.215 -1642.359
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "90130:65" {
+       id 90130
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "97289" {
+   id 97289
+   name "SOUND_NICERIDE"
+   version 5
+   tl 270.957 -1964.109
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "95250:65" {
+       id 95250
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "98313" {
+   id 98313
+   name "SOUND_WATERDROP"
+   version 5
+   tl 271.225 1482.228
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "99346:65" {
+       id 99346
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "101385" {
+   id 101385
+   name "SOUND_ELEVATORBELL"
+   version 5
+   tl 266.064 1605.795
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "103442:65" {
+       id 103442
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "106505" {
+   id 106505
+   name "SOUND_MATCH_LIGHT"
+   version 5
+   tl 270.182 -1801.535
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "105490:65" {
+       id 105490
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "118793" {
+   id 118793
+   name "SOUND_PLATE_BONUS"
+   version 5
+   tl 250 2610
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "117778:65" {
+       id 117778
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "125961" {
+   id 125961
+   name "SOUND_BLACKJACKWIN"
+   version 5
+   tl 250 2660
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "124946:65" {
+       id 124946
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "115721" {
+   id 115721
+   name "SOUND_PLATE_PRESS"
+   version 5
+   tl 250 2450
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "126994:65" {
+       id 126994
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "152585" {
+   id 152585
+   name "SOUND_LEVELUP"
+   version 5
+   tl 250 3300
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "153618:65" {
+       id 153618
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+  SoundClass "149513" {
+   id 149513
+   name "SOUND_FLOPSAW"
+   version 5
+   tl 250 3450
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "150546:65" {
+       id 150546
+       port 65
+      }
+     }
+    }
+   }
+   outState 3083
+   outStatePort 79879
+  }
+ }
+ mixers {
+  MixerClass "3083" {
+   id 3083
+   name "OutputState"
+   version 4
+   tl 1031.65 -291.25
+   res "{B764D803219C775E}Sounds/FinalMix.afm"
+   ins {
+    ConnectionsClass "con:79879" {
+     id 79879
+     links {
+      ConnectionClass "149513:65" {
+       id 149513
+       port 65
+      }
+      ConnectionClass "152585:65" {
+       id 152585
+       port 65
+      }
+      ConnectionClass "146441:65" {
+       id 146441
+       port 65
+      }
+      ConnectionClass "128009:65" {
+       id 128009
+       port 65
+      }
+      ConnectionClass "131081:65" {
+       id 131081
+       port 65
+      }
+      ConnectionClass "134153:65" {
+       id 134153
+       port 65
+      }
+      ConnectionClass "140297:65" {
+       id 140297
+       port 65
+      }
+      ConnectionClass "143369:65" {
+       id 143369
+       port 65
+      }
+      ConnectionClass "115721:65" {
+       id 115721
+       port 65
+      }
+      ConnectionClass "118793:65" {
+       id 118793
+       port 65
+      }
+      ConnectionClass "125961:65" {
+       id 125961
+       port 65
+      }
+      ConnectionClass "113673:65" {
+       id 113673
+       port 65
+      }
+      ConnectionClass "110601:65" {
+       id 110601
+       port 65
+      }
+      ConnectionClass "107529:65" {
+       id 107529
+       port 65
+      }
+      ConnectionClass "2057:65" {
+       id 2057
+       port 65
+      }
+      ConnectionClass "6153:65" {
+       id 6153
+       port 65
+      }
+      ConnectionClass "10249:65" {
+       id 10249
+       port 65
+      }
+      ConnectionClass "18441:65" {
+       id 18441
+       port 65
+      }
+      ConnectionClass "14345:65" {
+       id 14345
+       port 65
+      }
+      ConnectionClass "25609:65" {
+       id 25609
+       port 65
+      }
+      ConnectionClass "122889:65" {
+       id 122889
+       port 65
+      }
+      ConnectionClass "26633:65" {
+       id 26633
+       port 65
+      }
+      ConnectionClass "32777:65" {
+       id 32777
+       port 65
+      }
+      ConnectionClass "35849:65" {
+       id 35849
+       port 65
+      }
+      ConnectionClass "37897:65" {
+       id 37897
+       port 65
+      }
+      ConnectionClass "41993:65" {
+       id 41993
+       port 65
+      }
+      ConnectionClass "45065:65" {
+       id 45065
+       port 65
+      }
+      ConnectionClass "47113:65" {
+       id 47113
+       port 65
+      }
+      ConnectionClass "50185:65" {
+       id 50185
+       port 65
+      }
+      ConnectionClass "59401:65" {
+       id 59401
+       port 65
+      }
+      ConnectionClass "61449:65" {
+       id 61449
+       port 65
+      }
+      ConnectionClass "66569:65" {
+       id 66569
+       port 65
+      }
+      ConnectionClass "68617:65" {
+       id 68617
+       port 65
+      }
+      ConnectionClass "71689:65" {
+       id 71689
+       port 65
+      }
+      ConnectionClass "74761:65" {
+       id 74761
+       port 65
+      }
+      ConnectionClass "77833:65" {
+       id 77833
+       port 65
+      }
+      ConnectionClass "80905:65" {
+       id 80905
+       port 65
+      }
+      ConnectionClass "82953:65" {
+       id 82953
+       port 65
+      }
+      ConnectionClass "88073:65" {
+       id 88073
+       port 65
+      }
+      ConnectionClass "89097:65" {
+       id 89097
+       port 65
+      }
+      ConnectionClass "97289:65" {
+       id 97289
+       port 65
+      }
+      ConnectionClass "98313:65" {
+       id 98313
+       port 65
+      }
+      ConnectionClass "101385:65" {
+       id 101385
+       port 65
+      }
+      ConnectionClass "106505:65" {
+       id 106505
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8192 0
+   }
+   inputs {
+    "WPN_Handling" "WPN_Shots" "WPN_Explosions" "WNP_BulletHits" "CHAR" "ENV_AMB_2D" "VEH_Animations" "Impacts" "Dialog" "ENV_Doors" "VEH_Engine" "VEH_Tires" "VON" "SFX" "SFX_Reverb_OBSOLETE" "VON_Reverb_Small" "Dialog_Reverb" "Impacts_EXT" "ENV_AMB_3D" "WPN_SonicCracks" "CHAR_Gear" "PA" "SFX_Reverb_Exterior" "ENV_AMB_3D_Reverb_Exterior" "SFX_Direct" "SFX_Reverb_Small" "SFX_Reverb_Medium" "SFX_Reverb_Large" "WPN_Shots_Player" "Dialog_Reverb_Small" "Dialog_Reverb_Medium" "Dialog_Reverb_Large" "WPN_TravelingProjectile" "Dialog_Delay_Exterior" "SFX_Reverb_InCabin" "VON_Reverb_Medium" "VON_Reverb_Large"
+   }
+  }
+ }
+ shaders {
+  ShaderClass "147474" {
+   id 147474
+   name "haunted knock"
+   version 5
+   tl 70 2800
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "29724:65" {
+       id 29724
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "148484:65" {
+       id 148484
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+  }
+  ShaderClass "129042" {
+   id 129042
+   name "haunted entry voice"
+   version 5
+   tl 70 2800
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "29724:65" {
+       id 29724
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "130052:65" {
+       id 130052
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+  }
+  ShaderClass "132114" {
+   id 132114
+   name "haunted lethal voice"
+   version 5
+   tl 70 2870
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "29724:65" {
+       id 29724
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "133124:65" {
+       id 133124
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+  }
+  ShaderClass "135186" {
+   id 135186
+   name "haunted teleport"
+   version 5
+   tl 70 2940
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "136196:65" {
+       id 136196
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "141330" {
+   id 141330
+   name "haunted maze failure"
+   version 5
+   tl 70 3080
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "142340:65" {
+       id 142340
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "144402" {
+   id 144402
+   name "haunted maze complete"
+   version 5
+   tl 70 3150
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "145412:65" {
+       id 145412
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "114706" {
+   id 114706
+   name "DPW impact gun"
+   version 5
+   tl 70 -2530
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "115716:65" {
+       id 115716
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "111634" {
+   id 111634
+   name "Stingray scan"
+   version 5
+   tl 70 -2320
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "112644:65" {
+       id 112644
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "108562" {
+   id 108562
+   name "Phone ping buzz"
+   version 5
+   tl 70 -2110
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "109572:65" {
+       id 109572
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "4114" {
+   id 4114
+   name "Shader"
+   version 5
+   tl 75 3
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "1028:65" {
+       id 1028
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "7186" {
+   id 7186
+   name "Shader"
+   version 5
+   tl 75 -317
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "8196:65" {
+       id 8196
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "13330" {
+   id 13330
+   name "Shader"
+   version 5
+   tl 76 -160
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "29724:65" {
+       id 29724
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "11268:65" {
+       id 11268
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+  }
+  ShaderClass "17426" {
+   id 17426
+   name "Shader"
+   version 5
+   tl 68 -492
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "15364:65" {
+       id 15364
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "21522" {
+   id 21522
+   name "Shader"
+   version 5
+   tl 69 -650
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "19460:65" {
+       id 19460
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "23570" {
+   id 23570
+   name "Shader"
+   version 5
+   tl 73 169
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "22532:65" {
+       id 22532
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "122898" {
+   id 122898
+   name "Shader"
+   version 5
+   tl 73 2400
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "122884:65" {
+       id 122884
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "28690" {
+   id 28690
+   name "Shader"
+   version 5
+   tl 65.985 335.855
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "29724:65" {
+       id 29724
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "27652:65" {
+       id 27652
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+  }
+  ShaderClass "31762" {
+   id 31762
+   name "Shader"
+   version 5
+   tl 56.446 500.681
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "30724:65" {
+       id 30724
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "34834" {
+   id 34834
+   name "Shader"
+   version 5
+   tl 44.599 622.578
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "33796:65" {
+       id 33796
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "38930" {
+   id 38930
+   name "Shader"
+   version 5
+   tl 45.549 765.412
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "36868:65" {
+       id 36868
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "39954" {
+   id 39954
+   name "Shader"
+   version 5
+   tl 45.185 897.79
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "40964:65" {
+       id 40964
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "44050" {
+   id 44050
+   name "Shader"
+   version 5
+   tl 42.002 1038.534
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "43012:65" {
+       id 43012
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "48146" {
+   id 48146
+   name "Shader"
+   version 5
+   tl 42.514 1181.011
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "46084:65" {
+       id 46084
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "51218" {
+   id 51218
+   name "Shader"
+   version 5
+   tl 71.466 1337.979
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "49156:65" {
+       id 49156
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+  }
+  ShaderClass "60434" {
+   id 60434
+   name "Shader"
+   version 5
+   tl 43.492 1837.113
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "29724:65" {
+       id 29724
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "58372:65" {
+       id 58372
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+  }
+  ShaderClass "63506" {
+   id 63506
+   name "Shader"
+   version 5
+   tl 36.927 1992.153
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "29724:65" {
+       id 29724
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "62468:65" {
+       id 62468
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+  }
+  ShaderClass "64530" {
+   id 64530
+   name "Shader"
+   version 5
+   tl 38.249 2149.531
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "29724:65" {
+       id 29724
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "65540:65" {
+       id 65540
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+  }
+  ShaderClass "69650" {
+   id 69650
+   name "Shader"
+   version 5
+   tl 30.386 2292.663
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "29724:65" {
+       id 29724
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "67588:65" {
+       id 67588
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+  }
+  ShaderClass "72722" {
+   id 72722
+   name "Shader"
+   version 5
+   tl 72.657 -778.314
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "70660:65" {
+       id 70660
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "75794" {
+   id 75794
+   name "Shader"
+   version 5
+   tl 72.045 -912.562
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "73732:65" {
+       id 73732
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "78866" {
+   id 78866
+   name "Shader"
+   version 5
+   tl 72.569 -1043.789
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "76804:65" {
+       id 76804
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "79890" {
+   id 79890
+   name "Shader"
+   version 5
+   tl 78.651 -1199.378
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "81924:65" {
+       id 81924
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "85010" {
+   id 85010
+   name "Shader"
+   version 5
+   tl 72.664 -1351.06
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "83972:65" {
+       id 83972
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "86034" {
+   id 86034
+   name "Shader"
+   version 5
+   tl 82.344 -1493.67
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "87044:65" {
+       id 87044
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "90130" {
+   id 90130
+   name "Shader"
+   version 5
+   tl 79.565 -1623.959
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "91140:65" {
+       id 91140
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "95250" {
+   id 95250
+   name "SOUND_NICERIDE_SHADER"
+   version 5
+   tl 76.913 -1952.066
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "96260:65" {
+       id 96260
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "99346" {
+   id 99346
+   name "Shader"
+   version 5
+   tl 64.549 1482.664
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "100356:65" {
+       id 100356
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "103442" {
+   id 103442
+   name "Shader"
+   version 5
+   tl 59.388 1606.231
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "102404:65" {
+       id 102404
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "105490" {
+   id 105490
+   name "Shader"
+   version 5
+   tl 73.532 -1783.135
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "104452:65" {
+       id 104452
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "117778" {
+   id 117778
+   name "Shader"
+   version 5
+   tl 73 2610
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "116740:65" {
+       id 116740
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "124946" {
+   id 124946
+   name "Shader"
+   version 5
+   tl 73 2660
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "123908:65" {
+       id 123908
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "126994" {
+   id 126994
+   name "Shader"
+   version 5
+   tl 73 2450
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "113668:65" {
+       id 113668
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "153618" {
+   id 153618
+   name "Shader"
+   version 5
+   tl 73 3300
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "154628:65" {
+       id 154628
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+  ShaderClass "150546" {
+   id 150546
+   name "Shader"
+   version 5
+   tl 73 3450
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "20499:65" {
+       id 20499
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "151556:65" {
+       id 151556
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    2 0
+   }
+  }
+ }
+ amplitudes {
+  AmplitudeClass "20499" : "{299E65568A14273A}Sounds/_SharedData/Configs/Amplitude/_SharedData/Amplitude_-45LUFS_to_-30LUFS_Character.conf" {
+   id 20499
+   name "distance"
+   version 5
+   tl -552.434 -151.652
+   parent "{299E65568A14273A}Sounds/_SharedData/Configs/Amplitude/_SharedData/Amplitude_-45LUFS_to_-30LUFS_Character.conf"
+   innerRange 2
+   outerRange 60
+  }
+ }
+ banks_local {
+  BankLocalClass "148484" {
+   id 148484
+   name "haunted knock"
+   version 7
+   tl -155 2800
+   Volume -3
+   Samples {
+    AudioBankSampleClass "HauntedHouse_Knock.wav" {
+     Filename "{39222C2722E65AFD}Assets/Sounds/HauntedHouse/HauntedHouse_Knock.wav"
+    }
+   }
+  }
+  BankLocalClass "130052" {
+   id 130052
+   name "haunted entry voice"
+   version 7
+   tl -155 2800
+   Volume -3
+   Samples {
+    AudioBankSampleClass "HauntedHouse_EntryVoice.wav" {
+     Filename "{E5493AACF4F1775C}Assets/Sounds/HauntedHouse/HauntedHouse_EntryVoice.wav"
+    }
+   }
+  }
+  BankLocalClass "133124" {
+   id 133124
+   name "haunted lethal voice"
+   version 7
+   tl -155 2870
+   Volume -3
+   Samples {
+    AudioBankSampleClass "HauntedHouse_LethalVoice.wav" {
+     Filename "{CD652DD81ECCB346}Assets/Sounds/HauntedHouse/HauntedHouse_LethalVoice.wav"
+    }
+   }
+  }
+  BankLocalClass "136196" {
+   id 136196
+   name "haunted teleport"
+   version 7
+   tl -155 2940
+   Volume -6
+   Samples {
+    AudioBankSampleClass "HauntedHouse_Teleport.wav" {
+     Filename "{11C643B271212280}Assets/Sounds/HauntedHouse/HauntedHouse_Teleport.wav"
+    }
+   }
+  }
+  BankLocalClass "142340" {
+   id 142340
+   name "haunted maze failure"
+   version 7
+   tl -155 3080
+   Volume -3
+   Samples {
+    AudioBankSampleClass "HauntedHouse_MazeFailure.wav" {
+     Filename "{479007BDFDB55754}Assets/Sounds/HauntedHouse/HauntedHouse_MazeFailure.wav"
+    }
+   }
+  }
+  BankLocalClass "145412" {
+   id 145412
+   name "haunted maze complete"
+   version 7
+   tl -155 3150
+   Volume -3
+   Samples {
+    AudioBankSampleClass "HauntedHouse_MazeComplete.wav" {
+     Filename "{699CC5BB66C90C35}Assets/Sounds/HauntedHouse/HauntedHouse_MazeComplete.wav"
+    }
+   }
+  }
+  BankLocalClass "115716" {
+   id 115716
+   name "DPW impact gun"
+   version 7
+   tl -150 -2530
+   Volume -6
+   Samples {
+    AudioBankSampleClass "DPW.wav" {
+     Filename "{A397AC7EA1C3937E}Assets/Sounds/Misc/DPW.wav"
+    }
+   }
+  }
+  BankLocalClass "112644" {
+   id 112644
+   name "stingray scan"
+   version 7
+   tl -150 -2320
+   Volume -6
+   Samples {
+    AudioBankSampleClass "StingrayScan.wav" {
+     Filename "{1828F46CE05B791F}Assets/Sounds/Phone/StingrayScan.wav"
+    }
+   }
+  }
+  BankLocalClass "109572" {
+   id 109572
+   name "phone ping buzz"
+   version 7
+   tl -150 -2110
+   Volume -6
+   Samples {
+    AudioBankSampleClass "PhonePingBuzz.wav" {
+     Filename "{BFB916FB30AC5A0A}Assets/Sounds/Phone/PhonePingBuzz.wav"
+    }
+   }
+  }
+  BankLocalClass "1028" {
+   id 1028
+   name " seatbelt"
+   version 7
+   tl -148 3
+   Samples {
+    AudioBankSampleClass "seatbelt.wav" {
+     Filename "{629B31DA8BE7BC32}Assets/Sounds/Misc/seatbelt.wav"
+    }
+   }
+  }
+  BankLocalClass "8196" {
+   id 8196
+   name "ringtone"
+   version 7
+   tl -149 -317
+   Volume -18
+   "Loop count" 3
+   Samples {
+    AudioBankSampleClass "RingtoneSound.wav" {
+     Filename "{F6460C0415B9C7B4}Assets/Sounds/Phone/RingtoneSound.wav"
+    }
+   }
+  }
+  BankLocalClass "11268" {
+   id 11268
+   name "smoke detector"
+   version 7
+   tl -149 -161
+   Samples {
+    AudioBankSampleClass "smokeDetector.wav" {
+     Filename "{E38C2B6DB647DD95}Assets/Sounds/Misc/smokeDetector.wav"
+    }
+   }
+  }
+  BankLocalClass "15364" {
+   id 15364
+   name "end call"
+   version 7
+   tl -156 -492
+   Volume -18
+   Samples {
+    AudioBankSampleClass "EndCall.wav" {
+     Filename "{6EE8A21F62C4FCFF}Assets/Sounds/Phone/EndCall.wav"
+    }
+   }
+  }
+  BankLocalClass "19460" {
+   id 19460
+   name "outgoing call"
+   version 7
+   tl -155 -650
+   Volume -5
+   "Loop count" 3
+   Samples {
+    AudioBankSampleClass "OutgoingSound.wav" {
+     Filename "{76A173EB7FB75609}Assets/Sounds/Phone/OutgoingSound.wav"
+    }
+   }
+  }
+  BankLocalClass "22532" {
+   id 22532
+   name "atm beep"
+   version 7
+   tl -155.563 170.521
+   Volume -11
+   Samples {
+    AudioBankSampleClass "atmbeep.wav" {
+     Filename "{B3AD822B5A6C2EE2}Assets/Sounds/Misc/atmbeep.wav"
+    }
+   }
+  }
+  BankLocalClass "122884" {
+   id 122884
+   name "shop checkout"
+   version 7
+   tl -155.563 2400
+   Volume -6
+   Samples {
+    AudioBankSampleClass "shop_checkout.wav" {
+     Filename "{A08094CEB9DD0892}Assets/Sounds/Shops/shop_checkout.wav"
+    }
+   }
+  }
+  BankLocalClass "27652" {
+   id 27652
+   name "bankalarm"
+   version 7
+   tl -154.014 336.855
+   Volume -10
+   "Loop count" 255
+   "Infinite loop" 1
+   Samples {
+    AudioBankSampleClass "alarm.wav" {
+     Filename "{79FDD7572FB917C5}Assets/Sounds/BankRobbery/alarm.wav"
+    }
+   }
+  }
+  BankLocalClass "30724" {
+   id 30724
+   name "slotswin"
+   version 7
+   tl -155.515 502.678
+   Volume -4
+   Samples {
+    AudioBankSampleClass "casino_slots_win.wav" {
+     Filename "{A7AF540B7A01D9A5}Assets/Sounds/Casino/casino_slots_win.wav"
+    }
+   }
+  }
+  BankLocalClass "33796" {
+   id 33796
+   name "sahur"
+   version 7
+   tl -154.725 615.022
+   Volume -12
+   Samples {
+    AudioBankSampleClass "sahur.wav" {
+     Filename "{2EE63CEE2505873A}Assets/Sounds/Misc/sahur.wav"
+    }
+   }
+  }
+  BankLocalClass "36868" {
+   id 36868
+   name "eat"
+   version 7
+   tl -153.775 757.856
+   Samples {
+    AudioBankSampleClass "eating.wav" {
+     Filename "{8F3666E7CE57B7C2}Assets/Sounds/Misc/eating.wav"
+    }
+   }
+  }
+  BankLocalClass "40964" {
+   id 40964
+   name "drink"
+   version 7
+   tl -154.139 890.234
+   Samples {
+    AudioBankSampleClass "drinking.wav" {
+     Filename "{7D4FA753F8ED3CAD}Assets/Sounds/Misc/drinking.wav"
+    }
+   }
+  }
+  BankLocalClass "43012" {
+   id 43012
+   name "doorlock"
+   version 7
+   tl -157.322 1030.978
+   Samples {
+    AudioBankSampleClass "door-lock.wav" {
+     Filename "{69E145503E45187D}Assets/Sounds/Misc/door-lock.wav"
+    }
+   }
+  }
+  BankLocalClass "46084" {
+   id 46084
+   name "fish splash"
+   version 7
+   tl -156.81 1173.455
+   Volume -3
+   Samples {
+    AudioBankSampleClass "fish-splash.wav" {
+     Filename "{9ED5E6EBFB6EB8A4}Assets/Sounds/Misc/fish-splash.wav"
+    }
+   }
+  }
+  BankLocalClass "49156" {
+   id 49156
+   name "caralarm"
+   version 7
+   tl -148.533 1332.367
+   Samples {
+    AudioBankSampleClass "caralarm.wav" {
+     Filename "{D83C1FD2CA97D92B}Assets/Sounds/Misc/caralarm.wav"
+    }
+   }
+  }
+  BankLocalClass "58372" {
+   id 58372
+   name "STEAM_BUILDUP"
+   version 7
+   tl -176.85 1834.162
+   Samples {
+    AudioBankSampleClass "steam-buildup.wav" {
+     Filename "{F085ED253842C1DF}Assets/Sounds/Meth/steam-buildup.wav"
+    }
+   }
+  }
+  BankLocalClass "62468" {
+   id 62468
+   name "STEAM_RELEASE"
+   version 7
+   tl -183.415 1989.202
+   Samples {
+    AudioBankSampleClass "steam-release.wav" {
+     Filename "{6DDB6EBDD87E6CB4}Assets/Sounds/Meth/steam-release.wav"
+    }
+   }
+  }
+  BankLocalClass "65540" {
+   id 65540
+   name "VALVE"
+   version 7
+   tl -182.093 2146.58
+   Samples {
+    AudioBankSampleClass "valve.wav" {
+     Filename "{1F0D97C2D8676656}Assets/Sounds/Meth/valve.wav"
+    }
+   }
+  }
+  BankLocalClass "67588" {
+   id 67588
+   name "BOILING"
+   version 7
+   tl -189.956 2289.712
+   Samples {
+    AudioBankSampleClass "boiling.wav" {
+     Filename "{92BA32AB67BEE9DF}Assets/Sounds/Meth/boiling.wav"
+    }
+   }
+  }
+  BankLocalClass "70660" {
+   id 70660
+   name "flashbang"
+   version 7
+   tl -151.343 -778.314
+   Volume -10
+   Samples {
+    AudioBankSampleClass "flashbang.wav" {
+     Filename "{87FEC8458C6F984B}Assets/Sounds/Misc/flashbang.wav"
+    }
+   }
+  }
+  BankLocalClass "73732" {
+   id 73732
+   name "speedradar"
+   version 7
+   tl -157.955 -912.562
+   Volume -10
+   Samples {
+    AudioBankSampleClass "radar_beep_sound_effect.wav" {
+     Filename "{479873C946ECB6D9}Assets/Sounds/Misc/radar_beep_sound_effect.wav"
+    }
+   }
+  }
+  BankLocalClass "76804" {
+   id 76804
+   name "soundpanic"
+   version 7
+   tl -157.431 -1044.789
+   Volume -18
+   Samples {
+    AudioBankSampleClass "panic.wav" {
+     Filename "{C8AD59DA5DB81FBB}Assets/Sounds/Misc/panic.wav"
+    }
+   }
+  }
+  BankLocalClass "81924" {
+   id 81924
+   name "laserclick"
+   version 7
+   tl -151.349 -1199.378
+   Volume -10
+   Samples {
+    AudioBankSampleClass "laserclick.wav" {
+     Filename "{0EF93DB56E42B3C8}Assets/Sounds/Misc/laserclick.wav"
+    }
+   }
+  }
+  BankLocalClass "83972" {
+   id 83972
+   name "prison"
+   version 7
+   tl -157.336 -1351.06
+   Volume -10
+   "Loop count" 255
+   "Infinite loop" 1
+   Samples {
+    AudioBankSampleClass "prison_alarm.wav" {
+     Filename "{C956D59A6B6F9458}Assets/Sounds/BankRobbery/prison_alarm.wav"
+    }
+   }
+  }
+  BankLocalClass "87044" {
+   id 87044
+   name "dispatchptt"
+   version 7
+   tl -147.656 -1493.67
+   Volume -10
+   Samples {
+    AudioBankSampleClass "dispatchptt.wav" {
+     Filename "{091D7B9E5DFE9008}Assets/Sounds/Misc/dispatchptt.wav"
+    }
+   }
+  }
+  BankLocalClass "91140" {
+   id 91140
+   name "drinkbeer"
+   version 7
+   tl -145.835 -1643.509
+   Samples {
+    AudioBankSampleClass "BeerDrinking.wav" {
+     Filename "{91075D357B006426}Assets/Sounds/Misc/BeerDrinking.wav"
+    }
+   }
+  }
+  BankLocalClass "96260" {
+   id 96260
+   name "SOUND_NICERIDE_BANK"
+   version 7
+   tl -135.261 -1933.805
+   Volume -12
+   Samples {
+    AudioBankSampleClass "niceride.wav" {
+     Filename "{B94644B795EED4E5}Assets/Sounds/Misc/niceride.wav"
+    }
+   }
+  }
+  BankLocalClass "100356" {
+   id 100356
+   name "waterdrop"
+   version 7
+   tl -134.775 1475.108
+   Samples {
+    AudioBankSampleClass "waterdrop.wav" {
+     Filename "{C880D3F4CB424570}Assets/Sounds/Misc/waterdrop.wav"
+    }
+   }
+  }
+  BankLocalClass "102404" {
+   id 102404
+   name "elevator_bell"
+   version 7
+   tl -138.187 1598.675
+   Volume -10
+   Samples {
+    AudioBankSampleClass "elevator_bell.wav" {
+     Filename "{E0916380E27F0518}Assets/Sounds/Misc/elevator_bell.wav"
+    }
+   }
+  }
+  BankLocalClass "104452" {
+   id 104452
+   name "matchlight"
+   version 7
+   tl -151.868 -1804
+   Samples {
+    AudioBankSampleClass "matchlight.wav" {
+     Filename "{D47579247CA6F48D}Assets/Sounds/Misc/matchlight.wav"
+    }
+   }
+  }
+  BankLocalClass "116740" {
+   id 116740
+   name "plate bonus"
+   version 7
+   tl -155 2610
+   Volume -6
+   Samples {
+    AudioBankSampleClass "PlateBonus.wav" {
+     Filename "{783A4AEDB4B9CC02}Assets/Sounds/Misc/PlateBonus.wav"
+    }
+   }
+  }
+  BankLocalClass "123908" {
+   id 123908
+   name "blackjack win"
+   version 7
+   tl -155 2660
+   Volume -6
+   Samples {
+    AudioBankSampleClass "casino_blackjack_win.wav" {
+     Filename "{3BB2328C63C7DB7C}Assets/Sounds/Casino/casino_blackjack_win.wav"
+    }
+   }
+  }
+  BankLocalClass "113668" {
+   id 113668
+   name "plate press"
+   version 7
+   tl -155 2450
+   Volume -6
+   Samples {
+    AudioBankSampleClass "PlatePress.wav" {
+     Filename "{61BE6489FAA9C0B9}Assets/Sounds/Misc/PlatePress.wav"
+    }
+   }
+  }
+  BankLocalClass "154628" {
+   id 154628
+   name "level up"
+   version 7
+   tl -155 3300
+   Volume -9
+   Samples {
+    AudioBankSampleClass "LevelUp.wav" {
+     Filename "{9F74EE8B3A8642B2}Assets/Sounds/Misc/LevelUp.wav"
+    }
+   }
+  }
+  BankLocalClass "151556" {
+   id 151556
+   name "Flop saw cut"
+   version 7
+   tl -155 3450
+   Volume -6
+   Samples {
+    AudioBankSampleClass "RL_FlopSaw_Cut30.wav" {
+     Filename "{12568BE04CEB9BCC}Assets/Sounds/Misc/RL_FlopSaw_Cut30.wav"
+    }
+   }
+  }
+ }
+ spatialities {
+  SpatialityClass "29724" {
+   id 29724
+   name "Spatiality 29"
+   version 5
+   tl -1016.887 -4.837
+   spatialFactor 1
+  }
+ }
+ version 2
+}

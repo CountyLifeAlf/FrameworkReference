@@ -1,0 +1,506 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  SizeLayoutWidgetClass "{6BA1B2C3D4E5FA01}" {
+   Name "SizeLayout0"
+   Slot FrameWidgetSlot "{6BA1B2C3D4E5FA02}" {
+    Anchor 0.5 0.5 0.5 0.5
+    OffsetLeft 0
+    OffsetTop 0
+    SizeX 100
+    OffsetRight -100
+    SizeY 30
+    OffsetBottom -30
+    Alignment 0.5 0.5
+    SizeToContent 1
+   }
+   "Z Order" 2
+   AllowWidthOverride 1
+   WidthOverride 500
+   AllowHeightOverride 1
+   HeightOverride 720
+   {
+    VerticalLayoutWidgetClass "{6BA1B2C3D4E5FA03}" {
+     Name "VerticalLayout0"
+     Slot AlignableSlot "{6BA1B2C3D4E5FA04}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      OverlayWidgetClass "{6BA1B2C3D4E5FA05}" {
+       Name "Overlay0"
+       Slot LayoutSlot "{6BA1B2C3D4E5FA06}" {
+        SizeMode Fill
+       }
+       {
+        ImageWidgetClass "{6BA1B2C3D4E5FA07}" {
+         Name "Background"
+         Slot OverlayWidgetSlot "{6BA1B2C3D4E5FA08}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Texture "{53B29773B04CE103}UI/Layouts/Dance/bg.edds"
+         Size 1024 1536
+        }
+        VerticalLayoutWidgetClass "{6BA1B2C3D4E5FA09}" {
+         Name "ContentLayout"
+         Slot OverlayWidgetSlot "{6BA1B2C3D4E5FA0A}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+          Padding 20 20 20 20
+         }
+         {
+          TextWidgetClass "{6BA1B2C3D4E5FA0B}" {
+           Name "Title"
+           Slot LayoutSlot "{6BA1B2C3D4E5FA0C}" {
+            HorizontalAlign 1
+            Padding 0 0 0 10
+           }
+           Text "DANCE DANCE EVOLUTION!"
+           "Font Size" 28
+           "Min Font Size" 28
+           "Horizontal Alignment" Center
+           FontProperties FontProperties "{6BA1B2C3D4E5FA0D}" {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+          SizeLayoutWidgetClass "{6BA1B2C3D4E5FA0E}" {
+           Name "TimerSize"
+           Slot LayoutSlot "{6BA1B2C3D4E5FA0F}" {
+            HorizontalAlign 1
+            Padding 0 0 0 10
+           }
+           AllowWidthOverride 1
+           WidthOverride 400
+           AllowHeightOverride 1
+           HeightOverride 16
+           {
+            OverlayWidgetClass "{6BA1B2C3D4E5FA10}" {
+             Name "TimerOverlay"
+             Slot AlignableSlot "{6BA1B2C3D4E5FA11}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              ImageWidgetClass "{6BA1B2C3D4E5FA12}" {
+               Name "TimerBackground"
+               Slot OverlayWidgetSlot "{6BA1B2C3D4E5FA13}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 0.1 0.1 0.1 1
+              }
+              ImageWidgetClass "{6BA1B2C3D4E5FA14}" {
+               Name "TimerBar"
+               Slot OverlayWidgetSlot "{6BA1B2C3D4E5FA15}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 1 0.4 0.7 1
+               Mask "{89FA4DBF582047C9}UI/Textures/Common/GradientTexture_Dither_Linear_LeftToRight_1024x64.edds"
+               "Transition width" 0.05
+               Progress 0
+              }
+             }
+            }
+           }
+          }
+          TextWidgetClass "{6BA1B2C3D4E5FA16}" {
+           Name "ScoreText"
+           Slot LayoutSlot "{6BA1B2C3D4E5FA17}" {
+            HorizontalAlign 1
+            Padding 0 5 0 0
+           }
+           Text "Score: 0"
+           "Font Size" 22
+           "Min Font Size" 22
+           "Horizontal Alignment" Center
+           FontProperties FontProperties "{6BA1B2C3D4E5FA18}" {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+          SizeLayoutWidgetClass "{6BA1B2C3D4E5FA1A}" {
+           Name "ComboSize"
+           Slot LayoutSlot "{6BA1B2C3D4E5FA19}" {
+            HorizontalAlign 1
+            Padding 0 0 0 5
+           }
+           AllowHeightOverride 1
+           HeightOverride 24
+           {
+            TextWidgetClass "{6BA1B2C3D4E5FA1B}" {
+             Name "ComboText"
+             Slot AlignableSlot "{6BA1B2C3D4E5FA1C}" {
+              HorizontalAlign 1
+              VerticalAlign 1
+             }
+             Color 1 0.84 0 1
+             Text ""
+             "Font Size" 20
+             "Min Font Size" 20
+             "Horizontal Alignment" Center
+             FontProperties FontProperties "{6BA1B2C3D4E5FA1D}" {
+              Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+             }
+            }
+           }
+          }
+          HorizontalLayoutWidgetClass "{6BA1B2C3D4E5FA74}" {
+           Name "LanesLayout"
+           Slot LayoutSlot "{6BA1B2C3D4E5FA75}" {
+            HorizontalAlign 1
+            Padding 0 5 0 5
+           }
+           {
+            VerticalLayoutWidgetClass "{6BA1B2C3D4E5FA1E}" {
+             Name "Lane0Wrapper"
+             Slot LayoutSlot "{6BA1B2C3D4E5FA1F}" {
+              HorizontalAlign 1
+              Padding 0 0 10 0
+             }
+             {
+              SizeLayoutWidgetClass "{6BA1B2C3D4E5FA23}" {
+               Name "Lane0Size"
+               Slot LayoutSlot "{6BA1B2C3D4E5FA24}" {
+                HorizontalAlign 1
+               }
+               AllowWidthOverride 1
+               WidthOverride 70
+               AllowHeightOverride 1
+               HeightOverride 420
+               {
+                OverlayWidgetClass "{6BA1B2C3D4E5FA25}" {
+                 Name "Lane0Overlay"
+                 Slot AlignableSlot "{6BA1B2C3D4E5FA26}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 {
+                  ImageWidgetClass "{6BA1B2C3D4E5FA27}" {
+                   Name "Lane0Background"
+                   Slot OverlayWidgetSlot "{6BA1B2C3D4E5FA28}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.1 0 0.15 1
+                  }
+                  ImageWidgetClass "{6BA1B2C3D4E5FA29}" {
+                   Name "Lane0Border"
+                   Slot OverlayWidgetSlot "{6BA1B2C3D4E5FA2A}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 1 0.2 0.6 0.6
+                   Size 70 420
+                  }
+                  FrameWidgetClass "{6BA1B2C3D4E5FA2B}" {
+                   Name "Lane0Container"
+                   Slot OverlayWidgetSlot "{6BA1B2C3D4E5FA2C}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                  }
+                  ImageWidgetClass "{6BA1B2C3D4E5FA2D}" {
+                   Name "HitZone0"
+                   Slot OverlayWidgetSlot "{6BA1B2C3D4E5FA2E}" {
+                    HorizontalAlign 3
+                    VerticalAlign 2
+                   }
+                   Color 1 0.2 0.6 0.7
+                   Size 70 40
+                  }
+                 }
+                }
+               }
+              }
+              ButtonWidgetClass "{6BA1B2C3D4E5FA2F}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+               Name "Lane0Button"
+               Slot LayoutSlot "{6BA1B2C3D4E5FA30}" {
+                HorizontalAlign 1
+                Padding 0 5 0 0
+               }
+               components {
+                SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+                 m_sActionName "MenuLeft"
+                 m_sLabel ""
+                 m_ActionDefault 1 0.2 0.6 1
+                 m_ActionHovered 1 0.4 0.7 1
+                }
+               }
+               {
+                HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+                 Prefab "{5DB89B776AA9CEFF}"
+                 {
+                  HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+                   Prefab "{5D8A71797D491473}"
+                   {
+                    SizeLayoutWidgetClass "{5D8ACEF129D3EC88}" {
+                     Prefab "{5D8ACEF129D3EC88}"
+                     "Is Visible" 0
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+            VerticalLayoutWidgetClass "{6BA1B2C3D4E5FA32}" {
+             Name "Lane1Wrapper"
+             Slot LayoutSlot "{6BA1B2C3D4E5FA33}" {
+              HorizontalAlign 1
+              Padding 0 0 10 0
+             }
+             {
+              SizeLayoutWidgetClass "{6BA1B2C3D4E5FA37}" {
+               Name "Lane1Size"
+               Slot LayoutSlot "{6BA1B2C3D4E5FA38}" {
+                HorizontalAlign 1
+               }
+               AllowWidthOverride 1
+               WidthOverride 70
+               AllowHeightOverride 1
+               HeightOverride 420
+               {
+                OverlayWidgetClass "{6BA1B2C3D4E5FA39}" {
+                 Name "Lane1Overlay"
+                 Slot AlignableSlot "{6BA1B2C3D4E5FA3A}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 {
+                  ImageWidgetClass "{6BA1B2C3D4E5FA3B}" {
+                   Name "Lane1Background"
+                   Slot OverlayWidgetSlot "{6BA1B2C3D4E5FA3C}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.1 0 0.15 1
+                  }
+                  ImageWidgetClass "{6BA1B2C3D4E5FA3D}" {
+                   Name "Lane1Border"
+                   Slot OverlayWidgetSlot "{6BA1B2C3D4E5FA3E}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.2 1 0.8 0.6
+                   Size 70 420
+                  }
+                  FrameWidgetClass "{6BA1B2C3D4E5FA3F}" {
+                   Name "Lane1Container"
+                   Slot OverlayWidgetSlot "{6BA1B2C3D4E5FA40}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                  }
+                  ImageWidgetClass "{6BA1B2C3D4E5FA41}" {
+                   Name "HitZone1"
+                   Slot OverlayWidgetSlot "{6BA1B2C3D4E5FA42}" {
+                    HorizontalAlign 3
+                    VerticalAlign 2
+                   }
+                   Color 0.2 1 0.8 0.7
+                   Size 70 40
+                  }
+                 }
+                }
+               }
+              }
+              ButtonWidgetClass "{6BA1B2C3D4E5FA43}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+               Name "Lane1Button"
+               Slot LayoutSlot "{6BA1B2C3D4E5FA44}" {
+                HorizontalAlign 1
+                Padding 0 5 0 0
+               }
+               components {
+                SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+                 m_sActionName "MenuDown"
+                 m_sLabel ""
+                 m_ActionDefault 0.2 1 0.8 1
+                 m_ActionHovered 0.4 1 0.9 1
+                }
+               }
+               {
+                HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+                 Prefab "{5DB89B776AA9CEFF}"
+                 {
+                  HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+                   Prefab "{5D8A71797D491473}"
+                   {
+                    SizeLayoutWidgetClass "{5D8ACEF129D3EC88}" {
+                     Prefab "{5D8ACEF129D3EC88}"
+                     "Is Visible" 0
+                     {
+                      OverlayWidgetClass "{5D8ACEF04D578362}" {
+                       Prefab "{5D8ACEF04D578362}"
+                       "Is Visible" 0
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+            VerticalLayoutWidgetClass "{6BA1B2C3D4E5FA46}" {
+             Name "Lane2Wrapper"
+             Slot LayoutSlot "{6BA1B2C3D4E5FA47}" {
+              HorizontalAlign 1
+             }
+             {
+              SizeLayoutWidgetClass "{6BA1B2C3D4E5FA4B}" {
+               Name "Lane2Size"
+               Slot LayoutSlot "{6BA1B2C3D4E5FA4C}" {
+                HorizontalAlign 1
+               }
+               AllowWidthOverride 1
+               WidthOverride 70
+               AllowHeightOverride 1
+               HeightOverride 420
+               {
+                OverlayWidgetClass "{6BA1B2C3D4E5FA4D}" {
+                 Name "Lane2Overlay"
+                 Slot AlignableSlot "{6BA1B2C3D4E5FA4E}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 {
+                  ImageWidgetClass "{6BA1B2C3D4E5FA4F}" {
+                   Name "Lane2Background"
+                   Slot OverlayWidgetSlot "{6BA1B2C3D4E5FA50}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.1 0 0.15 1
+                  }
+                  ImageWidgetClass "{6BA1B2C3D4E5FA51}" {
+                   Name "Lane2Border"
+                   Slot OverlayWidgetSlot "{6BA1B2C3D4E5FA52}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.8 0.4 1 0.6
+                   Size 70 420
+                  }
+                  FrameWidgetClass "{6BA1B2C3D4E5FA53}" {
+                   Name "Lane2Container"
+                   Slot OverlayWidgetSlot "{6BA1B2C3D4E5FA54}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                  }
+                  ImageWidgetClass "{6BA1B2C3D4E5FA55}" {
+                   Name "HitZone2"
+                   Slot OverlayWidgetSlot "{6BA1B2C3D4E5FA56}" {
+                    HorizontalAlign 3
+                    VerticalAlign 2
+                   }
+                   Color 0.8 0.4 1 0.7
+                   Size 70 40
+                  }
+                 }
+                }
+               }
+              }
+              ButtonWidgetClass "{6BA1B2C3D4E5FA57}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+               Name "Lane2Button"
+               Slot LayoutSlot "{6BA1B2C3D4E5FA58}" {
+                HorizontalAlign 1
+                Padding 0 5 0 0
+               }
+               components {
+                SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+                 m_sActionName "MenuRight"
+                 m_sLabel ""
+                 m_ActionDefault 0.8 0.4 1 1
+                 m_ActionHovered 0.9 0.5 1 1
+                }
+               }
+               {
+                HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+                 Prefab "{5DB89B776AA9CEFF}"
+                 {
+                  HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+                   Prefab "{5D8A71797D491473}"
+                   {
+                    SizeLayoutWidgetClass "{5D8ACEF129D3EC88}" {
+                     Prefab "{5D8ACEF129D3EC88}"
+                     "Is Visible" 0
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+          SizeLayoutWidgetClass "{6BA1B2C3D4E5FA5A}" {
+           Name "FeedbackSize"
+           Slot LayoutSlot "{6BA1B2C3D4E5FA5B}" {
+            HorizontalAlign 1
+            Padding 0 10 0 10
+           }
+           AllowHeightOverride 1
+           HeightOverride 50
+           {
+            TextWidgetClass "{6BA1B2C3D4E5FA5C}" {
+             Name "FeedbackText"
+             Slot AlignableSlot "{6BA1B2C3D4E5FA5D}" {
+              HorizontalAlign 1
+              VerticalAlign 1
+             }
+             Color 1 1 1 1
+             Text ""
+             "Font Size" 26
+             "Min Font Size" 26
+             "Horizontal Alignment" Center
+             FontProperties FontProperties "{6BA1B2C3D4E5FA5E}" {
+              Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+             }
+            }
+           }
+          }
+          HorizontalLayoutWidgetClass "{6BA1B2C3D4E5FA76}" {
+           Name "ButtonsLayout"
+           Slot LayoutSlot "{6BA1B2C3D4E5FA77}" {
+            HorizontalAlign 1
+            Padding 0 5 0 0
+           }
+           {
+            ButtonWidgetClass "{6BA1B2C3D4E5FA5F}" : "{08CF3B69CB1ACBC4}UI/layouts/WidgetLibrary/Buttons/WLib_NavigationButton.layout" {
+             Name "CancelButton"
+             Slot LayoutSlot "{6BA1B2C3D4E5FA60}" {
+              HorizontalAlign 1
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sSoundClicked "SOUND_FE_BUTTON_CANCEL"
+               m_sActionName "MenuBack"
+               m_sLabel "Cancel"
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  OverlayWidgetClass "{6BA1B2C3D4E5FA61}" {
+   Name "BackgroundOverlay0"
+   Slot FrameWidgetSlot "{6BA1B2C3D4E5FA62}" {
+   }
+  }
+ }
+}

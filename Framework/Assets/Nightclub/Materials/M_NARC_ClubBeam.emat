@@ -1,0 +1,10 @@
+Particle {
+ AlbedoMap "{9EFBEF6540AB08B9}Assets/Nightclub/Textures/NARC_ClubBeam_Streak.edds"
+ Ambient 1 1 1 1
+ Emissive 1 1 1 0
+ EmissiveLV 1.35
+ EmissiveAbsoluteLV 0
+ AlphaToEmissiveLV FromAlphaCurves
+ ReceiveShadow 0
+ BlendMode Additive_AlphaModulate
+}

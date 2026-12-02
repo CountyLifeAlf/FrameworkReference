@@ -1,0 +1,113 @@
+ButtonWidgetClass {
+ Name "ResultRoot"
+ Slot LayoutSlot {
+  HorizontalAlign 3
+  Padding 0 0 0 3
+ }
+ components {
+  RL_MapLegendItemComponent {
+  }
+ }
+ style blank
+ {
+  SizeLayoutWidgetClass {
+   Name "ResultSizer"
+   Slot ButtonWidgetSlot {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   AllowHeightOverride 1
+   HeightOverride 52
+   {
+    OverlayWidgetClass {
+     Name "ResultContent"
+     Slot AlignableSlot {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      ImageWidgetClass {
+       Name "ResultFocus"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       "Is Visible" 0
+       Color 1 1 1 1
+       Texture "{195292D000CBA3A2}UI/Textures/MapLegend/legend_focus_result.edds"
+       Image ""
+      }
+      HorizontalLayoutWidgetClass {
+       Name "ResultLine"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 12 0 12 0
+       }
+       {
+        ImageWidgetClass {
+         Name "ResultIcon"
+         Slot LayoutSlot {
+          VerticalAlign 1
+          Padding 0 0 12 0
+         }
+         Color 1 1 1 1
+         Image ""
+         Size 28 28
+        }
+        VerticalLayoutWidgetClass {
+         Name "ResultTexts"
+         Slot LayoutSlot {
+          VerticalAlign 1
+          SizeMode Fill
+         }
+         {
+          RichTextWidgetClass {
+           Name "ResultTitle"
+           Slot LayoutSlot {
+           }
+           Color 1 1 1 1
+           Text "Place"
+           "Font Size" 16
+           "Min Font Size" 16
+           FontProperties FontProperties {
+            Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+           }
+          }
+          RichTextWidgetClass {
+           Name "ResultSub"
+           Slot LayoutSlot {
+            Padding 0 3 0 0
+           }
+           Color 0.3325 0.3663 0.4287 1
+           Text "CATEGORY"
+           "Font Size" 12
+           "Min Font Size" 12
+           FontProperties FontProperties {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+         }
+        }
+        TextWidgetClass {
+         Name "ResultDist"
+         Slot LayoutSlot {
+          VerticalAlign 1
+          Padding 8 0 0 0
+         }
+         Color 0.8070 0.8388 0.8796 1
+         Text "0 m"
+         "Font Size" 14
+         "Min Font Size" 14
+         FontProperties FontProperties {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,99 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  OverlayWidgetClass "{6482CB0801F9CEBF}" {
+   Name "Overlay1"
+   Slot FrameWidgetSlot "{6482CB0801F9CE55}" {
+    Anchor 0.012 0.572 0.04 0.594
+    PositionX 0
+    OffsetLeft 0
+    PositionY 0.39
+    SizeX -1.171
+    OffsetRight 0
+    SizeY -0.39
+    OffsetBottom 0
+   }
+   {
+    TextWidgetClass "{6482CB0FF7DDFD2E}" {
+     Name "5m"
+     Slot OverlayWidgetSlot "{6482CB0FF7DDFD3B}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     components {
+      SCR_FadeUIComponent "{6482D51876BB92E8}" {
+       m_fFadeInAnimationSpeed 8
+       m_fFadeOutAnimationSpeed 8
+      }
+     }
+     Text "5m"
+    }
+    TextWidgetClass "{6482CB0F922C1067}" {
+     Name "25m"
+     Slot OverlayWidgetSlot "{6482CB0FF7DDFD3B}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     components {
+      SCR_FadeUIComponent "{6482D5187DA9163F}" {
+       m_fFadeInAnimationSpeed 8
+       m_fFadeOutAnimationSpeed 8
+      }
+     }
+     Text "30m"
+    }
+    TextWidgetClass "{6482CB0F99BC4E3E}" {
+     Name "50m"
+     Slot OverlayWidgetSlot "{6482CB0FF7DDFD3B}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     components {
+      SCR_FadeUIComponent "{6482D51879395AAA}" {
+       m_fFadeInAnimationSpeed 8
+       m_fFadeOutAnimationSpeed 8
+      }
+     }
+     Text "60m"
+    }
+   }
+  }
+  OverlayWidgetClass "{647C8B2297F1B858}" {
+   Name "Overlay0"
+   Slot FrameWidgetSlot "{647C8B2297F1B879}" {
+    Anchor 0 0.394 0.012 0.594
+    PositionX 0
+    OffsetLeft 0
+    PositionY 0
+    OffsetTop 0
+    SizeX 18.651
+    OffsetRight 0
+    SizeY 0
+    OffsetBottom 0
+   }
+   components {
+    SCR_FadeUIComponent "{647CFAAF134237E6}" {
+    }
+   }
+   {
+    ImageWidgetClass "{647C8B229CA47EA3}" {
+     Name "VoiceStateIcon"
+     Slot OverlayWidgetSlot "{647C8B229CA47E42}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     Opacity 0.75
+     components {
+      SCR_FadeUIComponent "{647CFAAE71FDA4FA}" {
+       m_fFadeInAnimationSpeed 8
+       m_fFadeOutAnimationSpeed 8
+      }
+     }
+     Texture "{E5158F41596A4EE2}Assets/VoiceRange/RL_VoiceLevels.imageset"
+     Image "yelling"
+     Size 512 512
+    }
+   }
+  }
+ }
+}

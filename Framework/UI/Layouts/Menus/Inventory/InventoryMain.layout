@@ -1,0 +1,517 @@
+FrameWidgetClass {
+ {
+  OverlayWidgetClass "{60DCC8DF2787CD25}" {
+   Prefab "{60DCC8DF2787CD25}"
+   {
+    ImageWidgetClass "{4E4C524900000001}" {
+     Name "NLR_InvBackdrop"
+     Slot OverlayWidgetSlot "{4E4C524900000002}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     Color 0.0015 0.0015 0.0015 0.88
+    }
+    ImageWidgetClass "{4E4C524900000003}" {
+     Name "NLR_InvTopAccent"
+     Slot OverlayWidgetSlot "{4E4C524900000004}" {
+      HorizontalAlign 3
+      VerticalAlign 0
+     }
+     Color 1 1 1 1
+     Texture "{166E0B91F7651AD8}UI/Textures/Inventory/NLR_InvGradientStrip.edds"
+     Image ""
+     Size 1 3
+    }
+    ScaleWidgetClass "{5CFCF5E894AE6629}" {
+     Prefab "{5CFCF5E894AE6629}"
+     {
+      ImageWidgetClass "{60DCC8DF2787CD3D}" {
+       Prefab "{60DCC8DF2787CD3D}"
+       "Is Visible" 0
+      }
+     }
+    }
+    VerticalLayoutWidgetClass "{5CFCF5E894AE662F}" {
+     Prefab "{5CFCF5E894AE662F}"
+     {
+      SizeLayoutWidgetClass "{5CFCF5E894AE662D}" {
+       Prefab "{5CFCF5E894AE662D}"
+       "Is Visible" 0
+      }
+      ImageWidgetClass "{5CFCF5E894AE662C}" {
+       Prefab "{5CFCF5E894AE662C}"
+       "Is Visible" 0
+      }
+     }
+    }
+    HorizontalLayoutWidgetClass "{5CFCF5E894AE6623}" {
+     Prefab "{5CFCF5E894AE6623}"
+     {
+      ImageWidgetClass "{5CFCF5E894AE6622}" {
+       Prefab "{5CFCF5E894AE6622}"
+       "Is Visible" 0
+      }
+      SizeLayoutWidgetClass "{5CFCF5E894AE6621}" {
+       Prefab "{5CFCF5E894AE6621}"
+       "Is Visible" 0
+      }
+      ImageWidgetClass "{5CFCF5E894AE6620}" {
+       Prefab "{5CFCF5E894AE6620}"
+       "Is Visible" 0
+      }
+     }
+    }
+   }
+  }
+  OverlayWidgetClass "{60DCC8DF2787CD32}" {
+   Prefab "{60DCC8DF2787CD32}"
+   {
+    SizeLayoutWidgetClass "{589F049780D13CA5}" {
+     Prefab "{589F049780D13CA5}"
+     {
+      VerticalLayoutWidgetClass "{589F049780D13CA3}" {
+       Prefab "{589F049780D13CA3}"
+       {
+        SizeLayoutWidgetClass "{589F049780D13CA2}" {
+         Prefab "{589F049780D13CA2}"
+         {
+          OverlayWidgetClass "{589F1BFADB1DDB0A}" {
+           Prefab "{589F1BFADB1DDB0A}"
+           {
+            HorizontalLayoutWidgetClass "{4E4C5249000000D0}" {
+             Name "NLR_Brand"
+             Slot OverlayWidgetSlot "{4E4C5249000000D1}" {
+              HorizontalAlign 0
+              VerticalAlign 1
+             }
+             {
+              SizeLayoutWidgetClass "{4E4C5249000000D2}" {
+               Name "NLR_BrandTile"
+               Slot LayoutSlot "{4E4C5249000000D3}" {
+                VerticalAlign 1
+                Padding 0 0 14 0
+               }
+               AllowWidthOverride 1
+               WidthOverride 46
+               AllowHeightOverride 1
+               HeightOverride 46
+               {
+                OverlayWidgetClass "{4E4C5249000000D4}" {
+                 Slot AlignableSlot "{4E4C5249000000D5}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 {
+                  SmartPanelWidgetClass "{4E4C5249000000D6}" {
+                   Name "NLR_BrandTileBorder"
+                   Slot OverlayWidgetSlot "{4E4C5249000000D7}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.0232 0.0232 0.0307 1
+                   style rounded_4px
+                  }
+                  SmartPanelWidgetClass "{4E4C5249000000D8}" {
+                   Name "NLR_BrandTileFill"
+                   Slot OverlayWidgetSlot "{4E4C5249000000D9}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                    Padding 1 1 1 1
+                   }
+                   Color 0.0048 0.0048 0.006 1
+                   style rounded_4px
+                  }
+                  ImageWidgetClass "{4E4C5249000000DA}" {
+                   Name "NLR_BrandLogo"
+                   Slot OverlayWidgetSlot "{4E4C5249000000DB}" {
+                    HorizontalAlign 1
+                    VerticalAlign 1
+                   }
+                   Color 1 1 1 1
+                   Texture "{A396563FE005983C}Assets/UI/narcos.edds"
+                   Image ""
+                   Size 34 34
+                  }
+                 }
+                }
+               }
+              }
+              VerticalLayoutWidgetClass "{4E4C5249000000DC}" {
+               Name "NLR_BrandText"
+               Slot LayoutSlot "{4E4C5249000000DD}" {
+                VerticalAlign 1
+               }
+               {
+                TextWidgetClass "{4E4C5249000000DE}" {
+                 Name "NLR_BrandName"
+                 Slot LayoutSlot "{4E4C5249000000DF}" {
+                 }
+                 Color 0.807 0.8388 0.8796 1
+                 Text "N A R C O S   L I F E"
+                 "Font Size" 22
+                 "Min Font Size" 22
+                 FontProperties FontProperties "{4E4C5249000000E0}" {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+                TextWidgetClass "{4E4C5249000000E1}" {
+                 Name "NLR_BrandSlogan"
+                 Slot LayoutSlot "{4E4C5249000000E2}" {
+                  Padding 0 3 0 0
+                 }
+                 Color 0.658 0.429 0.0382 1
+                 Text "M O R E   T H A N   A   S E R V E R"
+                 "Font Size" 11
+                 "Min Font Size" 11
+                 FontProperties FontProperties "{4E4C5249000000E3}" {
+                  Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        OverlayWidgetClass "{589F0497F7A00346}" {
+         Prefab "{589F0497F7A00346}"
+         {
+          HorizontalLayoutWidgetClass "{60DCC8DF2787CD00}" {
+           Prefab "{60DCC8DF2787CD00}"
+           {
+            SizeLayoutWidgetClass "{60E8ACB4B49799E9}" {
+             Prefab "{60E8ACB4B49799E9}"
+             {
+              OverlayWidgetClass "{60E672A53165A6BB}" {
+               Prefab "{60E672A53165A6BB}"
+               {
+                ImageWidgetClass "{4E4C524900000080}" {
+                 Name "NLR_CharacterSpotlight"
+                 Slot OverlayWidgetSlot "{4E4C524900000081}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Opacity 0.7
+                 "Blend Mode" Additive
+                 Color 1 1 1 1
+                 Texture "{C33761C69DDBA06F}UI/Textures/Inventory/NLR_CharacterSpotlight.edds"
+                 Image ""
+                 Size 1 1
+                }
+                ItemPreviewWidgetClass "{60E672A709889156}" {
+                 Prefab "{60E672A709889156}"
+                }
+                SizeLayoutWidgetClass "{4E4C5249000000A0}" {
+                 Name "NLR_EquipmentRingWidth"
+                 Slot OverlayWidgetSlot "{4E4C5249000000A1}" {
+                  HorizontalAlign 1
+                  VerticalAlign 3
+                  Padding 0 40 0 120
+                 }
+                 "Z Order" 10
+                 AllowWidthOverride 1
+                 WidthOverride 540
+                 {
+                  OverlayWidgetClass "{4E4C5249000000A2}" {
+                   Name "NLR_EquipmentRing"
+                   Slot AlignableSlot "{4E4C5249000000A3}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   "Right rule" Explicit
+                   "Right target" "StorageGrid"
+                   "Down rule" Explicit
+                   "Down target" "NLR_QuickBar"
+                  }
+                 }
+                }
+                OverlayWidgetClass "{4E4C524900000070}" {
+                 Name "NLR_HeaderCard"
+                 Slot OverlayWidgetSlot "{4E4C524900000071}" {
+                  HorizontalAlign 1
+                  VerticalAlign 0
+                  Padding 0 -72 0 0
+                 }
+                 {
+                  BlurWidgetClass "{4E4C524900000072}" {
+                   Name "NLR_HeaderCardBlur"
+                   Slot OverlayWidgetSlot "{4E4C524900000073}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Intensity 0.3
+                  }
+                  ImageWidgetClass "{4E4C524900000074}" {
+                   Name "NLR_HeaderCardBg"
+                   Slot OverlayWidgetSlot "{4E4C524900000075}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 1 1 1 1
+                   Texture "{47F709F60C319E85}Assets/UI/HUD/NLR_HudGlassGradient.edds"
+                   Image ""
+                   Size 1 1
+                  }
+                  ImageWidgetClass "{4E4C524900000078}" {
+                   Name "NLR_HeaderCardSheen"
+                   Slot OverlayWidgetSlot "{4E4C524900000079}" {
+                    HorizontalAlign 3
+                    VerticalAlign 0
+                   }
+                   Opacity 0.22
+                   Color 1 1 1 1
+                   Size 1 1
+                  }
+                  ImageWidgetClass "{4E4C52490000007A}" {
+                   Name "NLR_HeaderCardAccent"
+                   Slot OverlayWidgetSlot "{4E4C52490000007B}" {
+                    HorizontalAlign 3
+                    VerticalAlign 2
+                   }
+                   Color 1 1 1 1
+                   Texture "{166E0B91F7651AD8}UI/Textures/Inventory/NLR_InvGradientStrip.edds"
+                   Image ""
+                   Size 1 2
+                  }
+                  HorizontalLayoutWidgetClass "{4E4C524900000050}" {
+                   Name "NLR_HeaderStats"
+                   Slot OverlayWidgetSlot "{4E4C524900000077}" {
+                    HorizontalAlign 1
+                    VerticalAlign 1
+                    Padding 18 10 18 10
+                   }
+                   {
+                    TextWidgetClass "{4E4C524900000052}" {
+                     Name "NLR_HeaderName"
+                     Slot LayoutSlot "{4E4C524900000053}" {
+                      VerticalAlign 1
+                      Padding 0 0 32 0
+                     }
+                     Color 0.807 0.8388 0.8796 1
+                     Text ""
+                     "Font Size" 20
+                     "Min Font Size" 20
+                     FontProperties FontProperties "{4E4C524900000054}" {
+                      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                     }
+                    }
+                    TextWidgetClass "{4E4C524900000055}" {
+                     Name "NLR_HeaderCashLabel"
+                     Slot LayoutSlot "{4E4C524900000056}" {
+                      VerticalAlign 1
+                      Padding 0 0 8 0
+                     }
+                     Color 0.3325 0.3663 0.4287 1
+                     Text "CASH"
+                     "Font Size" 13
+                     "Min Font Size" 13
+                     FontProperties FontProperties "{4E4C524900000057}" {
+                      Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+                     }
+                    }
+                    TextWidgetClass "{4E4C524900000058}" {
+                     Name "NLR_HeaderCash"
+                     Slot LayoutSlot "{4E4C524900000059}" {
+                      VerticalAlign 1
+                      Padding 0 0 28 0
+                     }
+                     Color 0.9047 0.6308 0.159 1
+                     Text "$ 0"
+                     "Font Size" 18
+                     "Min Font Size" 18
+                     FontProperties FontProperties "{4E4C52490000005A}" {
+                      Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+                      Bold 1
+                     }
+                    }
+                    TextWidgetClass "{4E4C52490000005B}" {
+                     Name "NLR_HeaderBankLabel"
+                     Slot LayoutSlot "{4E4C52490000005C}" {
+                      VerticalAlign 1
+                      Padding 0 0 8 0
+                     }
+                     Color 0.3325 0.3663 0.4287 1
+                     Text "BANK"
+                     "Font Size" 13
+                     "Min Font Size" 13
+                     FontProperties FontProperties "{4E4C52490000005D}" {
+                      Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+                     }
+                    }
+                    TextWidgetClass "{4E4C52490000005E}" {
+                     Name "NLR_HeaderBank"
+                     Slot LayoutSlot "{4E4C52490000005F}" {
+                      VerticalAlign 1
+                      Padding 0 0 28 0
+                     }
+                     Color 0.9047 0.6308 0.159 1
+                     Text "$ 0"
+                     "Font Size" 18
+                     "Min Font Size" 18
+                     FontProperties FontProperties "{4E4C524900000060}" {
+                      Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+                      Bold 1
+                     }
+                    }
+                    TextWidgetClass "{4E4C524900000061}" {
+                     Name "NLR_HeaderWeightLabel"
+                     Slot LayoutSlot "{4E4C524900000062}" {
+                      VerticalAlign 1
+                      Padding 0 0 8 0
+                     }
+                     Color 0.3325 0.3663 0.4287 1
+                     Text "WEIGHT"
+                     "Font Size" 13
+                     "Min Font Size" 13
+                     FontProperties FontProperties "{4E4C524900000063}" {
+                      Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+                     }
+                    }
+                    TextWidgetClass "{4E4C524900000064}" {
+                     Name "NLR_HeaderWeight"
+                     Slot LayoutSlot "{4E4C524900000065}" {
+                      VerticalAlign 1
+                      Padding 0 0 0 0
+                     }
+                     Color 0.807 0.8388 0.8796 1
+                     Text "0.0 kg"
+                     "Font Size" 18
+                     "Min Font Size" 18
+                     FontProperties FontProperties "{4E4C524900000066}" {
+                      Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+                      Bold 1
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+                OverlayWidgetClass "{4E4C5249000000B0}" {
+                 Name "NLR_QuickBar"
+                 Slot OverlayWidgetSlot "{4E4C5249000000B1}" {
+                  HorizontalAlign 1
+                  VerticalAlign 2
+                  Padding 0 0 0 10
+                 }
+                 "Z Order" 10
+                 "Left rule" Explicit
+                 "Left target" "StorageLootSlot"
+                 "Right rule" Explicit
+                 "Right target" "StorageGrid"
+                 "Up rule" Explicit
+                 "Up target" "NLR_EquipmentRing"
+                 "Down rule" Stop
+                 {
+                  BlurWidgetClass "{4E4C5249000000B2}" {
+                   Name "NLR_QuickBarBlur"
+                   Slot OverlayWidgetSlot "{4E4C5249000000B3}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Intensity 0.3
+                  }
+                  ImageWidgetClass "{4E4C5249000000B4}" {
+                   Name "NLR_QuickBarGlass"
+                   Slot OverlayWidgetSlot "{4E4C5249000000B5}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 1 1 1 1
+                   Texture "{A3118663E5BD09DA}UI/Textures/Inventory/NLR_GlassPanelFill.edds"
+                   Image ""
+                   Size 1 1
+                  }
+                  ImageWidgetClass "{4E4C5249000000B6}" {
+                   Name "NLR_QuickBarEdge"
+                   Slot OverlayWidgetSlot "{4E4C5249000000B7}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Opacity 0.14
+                   Color 1 1 1 1
+                   Texture "{AF857A191609BD6E}UI/Textures/Inventory/NLR_GlassPanelEdge.edds"
+                   Image ""
+                   Size 1 1
+                  }
+                  ImageWidgetClass "{4E4C5249000000B8}" {
+                   Name "NLR_QuickBarAccent"
+                   Slot OverlayWidgetSlot "{4E4C5249000000B9}" {
+                    HorizontalAlign 3
+                    VerticalAlign 0
+                    Padding 12 0 12 0
+                   }
+                   Color 1 1 1 1
+                   Texture "{166E0B91F7651AD8}UI/Textures/Inventory/NLR_InvGradientStrip.edds"
+                   Image ""
+                   Size 1 2
+                  }
+                  HorizontalLayoutWidgetClass "{4E4C5249000000BC}" {
+                   Name "NLR_QuickBarRow"
+                   Slot OverlayWidgetSlot "{4E4C5249000000BD}" {
+                    HorizontalAlign 1
+                    VerticalAlign 1
+                    Padding 10 8 10 8
+                   }
+                   {
+                    SizeLayoutWidgetClass "{4E4C5249000000BE}" {
+                     Name "NLR_WeaponBarSize"
+                     Slot LayoutSlot "{4E4C5249000000BF}" {
+                      VerticalAlign 1
+                     }
+                     AllowWidthOverride 1
+                     WidthOverride 400
+                     AllowHeightOverride 1
+                     HeightOverride 80
+                     {
+                      OverlayWidgetClass "{4E4C5249000000C0}" {
+                       Name "NLR_WeaponBarSlots"
+                       Slot AlignableSlot "{4E4C5249000000C1}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+                VerticalLayoutWidgetClass "{611098D6BE66F193}" {
+                 Prefab "{611098D6BE66F193}"
+                 Slot OverlayWidgetSlot "{611098D6BE66F1C9}" {
+                  VerticalAlign 2
+                  Padding 4 4 4 120
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  ButtonWidgetClass "{60DCC8DF2787CCB6}" {
+   Prefab "{60DCC8DF2787CCB6}"
+   {
+    FrameWidgetClass "{5650ED43FC2CBBCB}" {
+     Prefab "{5650ED43FC2CBBCB}"
+     {
+      ImageWidgetClass "{5646AE21F3519833}" {
+       Prefab "{5646AE21F3519833}"
+       Color 0.3916 0.0908 0.9301 1
+      }
+     }
+    }
+   }
+  }
+ }
+}

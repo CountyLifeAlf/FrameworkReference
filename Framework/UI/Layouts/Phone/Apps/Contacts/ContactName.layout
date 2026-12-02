@@ -1,0 +1,307 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  SizeLayoutWidgetClass "{5518C0A1E0000001}" {
+   Name "cardSizer"
+   Slot FrameWidgetSlot "{5518C0A1E0000002}" {
+    Anchor 0.5 0.5 0.5 0.5
+    OffsetLeft 0
+    OffsetTop 0
+    SizeX 100
+    OffsetRight -100
+    SizeY 30
+    OffsetBottom -30
+    Alignment 0.5 0.5
+    SizeToContent 1
+   }
+   "Z Order" 2
+   AllowWidthOverride 1
+   WidthOverride 560
+   {
+    OverlayWidgetClass "{5518C0A1E0000003}" {
+     Name "cardRoot"
+     Slot AlignableSlot "{5518C0A1E0000004}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      BlurWidgetClass "{5518C0A1E0000005}" {
+       Name "cardBlur"
+       Slot OverlayWidgetSlot "{5518C0A1E0000006}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Intensity 0.3
+      }
+      ImageWidgetClass "{5518C0A1E0000007}" {
+       Name "cardBg"
+       Slot OverlayWidgetSlot "{5518C0A1E0000008}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 1 1 1 1
+       Texture "{5ABA4E111E2481F8}UI/Textures/Respawn/NLR_MotdCardFill.edds"
+       Image ""
+       Size 1 1
+      }
+      ImageWidgetClass "{5518C0A1E0000009}" {
+       Name "cardFrame"
+       Slot OverlayWidgetSlot "{5518C0A1E000000A}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 1 1 1 1
+       Texture "{7DEBEBEAFD678C25}UI/Textures/Respawn/NLR_MotdCardFrame.edds"
+       Image ""
+       Size 1 1
+      }
+      VerticalLayoutWidgetClass "{5518C0A1E000000B}" {
+       Name "cardContent"
+       Slot OverlayWidgetSlot "{5518C0A1E000000C}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 28 24 28 26
+       }
+       {
+        TextWidgetClass "{5518C0A1E000000D}" {
+         Name "headerTitle"
+         Slot LayoutSlot "{5518C0A1E000000E}" {
+          Padding 0 0 0 10
+         }
+         Color 1 1 1 1
+         Text "ADD CONTACT"
+         "Font Size" 30
+         "Min Font Size" 30
+         FontProperties FontProperties "{5518C0A1E000000F}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+        SizeLayoutWidgetClass "{5518C0A1E0000010}" {
+         Name "headerDividerSizer"
+         Slot LayoutSlot "{5518C0A1E0000011}" {
+          HorizontalAlign 3
+          Padding 0 0 0 14
+         }
+         AllowHeightOverride 1
+         HeightOverride 3
+         {
+          ImageWidgetClass "{5518C0A1E0000012}" {
+           Name "headerDivider"
+           Slot AlignableSlot "{5518C0A1E0000013}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 1 1 1 1
+           Texture "{166E0B91F7651AD8}UI/Textures/Inventory/NLR_InvGradientStrip.edds"
+           Image ""
+           Size 1 1
+          }
+         }
+        }
+        TextWidgetClass "{5518C0A1E0000014}" {
+         Name "numberText"
+         Slot LayoutSlot "{5518C0A1E0000015}" {
+          Padding 0 0 0 4
+         }
+         Color 0.807 0.8388 0.8796 1
+         Text "Number: 0"
+         "Font Size" 18
+         "Min Font Size" 18
+         FontProperties FontProperties "{5518C0A1E0000016}" {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+         }
+        }
+        TextWidgetClass "{5518C0A1E0000017}" {
+         Name "hintText"
+         Slot LayoutSlot "{5518C0A1E0000018}" {
+          Padding 0 0 0 16
+         }
+         Color 0.3325 0.3663 0.4287 1
+         Text "They will be asked to share their number."
+         "Font Size" 14
+         "Min Font Size" 14
+         FontProperties FontProperties "{5518C0A1E0000019}" {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+         }
+        }
+        TextWidgetClass "{5518C0A1E000001A}" {
+         Name "nameLabel"
+         Slot LayoutSlot "{5518C0A1E000001B}" {
+          Padding 0 0 0 6
+         }
+         Opacity 0.55
+         Color 1 1 1 1
+         Text "SAVE AS"
+         "Font Size" 11
+         "Min Font Size" 11
+         FontProperties FontProperties "{5518C0A1E000001C}" {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+         }
+        }
+        OverlayWidgetClass "{5518C0A1E000001D}" {
+         Name "nameWell"
+         Slot LayoutSlot "{5518C0A1E000001E}" {
+          HorizontalAlign 3
+          Padding 0 0 0 8
+         }
+         {
+          ImageWidgetClass "{5518C0A1E000001F}" {
+           Name "nameWellFill"
+           Slot OverlayWidgetSlot "{5518C0A1E0000020}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 1 1 1 1
+           Texture "{48F27A0C95A74FC5}UI/Textures/Inventory/NLR_GlassSlotFill.edds"
+           Image ""
+           Size 1 1
+          }
+          ImageWidgetClass "{5518C0A1E0000021}" {
+           Name "nameWellEdge"
+           Slot OverlayWidgetSlot "{5518C0A1E0000022}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 1 1 1 1
+           Texture "{446686766613FB71}UI/Textures/Inventory/NLR_GlassSlotEdge.edds"
+           Image ""
+           Size 1 1
+          }
+          ButtonWidgetClass "{5518C0A1E0000023}" : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+           Name "NameEditBox"
+           Slot OverlayWidgetSlot "{5518C0A1E0000024}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+            Padding 8 0 8 0
+           }
+           Color 0.0078 0.0118 0.0157 0
+           components {
+            SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+             m_bUseLabel 0
+             m_sLabel ""
+             m_fSizeWithoutLabel 100
+             m_BackgroundDefault 0 0 0 0
+             m_BackgroundInteracting 0.109 0.109 0.109 0.4
+            }
+           }
+           {
+            VerticalLayoutWidgetClass "{5AA4D27F39EB2514}" {
+             Prefab "{5AA4D27F39EB2514}"
+             {
+              SizeLayoutWidgetClass "{5538C205B27B0F5D}" {
+               Prefab "{5538C205B27B0F5D}"
+               {
+                OverlayWidgetClass "{55367D8E531FD623}" {
+                 Prefab "{55367D8E531FD623}"
+                 {
+                  HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+                   Prefab "{55367D8E4592BC6E}"
+                   Slot OverlayWidgetSlot "{55367D8E4592B383}" {
+                    Padding 0 8 0 8
+                   }
+                   {
+                    OverlayWidgetClass "{5538C2059A570E94}" {
+                     Prefab "{5538C2059A570E94}"
+                     {
+                      HorizontalLayoutWidgetClass "{58D095EE846E2B93}" {
+                       Prefab "{58D095EE846E2B93}"
+                       {
+                        EditBoxWidgetClass "{5538C2058B18F877}" {
+                         Prefab "{5538C2058B18F877}"
+                         components {
+                          EditBoxFilterComponent "{5538D70DF38310BC}" {
+                           m_iCharacterLimit 32
+                          }
+                         }
+                         text ""
+                         "Font Size" 24
+                         "Placeholder text" "Contact name"
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        TextWidgetClass "{5518C0A1E0000025}" {
+         Name "errorText"
+         Slot LayoutSlot "{5518C0A1E0000026}" {
+          Padding 0 0 0 4
+         }
+         Color 0.9047 0.6308 0.159 1
+         Text ""
+         "Font Size" 14
+         "Min Font Size" 14
+         FontProperties FontProperties "{5518C0A1E0000027}" {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+         }
+        }
+        HorizontalLayoutWidgetClass "{5518C0A1E0000028}" {
+         Name "actionBar"
+         Slot LayoutSlot "{5518C0A1E0000029}" {
+          HorizontalAlign 3
+          Padding 0 14 0 0
+         }
+         {
+          OverlayWidgetClass "{5518C0A1E000002A}" : "{C001D00DCAFE2000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Secondary.layout" {
+           Name "CancelButtonRoot"
+           Slot LayoutSlot "{5518C0A1E000002B}" {
+            SizeMode Fill
+            FillWeight 0.4
+            Padding 0 0 4 0
+           }
+           {
+            ButtonWidgetClass "{C001D00DCAFE0020}" {
+             Prefab "{C001D00DCAFE0020}"
+             Name "CancelButton"
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuBack"
+               m_sLabel "Cancel"
+               m_iHeightInPixel 44
+              }
+             }
+            }
+           }
+          }
+          OverlayWidgetClass "{5518C0A1E000002C}" : "{C001D00DCAFE1000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Primary.layout" {
+           Name "ConfirmButtonRoot"
+           Slot LayoutSlot "{5518C0A1E000002D}" {
+            SizeMode Fill
+            FillWeight 0.6
+            Padding 4 0 0 0
+           }
+           {
+            ButtonWidgetClass "{C001D00DCAFE0020}" {
+             Prefab "{C001D00DCAFE0020}"
+             Name "ConfirmButton"
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuSelectHold"
+               m_sLabel "Send Request"
+               m_iHeightInPixel 44
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

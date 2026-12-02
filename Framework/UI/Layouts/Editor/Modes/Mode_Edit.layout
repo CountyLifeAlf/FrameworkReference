@@ -1,0 +1,90 @@
+FrameWidgetClass {
+ {
+  HorizontalLayoutWidgetClass "{69FE6E878075AA4C}" {
+   Prefab "{69FE6E878075AA4C}"
+   {
+    VerticalLayoutWidgetClass "{59DA9581A52B717A}" {
+     Prefab "{59DA9581A52B717A}"
+     {
+      VerticalLayoutWidgetClass "{59DA95824A9BAF35}" {
+       Prefab "{59DA95824A9BAF35}"
+       {
+        SizeLayoutWidgetClass "{5D993AA2DC07D0D8}" {
+         Prefab "{5D993AA2DC07D0D8}"
+         "Is Enabled" 0
+         "Is Visible" 0
+         {
+          OverlayWidgetClass "{5A08AEBCD87D0476}" {
+           Prefab "{5A08AEBCD87D0476}"
+           "Is Enabled" 0
+           "Is Visible" 0
+           {
+            HorizontalLayoutWidgetClass "{5A08AEBCD87D0471}" {
+             Prefab "{5A08AEBCD87D0471}"
+             "Is Enabled" 0
+             "Is Visible" 0
+             {
+              ButtonWidgetClass "{5A08AEBCD87D0472}" {
+               Prefab "{5A08AEBCD87D0472}"
+               "Is Enabled" 0
+               "Is Visible" 0
+              }
+              SizeLayoutWidgetClass "{5A08AEBCD87D044C}" {
+               Prefab "{5A08AEBCD87D044C}"
+               "Is Enabled" 0
+               "Is Visible" 0
+              }
+              ButtonWidgetClass "{5A08AEBCD87D0443}" {
+               Prefab "{5A08AEBCD87D0443}"
+               "Is Enabled" 0
+               "Is Visible" 0
+              }
+             }
+            }
+            SizeLayoutWidgetClass "{5A08AEBCD87D045D}" {
+             Prefab "{5A08AEBCD87D045D}"
+             "Is Enabled" 0
+             "Is Visible" 0
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+    VerticalLayoutWidgetClass "{59DA958159653B6A}" {
+     Prefab "{59DA958159653B6A}"
+     {
+      SizeLayoutWidgetClass "{59DA95820241AA8C}" {
+       Prefab "{59DA95820241AA8C}"
+       "Is Visible" 0
+      }
+      HorizontalLayoutWidgetClass "{61149C37B0378C86}" {
+       Prefab "{61149C37B0378C86}"
+       "Is Enabled" 0
+       "Is Visible" 0
+       {
+        OverlayWidgetClass "{59E48BA004F5E857}" {
+         Prefab "{59E48BA004F5E857}"
+         "Is Enabled" 0
+         "Is Visible" 0
+        }
+       }
+      }
+     }
+    }
+    VerticalLayoutWidgetClass "{59DA9581B7F310F1}" {
+     Prefab "{59DA9581B7F310F1}"
+     {
+      HorizontalLayoutWidgetClass "{5A086B43DC05421B}" {
+       Prefab "{5A086B43DC05421B}"
+       "Is Visible" 0
+      }
+     }
+    }
+   }
+  }
+ }
+}

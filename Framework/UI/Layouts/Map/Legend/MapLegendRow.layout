@@ -1,0 +1,197 @@
+VerticalLayoutWidgetClass {
+ Name "RowRoot"
+ Slot LayoutSlot {
+  HorizontalAlign 3
+ }
+ {
+  ButtonWidgetClass {
+   Name "RowButton"
+   Slot LayoutSlot {
+    HorizontalAlign 3
+   }
+   components {
+    RL_MapLegendItemComponent {
+    }
+   }
+   style blank
+   {
+    SizeLayoutWidgetClass {
+     Name "RowSizer"
+     Slot ButtonWidgetSlot {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     AllowHeightOverride 1
+     HeightOverride 40
+     {
+      OverlayWidgetClass {
+       Name "RowContent"
+       Slot AlignableSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        ImageWidgetClass {
+         Name "RowFocus"
+         Slot OverlayWidgetSlot {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         "Is Visible" 0
+         Color 1 1 1 1
+         Texture "{1970E17FC8199104}UI/Textures/MapLegend/legend_focus_row.edds"
+         Image ""
+        }
+        HorizontalLayoutWidgetClass {
+         Name "RowLine"
+         Slot OverlayWidgetSlot {
+          HorizontalAlign 3
+          VerticalAlign 3
+          Padding 4 0 8 0
+         }
+         {
+          ButtonWidgetClass {
+           Name "RowExpand"
+           Slot LayoutSlot {
+            VerticalAlign 1
+            Padding 0 0 4 0
+           }
+           components {
+            RL_MapLegendItemComponent {
+            }
+           }
+           style blank
+           {
+            SizeLayoutWidgetClass {
+             Name "RowExpandSizer"
+             Slot ButtonWidgetSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             AllowWidthOverride 1
+             WidthOverride 26
+             AllowHeightOverride 1
+             HeightOverride 26
+             {
+              OverlayWidgetClass {
+               Name "RowExpandBox"
+               Slot AlignableSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               {
+                ImageWidgetClass {
+                 Name "RowChevron"
+                 Slot OverlayWidgetSlot {
+                  HorizontalAlign 1
+                  VerticalAlign 1
+                 }
+                 Color 0.3325 0.3663 0.4287 1
+                 Texture "{D0E6227FF62E1CF1}UI/Textures/MapLegend/legend_chevron.edds"
+                 Image ""
+                 Size 14 14
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+          ImageWidgetClass {
+           Name "RowIcon"
+           Slot LayoutSlot {
+            VerticalAlign 1
+            Padding 0 0 11 0
+           }
+           Color 1 1 1 1
+           Image ""
+           Size 25 25
+          }
+          TextWidgetClass {
+           Name "RowName"
+           Slot LayoutSlot {
+            VerticalAlign 1
+            SizeMode Fill
+           }
+           Color 0.8070 0.8388 0.8796 1
+           Text "Category"
+           "Font Size" 16
+           "Min Font Size" 16
+           FontProperties FontProperties {
+            Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+           }
+          }
+          ImageWidgetClass {
+           Name "RowEye"
+           Slot LayoutSlot {
+            VerticalAlign 1
+            Padding 0 0 8 0
+           }
+           "Is Visible" 0
+           Color 0.1046 0.1195 0.1500 1
+           Texture "{913EF121BAAA1A26}UI/Textures/MapLegend/legend_eye_off.edds"
+           Image ""
+           Size 18 18
+          }
+          OverlayWidgetClass {
+           Name "Badge"
+           Slot LayoutSlot {
+            VerticalAlign 1
+            Padding 0 0 10 0
+           }
+           {
+            ImageWidgetClass {
+             Name "BadgeBg"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 1
+              VerticalAlign 1
+             }
+             Color 1.0000 1.0000 1.0000 0.07
+             Texture "{AD390930B1960E6F}UI/Textures/MapLegend/legend_badge.edds"
+             Image ""
+             Size 36 22
+            }
+            TextWidgetClass {
+             Name "BadgeText"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 1
+              VerticalAlign 1
+             }
+             Color 0.3325 0.3663 0.4287 1
+             Text "0"
+             "Font Size" 12
+             "Min Font Size" 12
+             FontProperties FontProperties {
+              Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+             }
+            }
+           }
+          }
+          ImageWidgetClass {
+           Name "RowCheck"
+           Slot LayoutSlot {
+            VerticalAlign 1
+           }
+           Color 1 1 1 1
+           Texture "{C83B0150CE5493A9}UI/Textures/MapLegend/legend_check_off.edds"
+           Image ""
+           Size 20 20
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  VerticalLayoutWidgetClass {
+   Name "Places"
+   Slot LayoutSlot {
+    HorizontalAlign 3
+    Padding 30 0 0 4
+   }
+   "Is Visible" 0
+  }
+ }
+}

@@ -1,0 +1,140 @@
+FrameWidgetClass {
+ Name "BreakingNews"
+ "Z Order" 100
+ {
+  ImageWidgetClass "{7C4B344BE177CC50}" {
+   Name "badge"
+   Slot FrameWidgetSlot "{EF0E4D40C59ADAD3}" {
+    Anchor 0.5 0 0.5 0
+    PositionX -231
+    OffsetLeft -231
+    PositionY 24
+    OffsetTop 24
+    SizeX 462
+    OffsetRight -231
+    SizeY 126
+    OffsetBottom -150
+   }
+   "Z Order" 50
+   Color 1 1 1 1
+   Texture "{8E8D2607D047BE8B}UI/Textures/HUD/BreakingNews/NLR_BreakingNewsBadge.edds"
+   Image ""
+  }
+  FrameWidgetClass "{1B50741D3DB3A44A}" {
+   Name "lowerThird"
+   Slot FrameWidgetSlot "{87BE5E7784F67183}" {
+    Anchor 0 1 1 1
+    PositionX 0
+    OffsetLeft 0
+    PositionY -176
+    OffsetTop -176
+    SizeX 0
+    OffsetRight 0
+    SizeY 176
+    OffsetBottom 0
+   }
+   "Z Order" 50
+   {
+    ImageWidgetClass "{D5F2EFEA098FA3B3}" {
+     Name "barLeft"
+     Slot FrameWidgetSlot "{CFBB8E159B2EDA35}" {
+      Anchor 0 0 0 1
+      PositionX 0
+      OffsetLeft 0
+      OffsetTop 0
+      SizeX 468
+      OffsetRight -468
+      OffsetBottom 0
+     }
+     "Z Order" 1
+     Color 1 1 1 1
+     Texture "{E2709E406D79F22F}UI/Textures/HUD/BreakingNews/NLR_BreakingNewsBarLeft.edds"
+     Image ""
+    }
+    ImageWidgetClass "{8AACF302516CA675}" {
+     Name "barMid"
+     Slot FrameWidgetSlot "{6FC9A9E9B502E7A5}" {
+      Anchor 0 0 1 1
+      PositionX 467
+      OffsetLeft 467
+      OffsetTop 0
+      SizeX -638
+      OffsetRight 171
+      OffsetBottom 0
+     }
+     Color 1 1 1 1
+     Texture "{24BC1AFB882C5C66}UI/Textures/HUD/BreakingNews/NLR_BreakingNewsBarMid.edds"
+     Image ""
+    }
+    ImageWidgetClass "{B82C2E7C18BE8417}" {
+     Name "barRight"
+     Slot FrameWidgetSlot "{BDC2A415D9866D99}" {
+      Anchor 1 0 1 1
+      PositionX -172
+      OffsetLeft -172
+      OffsetTop 0
+      SizeX 172
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     "Z Order" 1
+     Color 1 1 1 1
+     Texture "{9044E961A503E782}UI/Textures/HUD/BreakingNews/NLR_BreakingNewsBarRight.edds"
+     Image ""
+    }
+    TextWidgetClass "{330F29D7A2D360DC}" {
+     Name "warning"
+     Slot FrameWidgetSlot "{C4A77A830E04D6B9}" {
+      Anchor 0 0 1 0
+      PositionX 470
+      OffsetLeft 470
+      PositionY 56
+      OffsetTop 56
+      SizeX -650
+      OffsetRight 180
+      SizeY 36
+      OffsetBottom -92
+     }
+     "Z Order" 2
+     Color 1 1 1 1
+     Text "DO NOT INTERFERE IN MAJOR CRIMES - IT IS A FEDERAL OFFENSE"
+     "Font Size" 22
+     "Min Font Size" 22
+     "Horizontal Alignment" Left
+     "Vertical Alignment" Center
+     FontProperties FontProperties "{F1D7DE4063910ABB}" {
+      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+      ShadowSize 6
+      ShadowOffset 0 2
+     }
+    }
+    TextWidgetClass "{8D7AA3CE4E08936E}" {
+     Name "headline"
+     Slot FrameWidgetSlot "{D8DDF56BFB300899}" {
+      Anchor 0 0 1 0
+      PositionX 206
+      OffsetLeft 206
+      PositionY 101
+      OffsetTop 101
+      SizeX -246
+      OffsetRight 40
+      SizeY 70
+      OffsetBottom -171
+     }
+     "Z Order" 2
+     Color 1 1 1 1
+     Text "BREAKING NEWS"
+     "Font Size" 48
+     "Min Font Size" 48
+     "Horizontal Alignment" Left
+     "Vertical Alignment" Center
+     FontProperties FontProperties "{B6A5AA6F2B68C727}" {
+      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+      ShadowSize 10
+      ShadowOffset 0 3
+     }
+    }
+   }
+  }
+ }
+}

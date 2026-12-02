@@ -1,0 +1,75 @@
+OverlayWidgetClass : "{703ABED1095791F4}UI/layouts/HUD/NameTag/NameTag.layout" {
+ {
+  HorizontalLayoutWidgetClass "{65C8372FD6C96115}" {
+   Name "HorizontalLayoutTop"
+   Slot OverlayWidgetSlot "{65C8372E9A8272BD}" {
+   }
+   {
+    FrameWidgetClass "{65C8372FD6C96114}" {
+     Name "NarcosLogo"
+     Slot LayoutSlot "{65C83724D05FD9AF}" {
+      HorizontalAlign 0
+      VerticalAlign 1
+     }
+     {
+      ImageWidgetClass "{65C8372FD6C9610B}" {
+       Name "iconNarcos"
+       Slot FrameWidgetSlot "{65C83722B6BDF5F5}" {
+        Anchor 0.5 0 0.5 0
+        PositionX -15
+        OffsetLeft -15
+        PositionY -45
+        OffsetTop -45
+        SizeX 30
+        OffsetRight -15
+        SizeY 30
+        OffsetBottom 15
+       }
+       Texture "{A396563FE005983C}Assets/UI/narcos.edds"
+       Size 1 1
+      }
+     }
+    }
+   }
+  }
+  HorizontalLayoutWidgetClass "{00000000490622C6}" {
+   Prefab "{00000000490622C6}"
+   {
+    FrameWidgetClass "{614EF40E0273E962}" {
+     Prefab "{614EF40E0273E962}"
+     "Is Visible" 0
+     {
+      ImageWidgetClass "{614EF40E0273E961}" {
+       Prefab "{614EF40E0273E961}"
+       "Is Visible" 0
+      }
+      ImageWidgetClass "{614EF40E0273E96F}" {
+       Prefab "{614EF40E0273E96F}"
+       "Is Visible" 0
+      }
+     }
+    }
+    FrameWidgetClass "{00000000BD5E5CB4}" {
+     Prefab "{00000000BD5E5CB4}"
+     {
+      TextWidgetClass "{000000003DEE4CFF}" {
+       Prefab "{000000003DEE4CFF}"
+       "Font Size" 12
+       "Min Font Size" 12
+      }
+     }
+    }
+    FrameWidgetClass "{55E0813E4A103125}" {
+     Prefab "{55E0813E4A103125}"
+     "Is Visible" 0
+     {
+      ImageWidgetClass "{00000000559BABFA}" {
+       Prefab "{00000000559BABFA}"
+       "Is Visible" 0
+      }
+     }
+    }
+   }
+  }
+ }
+}

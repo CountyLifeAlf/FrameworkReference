@@ -1,0 +1,2303 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  ImageWidgetClass "{6A1C700000000024}" {
+   Name "dimBg"
+   Slot FrameWidgetSlot "{6A1C700000000025}" {
+    Anchor 0 0 1 1
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Color 0 0.0009 0.0024 0.55
+  }
+  SizeLayoutWidgetClass "{6A1C700000000026}" {
+   Name "windowSizer"
+   Slot FrameWidgetSlot "{6A1C700000000027}" {
+    Anchor 0.5 0.5 0.5 0.5
+    OffsetLeft 0
+    OffsetTop 0
+    SizeX 100
+    OffsetRight -100
+    SizeY 30
+    OffsetBottom -30
+    Alignment 0.5 0.5
+    SizeToContent 1
+   }
+   "Z Order" 2
+   AllowWidthOverride 1
+   WidthOverride 1240
+   AllowHeightOverride 1
+   HeightOverride 820
+   {
+    OverlayWidgetClass "{6A1C700000000028}" {
+     Name "window"
+     Slot AlignableSlot "{6A1C700000000029}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      ImageWidgetClass "{6A1C70000000002A}" {
+       Name "windowBorder"
+       Slot OverlayWidgetSlot "{6A1C70000000002B}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.016 0.0409 0.1022 1
+      }
+      ImageWidgetClass "{6A1C70000000002C}" {
+       Name "windowBg"
+       Slot OverlayWidgetSlot "{6A1C70000000002D}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 2 2 2 2
+       }
+       Color 0.0024 0.007 0.016 0.98
+      }
+      VerticalLayoutWidgetClass "{6A1C70000000002E}" {
+       Name "windowContent"
+       Slot OverlayWidgetSlot "{6A1C70000000002F}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 2 2 2 2
+       }
+       {
+        SizeLayoutWidgetClass "{6A1C700000000030}" {
+         Name "headerSizer"
+         Slot LayoutSlot "{6A1C700000000031}" {
+          HorizontalAlign 3
+         }
+         AllowHeightOverride 1
+         HeightOverride 112
+         {
+          OverlayWidgetClass "{6A1C700000000032}" {
+           Name "header"
+           Slot AlignableSlot "{6A1C700000000033}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           {
+            ImageWidgetClass "{6A1C700000000034}" {
+             Name "headerBg"
+             Slot OverlayWidgetSlot "{6A1C700000000035}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 0.0015 0.0037 0.008 1
+            }
+            HorizontalLayoutWidgetClass "{6A1C700000000036}" {
+             Name "headerRow"
+             Slot OverlayWidgetSlot "{6A1C700000000037}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 22 12 18 12
+             }
+             {
+              SizeLayoutWidgetClass "{6A1C700000000038}" {
+               Name "iconSizer"
+               Slot LayoutSlot "{6A1C700000000039}" {
+                VerticalAlign 1
+               }
+               AllowWidthOverride 1
+               WidthOverride 84
+               AllowHeightOverride 1
+               HeightOverride 84
+               {
+                ImageWidgetClass "{6A1C70000000003A}" {
+                 Name "headerIcon"
+                 Slot AlignableSlot "{6A1C70000000003B}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0.8879 0.5395 0.0296 1
+                 Texture "{0A09C46D79C6D698}UI/Imagesets/MapMarkers/mapMarkerIcons.imageset"
+                 Image "OIL_PUMP"
+                }
+               }
+              }
+              VerticalLayoutWidgetClass "{6A1C70000000003C}" {
+               Name "titleBlock"
+               Slot LayoutSlot "{6A1C70000000003D}" {
+                VerticalAlign 1
+                Padding 20 0 0 0
+                SizeMode Fill
+                FillWeight 1
+               }
+               {
+                TextWidgetClass "{6A1C70000000003E}" {
+                 Name "headerTitle"
+                 Slot LayoutSlot "{6A1C70000000003F}" {
+                 }
+                 Color 1 1 1 1
+                 Text "TANK STORAGE"
+                 "Font Size" 44
+                 "Min Font Size" 44
+                 FontProperties FontProperties "{6A1C700000000001}" {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+                TextWidgetClass "{6A1C700000000040}" {
+                 Name "headerSubtitle"
+                 Slot LayoutSlot "{6A1C700000000041}" {
+                  Padding 0 2 0 0
+                 }
+                 Color 0.8879 0.5395 0.0296 1
+                 Text "OIL TANK"
+                 "Font Size" 21
+                 "Min Font Size" 21
+                 FontProperties FontProperties "{6A1C700000000002}" {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+               }
+              }
+              VerticalLayoutWidgetClass "{6A1C700000000042}" {
+               Name "headerRight"
+               Slot LayoutSlot "{6A1C700000000043}" {
+                VerticalAlign 1
+                Padding 0 0 18 0
+               }
+               {
+                TextWidgetClass "{6A1C700000000044}" {
+                 Name "headerStatus"
+                 Slot LayoutSlot "{6A1C700000000045}" {
+                  HorizontalAlign 2
+                 }
+                 Color 0.7157 0.7682 0.8388 1
+                 Text "IDLE"
+                 "Font Size" 17
+                 "Min Font Size" 17
+                 FontProperties FontProperties "{6A1C700000000003}" {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+                TextWidgetClass "{6A1C700000000046}" {
+                 Name "headerNote"
+                 Slot LayoutSlot "{6A1C700000000047}" {
+                  HorizontalAlign 2
+                  Padding 0 6 0 0
+                 }
+                 Color 0.2623 0.3372 0.4621 1
+                 Text "LIQUID STORAGE"
+                 "Font Size" 15
+                 "Min Font Size" 15
+                 FontProperties FontProperties "{6A1C700000000004}" {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+               }
+              }
+              SizeLayoutWidgetClass "{6A1C700000000048}" {
+               Name "CloseXSizer"
+               Slot LayoutSlot "{6A1C700000000049}" {
+                VerticalAlign 0
+               }
+               AllowWidthOverride 1
+               WidthOverride 42
+               AllowHeightOverride 1
+               HeightOverride 42
+               {
+                ButtonWidgetClass "{6A1C70000000004A}" {
+                 Name "CloseX"
+                 Slot AlignableSlot "{6A1C70000000004B}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 components {
+                  SCR_ModularButtonComponent "{6A1C70000000004C}" {
+                   m_aEffects {
+                    SCR_ButtonEffectColor "{6A1C70000000004D}" {
+                     m_eEvents 6144
+                     m_sWidgetName "CloseXFocusFill"
+                     m_fAnimationTime 0.1
+                     m_cFocusGained 1 1 1 0.22
+                     m_cFocusLost 0 0 0 0
+                    }
+                   }
+                   m_bFocusOnMouseEnter 1
+                  }
+                 }
+                 style blank
+                 "no focus" 1
+                 {
+                  OverlayWidgetClass "{6A1C70000000004E}" {
+                   Slot ButtonWidgetSlot "{6A1C70000000004F}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   {
+                    ImageWidgetClass "{6A1C700000000050}" {
+                     Name "CloseXBg"
+                     Slot OverlayWidgetSlot "{6A1C700000000051}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     Color 0.0056 0.016 0.0423 1
+                     Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                     Image ""
+                     Size 1 1
+                    }
+                    ImageWidgetClass "{6A1C700000000052}" {
+                     Name "CloseXFocusFill"
+                     Slot OverlayWidgetSlot "{6A1C700000000053}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     Color 0 0 0 0
+                     Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                     Image ""
+                     Size 1 1
+                    }
+                    TextWidgetClass "{6A1C700000000054}" {
+                     Name "CloseXText"
+                     Slot OverlayWidgetSlot "{6A1C700000000055}" {
+                      HorizontalAlign 1
+                      VerticalAlign 1
+                     }
+                     Color 1 1 1 1
+                     Text "X"
+                     "Font Size" 22
+                     "Min Font Size" 22
+                     FontProperties FontProperties "{6A1C700000000005}" {
+                      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass "{6A1C700000000056}" {
+         Name "headerLineSizer"
+         Slot LayoutSlot "{6A1C700000000057}" {
+          HorizontalAlign 3
+         }
+         AllowHeightOverride 1
+         HeightOverride 2
+         {
+          ImageWidgetClass "{6A1C700000000058}" {
+           Name "headerLine"
+           Slot AlignableSlot "{6A1C700000000059}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Opacity 0.7
+           Color 0.8879 0.5395 0.0296 1
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{6A1C70000000005A}" {
+         Name "storagePage"
+         Slot LayoutSlot "{6A1C70000000005B}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+          Padding 14 14 14 0
+          SizeMode Fill
+          FillWeight 1
+         }
+         {
+          OverlayWidgetClass "{6A1C70000000005C}" {
+           Name "sourcePanel"
+           Slot LayoutSlot "{6A1C70000000005D}" {
+            VerticalAlign 3
+            Padding 0 0 0 0
+            SizeMode Fill
+            FillWeight 0.46
+           }
+           {
+            ImageWidgetClass "{6A1C70000000005E}" {
+             Name "sourcePanelBorder"
+             Slot OverlayWidgetSlot "{6A1C70000000005F}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 0.011 0.0273 0.0648 1
+            }
+            ImageWidgetClass "{6A1C700000000060}" {
+             Name "sourcePanelBg"
+             Slot OverlayWidgetSlot "{6A1C700000000061}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 1 1 1 1
+             }
+             Color 0.0033 0.0103 0.0252 1
+            }
+            VerticalLayoutWidgetClass "{6A1C700000000062}" {
+             Name "sourcePanelContent"
+             Slot OverlayWidgetSlot "{6A1C700000000063}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 18 12 18 14
+             }
+             {
+              HorizontalLayoutWidgetClass "{6A1C700000000064}" {
+               Name "sourcePanelTitleRow"
+               Slot LayoutSlot "{6A1C700000000065}" {
+                HorizontalAlign 3
+               }
+               {
+                TextWidgetClass "{6A1C700000000066}" {
+                 Name "sourcePanelTitle"
+                 Slot LayoutSlot "{6A1C700000000067}" {
+                  VerticalAlign 1
+                  SizeMode Fill
+                  FillWeight 1
+                 }
+                 Color 1 1 1 1
+                 Text "THIS TANK"
+                 "Font Size" 26
+                 "Min Font Size" 26
+                 FontProperties FontProperties "{6A1C700000000011}" {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+               }
+              }
+              SizeLayoutWidgetClass "{6A1C700000000068}" {
+               Name "sourcePanelDividerSizer"
+               Slot LayoutSlot "{6A1C700000000069}" {
+                HorizontalAlign 3
+                Padding 0 8 0 12
+               }
+               AllowHeightOverride 1
+               HeightOverride 1
+               {
+                ImageWidgetClass "{6A1C70000000006A}" {
+                 Name "sourcePanelDivider"
+                 Slot AlignableSlot "{6A1C70000000006B}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0.011 0.0273 0.0648 1
+                }
+               }
+              }
+              TextWidgetClass "{6A1C70000000006C}" {
+               Name "sourceName"
+               Slot LayoutSlot "{6A1C70000000006D}" {
+                HorizontalAlign 3
+               }
+               Color 0.8879 0.5395 0.0296 1
+               Text ""
+               "Font Size" 26
+               "Min Font Size" 26
+               Wrap 1
+               FontProperties FontProperties "{6A1C700000000006}" {
+                Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+               }
+              }
+              RichTextWidgetClass "{6A1C70000000006E}" {
+               Name "sourceStatus"
+               Slot LayoutSlot "{6A1C70000000006F}" {
+                HorizontalAlign 3
+                Padding 0 2 0 0
+               }
+               Color 1 1 1 1
+               Text ""
+               "Font Size" 16
+               "Min Font Size" 16
+               Wrap 1
+               FontProperties FontProperties "{6A1C700000000007}" {
+                Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+               }
+              }
+              SizeLayoutWidgetClass "{6A1C700000000070}" {
+               Name "sourceDivider1Sizer"
+               Slot LayoutSlot "{6A1C700000000071}" {
+                HorizontalAlign 3
+                Padding 0 10 0 10
+               }
+               AllowHeightOverride 1
+               HeightOverride 1
+               {
+                ImageWidgetClass "{6A1C700000000072}" {
+                 Name "sourceDivider1"
+                 Slot AlignableSlot "{6A1C700000000073}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0.011 0.0273 0.0648 1
+                }
+               }
+              }
+              VerticalLayoutWidgetClass "{6A1C700000000074}" {
+               Name "srcOilMeter"
+               Slot LayoutSlot "{6A1C700000000075}" {
+                HorizontalAlign 3
+                Padding 0 0 0 12
+               }
+               {
+                HorizontalLayoutWidgetClass "{6A1C700000000076}" {
+                 Name "srcOilRow"
+                 Slot LayoutSlot "{6A1C700000000077}" {
+                  HorizontalAlign 3
+                  Padding 0 0 0 6
+                 }
+                 {
+                  TextWidgetClass "{6A1C700000000078}" {
+                   Name "srcOilLabel"
+                   Slot LayoutSlot "{6A1C700000000079}" {
+                    VerticalAlign 1
+                    SizeMode Fill
+                    FillWeight 1
+                   }
+                   Color 0.7157 0.7682 0.8388 1
+                   Text "OIL"
+                   "Font Size" 18
+                   "Min Font Size" 18
+                   FontProperties FontProperties "{6A1C700000000008}" {
+                    Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                   }
+                  }
+                  TextWidgetClass "{6A1C70000000007A}" {
+                   Name "srcOilAmount"
+                   Slot LayoutSlot "{6A1C70000000007B}" {
+                    VerticalAlign 1
+                   }
+                   Color 1 1 1 1
+                   Text "0 L"
+                   "Font Size" 18
+                   "Min Font Size" 18
+                   FontProperties FontProperties "{6A1C700000000009}" {
+                    Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                   }
+                  }
+                 }
+                }
+                SizeLayoutWidgetClass "{6A1C70000000007C}" {
+                 Name "srcOilBarSizer"
+                 Slot LayoutSlot "{6A1C70000000007D}" {
+                  HorizontalAlign 3
+                 }
+                 AllowHeightOverride 1
+                 HeightOverride 20
+                 {
+                  OverlayWidgetClass "{6A1C70000000007E}" {
+                   Name "srcOilTrack"
+                   Slot AlignableSlot "{6A1C70000000007F}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   {
+                    ImageWidgetClass "{6A1C700000000080}" {
+                     Name "srcOilTrackBorder"
+                     Slot OverlayWidgetSlot "{6A1C700000000081}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     Color 0.0194 0.0513 0.1144 1
+                    }
+                    ImageWidgetClass "{6A1C700000000082}" {
+                     Name "srcOilTrackBg"
+                     Slot OverlayWidgetSlot "{6A1C700000000083}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                      Padding 1 1 1 1
+                     }
+                     Color 0.0009 0.0027 0.006 1
+                    }
+                    HorizontalLayoutWidgetClass "{6A1C700000000084}" {
+                     Name "srcOilBarRow"
+                     Slot OverlayWidgetSlot "{6A1C700000000085}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                      Padding 2 2 2 2
+                     }
+                     {
+                      ImageWidgetClass "{6A1C700000000086}" {
+                       Name "srcOilBarFill"
+                       Slot LayoutSlot "{6A1C700000000087}" {
+                        VerticalAlign 3
+                        SizeMode Fill
+                        FillWeight 0.0001
+                       }
+                       Color 0.8879 0.5395 0.0296 1
+                      }
+                      SizeLayoutWidgetClass "{6A1C700000000088}" {
+                       Name "srcOilBarSpacer"
+                       Slot LayoutSlot "{6A1C700000000089}" {
+                        VerticalAlign 3
+                        SizeMode Fill
+                        FillWeight 1
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+              VerticalLayoutWidgetClass "{6A1C70000000008A}" {
+               Name "srcGasMeter"
+               Slot LayoutSlot "{6A1C70000000008B}" {
+                HorizontalAlign 3
+                Padding 0 0 0 12
+               }
+               {
+                HorizontalLayoutWidgetClass "{6A1C70000000008C}" {
+                 Name "srcGasRow"
+                 Slot LayoutSlot "{6A1C70000000008D}" {
+                  HorizontalAlign 3
+                  Padding 0 0 0 6
+                 }
+                 {
+                  TextWidgetClass "{6A1C70000000008E}" {
+                   Name "srcGasLabel"
+                   Slot LayoutSlot "{6A1C70000000008F}" {
+                    VerticalAlign 1
+                    SizeMode Fill
+                    FillWeight 1
+                   }
+                   Color 0.7157 0.7682 0.8388 1
+                   Text "GASOLINE"
+                   "Font Size" 18
+                   "Min Font Size" 18
+                   FontProperties FontProperties "{6A1C70000000000A}" {
+                    Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                   }
+                  }
+                  TextWidgetClass "{6A1C700000000090}" {
+                   Name "srcGasAmount"
+                   Slot LayoutSlot "{6A1C700000000091}" {
+                    VerticalAlign 1
+                   }
+                   Color 1 1 1 1
+                   Text "0 L"
+                   "Font Size" 18
+                   "Min Font Size" 18
+                   FontProperties FontProperties "{6A1C70000000000B}" {
+                    Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                   }
+                  }
+                 }
+                }
+                SizeLayoutWidgetClass "{6A1C700000000092}" {
+                 Name "srcGasBarSizer"
+                 Slot LayoutSlot "{6A1C700000000093}" {
+                  HorizontalAlign 3
+                 }
+                 AllowHeightOverride 1
+                 HeightOverride 20
+                 {
+                  OverlayWidgetClass "{6A1C700000000094}" {
+                   Name "srcGasTrack"
+                   Slot AlignableSlot "{6A1C700000000095}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   {
+                    ImageWidgetClass "{6A1C700000000096}" {
+                     Name "srcGasTrackBorder"
+                     Slot OverlayWidgetSlot "{6A1C700000000097}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     Color 0.0194 0.0513 0.1144 1
+                    }
+                    ImageWidgetClass "{6A1C700000000098}" {
+                     Name "srcGasTrackBg"
+                     Slot OverlayWidgetSlot "{6A1C700000000099}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                      Padding 1 1 1 1
+                     }
+                     Color 0.0009 0.0027 0.006 1
+                    }
+                    HorizontalLayoutWidgetClass "{6A1C70000000009A}" {
+                     Name "srcGasBarRow"
+                     Slot OverlayWidgetSlot "{6A1C70000000009B}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                      Padding 2 2 2 2
+                     }
+                     {
+                      ImageWidgetClass "{6A1C70000000009C}" {
+                       Name "srcGasBarFill"
+                       Slot LayoutSlot "{6A1C70000000009D}" {
+                        VerticalAlign 3
+                        SizeMode Fill
+                        FillWeight 0.0001
+                       }
+                       Color 0.8879 0.5395 0.0296 1
+                      }
+                      SizeLayoutWidgetClass "{6A1C70000000009E}" {
+                       Name "srcGasBarSpacer"
+                       Slot LayoutSlot "{6A1C70000000009F}" {
+                        VerticalAlign 3
+                        SizeMode Fill
+                        FillWeight 1
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+              TextWidgetClass "{6A1C7000000000A0}" {
+               Name "sourceCapacity"
+               Slot LayoutSlot "{6A1C7000000000A1}" {
+                HorizontalAlign 3
+               }
+               Color 0.2623 0.3372 0.4621 1
+               Text ""
+               "Font Size" 16
+               "Min Font Size" 16
+               FontProperties FontProperties "{6A1C70000000000C}" {
+                Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+               }
+              }
+              SizeLayoutWidgetClass "{6A1C7000000000A2}" {
+               Name "sourceDivider2Sizer"
+               Slot LayoutSlot "{6A1C7000000000A3}" {
+                HorizontalAlign 3
+                Padding 0 10 0 10
+               }
+               AllowHeightOverride 1
+               HeightOverride 1
+               {
+                ImageWidgetClass "{6A1C7000000000A4}" {
+                 Name "sourceDivider2"
+                 Slot AlignableSlot "{6A1C7000000000A5}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0.011 0.0273 0.0648 1
+                }
+               }
+              }
+              VerticalLayoutWidgetClass "{6A1C7000000000A6}" {
+               Name "liquidChoice"
+               Slot LayoutSlot "{6A1C7000000000A7}" {
+                HorizontalAlign 3
+                Padding 0 0 0 10
+               }
+               {
+                TextWidgetClass "{6A1C7000000000A8}" {
+                 Name "liquidChoiceLabel"
+                 Slot LayoutSlot "{6A1C7000000000A9}" {
+                  Padding 0 0 0 4
+                 }
+                 Color 0.7157 0.7682 0.8388 1
+                 Text "LIQUID TO MOVE"
+                 "Font Size" 17
+                 "Min Font Size" 17
+                 FontProperties FontProperties "{6A1C70000000000D}" {
+                  Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                 }
+                }
+                HorizontalLayoutWidgetClass "{6A1C7000000000AA}" {
+                 Name "liquidChoiceRow"
+                 Slot LayoutSlot "{6A1C7000000000AB}" {
+                  HorizontalAlign 3
+                 }
+                 {
+                  SizeLayoutWidgetClass "{6A1C7000000000AC}" {
+                   Name "OilChoiceSizer"
+                   Slot LayoutSlot "{6A1C7000000000AD}" {
+                    VerticalAlign 1
+                    Padding 0 0 8 0
+                    SizeMode Fill
+                    FillWeight 1
+                   }
+                   AllowHeightOverride 1
+                   HeightOverride 40
+                   {
+                    ButtonWidgetClass "{6A1C7000000000AE}" {
+                     Name "OilChoice"
+                     Slot AlignableSlot "{6A1C7000000000AF}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent "{6A1C7000000000B0}" {
+                       m_aEffects {
+                        SCR_ButtonEffectColor "{6A1C7000000000B1}" {
+                         m_eEvents 6144
+                         m_sWidgetName "OilChoiceFocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor "{6A1C7000000000B2}" {
+                         m_eEvents 6144
+                         m_sWidgetName "OilChoiceBorder"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass "{6A1C7000000000B3}" {
+                       Slot ButtonWidgetSlot "{6A1C7000000000B4}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass "{6A1C7000000000B5}" {
+                         Name "OilChoiceBorder"
+                         Slot OverlayWidgetSlot "{6A1C7000000000B6}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass "{6A1C7000000000B7}" {
+                         Name "OilChoiceBg"
+                         Slot OverlayWidgetSlot "{6A1C7000000000B8}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass "{6A1C7000000000B9}" {
+                         Name "OilChoiceFocusFill"
+                         Slot OverlayWidgetSlot "{6A1C7000000000BA}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        TextWidgetClass "{6A1C7000000000BB}" {
+                         Name "OilChoiceText"
+                         Slot OverlayWidgetSlot "{6A1C7000000000BC}" {
+                          HorizontalAlign 1
+                          VerticalAlign 1
+                         }
+                         Color 1 1 1 1
+                         Text "OIL"
+                         "Font Size" 17
+                         "Min Font Size" 17
+                         FontProperties FontProperties "{6A1C70000000000E}" {
+                          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  SizeLayoutWidgetClass "{6A1C7000000000BD}" {
+                   Name "GasChoiceSizer"
+                   Slot LayoutSlot "{6A1C7000000000BE}" {
+                    VerticalAlign 1
+                    SizeMode Fill
+                    FillWeight 1
+                   }
+                   AllowHeightOverride 1
+                   HeightOverride 40
+                   {
+                    ButtonWidgetClass "{6A1C7000000000BF}" {
+                     Name "GasChoice"
+                     Slot AlignableSlot "{6A1C7000000000C0}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent "{6A1C7000000000C1}" {
+                       m_aEffects {
+                        SCR_ButtonEffectColor "{6A1C7000000000C2}" {
+                         m_eEvents 6144
+                         m_sWidgetName "GasChoiceFocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor "{6A1C7000000000C3}" {
+                         m_eEvents 6144
+                         m_sWidgetName "GasChoiceBorder"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass "{6A1C7000000000C4}" {
+                       Slot ButtonWidgetSlot "{6A1C7000000000C5}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass "{6A1C7000000000C6}" {
+                         Name "GasChoiceBorder"
+                         Slot OverlayWidgetSlot "{6A1C7000000000C7}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass "{6A1C7000000000C8}" {
+                         Name "GasChoiceBg"
+                         Slot OverlayWidgetSlot "{6A1C7000000000C9}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass "{6A1C7000000000CA}" {
+                         Name "GasChoiceFocusFill"
+                         Slot OverlayWidgetSlot "{6A1C7000000000CB}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        TextWidgetClass "{6A1C7000000000CC}" {
+                         Name "GasChoiceText"
+                         Slot OverlayWidgetSlot "{6A1C7000000000CD}" {
+                          HorizontalAlign 1
+                          VerticalAlign 1
+                         }
+                         Color 1 1 1 1
+                         Text "GASOLINE"
+                         "Font Size" 17
+                         "Min Font Size" 17
+                         FontProperties FontProperties "{6A1C70000000000F}" {
+                          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+              RichTextWidgetClass "{6A1C7000000000CE}" {
+               Name "transferBody"
+               Slot LayoutSlot "{6A1C7000000000CF}" {
+                HorizontalAlign 3
+                Padding 0 0 0 0
+               }
+               Color 1 1 1 1
+               Text ""
+               "Font Size" 16
+               "Min Font Size" 16
+               Wrap 1
+               FontProperties FontProperties "{6A1C700000000010}" {
+                Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+               }
+              }
+             }
+            }
+           }
+          }
+          OverlayWidgetClass "{6A1C7000000000D0}" {
+           Name "nearbyPanel"
+           Slot LayoutSlot "{6A1C7000000000D1}" {
+            VerticalAlign 3
+            Padding 12 0 0 0
+            SizeMode Fill
+            FillWeight 0.54
+           }
+           {
+            ImageWidgetClass "{6A1C7000000000D2}" {
+             Name "nearbyPanelBorder"
+             Slot OverlayWidgetSlot "{6A1C7000000000D3}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 0.011 0.0273 0.0648 1
+            }
+            ImageWidgetClass "{6A1C7000000000D4}" {
+             Name "nearbyPanelBg"
+             Slot OverlayWidgetSlot "{6A1C7000000000D5}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 1 1 1 1
+             }
+             Color 0.0033 0.0103 0.0252 1
+            }
+            VerticalLayoutWidgetClass "{6A1C7000000000D6}" {
+             Name "nearbyPanelContent"
+             Slot OverlayWidgetSlot "{6A1C7000000000D7}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 18 12 18 14
+             }
+             {
+              HorizontalLayoutWidgetClass "{6A1C7000000000D8}" {
+               Name "nearbyPanelTitleRow"
+               Slot LayoutSlot "{6A1C7000000000D9}" {
+                HorizontalAlign 3
+               }
+               {
+                TextWidgetClass "{6A1C7000000000DA}" {
+                 Name "nearbyPanelTitle"
+                 Slot LayoutSlot "{6A1C7000000000DB}" {
+                  VerticalAlign 1
+                  SizeMode Fill
+                  FillWeight 1
+                 }
+                 Color 1 1 1 1
+                 Text "NEARBY TANKS"
+                 "Font Size" 26
+                 "Min Font Size" 26
+                 FontProperties FontProperties "{6A1C700000000022}" {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+               }
+              }
+              SizeLayoutWidgetClass "{6A1C7000000000DC}" {
+               Name "nearbyPanelDividerSizer"
+               Slot LayoutSlot "{6A1C7000000000DD}" {
+                HorizontalAlign 3
+                Padding 0 8 0 12
+               }
+               AllowHeightOverride 1
+               HeightOverride 1
+               {
+                ImageWidgetClass "{6A1C7000000000DE}" {
+                 Name "nearbyPanelDivider"
+                 Slot AlignableSlot "{6A1C7000000000DF}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0.011 0.0273 0.0648 1
+                }
+               }
+              }
+              TextWidgetClass "{6A1C7000000000E0}" {
+               Name "nearbyHint"
+               Slot LayoutSlot "{6A1C7000000000E1}" {
+                HorizontalAlign 3
+                Padding 0 0 0 10
+               }
+               Color 0.2623 0.3372 0.4621 1
+               Text "Tanks within 15 m that you own or hold keys to."
+               "Font Size" 16
+               "Min Font Size" 16
+               Wrap 1
+               FontProperties FontProperties "{6A1C700000000012}" {
+                Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+               }
+              }
+              ScrollLayoutWidgetClass "{6A1C7000000000E2}" {
+               Name "tankRowsScroll"
+               Slot LayoutSlot "{6A1C7000000000E3}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+                SizeMode Fill
+                FillWeight 1
+               }
+               style Blank
+               {
+                VerticalLayoutWidgetClass "{6A1C7000000000E4}" {
+                 Name "tankRows"
+                 Slot AlignableSlot "{6A1C7000000000E5}" {
+                  HorizontalAlign 3
+                  VerticalAlign 0
+                  Padding 0 0 8 0
+                 }
+                 {
+                  SizeLayoutWidgetClass "{6A1C7000000000E6}" {
+                   Name "TankRow0Sizer"
+                   Slot LayoutSlot "{6A1C7000000000E7}" {
+                    HorizontalAlign 3
+                    Padding 0 0 0 4
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 44
+                   {
+                    ButtonWidgetClass "{6A1C7000000000E8}" {
+                     Name "TankRow0"
+                     Slot AlignableSlot "{6A1C7000000000E9}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent "{6A1C7000000000EA}" {
+                       m_aEffects {
+                        SCR_ButtonEffectColor "{6A1C7000000000EB}" {
+                         m_eEvents 6144
+                         m_sWidgetName "TankRow0FocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor "{6A1C7000000000EC}" {
+                         m_eEvents 6144
+                         m_sWidgetName "TankRow0Border"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass "{6A1C7000000000ED}" {
+                       Slot ButtonWidgetSlot "{6A1C7000000000EE}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass "{6A1C7000000000EF}" {
+                         Name "TankRow0Border"
+                         Slot OverlayWidgetSlot "{6A1C7000000000F0}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass "{6A1C7000000000F1}" {
+                         Name "TankRow0Bg"
+                         Slot OverlayWidgetSlot "{6A1C7000000000F2}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass "{6A1C7000000000F3}" {
+                         Name "TankRow0FocusFill"
+                         Slot OverlayWidgetSlot "{6A1C7000000000F4}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        TextWidgetClass "{6A1C7000000000F5}" {
+                         Name "tankRowText0"
+                         Slot OverlayWidgetSlot "{6A1C7000000000F6}" {
+                          HorizontalAlign 3
+                          VerticalAlign 1
+                          Padding 12 4 12 4
+                         }
+                         Color 1 1 1 1
+                         Text ""
+                         "Font Size" 17
+                         "Min Font Size" 17
+                         Wrap 1
+                         FontProperties FontProperties "{6A1C700000000013}" {
+                          Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  SizeLayoutWidgetClass "{6A1C7000000000F7}" {
+                   Name "TankRow1Sizer"
+                   Slot LayoutSlot "{6A1C7000000000F8}" {
+                    HorizontalAlign 3
+                    Padding 0 0 0 4
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 44
+                   {
+                    ButtonWidgetClass "{6A1C7000000000F9}" {
+                     Name "TankRow1"
+                     Slot AlignableSlot "{6A1C7000000000FA}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent "{6A1C7000000000FB}" {
+                       m_aEffects {
+                        SCR_ButtonEffectColor "{6A1C7000000000FC}" {
+                         m_eEvents 6144
+                         m_sWidgetName "TankRow1FocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor "{6A1C7000000000FD}" {
+                         m_eEvents 6144
+                         m_sWidgetName "TankRow1Border"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass "{6A1C7000000000FE}" {
+                       Slot ButtonWidgetSlot "{6A1C7000000000FF}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass "{6A1C700000000100}" {
+                         Name "TankRow1Border"
+                         Slot OverlayWidgetSlot "{6A1C700000000101}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass "{6A1C700000000102}" {
+                         Name "TankRow1Bg"
+                         Slot OverlayWidgetSlot "{6A1C700000000103}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass "{6A1C700000000104}" {
+                         Name "TankRow1FocusFill"
+                         Slot OverlayWidgetSlot "{6A1C700000000105}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        TextWidgetClass "{6A1C700000000106}" {
+                         Name "tankRowText1"
+                         Slot OverlayWidgetSlot "{6A1C700000000107}" {
+                          HorizontalAlign 3
+                          VerticalAlign 1
+                          Padding 12 4 12 4
+                         }
+                         Color 1 1 1 1
+                         Text ""
+                         "Font Size" 17
+                         "Min Font Size" 17
+                         Wrap 1
+                         FontProperties FontProperties "{6A1C700000000014}" {
+                          Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  SizeLayoutWidgetClass "{6A1C700000000108}" {
+                   Name "TankRow2Sizer"
+                   Slot LayoutSlot "{6A1C700000000109}" {
+                    HorizontalAlign 3
+                    Padding 0 0 0 4
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 44
+                   {
+                    ButtonWidgetClass "{6A1C70000000010A}" {
+                     Name "TankRow2"
+                     Slot AlignableSlot "{6A1C70000000010B}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent "{6A1C70000000010C}" {
+                       m_aEffects {
+                        SCR_ButtonEffectColor "{6A1C70000000010D}" {
+                         m_eEvents 6144
+                         m_sWidgetName "TankRow2FocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor "{6A1C70000000010E}" {
+                         m_eEvents 6144
+                         m_sWidgetName "TankRow2Border"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass "{6A1C70000000010F}" {
+                       Slot ButtonWidgetSlot "{6A1C700000000110}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass "{6A1C700000000111}" {
+                         Name "TankRow2Border"
+                         Slot OverlayWidgetSlot "{6A1C700000000112}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass "{6A1C700000000113}" {
+                         Name "TankRow2Bg"
+                         Slot OverlayWidgetSlot "{6A1C700000000114}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass "{6A1C700000000115}" {
+                         Name "TankRow2FocusFill"
+                         Slot OverlayWidgetSlot "{6A1C700000000116}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        TextWidgetClass "{6A1C700000000117}" {
+                         Name "tankRowText2"
+                         Slot OverlayWidgetSlot "{6A1C700000000118}" {
+                          HorizontalAlign 3
+                          VerticalAlign 1
+                          Padding 12 4 12 4
+                         }
+                         Color 1 1 1 1
+                         Text ""
+                         "Font Size" 17
+                         "Min Font Size" 17
+                         Wrap 1
+                         FontProperties FontProperties "{6A1C700000000015}" {
+                          Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  SizeLayoutWidgetClass "{6A1C700000000119}" {
+                   Name "TankRow3Sizer"
+                   Slot LayoutSlot "{6A1C70000000011A}" {
+                    HorizontalAlign 3
+                    Padding 0 0 0 4
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 44
+                   {
+                    ButtonWidgetClass "{6A1C70000000011B}" {
+                     Name "TankRow3"
+                     Slot AlignableSlot "{6A1C70000000011C}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent "{6A1C70000000011D}" {
+                       m_aEffects {
+                        SCR_ButtonEffectColor "{6A1C70000000011E}" {
+                         m_eEvents 6144
+                         m_sWidgetName "TankRow3FocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor "{6A1C70000000011F}" {
+                         m_eEvents 6144
+                         m_sWidgetName "TankRow3Border"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass "{6A1C700000000120}" {
+                       Slot ButtonWidgetSlot "{6A1C700000000121}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass "{6A1C700000000122}" {
+                         Name "TankRow3Border"
+                         Slot OverlayWidgetSlot "{6A1C700000000123}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass "{6A1C700000000124}" {
+                         Name "TankRow3Bg"
+                         Slot OverlayWidgetSlot "{6A1C700000000125}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass "{6A1C700000000126}" {
+                         Name "TankRow3FocusFill"
+                         Slot OverlayWidgetSlot "{6A1C700000000127}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        TextWidgetClass "{6A1C700000000128}" {
+                         Name "tankRowText3"
+                         Slot OverlayWidgetSlot "{6A1C700000000129}" {
+                          HorizontalAlign 3
+                          VerticalAlign 1
+                          Padding 12 4 12 4
+                         }
+                         Color 1 1 1 1
+                         Text ""
+                         "Font Size" 17
+                         "Min Font Size" 17
+                         Wrap 1
+                         FontProperties FontProperties "{6A1C700000000016}" {
+                          Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  SizeLayoutWidgetClass "{6A1C70000000012A}" {
+                   Name "TankRow4Sizer"
+                   Slot LayoutSlot "{6A1C70000000012B}" {
+                    HorizontalAlign 3
+                    Padding 0 0 0 4
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 44
+                   {
+                    ButtonWidgetClass "{6A1C70000000012C}" {
+                     Name "TankRow4"
+                     Slot AlignableSlot "{6A1C70000000012D}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent "{6A1C70000000012E}" {
+                       m_aEffects {
+                        SCR_ButtonEffectColor "{6A1C70000000012F}" {
+                         m_eEvents 6144
+                         m_sWidgetName "TankRow4FocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor "{6A1C700000000130}" {
+                         m_eEvents 6144
+                         m_sWidgetName "TankRow4Border"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass "{6A1C700000000131}" {
+                       Slot ButtonWidgetSlot "{6A1C700000000132}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass "{6A1C700000000133}" {
+                         Name "TankRow4Border"
+                         Slot OverlayWidgetSlot "{6A1C700000000134}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass "{6A1C700000000135}" {
+                         Name "TankRow4Bg"
+                         Slot OverlayWidgetSlot "{6A1C700000000136}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass "{6A1C700000000137}" {
+                         Name "TankRow4FocusFill"
+                         Slot OverlayWidgetSlot "{6A1C700000000138}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        TextWidgetClass "{6A1C700000000139}" {
+                         Name "tankRowText4"
+                         Slot OverlayWidgetSlot "{6A1C70000000013A}" {
+                          HorizontalAlign 3
+                          VerticalAlign 1
+                          Padding 12 4 12 4
+                         }
+                         Color 1 1 1 1
+                         Text ""
+                         "Font Size" 17
+                         "Min Font Size" 17
+                         Wrap 1
+                         FontProperties FontProperties "{6A1C700000000017}" {
+                          Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  SizeLayoutWidgetClass "{6A1C70000000013B}" {
+                   Name "TankRow5Sizer"
+                   Slot LayoutSlot "{6A1C70000000013C}" {
+                    HorizontalAlign 3
+                    Padding 0 0 0 4
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 44
+                   {
+                    ButtonWidgetClass "{6A1C70000000013D}" {
+                     Name "TankRow5"
+                     Slot AlignableSlot "{6A1C70000000013E}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent "{6A1C70000000013F}" {
+                       m_aEffects {
+                        SCR_ButtonEffectColor "{6A1C700000000140}" {
+                         m_eEvents 6144
+                         m_sWidgetName "TankRow5FocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor "{6A1C700000000141}" {
+                         m_eEvents 6144
+                         m_sWidgetName "TankRow5Border"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass "{6A1C700000000142}" {
+                       Slot ButtonWidgetSlot "{6A1C700000000143}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass "{6A1C700000000144}" {
+                         Name "TankRow5Border"
+                         Slot OverlayWidgetSlot "{6A1C700000000145}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass "{6A1C700000000146}" {
+                         Name "TankRow5Bg"
+                         Slot OverlayWidgetSlot "{6A1C700000000147}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass "{6A1C700000000148}" {
+                         Name "TankRow5FocusFill"
+                         Slot OverlayWidgetSlot "{6A1C700000000149}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        TextWidgetClass "{6A1C70000000014A}" {
+                         Name "tankRowText5"
+                         Slot OverlayWidgetSlot "{6A1C70000000014B}" {
+                          HorizontalAlign 3
+                          VerticalAlign 1
+                          Padding 12 4 12 4
+                         }
+                         Color 1 1 1 1
+                         Text ""
+                         "Font Size" 17
+                         "Min Font Size" 17
+                         Wrap 1
+                         FontProperties FontProperties "{6A1C700000000018}" {
+                          Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  SizeLayoutWidgetClass "{6A1C70000000014C}" {
+                   Name "TankRow6Sizer"
+                   Slot LayoutSlot "{6A1C70000000014D}" {
+                    HorizontalAlign 3
+                    Padding 0 0 0 4
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 44
+                   {
+                    ButtonWidgetClass "{6A1C70000000014E}" {
+                     Name "TankRow6"
+                     Slot AlignableSlot "{6A1C70000000014F}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent "{6A1C700000000150}" {
+                       m_aEffects {
+                        SCR_ButtonEffectColor "{6A1C700000000151}" {
+                         m_eEvents 6144
+                         m_sWidgetName "TankRow6FocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor "{6A1C700000000152}" {
+                         m_eEvents 6144
+                         m_sWidgetName "TankRow6Border"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass "{6A1C700000000153}" {
+                       Slot ButtonWidgetSlot "{6A1C700000000154}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass "{6A1C700000000155}" {
+                         Name "TankRow6Border"
+                         Slot OverlayWidgetSlot "{6A1C700000000156}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass "{6A1C700000000157}" {
+                         Name "TankRow6Bg"
+                         Slot OverlayWidgetSlot "{6A1C700000000158}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass "{6A1C700000000159}" {
+                         Name "TankRow6FocusFill"
+                         Slot OverlayWidgetSlot "{6A1C70000000015A}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        TextWidgetClass "{6A1C70000000015B}" {
+                         Name "tankRowText6"
+                         Slot OverlayWidgetSlot "{6A1C70000000015C}" {
+                          HorizontalAlign 3
+                          VerticalAlign 1
+                          Padding 12 4 12 4
+                         }
+                         Color 1 1 1 1
+                         Text ""
+                         "Font Size" 17
+                         "Min Font Size" 17
+                         Wrap 1
+                         FontProperties FontProperties "{6A1C700000000019}" {
+                          Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  SizeLayoutWidgetClass "{6A1C70000000015D}" {
+                   Name "TankRow7Sizer"
+                   Slot LayoutSlot "{6A1C70000000015E}" {
+                    HorizontalAlign 3
+                    Padding 0 0 0 4
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 44
+                   {
+                    ButtonWidgetClass "{6A1C70000000015F}" {
+                     Name "TankRow7"
+                     Slot AlignableSlot "{6A1C700000000160}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent "{6A1C700000000161}" {
+                       m_aEffects {
+                        SCR_ButtonEffectColor "{6A1C700000000162}" {
+                         m_eEvents 6144
+                         m_sWidgetName "TankRow7FocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor "{6A1C700000000163}" {
+                         m_eEvents 6144
+                         m_sWidgetName "TankRow7Border"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass "{6A1C700000000164}" {
+                       Slot ButtonWidgetSlot "{6A1C700000000165}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass "{6A1C700000000166}" {
+                         Name "TankRow7Border"
+                         Slot OverlayWidgetSlot "{6A1C700000000167}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass "{6A1C700000000168}" {
+                         Name "TankRow7Bg"
+                         Slot OverlayWidgetSlot "{6A1C700000000169}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass "{6A1C70000000016A}" {
+                         Name "TankRow7FocusFill"
+                         Slot OverlayWidgetSlot "{6A1C70000000016B}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        TextWidgetClass "{6A1C70000000016C}" {
+                         Name "tankRowText7"
+                         Slot OverlayWidgetSlot "{6A1C70000000016D}" {
+                          HorizontalAlign 3
+                          VerticalAlign 1
+                          Padding 12 4 12 4
+                         }
+                         Color 1 1 1 1
+                         Text ""
+                         "Font Size" 17
+                         "Min Font Size" 17
+                         Wrap 1
+                         FontProperties FontProperties "{6A1C70000000001A}" {
+                          Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  TextWidgetClass "{6A1C70000000016E}" {
+                   Name "rowsEmpty"
+                   Slot LayoutSlot "{6A1C70000000016F}" {
+                    HorizontalAlign 3
+                    Padding 0 6 0 0
+                   }
+                   Color 0.2623 0.3372 0.4621 1
+                   Text "No tank you can use within 15 m. Park a tanker you own or hold keys to next to this one."
+                   "Font Size" 16
+                   "Min Font Size" 16
+                   Wrap 1
+                   FontProperties FontProperties "{6A1C70000000001B}" {
+                    Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                   }
+                  }
+                 }
+                }
+               }
+              }
+              SizeLayoutWidgetClass "{6A1C700000000170}" {
+               Name "targetDividerSizer"
+               Slot LayoutSlot "{6A1C700000000171}" {
+                HorizontalAlign 3
+                Padding 0 10 0 10
+               }
+               AllowHeightOverride 1
+               HeightOverride 1
+               {
+                ImageWidgetClass "{6A1C700000000172}" {
+                 Name "targetDivider"
+                 Slot AlignableSlot "{6A1C700000000173}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0.011 0.0273 0.0648 1
+                }
+               }
+              }
+              TextWidgetClass "{6A1C700000000174}" {
+               Name "targetName"
+               Slot LayoutSlot "{6A1C700000000175}" {
+                HorizontalAlign 3
+               }
+               Color 1 1 1 1
+               Text "No tank selected"
+               "Font Size" 21
+               "Min Font Size" 21
+               Wrap 1
+               FontProperties FontProperties "{6A1C70000000001C}" {
+                Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+               }
+              }
+              RichTextWidgetClass "{6A1C700000000176}" {
+               Name "targetStatus"
+               Slot LayoutSlot "{6A1C700000000177}" {
+                HorizontalAlign 3
+                Padding 0 2 0 0
+               }
+               Color 1 1 1 1
+               Text ""
+               "Font Size" 16
+               "Min Font Size" 16
+               Wrap 1
+               FontProperties FontProperties "{6A1C70000000001D}" {
+                Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+               }
+              }
+              SizeLayoutWidgetClass "{6A1C700000000178}" {
+               Name "targetGap"
+               Slot LayoutSlot "{6A1C700000000179}" {
+                HorizontalAlign 3
+               }
+               AllowHeightOverride 1
+               HeightOverride 10
+              }
+              VerticalLayoutWidgetClass "{6A1C70000000017A}" {
+               Name "tgtOilMeter"
+               Slot LayoutSlot "{6A1C70000000017B}" {
+                HorizontalAlign 3
+                Padding 0 0 0 12
+               }
+               {
+                HorizontalLayoutWidgetClass "{6A1C70000000017C}" {
+                 Name "tgtOilRow"
+                 Slot LayoutSlot "{6A1C70000000017D}" {
+                  HorizontalAlign 3
+                  Padding 0 0 0 6
+                 }
+                 {
+                  TextWidgetClass "{6A1C70000000017E}" {
+                   Name "tgtOilLabel"
+                   Slot LayoutSlot "{6A1C70000000017F}" {
+                    VerticalAlign 1
+                    SizeMode Fill
+                    FillWeight 1
+                   }
+                   Color 0.7157 0.7682 0.8388 1
+                   Text "OIL"
+                   "Font Size" 18
+                   "Min Font Size" 18
+                   FontProperties FontProperties "{6A1C70000000001E}" {
+                    Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                   }
+                  }
+                  TextWidgetClass "{6A1C700000000180}" {
+                   Name "tgtOilAmount"
+                   Slot LayoutSlot "{6A1C700000000181}" {
+                    VerticalAlign 1
+                   }
+                   Color 1 1 1 1
+                   Text "0 L"
+                   "Font Size" 18
+                   "Min Font Size" 18
+                   FontProperties FontProperties "{6A1C70000000001F}" {
+                    Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                   }
+                  }
+                 }
+                }
+                SizeLayoutWidgetClass "{6A1C700000000182}" {
+                 Name "tgtOilBarSizer"
+                 Slot LayoutSlot "{6A1C700000000183}" {
+                  HorizontalAlign 3
+                 }
+                 AllowHeightOverride 1
+                 HeightOverride 20
+                 {
+                  OverlayWidgetClass "{6A1C700000000184}" {
+                   Name "tgtOilTrack"
+                   Slot AlignableSlot "{6A1C700000000185}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   {
+                    ImageWidgetClass "{6A1C700000000186}" {
+                     Name "tgtOilTrackBorder"
+                     Slot OverlayWidgetSlot "{6A1C700000000187}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     Color 0.0194 0.0513 0.1144 1
+                    }
+                    ImageWidgetClass "{6A1C700000000188}" {
+                     Name "tgtOilTrackBg"
+                     Slot OverlayWidgetSlot "{6A1C700000000189}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                      Padding 1 1 1 1
+                     }
+                     Color 0.0009 0.0027 0.006 1
+                    }
+                    HorizontalLayoutWidgetClass "{6A1C70000000018A}" {
+                     Name "tgtOilBarRow"
+                     Slot OverlayWidgetSlot "{6A1C70000000018B}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                      Padding 2 2 2 2
+                     }
+                     {
+                      ImageWidgetClass "{6A1C70000000018C}" {
+                       Name "tgtOilBarFill"
+                       Slot LayoutSlot "{6A1C70000000018D}" {
+                        VerticalAlign 3
+                        SizeMode Fill
+                        FillWeight 0.0001
+                       }
+                       Color 0.8879 0.5395 0.0296 1
+                      }
+                      SizeLayoutWidgetClass "{6A1C70000000018E}" {
+                       Name "tgtOilBarSpacer"
+                       Slot LayoutSlot "{6A1C70000000018F}" {
+                        VerticalAlign 3
+                        SizeMode Fill
+                        FillWeight 1
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+              VerticalLayoutWidgetClass "{6A1C700000000190}" {
+               Name "tgtGasMeter"
+               Slot LayoutSlot "{6A1C700000000191}" {
+                HorizontalAlign 3
+                Padding 0 0 0 12
+               }
+               {
+                HorizontalLayoutWidgetClass "{6A1C700000000192}" {
+                 Name "tgtGasRow"
+                 Slot LayoutSlot "{6A1C700000000193}" {
+                  HorizontalAlign 3
+                  Padding 0 0 0 6
+                 }
+                 {
+                  TextWidgetClass "{6A1C700000000194}" {
+                   Name "tgtGasLabel"
+                   Slot LayoutSlot "{6A1C700000000195}" {
+                    VerticalAlign 1
+                    SizeMode Fill
+                    FillWeight 1
+                   }
+                   Color 0.7157 0.7682 0.8388 1
+                   Text "GASOLINE"
+                   "Font Size" 18
+                   "Min Font Size" 18
+                   FontProperties FontProperties "{6A1C700000000020}" {
+                    Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                   }
+                  }
+                  TextWidgetClass "{6A1C700000000196}" {
+                   Name "tgtGasAmount"
+                   Slot LayoutSlot "{6A1C700000000197}" {
+                    VerticalAlign 1
+                   }
+                   Color 1 1 1 1
+                   Text "0 L"
+                   "Font Size" 18
+                   "Min Font Size" 18
+                   FontProperties FontProperties "{6A1C700000000021}" {
+                    Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                   }
+                  }
+                 }
+                }
+                SizeLayoutWidgetClass "{6A1C700000000198}" {
+                 Name "tgtGasBarSizer"
+                 Slot LayoutSlot "{6A1C700000000199}" {
+                  HorizontalAlign 3
+                 }
+                 AllowHeightOverride 1
+                 HeightOverride 20
+                 {
+                  OverlayWidgetClass "{6A1C70000000019A}" {
+                   Name "tgtGasTrack"
+                   Slot AlignableSlot "{6A1C70000000019B}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   {
+                    ImageWidgetClass "{6A1C70000000019C}" {
+                     Name "tgtGasTrackBorder"
+                     Slot OverlayWidgetSlot "{6A1C70000000019D}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     Color 0.0194 0.0513 0.1144 1
+                    }
+                    ImageWidgetClass "{6A1C70000000019E}" {
+                     Name "tgtGasTrackBg"
+                     Slot OverlayWidgetSlot "{6A1C70000000019F}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                      Padding 1 1 1 1
+                     }
+                     Color 0.0009 0.0027 0.006 1
+                    }
+                    HorizontalLayoutWidgetClass "{6A1C7000000001A0}" {
+                     Name "tgtGasBarRow"
+                     Slot OverlayWidgetSlot "{6A1C7000000001A1}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                      Padding 2 2 2 2
+                     }
+                     {
+                      ImageWidgetClass "{6A1C7000000001A2}" {
+                       Name "tgtGasBarFill"
+                       Slot LayoutSlot "{6A1C7000000001A3}" {
+                        VerticalAlign 3
+                        SizeMode Fill
+                        FillWeight 0.0001
+                       }
+                       Color 0.8879 0.5395 0.0296 1
+                      }
+                      SizeLayoutWidgetClass "{6A1C7000000001A4}" {
+                       Name "tgtGasBarSpacer"
+                       Slot LayoutSlot "{6A1C7000000001A5}" {
+                        VerticalAlign 3
+                        SizeMode Fill
+                        FillWeight 1
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{6A1C7000000001A6}" {
+         Name "footer"
+         Slot LayoutSlot "{6A1C7000000001A7}" {
+          HorizontalAlign 3
+          Padding 14 12 14 14
+         }
+         {
+          TextWidgetClass "{6A1C7000000001A8}" {
+           Name "footerText"
+           Slot LayoutSlot "{6A1C7000000001A9}" {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           Color 0.7157 0.7682 0.8388 1
+           Text ""
+           "Font Size" 16
+           "Min Font Size" 16
+           Wrap 1
+           FontProperties FontProperties "{6A1C700000000023}" {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+          SizeLayoutWidgetClass "{6A1C7000000001AA}" {
+           Name "stopSizer"
+           Slot LayoutSlot "{6A1C7000000001AB}" {
+            VerticalAlign 1
+            Padding 0 0 12 0
+           }
+           "Is Visible" 0
+           AllowWidthOverride 1
+           WidthOverride 170
+           AllowHeightOverride 1
+           HeightOverride 48
+           {
+            OverlayWidgetClass "{6A1C7000000001AC}" : "{C001D00DCAFE2000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Secondary.layout" {
+             Name "StopRoot"
+             Slot AlignableSlot "{6A1C7000000001AD}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              ImageWidgetClass "{C001D00DCAFE0010}" {
+               Prefab "{C001D00DCAFE0010}"
+               Color 0.0056 0.016 0.0423 1
+              }
+              ImageWidgetClass "{C001D00DCAFE0012}" {
+               Prefab "{C001D00DCAFE0012}"
+               Color 0.0116 0.0331 0.0844 1
+              }
+              ButtonWidgetClass "{C001D00DCAFE0020}" {
+               Prefab "{C001D00DCAFE0020}"
+               components {
+                SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+                 m_sActionName "MenuRefresh"
+                 m_sLabel "Stop"
+                 m_iHeightInPixel 48
+                 m_ActionDefault 0.0015 0.0044 0.0097 0.45
+                 m_ActionHovered 0.003 0.008 0.0194 0.55
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+          SizeLayoutWidgetClass "{6A1C7000000001AE}" {
+           Name "transferSizer"
+           Slot LayoutSlot "{6A1C7000000001AF}" {
+            VerticalAlign 1
+            Padding 0 0 12 0
+           }
+           AllowWidthOverride 1
+           WidthOverride 250
+           AllowHeightOverride 1
+           HeightOverride 48
+           {
+            OverlayWidgetClass "{6A1C7000000001B0}" : "{C001D00DCAFE1000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Primary.layout" {
+             Name "TransferRoot"
+             Slot AlignableSlot "{6A1C7000000001B1}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              ImageWidgetClass "{C001D00DCAFE0010}" {
+               Prefab "{C001D00DCAFE0010}"
+               Color 0.6939 0.3419 0.006 1
+              }
+              ImageWidgetClass "{C001D00DCAFE0012}" {
+               Prefab "{C001D00DCAFE0012}"
+               Color 0.8879 0.5395 0.0296 1
+              }
+              ButtonWidgetClass "{C001D00DCAFE0020}" {
+               Prefab "{C001D00DCAFE0020}"
+               components {
+                SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+                 m_sActionName "MenuSelectHold"
+                 m_sLabel "Start transfer"
+                 m_iHeightInPixel 48
+                 m_ActionDefault 0.0437 0.0232 0.0015 0.45
+                 m_ActionHovered 0.0685 0.0356 0.0021 0.55
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+          SizeLayoutWidgetClass "{6A1C7000000001B2}" {
+           Name "closeSizer"
+           Slot LayoutSlot "{6A1C7000000001B3}" {
+            VerticalAlign 1
+           }
+           AllowWidthOverride 1
+           WidthOverride 170
+           AllowHeightOverride 1
+           HeightOverride 48
+           {
+            OverlayWidgetClass "{6A1C7000000001B4}" : "{C001D00DCAFE2000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Secondary.layout" {
+             Name "CloseRoot"
+             Slot AlignableSlot "{6A1C7000000001B5}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              ImageWidgetClass "{C001D00DCAFE0010}" {
+               Prefab "{C001D00DCAFE0010}"
+               Color 0.0056 0.016 0.0423 1
+              }
+              ImageWidgetClass "{C001D00DCAFE0012}" {
+               Prefab "{C001D00DCAFE0012}"
+               Color 0.0116 0.0331 0.0844 1
+              }
+              ButtonWidgetClass "{C001D00DCAFE0020}" {
+               Prefab "{C001D00DCAFE0020}"
+               components {
+                SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+                 m_sActionName "MenuBack"
+                 m_sLabel "Close"
+                 m_iHeightInPixel 48
+                 m_ActionDefault 0.0015 0.0044 0.0097 0.45
+                 m_ActionHovered 0.003 0.008 0.0194 0.55
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

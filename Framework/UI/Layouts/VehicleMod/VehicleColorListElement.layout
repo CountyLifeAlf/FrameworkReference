@@ -1,0 +1,50 @@
+ButtonWidgetClass "{662055053E31641D}" {
+ Name "ListBoxElement"
+ Slot AlignableSlot "{554ADB1D2D5974C0}" {
+  HorizontalAlign 0
+ }
+ components {
+  SCR_ListBoxElementComponent "{56CB58E7628E6533}" : "{2D2F81F501855B34}Configs/UI/ListBoxElement_ModularButtonComponent.conf" {
+  }
+ }
+ style blank
+ {
+  SizeLayoutWidgetClass "{662055053E31641C}" {
+   Name "SizeLayout"
+   Slot ButtonWidgetSlot "{5548E6E7E6AEDDC1}" {
+    HorizontalAlign 3
+   }
+   AllowHeightOverride 1
+   HeightOverride 36
+   {
+    OverlayWidgetClass "{662055053E31641F}" {
+     Name "Overlay"
+     Slot ButtonWidgetSlot "{5548E6E7F213FB11}" {
+      HorizontalAlign 0
+     }
+     Clipping False
+     {
+      PanelWidgetClass "{662055053E31641E}" {
+       Name "Border"
+       Slot OverlayWidgetSlot "{5548E6E7D859FCD2}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.761 0.386 0.08 1
+       style outline_2px
+      }
+      TextWidgetClass "{662055053E316401}" : "{E64DA8292CD7DBDD}UI/layouts/WidgetLibrary/TextWidgets/Text_InteractiveSmall.layout" {
+       Name "Text"
+       Slot OverlayWidgetSlot "{569519C7FDE79DBD}" {
+        Padding 8 8 8 8
+       }
+       "Z Order" 8
+       "Min Font Size" 20
+       "Vertical Alignment" Center
+      }
+     }
+    }
+   }
+  }
+ }
+}

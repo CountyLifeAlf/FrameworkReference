@@ -1,0 +1,398 @@
+OverlayWidgetClass {
+ Name "rootFrame"
+ Slot OverlayWidgetSlot "{5A62E39F1F2DEDD2}" {
+  HorizontalAlign 3
+  VerticalAlign 3
+ }
+ components {
+  RL_ContactsWidget "{648E388E86EDCF55}" {
+  }
+ }
+ {
+  VerticalLayoutWidgetClass "{5EF2A2C493CE0923}" {
+   Name "MainLayout"
+   Slot OverlayWidgetSlot "{5A62E39A8AF166D9}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+    Padding 15 15 15 15
+   }
+   {
+    VerticalLayoutWidgetClass "{5EF2A2D8FAAC0121}" {
+     Name "BodyLayout"
+     Slot LayoutSlot "{5EF2A2D8FAAC01C7}" {
+      SizeMode Fill
+     }
+     {
+      HorizontalLayoutWidgetClass "{648F7D6419FBCEDB}" {
+       Name "titleLayout"
+       Slot LayoutSlot "{630B139F2B065AD8}" {
+        Padding 0 0 0 12
+       }
+       {
+        TextWidgetClass "{648F7D6419FBCEC4}" {
+         Name "titleText"
+         Slot LayoutSlot "{630B13897563F465}" {
+         }
+         "Z Order" 1
+         Color 1 1 1 1
+         Text "CONTACTS"
+         "Font Size" 40
+         "Min Font Size" 40
+         "Vertical Alignment" Center
+         FontProperties FontProperties "{630B139C98288C50}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+       }
+      }
+      VerticalLayoutWidgetClass "{5518C0A1E100000E}" {
+       Name "requestsSection"
+       Slot LayoutSlot "{5518C0A1E100000F}" {
+        HorizontalAlign 3
+       }
+       "Is Visible" 0
+       {
+        TextWidgetClass "{5518C0A1E1000001}" {
+         Name "requestsHeader"
+         Slot LayoutSlot "{5518C0A1E1000002}" {
+          Padding 0 0 0 6
+         }
+         Color 0.9047 0.6308 0.159 1
+         Text "REQUESTS"
+         "Font Size" 18
+         "Min Font Size" 18
+         FontProperties FontProperties "{5518C0A1E1000003}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+        SizeLayoutWidgetClass "{5518C0A1E1000006}" {
+         Name "requestsListSizer"
+         Slot LayoutSlot "{5518C0A1E1000007}" {
+          HorizontalAlign 3
+          Padding 0 0 0 6
+         }
+         AllowHeightOverride 1
+         HeightOverride 104
+         {
+          OverlayWidgetClass "{5518C0A1E1000005}" : "{94CAAE4A601195D3}UI/layouts/ListBox/ListBox.layout" {
+           Name "requestsList"
+           Slot AlignableSlot "{5518C0A1E1000004}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           components {
+            SCR_ListBoxComponent "{566C9415BAA54E1B}" {
+             m_sElementLayout "{87CD1DF6F3E80714}UI/Layouts/Respawn/RL_RespawnListElement.layout"
+            }
+           }
+           {
+            ImageWidgetClass "{5DB6D18100D38307}" {
+             Prefab "{5DB6D18100D38307}"
+             "Is Visible" 0
+            }
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{5518C0A1E100000C}" {
+         Name "requestButtons"
+         Slot LayoutSlot "{5518C0A1E100000D}" {
+          HorizontalAlign 3
+          Padding 0 0 0 10
+         }
+         {
+          OverlayWidgetClass "{5518C0A1E1000008}" : "{C001D00DCAFE2000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Secondary.layout" {
+           Name "DenyRequestButtonRoot"
+           Slot LayoutSlot "{5518C0A1E1000009}" {
+            SizeMode Fill
+            FillWeight 0.5
+            Padding 0 0 4 0
+           }
+           {
+            ButtonWidgetClass "{C001D00DCAFE0020}" {
+             Prefab "{C001D00DCAFE0020}"
+             Name "DenyRequestButton"
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuConnectManual"
+               m_sLabel "Deny"
+               m_iHeightInPixel 40
+              }
+             }
+            }
+           }
+          }
+          OverlayWidgetClass "{5518C0A1E100000A}" : "{C001D00DCAFE1000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Primary.layout" {
+           Name "AcceptRequestButtonRoot"
+           Slot LayoutSlot "{5518C0A1E100000B}" {
+            SizeMode Fill
+            FillWeight 0.5
+            Padding 4 0 0 0
+           }
+           {
+            ButtonWidgetClass "{C001D00DCAFE0020}" {
+             Prefab "{C001D00DCAFE0020}"
+             Name "AcceptRequestButton"
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuJoin"
+               m_sLabel "Accept"
+               m_iHeightInPixel 40
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+      HorizontalLayoutWidgetClass "{648F7D6419FBCEC7}" {
+       Name "contentLayout"
+       Slot LayoutSlot "{630B139F39A3721F}" {
+        SizeMode Fill
+       }
+       {
+        OverlayWidgetClass "{5518C0A1E1000011}" : "{94CAAE4A601195D3}UI/layouts/ListBox/ListBox.layout" {
+         Name "contactsList"
+         Slot LayoutSlot "{5518C0A1E1000010}" {
+          SizeMode Fill
+         }
+         components {
+          SCR_ListBoxComponent "{566C9415BAA54E1B}" {
+           m_sElementLayout "{87CD1DF6F3E80714}UI/Layouts/Respawn/RL_RespawnListElement.layout"
+          }
+         }
+         {
+          ImageWidgetClass "{5DB6D18100D38307}" {
+           Prefab "{5DB6D18100D38307}"
+           "Is Visible" 0
+          }
+         }
+        }
+       }
+      }
+      TextWidgetClass "{5518C0A1E1000012}" {
+       Name "emptyText"
+       Slot LayoutSlot "{5518C0A1E1000013}" {
+        Padding 0 4 0 4
+       }
+       Color 0.3325 0.3663 0.4287 1
+       Text "No contacts yet. Ask someone for their number in person or by text."
+       "Font Size" 14
+       "Min Font Size" 14
+       FontProperties FontProperties "{5518C0A1E1000014}" {
+        Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+       }
+      }
+      OverlayWidgetClass "{5518C0A1E1000015}" {
+       Name "NumberEditBoxWell"
+       Slot LayoutSlot "{5518C0A1E1000016}" {
+        HorizontalAlign 3
+        Padding 0 6 0 6
+       }
+       {
+        ImageWidgetClass "{5518C0A1E1000017}" {
+         Name "NumberEditBoxWellFill"
+         Slot OverlayWidgetSlot "{5518C0A1E1000018}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 1 1 1 1
+         Texture "{48F27A0C95A74FC5}UI/Textures/Inventory/NLR_GlassSlotFill.edds"
+         Image ""
+         Size 1 1
+        }
+        ImageWidgetClass "{5518C0A1E1000019}" {
+         Name "NumberEditBoxWellEdge"
+         Slot OverlayWidgetSlot "{5518C0A1E100001A}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 1 1 1 1
+         Texture "{446686766613FB71}UI/Textures/Inventory/NLR_GlassSlotEdge.edds"
+         Image ""
+         Size 1 1
+        }
+        ButtonWidgetClass "{5518C0A1E100001B}" : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+         Name "NumberEditBox"
+         Slot OverlayWidgetSlot "{5518C0A1E100001C}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+          Padding 8 0 8 0
+         }
+         Color 0.0078 0.0118 0.0157 0
+         components {
+          SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+           m_bUseLabel 0
+           m_sLabel ""
+           m_fSizeWithoutLabel 100
+           m_BackgroundDefault 0 0 0 0
+           m_BackgroundInteracting 0.109 0.109 0.109 0.4
+          }
+         }
+         {
+          VerticalLayoutWidgetClass "{5AA4D27F39EB2514}" {
+           Prefab "{5AA4D27F39EB2514}"
+           {
+            SizeLayoutWidgetClass "{5538C205B27B0F5D}" {
+             Prefab "{5538C205B27B0F5D}"
+             {
+              OverlayWidgetClass "{55367D8E531FD623}" {
+               Prefab "{55367D8E531FD623}"
+               {
+                HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+                 Prefab "{55367D8E4592BC6E}"
+                 Slot OverlayWidgetSlot "{55367D8E4592B383}" {
+                  Padding 0 6 0 6
+                 }
+                 {
+                  OverlayWidgetClass "{5538C2059A570E94}" {
+                   Prefab "{5538C2059A570E94}"
+                   {
+                    HorizontalLayoutWidgetClass "{58D095EE846E2B93}" {
+                     Prefab "{58D095EE846E2B93}"
+                     {
+                      EditBoxWidgetClass "{5538C2058B18F877}" {
+                       Prefab "{5538C2058B18F877}"
+                       components {
+                        EditBoxFilterComponent "{5538D70DF38310BC}" {
+                         m_iCharacterLimit 16
+                        }
+                       }
+                       text ""
+                       "Font Size" 20
+                       "Placeholder text" "Dial a number"
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+    VerticalLayoutWidgetClass "{5518C0A1E1000029}" {
+     Name "FooterLayout"
+     Slot LayoutSlot "{61485E306A203D31}" {
+      HorizontalAlign 3
+     }
+     {
+      HorizontalLayoutWidgetClass "{5518C0A1E1000021}" {
+       Name "footerRow1"
+       Slot LayoutSlot "{5518C0A1E1000022}" {
+        HorizontalAlign 3
+        Padding 0 0 0 6
+       }
+       {
+        OverlayWidgetClass "{5518C0A1E100001D}" : "{C001D00DCAFE2000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Secondary.layout" {
+         Name "TextButtonRoot"
+         Slot LayoutSlot "{5518C0A1E100001E}" {
+          SizeMode Fill
+          FillWeight 0.5
+          Padding 0 0 4 0
+         }
+         {
+          ButtonWidgetClass "{C001D00DCAFE0020}" {
+           Prefab "{C001D00DCAFE0020}"
+           Name "TextButton"
+           components {
+            SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+             m_sActionName "MenuFavourite"
+             m_sLabel "Text"
+             m_iHeightInPixel 40
+            }
+           }
+          }
+         }
+        }
+        OverlayWidgetClass "{5518C0A1E100001F}" : "{C001D00DCAFE1000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Primary.layout" {
+         Name "CallButtonRoot"
+         Slot LayoutSlot "{5518C0A1E1000020}" {
+          SizeMode Fill
+          FillWeight 0.5
+          Padding 4 0 0 0
+         }
+         {
+          ButtonWidgetClass "{C001D00DCAFE0020}" {
+           Prefab "{C001D00DCAFE0020}"
+           Name "CallButton"
+           components {
+            SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+             m_sActionName "MenuSelectHold"
+             m_sLabel "Call"
+             m_iHeightInPixel 40
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+      HorizontalLayoutWidgetClass "{5518C0A1E1000027}" {
+       Name "footerRow2"
+       Slot LayoutSlot "{5518C0A1E1000028}" {
+        HorizontalAlign 3
+        Padding 0 0 0 0
+       }
+       {
+        OverlayWidgetClass "{5518C0A1E1000023}" : "{C001D00DCAFE2000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Secondary.layout" {
+         Name "RenameButtonRoot"
+         Slot LayoutSlot "{5518C0A1E1000024}" {
+          SizeMode Fill
+          FillWeight 0.5
+          Padding 0 0 4 0
+         }
+         {
+          ButtonWidgetClass "{C001D00DCAFE0020}" {
+           Prefab "{C001D00DCAFE0020}"
+           Name "RenameButton"
+           components {
+            SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+             m_sActionName "MenuRefresh"
+             m_sLabel "Rename"
+             m_iHeightInPixel 40
+            }
+           }
+          }
+         }
+        }
+        OverlayWidgetClass "{5518C0A1E1000025}" : "{C001D00DCAFE2000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Secondary.layout" {
+         Name "DeleteButtonRoot"
+         Slot LayoutSlot "{5518C0A1E1000026}" {
+          SizeMode Fill
+          FillWeight 0.5
+          Padding 4 0 0 0
+         }
+         {
+          ButtonWidgetClass "{C001D00DCAFE0020}" {
+           Prefab "{C001D00DCAFE0020}"
+           Name "DeleteButton"
+           components {
+            SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+             m_sActionName "MenuFilter"
+             m_sLabel "Delete"
+             m_iHeightInPixel 40
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

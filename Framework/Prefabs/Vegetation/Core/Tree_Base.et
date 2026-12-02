@@ -1,0 +1,6 @@
+Tree {
+ ID "0F2AA6B42CA78628"
+ Enabled 0
+ "Collision multiplier" 0.001
+ m_fMomentumToDamageScale 0.01
+}

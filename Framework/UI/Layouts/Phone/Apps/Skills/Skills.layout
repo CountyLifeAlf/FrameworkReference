@@ -1,0 +1,74 @@
+OverlayWidgetClass {
+ Name "rootFrame"
+ Slot OverlayWidgetSlot "{5A62E39F1F2DEDD2}" {
+  HorizontalAlign 3
+  VerticalAlign 3
+ }
+ components {
+  RL_SkillsWidget "{6546FE34F201C944}" {
+  }
+ }
+ {
+  VerticalLayoutWidgetClass "{5EF2A2C493CE0923}" {
+   Name "MainLayout"
+   Slot OverlayWidgetSlot "{5A62E39A8AF166D9}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+    Padding 15 15 15 15
+   }
+   {
+    VerticalLayoutWidgetClass "{5EF2A2D8FAAC0121}" {
+     Name "BodyLayout"
+     Slot LayoutSlot "{5EF2A2D8FAAC01C7}" {
+      SizeMode Fill
+     }
+     {
+      HorizontalLayoutWidgetClass "{648F7D6419FBCEDB}" {
+       Name "titleLayout"
+       Slot LayoutSlot "{630B139F2B065AD8}" {
+        Padding 0 0 0 20
+       }
+       {
+        TextWidgetClass "{648F7D6419FBCEC4}" {
+         Name "titleText"
+         Slot LayoutSlot "{630B13897563F465}" {
+         }
+         "Z Order" 1
+         Text "SKILLS"
+         "Font Size" 40
+         "Min Font Size" 40
+         "Vertical Alignment" Center
+         FontProperties FontProperties "{630B139C98288C50}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+       }
+      }
+      ScrollLayoutWidgetClass "{648F7D6419FBCED0}" {
+       Name "ScrollLayout"
+       Slot LayoutSlot "{630B139F39A3721F}" {
+        SizeMode Fill
+       }
+       {
+        VerticalLayoutWidgetClass "{648F7D6419FBCEC7}" {
+         Name "contentLayout"
+         Slot AlignableSlot "{648F7D6419FBCED1}" {
+          HorizontalAlign 3
+          VerticalAlign 0
+          Padding 0 0 6 0
+         }
+        }
+       }
+      }
+     }
+    }
+    HorizontalLayoutWidgetClass "{61485E306A203D17}" {
+     Name "FooterLayout"
+     Slot LayoutSlot "{61485E306A203D31}" {
+      HorizontalAlign 2
+     }
+    }
+   }
+  }
+ }
+}

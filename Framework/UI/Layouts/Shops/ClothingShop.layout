@@ -1,0 +1,1860 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  BlurWidgetClass "{E0E660806E5FC49D}" {
+   Name "BackgroundBlur"
+   Slot FrameWidgetSlot "{881137D289FBFEC4}" {
+    Anchor 0 0 1 1
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   "Z Order" -9
+   Intensity 0.35
+  }
+  ImageWidgetClass "{132DB690EC476739}" {
+   Name "BaseDim"
+   Slot FrameWidgetSlot "{67F1560370DC9B1C}" {
+    Anchor 0 0 1 1
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Color 0.0037 0.004 0.0052 0.82
+   "Z Order" -8
+  }
+  ImageWidgetClass "{4A8715C0E79A1CD3}" {
+   Name "BaseGradient"
+   Slot FrameWidgetSlot "{D409A062A22EA169}" {
+    Anchor 0 0 1 1
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Color 0.55 0.55 0.6 0.6
+   Texture "{0DBC7A36A29A4225}Assets/UI/Shops/shop_bg_gradient.edds"
+   "Z Order" -7
+  }
+  ImageWidgetClass "{770E8B4FD60457AF}" {
+   Name "SpotlightBeam"
+   Slot FrameWidgetSlot "{0F9EB4A4AA3101B0}" {
+    Anchor 0.39 -0.03 0.61 0.62
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Color 1 0.84 0.63 0.22
+   Texture "{3D2EC335686B9EBC}Assets/UI/Shops/shop_spotlight_beam.edds"
+   "Z Order" -6
+  }
+  ImageWidgetClass "{E2F144D1CED5F1D0}" {
+   Name "SpotlightGlow"
+   Slot FrameWidgetSlot "{01B92EDC6902B5BA}" {
+    Anchor 0.15 0.0 0.85 0.8
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Color 1 0.62 0.2 0.5
+   Texture "{CB8587B6CCCFCA1D}Assets/UI/Shops/shop_spotlight_glow.edds"
+   "Z Order" -6
+  }
+  ImageWidgetClass "{50C870271237DBD4}" {
+   Name "SpotlightCore"
+   Slot FrameWidgetSlot "{8650DC7E27FB6416}" {
+    Anchor 0.31 0.2 0.69 0.6
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Color 1 0.94 0.86 0.3
+   Texture "{CB8587B6CCCFCA1D}Assets/UI/Shops/shop_spotlight_glow.edds"
+   "Z Order" -6
+  }
+  ImageWidgetClass "{DD5585AF3B99AE33}" {
+   Name "SpotlightFloor"
+   Slot FrameWidgetSlot "{47E109411B893E13}" {
+    Anchor 0.3 0.56 0.7 0.68
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Color 1 0.72 0.4 0.42
+   Texture "{CB8587B6CCCFCA1D}Assets/UI/Shops/shop_spotlight_glow.edds"
+   "Z Order" -6
+  }
+  ImageWidgetClass "{A1170E58E5790CC2}" {
+   Name "Vignette"
+   Slot FrameWidgetSlot "{6C4F8E275FBDAEB1}" {
+    Anchor 0 0 1 1
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Color 1 1 1 1
+   Texture "{90ABB5977332E3E2}Assets/UI/Shops/shop_vignette.edds"
+   "Z Order" -5
+  }
+  OverlayWidgetClass "{E7727ECF64C10542}" {
+   Name "ItemPreviewContainer"
+   Slot FrameWidgetSlot "{B7FBE2828E75213A}" {
+    Anchor 0.23 0.20 0.77 0.71
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   "Z Order" -2
+   "Ignore Cursor" 1
+   {
+    ItemPreviewWidgetClass "{395378E67C7A4028}" {
+     Name "ItemPreview"
+     Slot OverlayWidgetSlot "{14A9B1E2BA2F12E3}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     "Z Order" 1
+     Clipping True
+     "Inherit Color" 1
+     "Use clear color" 1
+     "Clear Color" 0 0 0 0
+     "Blend mode" Blend
+     offset 10
+    }
+   }
+  }
+  ImageWidgetClass "{3556141C6F8B7219}" {
+   Name "DonatorGlow"
+   Slot FrameWidgetSlot "{27C1E997BFF9E4A7}" {
+    Anchor 0.2 0.02 0.8 0.78
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Color 1 0.6514 0.107 0.55
+   Texture "{CB8587B6CCCFCA1D}Assets/UI/Shops/shop_spotlight_glow.edds"
+   "Z Order" -6
+   "Is Visible" 0
+  }
+  FrameWidgetClass "{8F9B6A910996434D}" {
+   Name "DonatorSparkles"
+   Slot FrameWidgetSlot "{94A083D5A86B17A1}" {
+    Anchor 0.23 0.1 0.77 0.72
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   "Z Order" -1
+   "Ignore Cursor" 1
+   "Is Visible" 0
+   {
+    ImageWidgetClass "{8BE2AE3221250BC4}" {
+     Name "Sparkle0"
+     Slot FrameWidgetSlot "{D5EB56243B0B8C98}" {
+      Anchor 0.2749 0.1812 0.3251 0.2588
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     Color 1 0.6514 0.107 0
+     Texture "{C38CF97E6880F1D8}Assets/UI/Shops/shop_sparkle.edds"
+    }
+    ImageWidgetClass "{C490A8AA14613F1E}" {
+     Name "Sparkle1"
+     Slot FrameWidgetSlot "{26B2015344744461}" {
+      Anchor 0.6407 0.1501 0.6793 0.2099
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     Color 1 0.6514 0.107 0
+     Texture "{C38CF97E6880F1D8}Assets/UI/Shops/shop_sparkle.edds"
+    }
+    ImageWidgetClass "{09CA099D3C49DE4C}" {
+     Name "Sparkle2"
+     Slot FrameWidgetSlot "{CFC579E3121B2DA2}" {
+      Anchor 0.3826 0.4931 0.4174 0.5469
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     Color 1 0.6514 0.107 0
+     Texture "{C38CF97E6880F1D8}Assets/UI/Shops/shop_sparkle.edds"
+    }
+    ImageWidgetClass "{B88ECEE9901D7DB2}" {
+     Name "Sparkle3"
+     Slot FrameWidgetSlot "{ED3F7ECAE279FAA3}" {
+      Anchor 0.6911 0.4152 0.7489 0.5048
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     Color 1 0.6514 0.107 0
+     Texture "{C38CF97E6880F1D8}Assets/UI/Shops/shop_sparkle.edds"
+    }
+    ImageWidgetClass "{CC7A2DB2FCAF5400}" {
+     Name "Sparkle4"
+     Slot FrameWidgetSlot "{088A54F125AAB1FE}" {
+      Anchor 0.2246 0.3761 0.2554 0.4239
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     Color 1 0.6514 0.107 0
+     Texture "{C38CF97E6880F1D8}Assets/UI/Shops/shop_sparkle.edds"
+    }
+    ImageWidgetClass "{C78B49E8EDD8AC33}" {
+     Name "Sparkle5"
+     Slot FrameWidgetSlot "{4CC51124A00EE624}" {
+      Anchor 0.5465 0.2791 0.5735 0.3209
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     Color 1 0.6514 0.107 0
+     Texture "{C38CF97E6880F1D8}Assets/UI/Shops/shop_sparkle.edds"
+    }
+    ImageWidgetClass "{652BAB526BB42992}" {
+     Name "Sparkle6"
+     Slot FrameWidgetSlot "{6DEAA0682ED10926}" {
+      Anchor 0.4788 0.0871 0.5212 0.1529
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     Color 1 0.6514 0.107 0
+     Texture "{C38CF97E6880F1D8}Assets/UI/Shops/shop_sparkle.edds"
+    }
+    ImageWidgetClass "{A91075336B3C13AE}" {
+     Name "Sparkle7"
+     Slot FrameWidgetSlot "{4F02EC069FBD92B1}" {
+      Anchor 0.7846 0.2761 0.8154 0.3239
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     Color 1 0.6514 0.107 0
+     Texture "{C38CF97E6880F1D8}Assets/UI/Shops/shop_sparkle.edds"
+    }
+    ImageWidgetClass "{526BFF8E12CA6504}" {
+     Name "Sparkle8"
+     Slot FrameWidgetSlot "{8867F0426332DC65}" {
+      Anchor 0.3207 0.6301 0.3593 0.6899
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     Color 1 0.6514 0.107 0
+     Texture "{C38CF97E6880F1D8}Assets/UI/Shops/shop_sparkle.edds"
+    }
+    ImageWidgetClass "{4F334C9BDFC4FEAC}" {
+     Name "Sparkle9"
+     Slot FrameWidgetSlot "{79089EB0B441CD1B}" {
+      Anchor 0.6046 0.5961 0.6354 0.6439
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     Color 1 0.6514 0.107 0
+     Texture "{C38CF97E6880F1D8}Assets/UI/Shops/shop_sparkle.edds"
+    }
+   }
+  }
+  FrameWidgetClass "{C3BEA16CAE5543DA}" {
+   Name "TopBar"
+   Slot FrameWidgetSlot "{3660740F38A471A0}" {
+    Anchor 0.02 0.025 0.98 0.19
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   "Z Order" 20
+   {
+    HorizontalLayoutWidgetClass "{F4E4F775FFC6700A}" {
+     Name "TopBarRow"
+     Slot FrameWidgetSlot "{B5B682174C06115B}" {
+      Anchor 0 0 1 0.38
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      HorizontalLayoutWidgetClass "{7495E771FCA85ED2}" {
+       Name "TitleGroup"
+       Slot LayoutSlot "{211CF9D2C37391BA}" {
+        VerticalAlign 1
+        SizeMode Fill
+        FillWeight 1
+       }
+       {
+        SizeLayoutWidgetClass "{C0B5CC980100C0B4}" {
+         Name "TitleAccentSize"
+         Slot LayoutSlot "{64418CF33E53A766}" {
+          VerticalAlign 3
+          Padding 0 6 14 6
+         }
+         AllowWidthOverride 1
+         WidthOverride 4
+         {
+          ImageWidgetClass "{51955B69DF2E92D2}" {
+           Name "TitleAccent"
+           Slot AlignableSlot "{CB166487F5C9C17D}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 0.9131 0.3813 0.0168 1
+          }
+         }
+        }
+        VerticalLayoutWidgetClass "{9DA67A4A472D1911}" {
+         Name "TitleStack"
+         Slot LayoutSlot "{4B1183FDDBCCD63B}" {
+          VerticalAlign 1
+         }
+         {
+          TextWidgetClass "{7E056CE911BDBBB6}" {
+           Name "shopTitle"
+           Slot LayoutSlot "{3FF2578E6DC599E0}" {
+           }
+           Color 0.8469 0.8632 0.8963 1
+           Text "SHOP"
+           "Font Size" 30
+           "Min Font Size" 30
+           FontProperties FontProperties "{863635056677D52D}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{479909470DC0162E}" {
+           Name "shopSubtitle"
+           Slot LayoutSlot "{4851FBCFC6802BE7}" {
+            Padding 1 0 0 0
+           }
+           Color 0.3419 0.3763 0.4342 0.9
+           Text "SELECT A CATEGORY"
+           "Font Size" 11
+           "Min Font Size" 11
+           FontProperties FontProperties "{5DEC767EDEEB2575}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+       }
+      }
+      HorizontalLayoutWidgetClass "{B906B7ED7AEDEB46}" {
+       Name "TopRightGroup"
+       Slot LayoutSlot "{1CC18977AD02D2E6}" {
+        VerticalAlign 1
+        SizeMode Fill
+        FillWeight 1
+       }
+       "Fill Origin" Right
+       {
+        VerticalLayoutWidgetClass "{FB1136ECADE1BEB0}" {
+         Name "CashStack"
+         Slot LayoutSlot "{43E5B06C4245D787}" {
+          VerticalAlign 1
+          Padding 0 0 18 0
+         }
+         {
+          TextWidgetClass "{17D8821CB942DEDD}" {
+           Name "playerCashLabel"
+           Slot LayoutSlot "{ED953C54B661C0DE}" {
+            HorizontalAlign 2
+           }
+           Color 0.3419 0.3763 0.4342 0.9
+           Text "CASH"
+           "Font Size" 10
+           "Min Font Size" 10
+           FontProperties FontProperties "{5BB03EA030C5E98E}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{ECF41D851C941555}" {
+           Name "playerCashValue"
+           Slot LayoutSlot "{9C13801947C56556}" {
+            HorizontalAlign 2
+           }
+           Color 0.0467 0.402 0.1046 1
+           Text "$0"
+           "Font Size" 20
+           "Min Font Size" 20
+           FontProperties FontProperties "{A690D41C6975C2CA}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+    FrameWidgetClass "{76F1610B61AA58B5}" {
+     Name "CategoryTabs"
+     Slot FrameWidgetSlot "{DC88388262B8D2D1}" {
+      Anchor 0 0.42 1 1
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+    }
+   }
+  }
+  FrameWidgetClass "{E9E9DE8CC36B6B08}" {
+   Name "SearchGroup"
+   Slot FrameWidgetSlot "{775452A96EFA8382}" {
+    Anchor 0.34 0.035 0.66 0.08
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   "Z Order" 20
+   {
+    OverlayWidgetClass "{342628FA64A383FE}" {
+     Name "SearchCard"
+     Slot FrameWidgetSlot "{A36A45A1A9D1EB87}" {
+      Anchor 0 0 1 1
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      BlurWidgetClass "{2620624E2B2A95F2}" {
+       Name "searchBlur"
+       Slot OverlayWidgetSlot "{571A3FA5F2256499}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Intensity 0.25
+      }
+      ImageWidgetClass "{36A87D4453B05EA3}" {
+       Name "searchBg"
+       Slot OverlayWidgetSlot "{B583209576DA72B3}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.0056 0.0065 0.0086 0.9
+       Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+      }
+      SizeLayoutWidgetClass "{17E8D58C3E5A2C2C}" {
+       Name "SearchAccentSize"
+       Slot OverlayWidgetSlot "{729FFB71442AB0E8}" {
+        HorizontalAlign 3
+        VerticalAlign 2
+        Padding 14 0 14 0
+       }
+       AllowHeightOverride 1
+       HeightOverride 2
+       {
+        ImageWidgetClass "{5B87929DAE6FC7D9}" {
+         Name "SearchAccent"
+         Slot AlignableSlot "{3A57A5A0AB74C7C7}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 0.9131 0.3813 0.0168 0.85
+        }
+       }
+      }
+      HorizontalLayoutWidgetClass "{1808F6099C047E9D}" {
+       Name "SearchRow"
+       Slot OverlayWidgetSlot "{CA6487C6D1E00F4C}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 14 6 14 6
+       }
+       {
+        ButtonWidgetClass "{7E0D8F5693351D25}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+         Name "SearchHint"
+         Slot LayoutSlot "{7F35C1C8CD7C6C53}" {
+          VerticalAlign 1
+          Padding 0 0 8 0
+         }
+         components {
+          SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+           m_sActionName "MenuFilter"
+           m_sLabel ""
+           m_iHeightInPixel 26
+          }
+         }
+        }
+        TextWidgetClass "{7E5E4AF440EADA3D}" {
+         Name "SearchLabel"
+         Slot LayoutSlot "{091D98CC89A7D99A}" {
+          VerticalAlign 1
+          Padding 0 0 10 0
+         }
+         Color 0.9131 0.3813 0.0168 1
+         Text "SEARCH"
+         "Font Size" 11
+         "Min Font Size" 11
+         FontProperties FontProperties "{14CA2CE9BC82342C}" {
+          Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+         }
+        }
+        OverlayWidgetClass "{8F7A12C912794806}" {
+         Name "SearchBoxHolder"
+         Slot LayoutSlot "{B5D3C6D6A0D78029}" {
+          VerticalAlign 3
+          SizeMode Fill
+          FillWeight 1
+         }
+         {
+                                                    ButtonWidgetClass "{CC0397A2E2FF8FB5}" : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+                                                     Name "SearchEditBox"
+                                                     Slot OverlayWidgetSlot "{968AD3DB7B6002B4}" {
+           HorizontalAlign 3
+           VerticalAlign 3
+          }
+                                                     Color 0.0078 0.0118 0.0157 0
+                                                     components {
+                                                      SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+                                                       m_bUseLabel 0
+                                                       m_sLabel ""
+                                                       m_fSizeWithoutLabel 100
+                                                       m_BackgroundDefault 0 0 0 1
+                                                      }
+                                                     }
+                                                     {
+                                                      VerticalLayoutWidgetClass "{5AA4D27F39EB2514}" {
+                                                       Prefab "{5AA4D27F39EB2514}"
+                                                       {
+                                                        SizeLayoutWidgetClass "{5538C205B27B0F5D}" {
+                                                         Prefab "{5538C205B27B0F5D}"
+                                                         {
+                                                          OverlayWidgetClass "{55367D8E531FD623}" {
+                                                           Prefab "{55367D8E531FD623}"
+                                                           {
+                                                            HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+                                                             Prefab "{55367D8E4592BC6E}"
+                                                             Slot OverlayWidgetSlot "{55367D8E4592B383}" {
+                                                              Padding 0 8 0 8
+                                                             }
+                                                             {
+                                                              OverlayWidgetClass "{5538C2059A570E94}" {
+                                                               Prefab "{5538C2059A570E94}"
+                                                               {
+                                                                HorizontalLayoutWidgetClass "{58D095EE846E2B93}" {
+                                                                 Prefab "{58D095EE846E2B93}"
+                                                                 {
+                                                                  EditBoxWidgetClass "{5538C2058B18F877}" {
+                                                                   Prefab "{5538C2058B18F877}"
+                                                                   components {
+                                                                    EditBoxFilterComponent "{5538D70DF38310BC}" {
+                                                                     m_iCharacterLimit 32
+                                                                     m_bPunctuation 1
+                                                                     m_bASCIIchars 1
+                                                                     m_bUTFMultibyte 0
+                                                                    }
+                                                                   }
+                                                                   text ""
+                                                                   "Font Size" 18
+                                                                  }
+                                                                 }
+                                                                }
+                                                               }
+                                                              }
+                                                             }
+                                                            }
+                                                           }
+                                                          }
+                                                         }
+                                                        }
+                                                       }
+                                                      }
+                                                     }
+                                                    }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  FrameWidgetClass "{CF6DFB91EC02B96C}" {
+   Name "DetailsPanel"
+   Slot FrameWidgetSlot "{D98260794D08C66B}" {
+    Anchor 0.02 0.20 0.23 0.705
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   "Z Order" 10
+   {
+    OverlayWidgetClass "{215A1CF57E839A1F}" {
+     Name "DetailsCard"
+     Slot FrameWidgetSlot "{602475076D3A87D6}" {
+      Anchor 0 0 1 1
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      BlurWidgetClass "{F51343AFDD0DEAA4}" {
+       Name "detailsBlur"
+       Slot OverlayWidgetSlot "{ECBFF1936D6B2C40}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Intensity 0.25
+      }
+      ImageWidgetClass "{7E5AE559AEAE2F75}" {
+       Name "detailsBg"
+       Slot OverlayWidgetSlot "{2BBE8BC92D8F472A}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.0056 0.0065 0.0086 0.9
+       Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+      }
+      VerticalLayoutWidgetClass "{5584DF21758B019B}" {
+       Name "DetailsContent"
+       Slot OverlayWidgetSlot "{01031B2D72AE643E}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 22 20 22 20
+       }
+       {
+        TextWidgetClass "{040CC5E03C1176B9}" {
+         Name "selectedCategory"
+         Slot LayoutSlot "{4FE976D919A6CBB8}" {
+          Padding 0 0 0 4
+         }
+         Color 0.9131 0.3813 0.0168 1
+         Text "CATEGORY"
+         "Font Size" 11
+         "Min Font Size" 11
+         FontProperties FontProperties "{056F331A82173E9B}" {
+          Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+         }
+        }
+        HorizontalLayoutWidgetClass "{C991DF248C4C4857}" {
+         Name "SelectedNameRow"
+         Slot LayoutSlot "{59D03CD0D83F01B7}" {
+          HorizontalAlign 3
+         }
+         {
+          TextWidgetClass "{C16A9170AF0C9947}" {
+           Name "selectedItemName"
+           Slot LayoutSlot "{40310326363F4EE8}" {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           Color 0.8469 0.8632 0.8963 1
+           Text "Select an item"
+           "Font Size" 24
+           "Min Font Size" 24
+           Wrap 1
+           FontProperties FontProperties "{F06D7F4BDA7225DE}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          SizeLayoutWidgetClass "{48DC37575948FF0A}" {
+           Name "selectedDonatorStarSize"
+           Slot LayoutSlot "{18EC679DE11E29E4}" {
+            VerticalAlign 1
+            Padding 8 0 0 0
+           }
+           AllowWidthOverride 1
+           WidthOverride 22
+           AllowHeightOverride 1
+           HeightOverride 22
+           {
+            ImageWidgetClass "{C19357C0DACE8DD6}" {
+             Name "selectedDonatorStar"
+             Slot AlignableSlot "{8BD54A3DCB42E663}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 1 0.6514 0.107 1
+             Texture "{82E6C9BB9BDB160A}Assets/UI/Shops/shop_star.edds"
+            }
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass "{B01FD5324ED81B5E}" {
+         Name "detailsDivider1Size"
+         Slot LayoutSlot "{BB02255BF322F910}" {
+          HorizontalAlign 3
+          Padding 0 10 0 10
+         }
+         AllowHeightOverride 1
+         HeightOverride 1
+         {
+          ImageWidgetClass "{4EBD50F7C7B73B7C}" {
+           Name "detailsDivider1"
+           Slot AlignableSlot "{8E6069CB9A34D6AC}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 1 1 1 0.08
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{CCFAE2E85757C782}" {
+         Name "BuyPriceRow"
+         Slot LayoutSlot "{2B497A2001E2FBF0}" {
+          HorizontalAlign 3
+          Padding 0 0 0 4
+         }
+         {
+          TextWidgetClass "{5EACCC99DAF60C2E}" {
+           Name "buyPriceLabel"
+           Slot LayoutSlot "{409A52A848B545E1}" {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           Color 0.3419 0.3763 0.4342 0.9
+           Text "BUY"
+           "Font Size" 11
+           "Min Font Size" 11
+           FontProperties FontProperties "{C63E3495428FCEE9}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{BD646723AF48C144}" {
+           Name "selectedBuyValue"
+           Slot LayoutSlot "{BA08333EE46EC6C3}" {
+            VerticalAlign 1
+           }
+           Color 0.9131 0.3813 0.0168 1
+           Text "-"
+           "Font Size" 22
+           "Min Font Size" 22
+           FontProperties FontProperties "{F8E2AB5C3FD92622}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{1A1789FFE2DC1747}" {
+         Name "SellPriceRow"
+         Slot LayoutSlot "{77306479707D38A8}" {
+          HorizontalAlign 3
+         }
+         {
+          TextWidgetClass "{200F72BE479F593B}" {
+           Name "sellPriceLabel"
+           Slot LayoutSlot "{721D996FDE15432A}" {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           Color 0.3419 0.3763 0.4342 0.9
+           Text "SELL"
+           "Font Size" 11
+           "Min Font Size" 11
+           FontProperties FontProperties "{805575C187D2203A}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{550AE3ED582FB38C}" {
+           Name "selectedSellValue"
+           Slot LayoutSlot "{C36F959C736C816D}" {
+            VerticalAlign 1
+           }
+           Color 0.8469 0.8632 0.8963 0.85
+           Text "-"
+           "Font Size" 16
+           "Min Font Size" 16
+           FontProperties FontProperties "{43BEF4D00185DB0E}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass "{17D15F4A44EFF232}" {
+         Name "detailsDivider2Size"
+         Slot LayoutSlot "{68A9E16182CE1241}" {
+          HorizontalAlign 3
+          Padding 0 10 0 10
+         }
+         AllowHeightOverride 1
+         HeightOverride 1
+         {
+          ImageWidgetClass "{BAE09260F719B4AD}" {
+           Name "detailsDivider2"
+           Slot AlignableSlot "{C173ECC8E1C5FD51}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 1 1 1 0.08
+          }
+         }
+        }
+        TextWidgetClass "{C09E148324A564F8}" {
+         Name "descriptionLabel"
+         Slot LayoutSlot "{A8F55F98A0BF31AC}" {
+          Padding 0 0 0 6
+         }
+         Color 0.3419 0.3763 0.4342 0.9
+         Text "DESCRIPTION"
+         "Font Size" 10
+         "Min Font Size" 10
+         FontProperties FontProperties "{77318CBD3D7A6BCC}" {
+          Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+         }
+        }
+        ScrollLayoutWidgetClass "{7F60CF2F3A56EA67}" {
+         Name "descriptionScroll"
+         Slot LayoutSlot "{C2142DE40D8FC62C}" {
+          HorizontalAlign 3
+          SizeMode Fill
+          FillWeight 1
+         }
+         style Blank
+         {
+          TextWidgetClass "{DB7A050049D495E0}" {
+           Name "selectedItemDescription"
+           Slot AlignableSlot "{815F70EC16AF2013}" {
+            HorizontalAlign 3
+            VerticalAlign 0
+           }
+           Color 0.8469 0.8632 0.8963 0.8
+           Text "Browse the categories below to preview an item."
+           "Font Size" 13
+           "Min Font Size" 13
+           Wrap 1
+           FontProperties FontProperties "{59AAC1A0E16C02A8}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        TextWidgetClass "{0C6D6F6A01EA821D}" {
+         Name "selectedItemMeta"
+         Slot LayoutSlot "{0888B60BDDBC30C1}" {
+          Padding 0 10 0 0
+         }
+         Color 0.9131 0.3813 0.0168 0.9
+         Text ""
+         "Font Size" 12
+         "Min Font Size" 12
+         Wrap 1
+         FontProperties FontProperties "{A0D8EB16A7E85989}" {
+          Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  FrameWidgetClass "{05501B7A48B593F5}" {
+   Name "CustomizePanel"
+   Slot FrameWidgetSlot "{B2E0D50B24DCE60D}" {
+    Anchor 0.02 0.20 0.23 0.705
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   "Z Order" 12
+   "Is Visible" 0
+   {
+    OverlayWidgetClass "{106DD32643B2EE6D}" {
+     Name "CustomizeCard"
+     Slot FrameWidgetSlot "{5109918C21E19266}" {
+      Anchor 0 0 1 1
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      BlurWidgetClass "{9538CBA15FDCCF97}" {
+       Name "customizeBlur"
+       Slot OverlayWidgetSlot "{200C05D048BBC3D2}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Intensity 0.25
+      }
+      ImageWidgetClass "{DE8602F1CE02FBA9}" {
+       Name "customizeBg"
+       Slot OverlayWidgetSlot "{5B9AC0C914FA8597}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.0056 0.0065 0.0086 0.9
+       Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+      }
+      VerticalLayoutWidgetClass "{DF97324881C43095}" {
+       Name "CustomizeContent"
+       Slot OverlayWidgetSlot "{E82245D5CDDC7E9D}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 22 20 22 20
+       }
+       {
+        TextWidgetClass "{CAF6593D9F293337}" {
+         Name "customizeLabel"
+         Slot LayoutSlot "{D9D234F6B9E7F246}" {
+          Padding 0 0 0 4
+         }
+         Color 0.9131 0.3813 0.0168 1
+         Text "CUSTOMIZE"
+         "Font Size" 11
+         "Min Font Size" 11
+         FontProperties FontProperties "{0EE3E4D449A6239A}" {
+          Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+         }
+        }
+        TextWidgetClass "{C86164BF163E2A28}" {
+         Name "customizeWeaponName"
+         Slot LayoutSlot "{FB8D3877AD061AF1}" {
+         }
+         Color 0.8469 0.8632 0.8963 1
+         Text "Weapon"
+         "Font Size" 22
+         "Min Font Size" 22
+         Wrap 1
+         FontProperties FontProperties "{5867759901719A59}" {
+          Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+         }
+        }
+        SizeLayoutWidgetClass "{7327E2031284CD80}" {
+         Name "customizeDivider1Size"
+         Slot LayoutSlot "{CB71471469FD273D}" {
+          HorizontalAlign 3
+          Padding 0 10 0 10
+         }
+         AllowHeightOverride 1
+         HeightOverride 1
+         {
+          ImageWidgetClass "{8EBB96437BB31337}" {
+           Name "customizeDivider1"
+           Slot AlignableSlot "{2333B6FEE8924D88}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 1 1 1 0.08
+          }
+         }
+        }
+        ScrollLayoutWidgetClass "{35FD1C7E832B2564}" {
+         Name "SlotScroll"
+         Slot LayoutSlot "{8C512A789C86D28A}" {
+          HorizontalAlign 3
+          SizeMode Fill
+          FillWeight 1
+         }
+         style Blank
+         {
+          VerticalLayoutWidgetClass "{673F833E99CF99E8}" {
+           Name "SlotList"
+           Slot AlignableSlot "{AE000E4EE4BA7985}" {
+            HorizontalAlign 3
+            VerticalAlign 0
+           }
+          }
+         }
+        }
+        TextWidgetClass "{5CF98C01E0923F86}" {
+         Name "CustomizeEmpty"
+         Slot LayoutSlot "{25B9B01A06DCFB71}" {
+          Padding 0 6 0 0
+         }
+         Color 0.3419 0.3763 0.4342 0.8
+         Text "No compatible attachments are sold here."
+         "Font Size" 12
+         "Min Font Size" 12
+         "Is Visible" 0
+         Wrap 1
+         FontProperties FontProperties "{653116C55EDB4812}" {
+          Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+         }
+        }
+        SizeLayoutWidgetClass "{3D9DC98B7723EB50}" {
+         Name "customizeDivider2Size"
+         Slot LayoutSlot "{B2DF01DA8E059207}" {
+          HorizontalAlign 3
+          Padding 0 10 0 10
+         }
+         AllowHeightOverride 1
+         HeightOverride 1
+         {
+          ImageWidgetClass "{59AC4C60EE85B4EE}" {
+           Name "customizeDivider2"
+           Slot AlignableSlot "{A2C807FEC7092EAF}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 1 1 1 0.08
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{0A9EADB047B29BF5}" {
+         Name "BuildPriceRow"
+         Slot LayoutSlot "{8CBA3841FD0E6511}" {
+          HorizontalAlign 3
+          Padding 0 0 0 10
+         }
+         {
+          TextWidgetClass "{848C7761DCD581F1}" {
+           Name "buildPriceLabel"
+           Slot LayoutSlot "{7F13C7B8C57C6140}" {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           Color 0.3419 0.3763 0.4342 1
+           Text "BUILD PRICE"
+           "Font Size" 12
+           "Min Font Size" 12
+           FontProperties FontProperties "{CA28A99442707DAB}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{DABAD5424CDAB4CD}" {
+           Name "buildPriceValue"
+           Slot LayoutSlot "{7CF45B8BB06AD801}" {
+            VerticalAlign 1
+           }
+           Color 0.9131 0.3813 0.0168 1
+           Text "$0"
+           "Font Size" 22
+           "Min Font Size" 22
+           FontProperties FontProperties "{C878B0CA9EC8F245}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        OverlayWidgetClass "{0E2A6FE66546E6B8}" : "{C001D00DCAFE1000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Primary.layout" {
+         Name "DoneButtonRoot"
+         Slot LayoutSlot "{CCF27EADB1EA62CF}" {
+          HorizontalAlign 3
+         }
+         {
+          ImageWidgetClass "{C001D00DCAFE0010}" {
+           Prefab "{C001D00DCAFE0010}"
+           Color 0.9131 0.3813 0.0168 1
+          }
+          ImageWidgetClass "{C001D00DCAFE0012}" {
+           Prefab "{C001D00DCAFE0012}"
+           Color 1 0.5149 0.0742 1
+          }
+          ButtonWidgetClass "{C001D00DCAFE0020}" {
+           Prefab "{C001D00DCAFE0020}"
+           Name "DoneButton"
+           components {
+            SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+             m_sActionName "MenuFavourite"
+             m_sLabel "Done - Add to Cart"
+             m_iHeightInPixel 38
+            }
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{E53DA9485CA7BACC}" {
+         Name "CustomizeHints"
+         Slot LayoutSlot "{65158D135BC00F7D}" {
+          HorizontalAlign 1
+          Padding 0 8 0 0
+         }
+         {
+          ButtonWidgetClass "{B31CD30435978192}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+           Name "CustomizeCancelHint"
+           Slot LayoutSlot "{A8E4C704EF5CD02E}" {
+            VerticalAlign 1
+           }
+           components {
+            SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+             m_sActionName "MenuBack"
+             m_sLabel "Cancel"
+             m_iHeightInPixel 26
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  FrameWidgetClass "{F87408727CD0A88C}" {
+   Name "PurchasePanel"
+   Slot FrameWidgetSlot "{4BC45B21B50A57B9}" {
+    Anchor 0.77 0.20 0.98 0.705
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   "Z Order" 10
+   {
+    OverlayWidgetClass "{D1F93BE2EEB4A418}" {
+     Name "PurchaseCard"
+     Slot FrameWidgetSlot "{63C946C78422F5B7}" {
+      Anchor 0 0 1 1
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      BlurWidgetClass "{ED30E61C0E1CD744}" {
+       Name "purchaseBlur"
+       Slot OverlayWidgetSlot "{24C4CB7D58106A90}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Intensity 0.25
+      }
+      ImageWidgetClass "{0B6B6D1451D08EC8}" {
+       Name "purchaseBg"
+       Slot OverlayWidgetSlot "{101CAD11B689AB50}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.0056 0.0065 0.0086 0.9
+       Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+      }
+      VerticalLayoutWidgetClass "{E7B80CDC88579D3C}" {
+       Name "PurchaseContent"
+       Slot OverlayWidgetSlot "{F822285A82356990}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 22 20 22 20
+       }
+       {
+        TextWidgetClass "{CB329AABE3454632}" {
+         Name "purchaseTitle"
+         Slot LayoutSlot "{1337738C7148134E}" {
+          Padding 0 0 0 2
+         }
+         Color 0.8469 0.8632 0.8963 1
+         Text "PURCHASE"
+         "Font Size" 16
+         "Min Font Size" 16
+         FontProperties FontProperties "{996EEF48FEF9D2B7}" {
+          Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+         }
+        }
+        HorizontalLayoutWidgetClass "{3702041828A78DD8}" {
+         Name "unitPriceRow"
+         Slot LayoutSlot "{C7A04D044E1671A6}" {
+          HorizontalAlign 3
+          Padding 0 8 0 6
+         }
+         {
+          TextWidgetClass "{69E8FCC1834C2499}" {
+           Name "unitPriceLabel"
+           Slot LayoutSlot "{A6FB469251A6B780}" {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           Color 0.3419 0.3763 0.4342 0.9
+           Text "PRICE EACH"
+           "Font Size" 11
+           "Min Font Size" 11
+           FontProperties FontProperties "{0547457D9446C61E}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{6626B38423BB874B}" {
+           Name "unitPriceValue"
+           Slot LayoutSlot "{0BB462914222CBF4}" {
+            VerticalAlign 1
+           }
+           Color 0.8469 0.8632 0.8963 0.9
+           Text "-"
+           "Font Size" 15
+           "Min Font Size" 15
+           FontProperties FontProperties "{5F376B2D670E1AE3}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{1E42FD1D35521098}" {
+         Name "ActionRow"
+         Slot LayoutSlot "{7918D37E4EB4CAAE}" {
+          HorizontalAlign 3
+          Padding 0 8 0 0
+         }
+         {
+          OverlayWidgetClass "{B4C98AD03DABCCC0}" : "{C001D00DCAFE1000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Primary.layout" {
+           Name "AddToCartButtonRoot"
+           Slot LayoutSlot "{B913E258C1CFE5F2}" {
+            SizeMode Fill
+            FillWeight 0.5
+            Padding 0 0 4 0
+           }
+           {
+            ImageWidgetClass "{C001D00DCAFE0010}" {
+             Prefab "{C001D00DCAFE0010}"
+             Color 0.9131 0.3813 0.0168 1
+            }
+            ImageWidgetClass "{C001D00DCAFE0012}" {
+             Prefab "{C001D00DCAFE0012}"
+             Color 1 0.5149 0.0742 1
+            }
+            ButtonWidgetClass "{C001D00DCAFE0020}" {
+             Prefab "{C001D00DCAFE0020}"
+             Name "AddToCartButton"
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuRefresh"
+               m_sLabel "Add to Cart"
+               m_iHeightInPixel 36
+              }
+             }
+            }
+           }
+          }
+          OverlayWidgetClass "{3C73DDB7927860BB}" : "{C001D00DCAFE2000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Secondary.layout" {
+           Name "CustomizeButtonRoot"
+           Slot LayoutSlot "{A098AE4891166E2C}" {
+            SizeMode Fill
+            FillWeight 0.5
+            Padding 4 0 0 0
+           }
+           {
+            ImageWidgetClass "{C001D00DCAFE0010}" {
+             Prefab "{C001D00DCAFE0010}"
+             Color 0.0176 0.0203 0.0262 1
+            }
+            ImageWidgetClass "{C001D00DCAFE0012}" {
+             Prefab "{C001D00DCAFE0012}"
+             Color 0.0331 0.0382 0.0497 1
+            }
+            ButtonWidgetClass "{C001D00DCAFE0020}" {
+             Prefab "{C001D00DCAFE0020}"
+             Name "CustomizeButton"
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuFavourite"
+               m_sLabel "Customize"
+               m_iHeightInPixel 36
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass "{4B6BF1A888E74D19}" {
+         Name "purchaseDivider2Size"
+         Slot LayoutSlot "{FD4F0A78701FBFCA}" {
+          HorizontalAlign 3
+          Padding 0 10 0 8
+         }
+         AllowHeightOverride 1
+         HeightOverride 1
+         {
+          ImageWidgetClass "{E841434400CCAF86}" {
+           Name "purchaseDivider2"
+           Slot AlignableSlot "{84958E776E8398E7}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 1 1 1 0.08
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{00E4E309E258A12B}" {
+         Name "CartHeader"
+         Slot LayoutSlot "{B3D36456BFA24FC7}" {
+          HorizontalAlign 3
+          Padding 0 0 0 6
+         }
+         {
+          TextWidgetClass "{5F807D153AC6DD2A}" {
+           Name "cartTitle"
+           Slot LayoutSlot "{8EE261CBFA16E149}" {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           Color 0.8469 0.8632 0.8963 1
+           Text "CART"
+           "Font Size" 14
+           "Min Font Size" 14
+           FontProperties FontProperties "{943554DA2DD97A14}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{716FAFD6C10ADB61}" {
+           Name "CartCount"
+           Slot LayoutSlot "{A385F39D9DE7512D}" {
+            VerticalAlign 1
+           }
+           Color 0.3419 0.3763 0.4342 0.9
+           Text "0 ITEMS"
+           "Font Size" 11
+           "Min Font Size" 11
+           FontProperties FontProperties "{64C706FC61FE8D76}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        OverlayWidgetClass "{1358521065EE3D91}" {
+         Name "CartBody"
+         Slot LayoutSlot "{75BCB72F2F2B5FF8}" {
+          HorizontalAlign 3
+          SizeMode Fill
+          FillWeight 1
+         }
+         {
+          ScrollLayoutWidgetClass "{707FD407D8BB0A3A}" {
+           Name "CartScroll"
+           Slot OverlayWidgetSlot "{47C5FF7AB69F123D}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           style Blank
+           {
+            VerticalLayoutWidgetClass "{D657DA389A3C40C9}" {
+             Name "CartList"
+             Slot AlignableSlot "{5FE21BACB56A27A7}" {
+              HorizontalAlign 3
+              VerticalAlign 0
+             }
+            }
+           }
+          }
+          TextWidgetClass "{AC1382C2BFD62190}" {
+           Name "CartEmpty"
+           Slot OverlayWidgetSlot "{83DF36B892B4F803}" {
+            HorizontalAlign 1
+            VerticalAlign 1
+           }
+           Color 0.3419 0.3763 0.4342 0.8
+           Text "Your cart is empty."
+           "Font Size" 12
+           "Min Font Size" 12
+           FontProperties FontProperties "{E84C346140530DAF}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass "{562C3F03A2FB0A59}" {
+         Name "purchaseDivider3Size"
+         Slot LayoutSlot "{2D21BB7F4E76AB00}" {
+          HorizontalAlign 3
+          Padding 0 8 0 8
+         }
+         AllowHeightOverride 1
+         HeightOverride 1
+         {
+          ImageWidgetClass "{9BCF06E8870FFC07}" {
+           Name "purchaseDivider3"
+           Slot AlignableSlot "{1F4E08969CF75167}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 1 1 1 0.08
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{8B559BDE7D62FFAB}" {
+         Name "cartTotalRow"
+         Slot LayoutSlot "{513756DD60FBE172}" {
+          HorizontalAlign 3
+          Padding 0 0 0 8
+         }
+         {
+          TextWidgetClass "{27B0BD7126EFCBB1}" {
+           Name "cartTotalLabel"
+           Slot LayoutSlot "{F3FAE122049FCB34}" {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           Color 0.3419 0.3763 0.4342 1
+           Text "TOTAL"
+           "Font Size" 13
+           "Min Font Size" 13
+           FontProperties FontProperties "{54335EC701B0D145}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{F159E3ED50B0D37B}" {
+           Name "cartTotalValue"
+           Slot LayoutSlot "{A03D48086ED3061B}" {
+            VerticalAlign 1
+           }
+           Color 0.9131 0.3813 0.0168 1
+           Text "$0"
+           "Font Size" 24
+           "Min Font Size" 24
+           FontProperties FontProperties "{30B3C57C2A61F695}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        OverlayWidgetClass "{7502B69C7CC487F1}" {
+         Name "DonatorLockBox"
+         Slot LayoutSlot "{24C1C23D412D39DD}" {
+          HorizontalAlign 3
+          Padding 0 0 0 10
+         }
+         "Is Visible" 0
+         {
+          ImageWidgetClass "{DCF80ACECC75933F}" {
+           Name "DonatorLockBg"
+           Slot OverlayWidgetSlot "{E3083C6D39B147E9}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 0.7454 0.3613 0.011 0.16
+           Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+          }
+          HorizontalLayoutWidgetClass "{799B4EC786007635}" {
+           Name "DonatorLockRow"
+           Slot OverlayWidgetSlot "{F82E0B085BFDEAD0}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+            Padding 10 8 10 8
+           }
+           {
+            SizeLayoutWidgetClass "{4601A5206F6D6A00}" {
+             Name "DonatorLockIconSize"
+             Slot LayoutSlot "{B19B23AAE294A4D2}" {
+              VerticalAlign 1
+              Padding 0 0 8 0
+             }
+             AllowWidthOverride 1
+             WidthOverride 18
+             AllowHeightOverride 1
+             HeightOverride 18
+             {
+              ImageWidgetClass "{C5D9D176C0337003}" {
+               Name "DonatorLockIcon"
+               Slot AlignableSlot "{43E81E55BFE8D7E9}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 1 0.6514 0.107 1
+               Texture "{3C3957502D2D6E1C}UI/Imagesets/PerkIcons/lock.edds"
+              }
+             }
+            }
+            TextWidgetClass "{96129C2CCDF65E98}" {
+             Name "DonatorLockText"
+             Slot LayoutSlot "{7C4D7F34C0D88033}" {
+              VerticalAlign 1
+              SizeMode Fill
+              FillWeight 1
+             }
+             Color 1 0.6514 0.107 1
+             Text "Donator level required"
+             "Font Size" 12
+             "Min Font Size" 12
+             Wrap 1
+             FontProperties FontProperties "{02FFAA0DBE409A06}" {
+              Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+             }
+            }
+           }
+          }
+         }
+        }
+        OverlayWidgetClass "{C813760D90D4215E}" : "{C001D00DCAFE1000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Primary.layout" {
+         Name "PurchaseButtonRoot"
+         Slot LayoutSlot "{E6DBEDB4840AADE7}" {
+          HorizontalAlign 3
+         }
+         {
+          ImageWidgetClass "{C001D00DCAFE0010}" {
+           Prefab "{C001D00DCAFE0010}"
+           Color 0.0467 0.402 0.1046 1
+          }
+          ImageWidgetClass "{C001D00DCAFE0012}" {
+           Prefab "{C001D00DCAFE0012}"
+           Color 0.0723 0.5395 0.1529 1
+          }
+          ButtonWidgetClass "{C001D00DCAFE0020}" {
+           Prefab "{C001D00DCAFE0020}"
+           Name "PurchaseButton"
+           components {
+            SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+             m_sActionName "MenuSelectHold"
+             m_sLabel "Checkout"
+             m_iHeightInPixel 40
+            }
+           }
+          }
+         }
+        }
+        TextWidgetClass "{954A4895DB21554D}" {
+         Name "PendingText"
+         Slot LayoutSlot "{A42B59BABF5F99FF}" {
+          HorizontalAlign 1
+          Padding 0 8 0 0
+         }
+         Color 0.9131 0.3813 0.0168 1
+         Text "Processing..."
+         "Font Size" 12
+         "Min Font Size" 12
+         "Is Visible" 0
+         FontProperties FontProperties "{2C80D53EDBBDAD3D}" {
+          Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  FrameWidgetClass "{91A4C682743C78F0}" {
+   Name "ItemRail"
+   Slot FrameWidgetSlot "{D5C3B2FB1E20FAD3}" {
+    Anchor 0.02 0.72 0.98 0.975
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   "Z Order" 10
+   {
+    OverlayWidgetClass "{5E296D3BADE12B9C}" {
+     Name "RailCard"
+     Slot FrameWidgetSlot "{EB81F58C38B87F88}" {
+      Anchor 0 0 1 1
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      BlurWidgetClass "{2CC6893E73F7E58E}" {
+       Name "railBlur"
+       Slot OverlayWidgetSlot "{0EAF469A39B99748}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Intensity 0.25
+      }
+      ImageWidgetClass "{4B77D1C384A0B5A5}" {
+       Name "railBg"
+       Slot OverlayWidgetSlot "{98D010FEE9F4C275}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.0056 0.0065 0.0086 0.9
+       Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+      }
+      VerticalLayoutWidgetClass "{6985EFFC252EE171}" {
+       Name "RailContent"
+       Slot OverlayWidgetSlot "{547FFAE460DEF6C8}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 18 14 18 14
+       }
+       {
+        HorizontalLayoutWidgetClass "{29DFB8085A25008B}" {
+         Name "RailHeader"
+         Slot LayoutSlot "{263DAEC8C8A1DA2F}" {
+          HorizontalAlign 3
+          Padding 0 0 0 10
+         }
+         {
+          TextWidgetClass "{90F6F5240E0CD478}" {
+           Name "RailTitle"
+           Slot LayoutSlot "{86D4156BDEEE3EFA}" {
+            VerticalAlign 1
+            Padding 0 0 10 0
+           }
+           Color 0.9131 0.3813 0.0168 1
+           Text "ITEMS"
+           "Font Size" 15
+           "Min Font Size" 15
+           FontProperties FontProperties "{7FD4BDA621341728}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{D6140EFD53A975EB}" {
+           Name "RailCount"
+           Slot LayoutSlot "{621C93A3392913A3}" {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           Color 0.3419 0.3763 0.4342 0.9
+           Text ""
+           "Font Size" 12
+           "Min Font Size" 12
+           FontProperties FontProperties "{71CB419FC342021C}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          HorizontalLayoutWidgetClass "{952563DA117ED465}" {
+           Name "RailHints"
+           Slot LayoutSlot "{3625046CE5B3BCE3}" {
+            VerticalAlign 1
+           }
+           {
+            ButtonWidgetClass "{26884275F58F07B8}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+             Name "TabLeftHint"
+             Slot LayoutSlot "{73B8FF69FD907BFF}" {
+              VerticalAlign 1
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuTabLeft"
+               m_sLabel ""
+               m_iHeightInPixel 26
+              }
+             }
+            }
+            ButtonWidgetClass "{06E912BCB3E4F646}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+             Name "TabRightHint"
+             Slot LayoutSlot "{819196003FFDF0F2}" {
+              VerticalAlign 1
+              Padding 0 0 14 0
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuTabRight"
+               m_sLabel "Category"
+               m_iHeightInPixel 26
+              }
+             }
+            }
+            ButtonWidgetClass "{E53E609FED30EED4}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+             Name "InspectHint"
+             Slot LayoutSlot "{D6D188D8951EB6E3}" {
+              VerticalAlign 1
+              Padding 0 0 14 0
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuConnectManual"
+               m_sLabel "Inspect"
+               m_iHeightInPixel 26
+              }
+             }
+            }
+            ButtonWidgetClass "{DBA8D45BF0FCA531}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+             Name "BackHint"
+             Slot LayoutSlot "{E30083A014E5618C}" {
+              VerticalAlign 1
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuBack"
+               m_sLabel "Close"
+               m_iHeightInPixel 26
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        OverlayWidgetClass "{6A44671A27731ED5}" {
+         Name "RailBody"
+         Slot LayoutSlot "{7C54E45C95B9A300}" {
+          HorizontalAlign 3
+          SizeMode Fill
+          FillWeight 1
+         }
+         {
+          ScrollLayoutWidgetClass "{4ADB03CFB77CE549}" {
+           Name "RailScroll"
+           Slot OverlayWidgetSlot "{8A9D5CA7BAE48BF1}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           style Blank
+           ScrollDirection Horizontal
+           {
+            HorizontalLayoutWidgetClass "{0110BCA51F3C140C}" {
+             Name "RailList"
+             Slot AlignableSlot "{6D676DEE366D9EC5}" {
+              HorizontalAlign 0
+              VerticalAlign 3
+             }
+            }
+           }
+          }
+          TextWidgetClass "{B79B642630BAEC2D}" {
+           Name "RailEmpty"
+           Slot OverlayWidgetSlot "{ECBB8FE5BCDFE09C}" {
+            HorizontalAlign 1
+            VerticalAlign 1
+           }
+           Color 0.3419 0.3763 0.4342 0.9
+           Text "No items in this category."
+           "Font Size" 14
+           "Min Font Size" 14
+           "Is Visible" 0
+           FontProperties FontProperties "{EB7B62856D20076E}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass "{8A177BC8F0E7AF18}" {
+         Name "RailScrollTrackSize"
+         Slot LayoutSlot "{6C19612F78F97C7E}" {
+          HorizontalAlign 3
+          Padding 0 8 0 0
+         }
+         AllowHeightOverride 1
+         HeightOverride 8
+         {
+          OverlayWidgetClass "{6A9F66AD1DAD3D3F}" {
+           Name "RailScrollTrack"
+           Slot AlignableSlot "{D77F175AE9F15B62}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           {
+            ImageWidgetClass "{8DA723AD104DB107}" {
+             Name "RailScrollTrackBg"
+             Slot OverlayWidgetSlot "{F1A59F31EFB08088}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 1 1 1 0.08
+             Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+            }
+            HorizontalLayoutWidgetClass "{3F49F4E8173122EF}" {
+             Name "RailScrollThumbRow"
+             Slot OverlayWidgetSlot "{5A01C813ED034617}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              SizeLayoutWidgetClass "{D2CA15E1277449F7}" {
+               Name "RailScrollSpacer"
+               Slot LayoutSlot "{A7BAD8D957B48ED5}" {
+                VerticalAlign 3
+               }
+               AllowWidthOverride 1
+               WidthOverride 0
+              }
+              SizeLayoutWidgetClass "{AD3959D57DD08B57}" {
+               Name "RailScrollThumbSize"
+               Slot LayoutSlot "{20097504DC53FFAC}" {
+                VerticalAlign 3
+               }
+               AllowWidthOverride 1
+               WidthOverride 80
+               {
+                ImageWidgetClass "{89D6A6C4C5943518}" {
+                 Name "RailScrollThumb"
+                 Slot AlignableSlot "{B5FD04CA0652BE6F}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0.9131 0.3813 0.0168 0.9
+                 Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  OverlayWidgetClass "{DF157940F5473264}" {
+   Name "StatusOverlay"
+   Slot FrameWidgetSlot "{6831BA52356B56CC}" {
+    Anchor 0 0.36 1 0.44
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   "Z Order" 30
+   "Ignore Cursor" 1
+   {
+    TextWidgetClass "{53F47E824586EC4E}" {
+     Name "StatusText"
+     Slot OverlayWidgetSlot "{369A7D15A3FADFAB}" {
+      HorizontalAlign 1
+      VerticalAlign 1
+     }
+     Color 0.8469 0.8632 0.8963 0.9
+     Text "Loading shop..."
+     "Font Size" 18
+     "Min Font Size" 18
+     FontProperties FontProperties "{EEBEB70681139C35}" {
+      Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+     }
+    }
+   }
+  }
+  OverlayWidgetClass "{51919EA731478EA0}" {
+   Name "ShowUiHintOverlay"
+   Slot FrameWidgetSlot "{55A38A654E66013A}" {
+    Anchor 0 0.93 1 0.975
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   "Z Order" 30
+   "Ignore Cursor" 1
+   {
+    TextWidgetClass "{55DB00664C958820}" {
+     Name "ShowUiHint"
+     Slot OverlayWidgetSlot "{43FE563FE6BCE824}" {
+      HorizontalAlign 1
+      VerticalAlign 1
+     }
+     Color 0.3419 0.3763 0.4342 0.85
+     Text "INSPECT   -   DRAG OR RIGHT STICK TO ROTATE   -   WHEEL OR TRIGGERS TO ZOOM"
+     "Font Size" 12
+     "Min Font Size" 12
+     "Is Visible" 0
+     FontProperties FontProperties "{34DFEAC11F0D2345}" {
+      Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+     }
+    }
+   }
+  }
+ }
+}

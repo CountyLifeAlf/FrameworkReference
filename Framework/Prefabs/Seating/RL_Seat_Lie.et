@@ -1,0 +1,128 @@
+GenericEntity {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Object "{EB07BD99C55C8C0E}Assets/Invis/InvisObject.xob"
+   Materials {
+    MaterialAssignClass "{39145C31F0859FEA}" {
+     SourceMaterial "InvisObject"
+     AssignedMaterial "{39145C31F0859FEA}Assets/Invis/data/InvisObject.emat"
+    }
+   }
+  }
+  RplComponent "{63136787FD0BCE14}" {
+  }
+  ControllersManagerComponent "{2CD4A765B3F3A3B1}" {
+  }
+  RL_SeatComponent "{887C552E82279EB1}" {
+  }
+  SCR_BaseCompartmentManagerComponent "{2CD4A765A7D52986}" {
+   DoorInfoList {
+    CompartmentDoorInfo "{66E3419E11E3F486}" {
+     EntryPositionInfo PointInfo "{66E3419E11E3F481}" {
+      PivotID "passenger_getin"
+     }
+     ExitPositionInfo PointInfo "{66E3419E11E3F482}" {
+      PivotID "passenger_getin"
+      Offset 1 0 0
+     }
+     GetInTeleport 1
+     GetOutTeleport 1
+     GetOutAligningTeleport 1
+     GetOutAligningOnEvent 1
+     FakeDoor 1
+     AccessibilitySettings CompartmentAccessibilityContext "{5D9F211B87834005}" : "{FB02B55D34E3C2F2}Prefabs/Vehicles/Wheeled/Ural4320/CompartmentAccess_Ural4320_cargo.conf" {
+     }
+    }
+   }
+   CompartmentSlots {
+    CargoCompartmentSlot Passenger_l02 : "{37948103A66BDE7B}Prefabs/Vehicles/Wheeled/Ural4320/CargoCompartment_Ural4320.conf" {
+     CompartmentAction SCR_GetInUserAction "{5086CC2FCCAA457D}" {
+      ParentContextList {
+       "rl_seat_no_getin"
+      }
+     }
+     GetOutAction SCR_GetOutAction "{509D56665A8C6923}" {
+      UIInfo SCR_ActionUIInfo "{509D56665C8E044F}" {
+       Name "Get Up"
+      }
+      PerformPerFrame 0
+     }
+     SwitchSeatAction SCR_SwitchSeatAction "{509D56665850650D}" {
+      ParentContextList {
+       "rl_seat_no_getin"
+      }
+     }
+     AdditionalActions {
+     }
+     PassengerPositionInfo EntitySlotInfo "{699366C6D607AD06}" {
+      PivotID "passenger_L02_idle"
+     }
+     CharactersCanFallOutOnFlip 1
+     SeatType 3
+     ContextName "passenger_l02"
+    }
+   }
+  }
+  SCR_VehicleCameraDataComponent "{5E0BA784A744A7CE}" {
+   m_bOverrideVehicleSettings 1
+   m_fHeight 1.75
+   m_fBobScale 0
+   m_fShakeScale 0
+   m_fDist_Max 2.4
+   m_fDist_Min 1.6
+   m_fDist_Desired 2
+   m_pCameraAlignData SCR_VehicleCameraAlignment "{55552425E458A2B4}" {
+   }
+  }
+  ActionsManagerComponent "{2CD4A765B4482F53}" {
+   ActionContexts {
+    UserActionContext "{66E3419E11E3F49C}" {
+     UIInfo SCR_ActionContextUIInfo "{612EF44BF93CFC50}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "passenger_l02"
+     Position PointInfo "{66E3419E11E3F49D}" {
+      PivotID "passenger_l02_idle"
+      Offset 0 0.05 0
+     }
+    }
+    UserActionContext "{66E3419E11E3F49F}" {
+     UIInfo SCR_ActionContextUIInfo "{612EF44B970DA572}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "door_rear_int"
+     Position PointInfo "{66E3419E11E3F498}" {
+      PivotID "v_door_rear"
+      Offset 0 0.2 -0.3
+     }
+     Omnidirectional 1
+    }
+    UserActionContext "{6705306D09895BD0}" {
+     ContextName "RL_VEHICLE_CENTER"
+     Position PointInfo "{45D39A20DF1913C6}" {
+     }
+     Radius 2
+     LineOfSightCheck 0
+    }
+   }
+   additionalActions {
+    RL_PullOutSeatAction "{A92053B45B128EEE}" {
+     ParentContextList {
+      "RL_VEHICLE_CENTER"
+     }
+    }
+   }
+  }
+  VehicleAnimationComponent "{50B812962B17E60B}" {
+   AnimGraph "{0D0A87608AB28074}Assets/Vehicles/Wheeled/UAZ452/workspaces/UAZ452.agr"
+   AnimInstance "{67DD957FB05A7B62}Assets/Vehicles/Wheeled/UAZ452/workspaces/UAZ452_vehicle.asi"
+   StartNode "VehicleMasterControl"
+   AlwaysActive 1
+   AnimInjection AnimationAttachmentInfo "{50B812961A339FD2}" {
+    AnimGraph "{0D0A87608AB28074}Assets/Vehicles/Wheeled/UAZ452/workspaces/UAZ452.agr"
+    AnimInstance "{2D3203B30E63757D}Assets/Vehicles/Wheeled/UAZ452/workspaces/UAZ452_player.asi"
+    BindingName "Vehicle"
+   }
+   AutoVariablesBind 1
+  }
+ }
+}

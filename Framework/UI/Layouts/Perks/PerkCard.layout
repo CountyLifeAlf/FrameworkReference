@@ -1,0 +1,345 @@
+ButtonWidgetClass {
+ Name "perkCardButton"
+ Slot GridWidgetSlot {
+  HorizontalAlign 3
+  VerticalAlign 3
+  Padding 7 7 7 7
+ }
+ components {
+  SCR_ModularButtonComponent {
+   m_bFocusOnMouseEnter 1
+   m_aEffects {
+    SCR_ButtonEffectColor {
+     m_eEvents 6144
+     m_sWidgetName "perkCardFocusFill"
+     m_fAnimationTime 0.1
+     m_cFocusGained 1 1 1 1
+     m_cFocusLost 1 1 1 0
+    }
+   }
+  }
+ }
+ style blank
+ {
+  SizeLayoutWidgetClass {
+   Name "perkCardSize"
+   Slot ButtonWidgetSlot {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   AllowHeightOverride 1
+   HeightOverride 190
+   {
+    OverlayWidgetClass {
+     Name "perkCard"
+     Slot AlignableSlot {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      ImageWidgetClass {
+       Name "perkCardBg"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 1 1 1 1
+       Texture "{C87E1F7DB6379CEE}UI/Textures/SkillsPerks/sp_perk_card.edds"
+       Image ""
+       Size 1 1
+      }
+      ImageWidgetClass {
+       Name "perkCardTint"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 1 1 1 0
+       Texture "{0124591FE72E2C89}UI/Textures/SkillsPerks/sp_perk_fill.edds"
+       Image ""
+       Size 1 1
+      }
+      ImageWidgetClass {
+       Name "perkCardSelected"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 1 1 1 0
+       Texture "{00C3C2FD522D01F2}UI/Textures/SkillsPerks/sp_perk_focus.edds"
+       Image ""
+       Size 1 1
+      }
+      ImageWidgetClass {
+       Name "perkCardFocusFill"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 1 1 1 0
+       Texture "{00C3C2FD522D01F2}UI/Textures/SkillsPerks/sp_perk_focus.edds"
+       Image ""
+       Size 1 1
+      }
+      SizeLayoutWidgetClass {
+       Name "perkLockSize"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 2
+        VerticalAlign 0
+        Padding 0 12 12 0
+       }
+       AllowWidthOverride 1
+       WidthOverride 16
+       AllowHeightOverride 1
+       HeightOverride 16
+       {
+        ImageWidgetClass {
+         Name "perkLock"
+         Slot AlignableSlot {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 0.3231 0.3231 0.3813 1
+         Texture "{A1D0D19EAE816F5B}UI/Textures/SkillsPerks/sp_lock.edds"
+         Image ""
+         Size 1 1
+        }
+       }
+      }
+      VerticalLayoutWidgetClass {
+       Name "perkCardContent"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 3
+        VerticalAlign 1
+        Padding 10 0 10 0
+       }
+       {
+        SizeLayoutWidgetClass {
+         Name "perkRingSize"
+         Slot LayoutSlot {
+          HorizontalAlign 1
+         }
+         AllowWidthOverride 1
+         WidthOverride 80
+         AllowHeightOverride 1
+         HeightOverride 80
+         {
+          OverlayWidgetClass {
+           Name "perkRingBox"
+           Slot AlignableSlot {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           {
+            ImageWidgetClass {
+             Name "perkRing"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 1 1 1 1
+             Texture "{3E498A3C56B0DC23}UI/Textures/SkillsPerks/sp_ring.edds"
+             Image ""
+             Size 1 1
+            }
+            SizeLayoutWidgetClass {
+             Name "perkIconSize"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 1
+              VerticalAlign 1
+             }
+             AllowWidthOverride 1
+             WidthOverride 44
+             AllowHeightOverride 1
+             HeightOverride 44
+             {
+              ImageWidgetClass {
+               Name "perkIcon"
+               Slot AlignableSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 1 1 1 1
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        TextWidgetClass {
+         Name "perkName"
+         Slot LayoutSlot {
+          HorizontalAlign 1
+          Padding 0 12 0 0
+         }
+         Color 0.8308 0.8308 0.8714 1
+         Text ""
+         "Font Size" 16
+         "Min Font Size" 16
+         Wrap 1
+         FontProperties FontProperties {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+        HorizontalLayoutWidgetClass {
+         Name "perkPips"
+         Slot LayoutSlot {
+          HorizontalAlign 1
+          Padding 6 10 0 0
+         }
+         {
+          SizeLayoutWidgetClass {
+           Name "perkPipSize0"
+           Slot LayoutSlot {
+            VerticalAlign 1
+            Padding 0 0 6 0
+           }
+           AllowWidthOverride 1
+           WidthOverride 11
+           AllowHeightOverride 1
+           HeightOverride 11
+           {
+            ImageWidgetClass {
+             Name "perkPip0"
+             Slot AlignableSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 1 1 1 1
+             Texture "{2B48256F40C7B64C}UI/Textures/MapLegend/legend_diamond.edds"
+             Image ""
+             Size 1 1
+            }
+           }
+          }
+          SizeLayoutWidgetClass {
+           Name "perkPipSize1"
+           Slot LayoutSlot {
+            VerticalAlign 1
+            Padding 0 0 6 0
+           }
+           AllowWidthOverride 1
+           WidthOverride 11
+           AllowHeightOverride 1
+           HeightOverride 11
+           {
+            ImageWidgetClass {
+             Name "perkPip1"
+             Slot AlignableSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 1 1 1 1
+             Texture "{2B48256F40C7B64C}UI/Textures/MapLegend/legend_diamond.edds"
+             Image ""
+             Size 1 1
+            }
+           }
+          }
+          SizeLayoutWidgetClass {
+           Name "perkPipSize2"
+           Slot LayoutSlot {
+            VerticalAlign 1
+            Padding 0 0 6 0
+           }
+           AllowWidthOverride 1
+           WidthOverride 11
+           AllowHeightOverride 1
+           HeightOverride 11
+           {
+            ImageWidgetClass {
+             Name "perkPip2"
+             Slot AlignableSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 1 1 1 1
+             Texture "{2B48256F40C7B64C}UI/Textures/MapLegend/legend_diamond.edds"
+             Image ""
+             Size 1 1
+            }
+           }
+          }
+          SizeLayoutWidgetClass {
+           Name "perkPipSize3"
+           Slot LayoutSlot {
+            VerticalAlign 1
+            Padding 0 0 6 0
+           }
+           AllowWidthOverride 1
+           WidthOverride 11
+           AllowHeightOverride 1
+           HeightOverride 11
+           {
+            ImageWidgetClass {
+             Name "perkPip3"
+             Slot AlignableSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 1 1 1 1
+             Texture "{2B48256F40C7B64C}UI/Textures/MapLegend/legend_diamond.edds"
+             Image ""
+             Size 1 1
+            }
+           }
+          }
+          SizeLayoutWidgetClass {
+           Name "perkPipSize4"
+           Slot LayoutSlot {
+            VerticalAlign 1
+            Padding 0 0 6 0
+           }
+           AllowWidthOverride 1
+           WidthOverride 11
+           AllowHeightOverride 1
+           HeightOverride 11
+           {
+            ImageWidgetClass {
+             Name "perkPip4"
+             Slot AlignableSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 1 1 1 1
+             Texture "{2B48256F40C7B64C}UI/Textures/MapLegend/legend_diamond.edds"
+             Image ""
+             Size 1 1
+            }
+           }
+          }
+          SizeLayoutWidgetClass {
+           Name "perkPipSize5"
+           Slot LayoutSlot {
+            VerticalAlign 1
+            Padding 0 0 6 0
+           }
+           AllowWidthOverride 1
+           WidthOverride 11
+           AllowHeightOverride 1
+           HeightOverride 11
+           {
+            ImageWidgetClass {
+             Name "perkPip5"
+             Slot AlignableSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 1 1 1 1
+             Texture "{2B48256F40C7B64C}UI/Textures/MapLegend/legend_diamond.edds"
+             Image ""
+             Size 1 1
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

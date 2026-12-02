@@ -1,0 +1,150 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ components {
+  RL_CameraViewToggleWidgetComponent "{6532F7C35D7421AD}" {
+  }
+ }
+ {
+  SizeLayoutWidgetClass "{653322B578C73043}" : "{37F2B4CB4DDDD310}UI/layouts/WidgetLibrary/BaseElements/WLib_Base.layout" {
+   Name "SizeLayout0"
+   Slot FrameWidgetSlot "{65310158A97E4900}" {
+    Anchor 0.02 0.04 0.32 0.14
+    PositionX -21.12
+    PositionY -27
+    SizeX 48
+    OffsetRight 0
+    SizeY 44.28
+    OffsetBottom 0
+   }
+   {
+    OverlayWidgetClass "{55367D8E531FD623}" {
+     Prefab "{55367D8E531FD623}"
+     {
+      OverlayWidgetClass "{653322B578C73052}" {
+       Name "ResetView"
+       Slot OverlayWidgetSlot "{65310851F7F12867}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        ButtonWidgetClass "{653322B578C7305D}" : "{7C2A6F2C7BDDD783}UI/layouts/Deprecated/WLib_Button.layout" {
+         Name "ResetView"
+         Slot OverlayWidgetSlot "{6530E928CB9474FE}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         components {
+          SCR_ButtonComponent "{546AF1AE921773A9}" {
+           m_BackgroundDefault 0.76 0.392 0.08 0.3
+           m_BackgroundHovered 0.76 0.392 0.08 0.3
+           m_bShowBackgroundOnFocus 1
+          }
+          SCR_ModularButtonComponent "{65329A65848D5D06}" {
+           m_aEffects {
+            SCR_ButtonEffectColor "{65329A6581925170}" {
+             m_eEvents EVENT_FOCUS_GAINED
+             m_sWidgetName "Background"
+             m_cFocusGained 1 0.596 0.196 0.294
+            }
+           }
+           m_bToggledOnlyThroughApi 1
+           m_eEventReturnValue 2147483644
+           m_bFocusOnMouseEnter 1
+          }
+         }
+         {
+          OverlayWidgetClass "{000000005E70868E}" {
+           Prefab "{000000005E70868E}"
+           {
+            TextWidgetClass "{000000001094E915}" {
+             Prefab "{000000001094E915}"
+             Text "Default Camera"
+             "Font Size" 32
+             "Min Font Size" 32
+             FontProperties FontProperties "{546AF489DFD25402}" {
+              Bold 1
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  SizeLayoutWidgetClass "{653322B578C73058}" : "{37F2B4CB4DDDD310}UI/layouts/WidgetLibrary/BaseElements/WLib_Base.layout" {
+   Name "SizeLayout1"
+   Slot FrameWidgetSlot "{65310158A97E4900}" {
+    Anchor 0.02 0.2 0.32 0.3
+    PositionX 0
+    OffsetLeft 0
+    PositionY 21.6
+    SizeX 0
+    OffsetRight 0
+    SizeY -21.6
+    OffsetBottom 0
+   }
+   {
+    OverlayWidgetClass "{55367D8E531FD623}" {
+     Prefab "{55367D8E531FD623}"
+     {
+      OverlayWidgetClass "{653322B578C73067}" {
+       Name "View"
+       Slot OverlayWidgetSlot "{65310851F7F12867}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        ButtonWidgetClass "{653322B578C73509}" : "{7C2A6F2C7BDDD783}UI/layouts/Deprecated/WLib_Button.layout" {
+         Name "View"
+         Slot OverlayWidgetSlot "{6530E928CB9474FE}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         components {
+          SCR_ButtonComponent "{546AF1AE921773A9}" {
+           m_BackgroundDefault 0.76 0.392 0.08 0.3
+           m_BackgroundHovered 0.76 0.392 0.08 0.3
+           m_bShowBackgroundOnFocus 1
+          }
+          SCR_ModularButtonComponent "{65329A65FCE04641}" {
+           m_aEffects {
+            SCR_ButtonEffectColor "{65329A65F82536EF}" {
+             m_eEvents EVENT_FOCUS_GAINED
+             m_sWidgetName "Background"
+             m_cHovered 0 0 0 0
+             m_cFocusGained 1 0.596 0.196 0.294
+            }
+           }
+           m_eEventReturnValue 2147483644
+           m_bFocusOnMouseEnter 1
+          }
+         }
+         {
+          OverlayWidgetClass "{000000005E70868E}" {
+           Prefab "{000000005E70868E}"
+           {
+            TextWidgetClass "{000000001094E915}" {
+             Prefab "{000000001094E915}"
+             Text "Immersive Camera"
+             "Font Size" 32
+             "Min Font Size" 32
+             FontProperties FontProperties "{546AF489DFD25402}" {
+              Bold 1
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

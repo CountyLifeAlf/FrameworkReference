@@ -1,0 +1,143 @@
+ButtonWidgetClass {
+ Name "ListBoxElement"
+ Slot AlignableSlot "{554ADB1D2D5974C0}" {
+  HorizontalAlign 3
+ }
+ components {
+  SCR_ListBoxElementComponent "{56CB58E7628E6533}" : "{2D2F81F501855B34}Configs/UI/ListBoxElement_ModularButtonComponent.conf" {
+   m_aEffects {
+    SCR_ButtonEffectColor "{56CB3D5CE25CF07B}" {
+    }
+    SCR_ButtonEffectOpacity "{56CB58E73F3CBC38}" {
+    }
+    SCR_ButtonEffectSound "{58FCBE2548A86BC5}" {
+    }
+    SCR_ButtonEffectSound "{5A265EB057C5C82B}" {
+    }
+    SCR_ButtonEffectColor "{653133D77A9A27A0}" {
+     m_eEvents 6144
+     m_sWidgetName "Background"
+     m_cDefault 0.06 0.06 0.08 1
+     m_cHovered 0.1 0.1 0.12 1
+     m_cActivated 0.1 0.1 0.12 1
+     m_cActivatedHovered 0.1 0.1 0.12 1
+     m_cDisabled 0.06 0.06 0.08 1
+     m_cDisabledActivated 0.06 0.06 0.08 1
+     m_cClicked 0.1 0.1 0.12 1
+     m_cFocusGained 0.12 0.12 0.15 1
+     m_cFocusLost 0.06 0.06 0.08 1
+     m_cToggledOn 0.1 0.1 0.12 1
+     m_cToggledOff 0.06 0.06 0.08 1
+    }
+   }
+  }
+  RL_GangInviteWidget "{654A79DDDC542A4F}" {
+  }
+ }
+ style blank
+ {
+  SizeLayoutWidgetClass "{6546F1EF9609ACFE}" {
+   Name "SizeLayout"
+   Slot ButtonWidgetSlot "{5548E6E7E6AEDDC1}" {
+    HorizontalAlign 3
+   }
+   AllowHeightOverride 1
+   HeightOverride 70
+   {
+    OverlayWidgetClass "{6546F1EF9609ACFF}" {
+     Name "Overlay"
+     Slot ButtonWidgetSlot "{5548E6E7F213FB11}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     Clipping False
+     {
+      ImageWidgetClass "{65494640FF4EADA5}" {
+       Name "Background"
+       Slot OverlayWidgetSlot "{65494640FF4EAC47}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.06 0.06 0.08 1
+      }
+      ImageWidgetClass "{6A02A00000000001}" {
+       Name "LeftAccent"
+       Slot OverlayWidgetSlot "{6A02A00000000002}" {
+        HorizontalAlign 0
+        VerticalAlign 3
+       }
+       Color 0.2 0.4 0.9 1
+       Size 3 32
+      }
+      ImageWidgetClass "{6A02A00000000003}" {
+       Name "BottomBorder"
+       Slot OverlayWidgetSlot "{6A02A00000000004}" {
+        HorizontalAlign 3
+        VerticalAlign 2
+       }
+       Color 0.2 0.2 0.2 1
+       Size 32 1
+      }
+      VerticalLayoutWidgetClass "{65494643DD21F8CF}" {
+       Name "ContentLayout"
+       Slot OverlayWidgetSlot "{654501CC2A7BFBB3}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 10 8 8 8
+       }
+       {
+        TextWidgetClass "{6546F1EF9609D7AD}" {
+         Name "Text"
+         Slot LayoutSlot "{654501CE7FDD5F51}" {
+          SizeMode Fill
+         }
+         Clipping Ancestor
+         Text ""
+         "Font Size" 14
+         "Min Font Size" 14
+         "Vertical Alignment" Center
+         FontProperties FontProperties "{6A02A00000000005}" {
+          Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+         }
+        }
+        HorizontalLayoutWidgetClass "{65494643B9412D5F}" {
+         Name "ButtonRow"
+         Slot LayoutSlot "{65494643B9412CBE}" {
+          HorizontalAlign 2
+          Padding 0 4 0 0
+         }
+         {
+          ButtonWidgetClass "{6549464289C9A30D}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+           Name "Accept"
+           Slot LayoutSlot "{6549464289C9A36D}" {
+            Padding 0 0 5 0
+           }
+           components {
+            SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+             m_sActionName "MenuRefresh"
+             m_sLabel "Accept"
+            }
+           }
+          }
+          ButtonWidgetClass "{65494642856D4CD4}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+           Name "Decline"
+           Slot LayoutSlot "{65494642856D4C2C}" {
+            Padding 5 0 0 0
+           }
+           components {
+            SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+             m_sActionName "MenuFavourite"
+             m_sLabel "Decline"
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

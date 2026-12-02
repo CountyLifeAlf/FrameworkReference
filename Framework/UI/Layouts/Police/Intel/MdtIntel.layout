@@ -1,0 +1,2482 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  ImageWidgetClass {
+   Name "dimBg"
+   Slot FrameWidgetSlot {
+    Anchor 0 0 1 1
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Color 0 0.0009 0.0024 0.55
+  }
+  SizeLayoutWidgetClass {
+   Name "windowSizer"
+   Slot FrameWidgetSlot {
+    Anchor 0.5 0.5 0.5 0.5
+    OffsetLeft 0
+    OffsetTop 0
+    SizeX 100
+    OffsetRight -100
+    SizeY 30
+    OffsetBottom -30
+    Alignment 0.5 0.5
+    SizeToContent 1
+   }
+   "Z Order" 2
+   AllowWidthOverride 1
+   WidthOverride 1060
+   AllowHeightOverride 1
+   HeightOverride 760
+   {
+    OverlayWidgetClass {
+     Name "window"
+     Slot AlignableSlot {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      ImageWidgetClass {
+       Name "windowBorder"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.016 0.0409 0.1022 1
+      }
+      ImageWidgetClass {
+       Name "windowBg"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 2 2 2 2
+       }
+       Color 0.0024 0.007 0.016 0.98
+      }
+      VerticalLayoutWidgetClass {
+       Name "windowContent"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 2 2 2 2
+       }
+       {
+        SizeLayoutWidgetClass {
+         Name "headerSizer"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+         }
+         AllowHeightOverride 1
+         HeightOverride 128
+         {
+          OverlayWidgetClass {
+           Name "header"
+           Slot AlignableSlot {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           {
+            ImageWidgetClass {
+             Name "headerBg"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 0.0015 0.0037 0.008 1
+            }
+            HorizontalLayoutWidgetClass {
+             Name "headerRow"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 22 12 18 12
+             }
+             {
+              SizeLayoutWidgetClass {
+               Name "sealSizer"
+               Slot LayoutSlot {
+                VerticalAlign 1
+               }
+               AllowWidthOverride 1
+               WidthOverride 104
+               AllowHeightOverride 1
+               HeightOverride 104
+               {
+                ImageWidgetClass {
+                 Name "seal"
+                 Slot AlignableSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 1 1 1 1
+                 Texture "{8EBEE776FD34C688}UI/Layouts/Identity/Assets/DPSCLEEAR.edds"
+                 Image ""
+                 Size 1 1
+                }
+               }
+              }
+              VerticalLayoutWidgetClass {
+               Name "titleBlock"
+               Slot LayoutSlot {
+                VerticalAlign 1
+                Padding 22 0 0 0
+                SizeMode Fill
+                FillWeight 1
+               }
+               {
+                TextWidgetClass {
+                 Name "headerTitle"
+                 Slot LayoutSlot {
+                 }
+                 Color 1 1 1 1
+                 Text "INTELLIGENCE"
+                 "Font Size" 48
+                 "Min Font Size" 48
+                 FontProperties FontProperties {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+                TextWidgetClass {
+                 Name "headerSubtitle"
+                 Slot LayoutSlot {
+                  Padding 0 2 0 0
+                 }
+                 Color 0.8879 0.5395 0.0296 1
+                 Text "LVSO MDT  -  LOCATIONS FROM PLEA DEALS"
+                 "Font Size" 23
+                 "Min Font Size" 23
+                 FontProperties FontProperties {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+               }
+              }
+              VerticalLayoutWidgetClass {
+               Name "headerRight"
+               Slot LayoutSlot {
+                VerticalAlign 1
+                Padding 0 0 18 0
+               }
+               {
+                TextWidgetClass {
+                 Name "headerMotto"
+                 Slot LayoutSlot {
+                  HorizontalAlign 2
+                 }
+                 Color 0.2623 0.3372 0.4621 1
+                 Text "INTEGRITY    KNOWLEDGE    COURAGE"
+                 "Font Size" 16
+                 "Min Font Size" 16
+                 FontProperties FontProperties {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+                TextWidgetClass {
+                 Name "headerTagline"
+                 Slot LayoutSlot {
+                  HorizontalAlign 2
+                  Padding 0 12 0 0
+                 }
+                 Color 0.2623 0.3372 0.4621 1
+                 Text "SERVING A SAFER LAKESIDE VALLEY"
+                 "Font Size" 17
+                 "Min Font Size" 17
+                 FontProperties FontProperties {
+                  Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                 }
+                }
+               }
+              }
+              SizeLayoutWidgetClass {
+               Name "IntelCloseButtonSizer"
+               Slot LayoutSlot {
+                VerticalAlign 0
+               }
+               AllowWidthOverride 1
+               WidthOverride 42
+               AllowHeightOverride 1
+               HeightOverride 42
+               {
+                ButtonWidgetClass {
+                 Name "IntelCloseButton"
+                 Slot AlignableSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 components {
+                  SCR_ModularButtonComponent {
+                   m_aEffects {
+                    SCR_ButtonEffectColor {
+                     m_eEvents 6144
+                     m_sWidgetName "IntelCloseButtonFocusFill"
+                     m_fAnimationTime 0.1
+                     m_cFocusGained 1 1 1 0.22
+                     m_cFocusLost 0 0 0 0
+                    }
+                   }
+                   m_bFocusOnMouseEnter 1
+                  }
+                 }
+                 style blank
+                 "no focus" 1
+                 {
+                  OverlayWidgetClass {
+                   Slot ButtonWidgetSlot {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   {
+                    ImageWidgetClass {
+                     Name "IntelCloseButtonBg"
+                     Slot OverlayWidgetSlot {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     Color 0.0056 0.016 0.0423 1
+                     Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                     Image ""
+                     Size 1 1
+                    }
+                    ImageWidgetClass {
+                     Name "IntelCloseButtonFocusFill"
+                     Slot OverlayWidgetSlot {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     Color 0 0 0 0
+                     Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                     Image ""
+                     Size 1 1
+                    }
+                    TextWidgetClass {
+                     Name "IntelCloseButtonText"
+                     Slot OverlayWidgetSlot {
+                      HorizontalAlign 1
+                      VerticalAlign 1
+                     }
+                     Color 1 1 1 1
+                     Text "X"
+                     "Font Size" 22
+                     "Min Font Size" 22
+                     FontProperties FontProperties {
+                      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass {
+         Name "headerLineSizer"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+         }
+         AllowHeightOverride 1
+         HeightOverride 2
+         {
+          ImageWidgetClass {
+           Name "headerLine"
+           Slot AlignableSlot {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Opacity 0.7
+           Color 0.8879 0.5395 0.0296 1
+          }
+         }
+        }
+        VerticalLayoutWidgetClass {
+         Name "intelBody"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+          VerticalAlign 3
+          Padding 14 14 14 0
+          SizeMode Fill
+          FillWeight 1
+         }
+         {
+          OverlayWidgetClass {
+           Name "intelPanel"
+           Slot LayoutSlot {
+            VerticalAlign 3
+            Padding 0 0 0 0
+            SizeMode Fill
+            FillWeight 1
+           }
+           {
+            ImageWidgetClass {
+             Name "intelPanelBorder"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 0.011 0.0273 0.0648 1
+            }
+            ImageWidgetClass {
+             Name "intelPanelBg"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 1 1 1 1
+             }
+             Color 0.0033 0.0103 0.0252 1
+            }
+            VerticalLayoutWidgetClass {
+             Name "intelPanelContent"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 18 12 18 14
+             }
+             {
+              HorizontalLayoutWidgetClass {
+               Name "intelPanelTitleRow"
+               Slot LayoutSlot {
+                HorizontalAlign 3
+               }
+               {
+                TextWidgetClass {
+                 Name "intelPanelTitle"
+                 Slot LayoutSlot {
+                  VerticalAlign 1
+                  SizeMode Fill
+                  FillWeight 1
+                 }
+                 Color 1 1 1 1
+                 Text "REVEALED LOCATIONS"
+                 "Font Size" 26
+                 "Min Font Size" 26
+                 FontProperties FontProperties {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+               }
+              }
+              SizeLayoutWidgetClass {
+               Name "intelPanelDividerSizer"
+               Slot LayoutSlot {
+                HorizontalAlign 3
+                Padding 0 8 0 12
+               }
+               AllowHeightOverride 1
+               HeightOverride 1
+               {
+                ImageWidgetClass {
+                 Name "intelPanelDivider"
+                 Slot AlignableSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0.011 0.0273 0.0648 1
+                }
+               }
+              }
+              TextWidgetClass {
+               Name "intelIntro"
+               Slot LayoutSlot {
+                HorizontalAlign 3
+                Padding 0 0 0 10
+               }
+               Color 0.2623 0.3372 0.4621 1
+               Text ""
+               "Font Size" 16
+               "Min Font Size" 16
+               Wrap 1
+               FontProperties FontProperties {
+                Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+               }
+              }
+              TextWidgetClass {
+               Name "intelEmpty"
+               Slot LayoutSlot {
+                HorizontalAlign 3
+                Padding 0 20 0 0
+               }
+               Color 0.7157 0.7682 0.8388 1
+               Text "No locations have been given up since the last restart."
+               "Font Size" 19
+               "Min Font Size" 19
+               Wrap 1
+               FontProperties FontProperties {
+                Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+               }
+              }
+              ScrollLayoutWidgetClass {
+               Name "intelScroll"
+               Slot LayoutSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+                SizeMode Fill
+                FillWeight 1
+               }
+               style Blank
+               {
+                VerticalLayoutWidgetClass {
+                 Name "intelList"
+                 Slot AlignableSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 0
+                  Padding 0 0 8 0
+                 }
+                 {
+                  SizeLayoutWidgetClass {
+                   Name "IntelRow0Sizer"
+                   Slot LayoutSlot {
+                    HorizontalAlign 3
+                    Padding 0 0 0 6
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 70
+                   {
+                    ButtonWidgetClass {
+                     Name "IntelRow0"
+                     Slot AlignableSlot {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent {
+                       m_aEffects {
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow0FocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow0Border"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass {
+                       Slot ButtonWidgetSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass {
+                         Name "IntelRow0Border"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow0Bg"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow0FocusFill"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        VerticalLayoutWidgetClass {
+                         Name "IntelRowTexts0"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 1
+                          Padding 14 6 14 6
+                         }
+                         {
+                          RichTextWidgetClass {
+                           Name "IntelRowTitle0"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 20
+                           "Min Font Size" 20
+                           FontProperties FontProperties {
+                            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                           }
+                          }
+                          RichTextWidgetClass {
+                           Name "IntelRowInfo0"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                            Padding 0 3 0 0
+                           }
+                           Color 0.7157 0.7682 0.8388 1
+                           Text ""
+                           "Font Size" 15
+                           "Min Font Size" 15
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  SizeLayoutWidgetClass {
+                   Name "IntelRow1Sizer"
+                   Slot LayoutSlot {
+                    HorizontalAlign 3
+                    Padding 0 0 0 6
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 70
+                   {
+                    ButtonWidgetClass {
+                     Name "IntelRow1"
+                     Slot AlignableSlot {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent {
+                       m_aEffects {
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow1FocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow1Border"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass {
+                       Slot ButtonWidgetSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass {
+                         Name "IntelRow1Border"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow1Bg"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow1FocusFill"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        VerticalLayoutWidgetClass {
+                         Name "IntelRowTexts1"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 1
+                          Padding 14 6 14 6
+                         }
+                         {
+                          RichTextWidgetClass {
+                           Name "IntelRowTitle1"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 20
+                           "Min Font Size" 20
+                           FontProperties FontProperties {
+                            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                           }
+                          }
+                          RichTextWidgetClass {
+                           Name "IntelRowInfo1"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                            Padding 0 3 0 0
+                           }
+                           Color 0.7157 0.7682 0.8388 1
+                           Text ""
+                           "Font Size" 15
+                           "Min Font Size" 15
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  SizeLayoutWidgetClass {
+                   Name "IntelRow2Sizer"
+                   Slot LayoutSlot {
+                    HorizontalAlign 3
+                    Padding 0 0 0 6
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 70
+                   {
+                    ButtonWidgetClass {
+                     Name "IntelRow2"
+                     Slot AlignableSlot {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent {
+                       m_aEffects {
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow2FocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow2Border"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass {
+                       Slot ButtonWidgetSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass {
+                         Name "IntelRow2Border"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow2Bg"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow2FocusFill"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        VerticalLayoutWidgetClass {
+                         Name "IntelRowTexts2"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 1
+                          Padding 14 6 14 6
+                         }
+                         {
+                          RichTextWidgetClass {
+                           Name "IntelRowTitle2"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 20
+                           "Min Font Size" 20
+                           FontProperties FontProperties {
+                            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                           }
+                          }
+                          RichTextWidgetClass {
+                           Name "IntelRowInfo2"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                            Padding 0 3 0 0
+                           }
+                           Color 0.7157 0.7682 0.8388 1
+                           Text ""
+                           "Font Size" 15
+                           "Min Font Size" 15
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  SizeLayoutWidgetClass {
+                   Name "IntelRow3Sizer"
+                   Slot LayoutSlot {
+                    HorizontalAlign 3
+                    Padding 0 0 0 6
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 70
+                   {
+                    ButtonWidgetClass {
+                     Name "IntelRow3"
+                     Slot AlignableSlot {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent {
+                       m_aEffects {
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow3FocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow3Border"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass {
+                       Slot ButtonWidgetSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass {
+                         Name "IntelRow3Border"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow3Bg"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow3FocusFill"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        VerticalLayoutWidgetClass {
+                         Name "IntelRowTexts3"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 1
+                          Padding 14 6 14 6
+                         }
+                         {
+                          RichTextWidgetClass {
+                           Name "IntelRowTitle3"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 20
+                           "Min Font Size" 20
+                           FontProperties FontProperties {
+                            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                           }
+                          }
+                          RichTextWidgetClass {
+                           Name "IntelRowInfo3"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                            Padding 0 3 0 0
+                           }
+                           Color 0.7157 0.7682 0.8388 1
+                           Text ""
+                           "Font Size" 15
+                           "Min Font Size" 15
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  SizeLayoutWidgetClass {
+                   Name "IntelRow4Sizer"
+                   Slot LayoutSlot {
+                    HorizontalAlign 3
+                    Padding 0 0 0 6
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 70
+                   {
+                    ButtonWidgetClass {
+                     Name "IntelRow4"
+                     Slot AlignableSlot {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent {
+                       m_aEffects {
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow4FocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow4Border"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass {
+                       Slot ButtonWidgetSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass {
+                         Name "IntelRow4Border"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow4Bg"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow4FocusFill"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        VerticalLayoutWidgetClass {
+                         Name "IntelRowTexts4"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 1
+                          Padding 14 6 14 6
+                         }
+                         {
+                          RichTextWidgetClass {
+                           Name "IntelRowTitle4"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 20
+                           "Min Font Size" 20
+                           FontProperties FontProperties {
+                            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                           }
+                          }
+                          RichTextWidgetClass {
+                           Name "IntelRowInfo4"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                            Padding 0 3 0 0
+                           }
+                           Color 0.7157 0.7682 0.8388 1
+                           Text ""
+                           "Font Size" 15
+                           "Min Font Size" 15
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  SizeLayoutWidgetClass {
+                   Name "IntelRow5Sizer"
+                   Slot LayoutSlot {
+                    HorizontalAlign 3
+                    Padding 0 0 0 6
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 70
+                   {
+                    ButtonWidgetClass {
+                     Name "IntelRow5"
+                     Slot AlignableSlot {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent {
+                       m_aEffects {
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow5FocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow5Border"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass {
+                       Slot ButtonWidgetSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass {
+                         Name "IntelRow5Border"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow5Bg"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow5FocusFill"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        VerticalLayoutWidgetClass {
+                         Name "IntelRowTexts5"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 1
+                          Padding 14 6 14 6
+                         }
+                         {
+                          RichTextWidgetClass {
+                           Name "IntelRowTitle5"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 20
+                           "Min Font Size" 20
+                           FontProperties FontProperties {
+                            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                           }
+                          }
+                          RichTextWidgetClass {
+                           Name "IntelRowInfo5"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                            Padding 0 3 0 0
+                           }
+                           Color 0.7157 0.7682 0.8388 1
+                           Text ""
+                           "Font Size" 15
+                           "Min Font Size" 15
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  SizeLayoutWidgetClass {
+                   Name "IntelRow6Sizer"
+                   Slot LayoutSlot {
+                    HorizontalAlign 3
+                    Padding 0 0 0 6
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 70
+                   {
+                    ButtonWidgetClass {
+                     Name "IntelRow6"
+                     Slot AlignableSlot {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent {
+                       m_aEffects {
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow6FocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow6Border"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass {
+                       Slot ButtonWidgetSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass {
+                         Name "IntelRow6Border"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow6Bg"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow6FocusFill"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        VerticalLayoutWidgetClass {
+                         Name "IntelRowTexts6"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 1
+                          Padding 14 6 14 6
+                         }
+                         {
+                          RichTextWidgetClass {
+                           Name "IntelRowTitle6"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 20
+                           "Min Font Size" 20
+                           FontProperties FontProperties {
+                            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                           }
+                          }
+                          RichTextWidgetClass {
+                           Name "IntelRowInfo6"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                            Padding 0 3 0 0
+                           }
+                           Color 0.7157 0.7682 0.8388 1
+                           Text ""
+                           "Font Size" 15
+                           "Min Font Size" 15
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  SizeLayoutWidgetClass {
+                   Name "IntelRow7Sizer"
+                   Slot LayoutSlot {
+                    HorizontalAlign 3
+                    Padding 0 0 0 6
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 70
+                   {
+                    ButtonWidgetClass {
+                     Name "IntelRow7"
+                     Slot AlignableSlot {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent {
+                       m_aEffects {
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow7FocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow7Border"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass {
+                       Slot ButtonWidgetSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass {
+                         Name "IntelRow7Border"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow7Bg"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow7FocusFill"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        VerticalLayoutWidgetClass {
+                         Name "IntelRowTexts7"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 1
+                          Padding 14 6 14 6
+                         }
+                         {
+                          RichTextWidgetClass {
+                           Name "IntelRowTitle7"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 20
+                           "Min Font Size" 20
+                           FontProperties FontProperties {
+                            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                           }
+                          }
+                          RichTextWidgetClass {
+                           Name "IntelRowInfo7"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                            Padding 0 3 0 0
+                           }
+                           Color 0.7157 0.7682 0.8388 1
+                           Text ""
+                           "Font Size" 15
+                           "Min Font Size" 15
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  SizeLayoutWidgetClass {
+                   Name "IntelRow8Sizer"
+                   Slot LayoutSlot {
+                    HorizontalAlign 3
+                    Padding 0 0 0 6
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 70
+                   {
+                    ButtonWidgetClass {
+                     Name "IntelRow8"
+                     Slot AlignableSlot {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent {
+                       m_aEffects {
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow8FocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow8Border"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass {
+                       Slot ButtonWidgetSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass {
+                         Name "IntelRow8Border"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow8Bg"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow8FocusFill"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        VerticalLayoutWidgetClass {
+                         Name "IntelRowTexts8"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 1
+                          Padding 14 6 14 6
+                         }
+                         {
+                          RichTextWidgetClass {
+                           Name "IntelRowTitle8"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 20
+                           "Min Font Size" 20
+                           FontProperties FontProperties {
+                            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                           }
+                          }
+                          RichTextWidgetClass {
+                           Name "IntelRowInfo8"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                            Padding 0 3 0 0
+                           }
+                           Color 0.7157 0.7682 0.8388 1
+                           Text ""
+                           "Font Size" 15
+                           "Min Font Size" 15
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  SizeLayoutWidgetClass {
+                   Name "IntelRow9Sizer"
+                   Slot LayoutSlot {
+                    HorizontalAlign 3
+                    Padding 0 0 0 6
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 70
+                   {
+                    ButtonWidgetClass {
+                     Name "IntelRow9"
+                     Slot AlignableSlot {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent {
+                       m_aEffects {
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow9FocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow9Border"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass {
+                       Slot ButtonWidgetSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass {
+                         Name "IntelRow9Border"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow9Bg"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow9FocusFill"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        VerticalLayoutWidgetClass {
+                         Name "IntelRowTexts9"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 1
+                          Padding 14 6 14 6
+                         }
+                         {
+                          RichTextWidgetClass {
+                           Name "IntelRowTitle9"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 20
+                           "Min Font Size" 20
+                           FontProperties FontProperties {
+                            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                           }
+                          }
+                          RichTextWidgetClass {
+                           Name "IntelRowInfo9"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                            Padding 0 3 0 0
+                           }
+                           Color 0.7157 0.7682 0.8388 1
+                           Text ""
+                           "Font Size" 15
+                           "Min Font Size" 15
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  SizeLayoutWidgetClass {
+                   Name "IntelRow10Sizer"
+                   Slot LayoutSlot {
+                    HorizontalAlign 3
+                    Padding 0 0 0 6
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 70
+                   {
+                    ButtonWidgetClass {
+                     Name "IntelRow10"
+                     Slot AlignableSlot {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent {
+                       m_aEffects {
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow10FocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow10Border"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass {
+                       Slot ButtonWidgetSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass {
+                         Name "IntelRow10Border"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow10Bg"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow10FocusFill"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        VerticalLayoutWidgetClass {
+                         Name "IntelRowTexts10"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 1
+                          Padding 14 6 14 6
+                         }
+                         {
+                          RichTextWidgetClass {
+                           Name "IntelRowTitle10"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 20
+                           "Min Font Size" 20
+                           FontProperties FontProperties {
+                            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                           }
+                          }
+                          RichTextWidgetClass {
+                           Name "IntelRowInfo10"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                            Padding 0 3 0 0
+                           }
+                           Color 0.7157 0.7682 0.8388 1
+                           Text ""
+                           "Font Size" 15
+                           "Min Font Size" 15
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  SizeLayoutWidgetClass {
+                   Name "IntelRow11Sizer"
+                   Slot LayoutSlot {
+                    HorizontalAlign 3
+                    Padding 0 0 0 6
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 70
+                   {
+                    ButtonWidgetClass {
+                     Name "IntelRow11"
+                     Slot AlignableSlot {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent {
+                       m_aEffects {
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow11FocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow11Border"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass {
+                       Slot ButtonWidgetSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass {
+                         Name "IntelRow11Border"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow11Bg"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow11FocusFill"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        VerticalLayoutWidgetClass {
+                         Name "IntelRowTexts11"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 1
+                          Padding 14 6 14 6
+                         }
+                         {
+                          RichTextWidgetClass {
+                           Name "IntelRowTitle11"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 20
+                           "Min Font Size" 20
+                           FontProperties FontProperties {
+                            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                           }
+                          }
+                          RichTextWidgetClass {
+                           Name "IntelRowInfo11"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                            Padding 0 3 0 0
+                           }
+                           Color 0.7157 0.7682 0.8388 1
+                           Text ""
+                           "Font Size" 15
+                           "Min Font Size" 15
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  SizeLayoutWidgetClass {
+                   Name "IntelRow12Sizer"
+                   Slot LayoutSlot {
+                    HorizontalAlign 3
+                    Padding 0 0 0 6
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 70
+                   {
+                    ButtonWidgetClass {
+                     Name "IntelRow12"
+                     Slot AlignableSlot {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent {
+                       m_aEffects {
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow12FocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow12Border"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass {
+                       Slot ButtonWidgetSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass {
+                         Name "IntelRow12Border"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow12Bg"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow12FocusFill"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        VerticalLayoutWidgetClass {
+                         Name "IntelRowTexts12"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 1
+                          Padding 14 6 14 6
+                         }
+                         {
+                          RichTextWidgetClass {
+                           Name "IntelRowTitle12"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 20
+                           "Min Font Size" 20
+                           FontProperties FontProperties {
+                            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                           }
+                          }
+                          RichTextWidgetClass {
+                           Name "IntelRowInfo12"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                            Padding 0 3 0 0
+                           }
+                           Color 0.7157 0.7682 0.8388 1
+                           Text ""
+                           "Font Size" 15
+                           "Min Font Size" 15
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  SizeLayoutWidgetClass {
+                   Name "IntelRow13Sizer"
+                   Slot LayoutSlot {
+                    HorizontalAlign 3
+                    Padding 0 0 0 6
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 70
+                   {
+                    ButtonWidgetClass {
+                     Name "IntelRow13"
+                     Slot AlignableSlot {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent {
+                       m_aEffects {
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow13FocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow13Border"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass {
+                       Slot ButtonWidgetSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass {
+                         Name "IntelRow13Border"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow13Bg"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow13FocusFill"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        VerticalLayoutWidgetClass {
+                         Name "IntelRowTexts13"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 1
+                          Padding 14 6 14 6
+                         }
+                         {
+                          RichTextWidgetClass {
+                           Name "IntelRowTitle13"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 20
+                           "Min Font Size" 20
+                           FontProperties FontProperties {
+                            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                           }
+                          }
+                          RichTextWidgetClass {
+                           Name "IntelRowInfo13"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                            Padding 0 3 0 0
+                           }
+                           Color 0.7157 0.7682 0.8388 1
+                           Text ""
+                           "Font Size" 15
+                           "Min Font Size" 15
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  SizeLayoutWidgetClass {
+                   Name "IntelRow14Sizer"
+                   Slot LayoutSlot {
+                    HorizontalAlign 3
+                    Padding 0 0 0 6
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 70
+                   {
+                    ButtonWidgetClass {
+                     Name "IntelRow14"
+                     Slot AlignableSlot {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent {
+                       m_aEffects {
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow14FocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow14Border"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass {
+                       Slot ButtonWidgetSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass {
+                         Name "IntelRow14Border"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow14Bg"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow14FocusFill"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        VerticalLayoutWidgetClass {
+                         Name "IntelRowTexts14"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 1
+                          Padding 14 6 14 6
+                         }
+                         {
+                          RichTextWidgetClass {
+                           Name "IntelRowTitle14"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 20
+                           "Min Font Size" 20
+                           FontProperties FontProperties {
+                            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                           }
+                          }
+                          RichTextWidgetClass {
+                           Name "IntelRowInfo14"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                            Padding 0 3 0 0
+                           }
+                           Color 0.7157 0.7682 0.8388 1
+                           Text ""
+                           "Font Size" 15
+                           "Min Font Size" 15
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  SizeLayoutWidgetClass {
+                   Name "IntelRow15Sizer"
+                   Slot LayoutSlot {
+                    HorizontalAlign 3
+                    Padding 0 0 0 6
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 70
+                   {
+                    ButtonWidgetClass {
+                     Name "IntelRow15"
+                     Slot AlignableSlot {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent {
+                       m_aEffects {
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow15FocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor {
+                         m_eEvents 6144
+                         m_sWidgetName "IntelRow15Border"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass {
+                       Slot ButtonWidgetSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass {
+                         Name "IntelRow15Border"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow15Bg"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass {
+                         Name "IntelRow15FocusFill"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        VerticalLayoutWidgetClass {
+                         Name "IntelRowTexts15"
+                         Slot OverlayWidgetSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 1
+                          Padding 14 6 14 6
+                         }
+                         {
+                          RichTextWidgetClass {
+                           Name "IntelRowTitle15"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 20
+                           "Min Font Size" 20
+                           FontProperties FontProperties {
+                            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                           }
+                          }
+                          RichTextWidgetClass {
+                           Name "IntelRowInfo15"
+                           Slot LayoutSlot {
+                            HorizontalAlign 3
+                            Padding 0 3 0 0
+                           }
+                           Color 0.7157 0.7682 0.8388 1
+                           Text ""
+                           "Font Size" 15
+                           "Min Font Size" 15
+                           Wrap 1
+                           FontProperties FontProperties {
+                            Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass {
+         Name "footer"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+          Padding 14 12 14 14
+         }
+         {
+          TextWidgetClass {
+           Name "footerText"
+           Slot LayoutSlot {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           Color 0.7157 0.7682 0.8388 1
+           Text ""
+           "Font Size" 16
+           "Min Font Size" 16
+           FontProperties FontProperties {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+          SizeLayoutWidgetClass {
+           Name "backSizer"
+           Slot LayoutSlot {
+            VerticalAlign 1
+           }
+           AllowWidthOverride 1
+           WidthOverride 200
+           AllowHeightOverride 1
+           HeightOverride 48
+           {
+            OverlayWidgetClass : "{C001D00DCAFE2000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Secondary.layout" {
+             Name "BackRoot"
+             Slot AlignableSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              ImageWidgetClass "{C001D00DCAFE0010}" {
+               Prefab "{C001D00DCAFE0010}"
+               Color 0.0056 0.016 0.0423 1
+              }
+              ImageWidgetClass "{C001D00DCAFE0012}" {
+               Prefab "{C001D00DCAFE0012}"
+               Color 0.0116 0.0331 0.0844 1
+              }
+              ButtonWidgetClass "{C001D00DCAFE0020}" {
+               Prefab "{C001D00DCAFE0020}"
+               components {
+                SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+                 m_sActionName "MenuBack"
+                 m_sLabel "Back"
+                 m_iHeightInPixel 48
+                 m_ActionDefault 0.0015 0.0044 0.0097 0.45
+                 m_ActionHovered 0.003 0.008 0.0194 0.55
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

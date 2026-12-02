@@ -1,0 +1,95 @@
+EffectDef {
+ Version 2
+ Emitters {
+  EmitterDef rainbow_body {
+   ShapeType Box
+   ShapeSize 16 3 9
+   ConeAngle 360 0 180
+   MaxNum 22
+   BirthRate 3.2
+   BirthRateRND 0.8
+   Offset 0 1.6 0
+   Angles 0 0 0
+   LocalTransform 0
+   LodMin 0
+   LodMax 2
+   Material "{959B2BA2112FB9C5}Particles/_Materials/Smoke_loop_dense_01.emat"
+   SizeMultiplier 0.05
+   SizeRND 1
+   RotMultiplier 3
+   RotRND 6
+   RandomRotDir 1
+   BillboardingType Full
+   RandomAngle 1
+   FlipU Random
+   FlipV Random
+   Velocity 0.8
+   VelocityRND 0.45
+   AirResistance 1.1
+   AirResistanceRND 0.25
+   WindInfluence 0.14
+   GravityMultiply -0.02
+   AnimFPS 18
+   LifetimeByAnim 0
+   Lifetime 9
+   LifetimeRND 1.5
+   Color {
+    0 1 0.02 0.02 0.17 1 0.3 0.01 0.33 0.95 0.85 0.02 0.5 0.03 1 0.1 0.66 0.02 0.35 1 0.83 0.25 0.05 1 1 0.8 0.03 0.95
+   }
+   Alpha {
+    0 0 0.15 0.05 0.62 0.038 1 0
+   }
+   Size {
+    0 0.35 0.3 1 1 1.6
+   }
+   EmittingTime 100
+   Repeat 1
+  }
+  EmitterDef rainbow_sparkle {
+   ShapeType Box
+   ShapeSize 14 2.4 8
+   ConeAngle 360 0 180
+   MaxNum 12
+   BirthRate 4
+   BirthRateRND 1.5
+   Offset 0 1.6 0
+   LocalTransform 0
+   LodMin 0
+   LodMax 1
+   Material "{5E0FF81D0EA410CF}Assets/Nightclub/Materials/M_NARC_ClubGlow.emat"
+   StretchMultiplier 11.9
+   StreakFullUV 1
+   SizeMultiplier 0.1
+   SizeRND 0.25
+   RandomRotDir 1
+   VelAngle 1
+   FlipU Random
+   Velocity 1.4
+   VelocityRND 0.8
+   AirResistance 3.1
+   AirResistanceRND 0.3
+   WindInfluence 0.18
+   GravityMultiplyRND 0.28
+   AnimFPS 0.001
+   Lifetime 2.3
+   LifetimeRND 0.4
+   Color {
+    0 1 0.02 0.02 0.17 1 0.3 0.01 0.33 0.95 0.85 0.02 0.5 0.03 1 0.1 0.66 0.02 0.35 1 0.83 0.25 0.05 1 1 0.8 0.03 0.95
+   }
+   Alpha {
+    0 0 0.08 0.3 0.6 0.18 1 0
+   }
+   Emissivity {
+    0.3683 0.2253
+   }
+   Size {
+    0 0.3 0.15 1 1 0.5
+   }
+   EmittingTime 100
+   Repeat 1
+  }
+ }
+ MinFPS 30
+ LightClipEV -16
+ LightRadius 34
+}

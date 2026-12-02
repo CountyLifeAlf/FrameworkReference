@@ -1,0 +1,200 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  SizeLayoutWidgetClass "{6A1F5C0000000001}" {
+   Name "EmergencyStripContainer"
+   Slot FrameWidgetSlot "{6A1F5C0000000002}" {
+    Anchor 1 1 1 1
+    PositionX -520
+    OffsetLeft -520
+    PositionY -323
+    OffsetTop -323
+    SizeX 512
+    OffsetRight 8
+    SizeY 64
+    OffsetBottom 259
+   }
+   AllowWidthOverride 1
+   WidthOverride 384
+   AllowHeightOverride 1
+   HeightOverride 48
+   {
+    OverlayWidgetClass "{6A1F5C0000000003}" {
+     Name "StripOverlay"
+     Slot AlignableSlot "{6A1F5C0000000004}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      ImageWidgetClass "{6A1F5C0000000005}" {
+       Name "EmergencyStripImage"
+       Slot OverlayWidgetSlot "{6A1F5C0000000006}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Texture "{93245D2CF3E88E02}UI/Layouts/SpeedRadar/speed_radar_strip.edds"
+       Size 384 48
+      }
+      TextWidgetClass "{6A1F5C0000000007}" {
+       Name "StripLights"
+       Slot OverlayWidgetSlot "{6A1F5C0000000008}" {
+        HorizontalAlign 1
+        VerticalAlign 1
+        Padding 0 3 157 0
+       }
+       Color 0 0.1144 0.003 1
+       Text "OFF"
+       "Font Size" 17
+       "Min Font Size" 8
+       "Horizontal Alignment" Center
+       "Vertical Alignment" Center
+       FontProperties FontProperties "{6A1F5C0000000009}" {
+        Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+       }
+      }
+      TextWidgetClass "{6A1F5C000000000A}" {
+       Name "StripSiren"
+       Slot OverlayWidgetSlot "{6A1F5C000000000B}" {
+        HorizontalAlign 1
+        VerticalAlign 1
+        Padding 274 3 0 0
+       }
+       Color 0 0.1144 0.003 1
+       Text "OFF"
+       "Font Size" 17
+       "Min Font Size" 8
+       "Horizontal Alignment" Center
+       "Vertical Alignment" Center
+       FontProperties FontProperties "{6A1F5C000000000C}" {
+        Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+       }
+      }
+     }
+    }
+   }
+  }
+  SizeLayoutWidgetClass "{686D4E94066FA76E}" {
+   Name "SpeedRadarContainer"
+   Slot FrameWidgetSlot "{686D4E94066FA745}" {
+    Anchor 1 1 1 1
+    PositionX -520
+    OffsetLeft -520
+    PositionY -270
+    OffsetTop -270
+    SizeX 512
+    OffsetRight 8
+    SizeY 216
+    OffsetBottom 54
+   }
+   AllowWidthOverride 1
+   WidthOverride 384
+   AllowHeightOverride 1
+   HeightOverride 162
+   {
+    OverlayWidgetClass "{686D4E9403C16BF8}" {
+     Name "ContentOverlay"
+     Slot AlignableSlot "{686D4E9403C16BF9}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      ImageWidgetClass "{686D4E9403C16BF7}" {
+       Name "SpeedRadarImage"
+       Slot OverlayWidgetSlot "{686D4E977B524001}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Texture "{5975A5876A808F62}UI/Layouts/SpeedRadar/speed_radar.edds"
+       Size 384 162
+      }
+      TextWidgetClass "{686D4E977B52465D}" {
+       Name "LockSpeed"
+       Slot OverlayWidgetSlot "{686D4E977B524002}" {
+        HorizontalAlign 1
+        VerticalAlign 1
+        Padding 0 -93 -125 0
+       }
+       Color 0.0603 0.0027 0.0069 1
+       Text "000"
+       "Font Size" 45
+       "Min Font Size" 12
+       "Horizontal Alignment" Center
+       "Vertical Alignment" Center
+       FontProperties FontProperties "{686E6711FA49EDF8}" {
+        Font "{8743FC98E623480E}Assets/FOnts/7SEGMENT.fnt"
+       }
+      }
+      TextWidgetClass "{686D4E927571C9CE}" {
+       Name "LockSpeed2"
+       Slot OverlayWidgetSlot "{686D4E977B524002}" {
+        HorizontalAlign 1
+        VerticalAlign 1
+        Padding 0 43 -125 0
+       }
+       Color 0.0603 0.0027 0.0069 1
+       Text "000"
+       "Font Size" 45
+       "Min Font Size" 12
+       "Horizontal Alignment" Center
+       "Vertical Alignment" Center
+       FontProperties FontProperties "{686EE4BBC21EDBB6}" {
+        Font "{8743FC98E623480E}Assets/FOnts/7SEGMENT.fnt"
+       }
+      }
+      TextWidgetClass "{686E671BEECC397C}" {
+       Name "Speed"
+       Slot OverlayWidgetSlot "{686D4E977B524002}" {
+        HorizontalAlign 1
+        VerticalAlign 1
+        Padding 0 -43 -390 0
+       }
+       Color 0.0029 0.5647 0.0119 1
+       Text "000"
+       "Font Size" 35
+       "Min Font Size" 12
+       "Horizontal Alignment" Center
+       "Vertical Alignment" Center
+       FontProperties FontProperties "{686EE4BBD0E010B0}" {
+        Font "{8743FC98E623480E}Assets/FOnts/7SEGMENT.fnt"
+       }
+      }
+      TextWidgetClass "{686EE4B9C5568EF8}" {
+       Name "LockSpeedFake1"
+       Slot OverlayWidgetSlot "{686D4E977B524002}" {
+        HorizontalAlign 1
+        VerticalAlign 1
+        Padding 0 -98 205 0
+       }
+       Color 0.0603 0.0027 0.0069 1
+       Text "000"
+       "Font Size" 45
+       "Min Font Size" 12
+       "Horizontal Alignment" Center
+       "Vertical Alignment" Center
+       FontProperties FontProperties "{686EE4BBC21EDBB6}" {
+        Font "{8743FC98E623480E}Assets/FOnts/7SEGMENT.fnt"
+       }
+      }
+      TextWidgetClass "{686EE4B9C8D51449}" {
+       Name "LockSpeedFake2"
+       Slot OverlayWidgetSlot "{686D4E977B524002}" {
+        HorizontalAlign 1
+        VerticalAlign 1
+        Padding 0 45 205 0
+       }
+       Color 0.0603 0.0027 0.0069 1
+       Text "000"
+       "Font Size" 45
+       "Min Font Size" 12
+       "Horizontal Alignment" Center
+       "Vertical Alignment" Center
+       FontProperties FontProperties "{686EE4BBC21EDBB6}" {
+        Font "{8743FC98E623480E}Assets/FOnts/7SEGMENT.fnt"
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

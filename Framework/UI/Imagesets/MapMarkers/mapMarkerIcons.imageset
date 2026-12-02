@@ -1,0 +1,571 @@
+ImageSetClass {
+ RefSize 4096 4096
+ Textures {
+  ImageSetTextureClass "{673D70B046AD6C66}" {
+   screenSize "4K"
+   size 4096 4096
+   path "{CF3726A540F8B9CD}UI/Imagesets/MapMarkers/mapMarkerIcons.edds"
+  }
+ }
+ Groups {
+  ImageSetGroupClass "256x256" {
+   Images {
+    ImageSetDefClass AIRPORT {
+     Pos 0 0
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass HOSPITAL {
+     Pos 256 0
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass MEDICAL1 {
+     Pos 512 0
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass MEDICAL2 {
+     Pos 768 0
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass SHERIFF {
+     Pos 1024 0
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass TOOL_BOX {
+     Pos 1280 0
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass ALLIGATOR {
+     Pos 1536 0
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass APPLE {
+     Pos 1792 0
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass ATM {
+     Pos 2048 0
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass BALACLAVA {
+     Pos 2304 0
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass BANK {
+     Pos 2560 0
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass BARBERSHOP {
+     Pos 2816 0
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass BEAR {
+     Pos 3072 0
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass BEER {
+     Pos 3328 0
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass BOAT_SHOP {
+     Pos 3584 0
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass BOMB {
+     Pos 3840 0
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass BYCICLE {
+     Pos 0 256
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass CAPITOL_BUILDING {
+     Pos 256 256
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass CAR {
+     Pos 512 256
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass CAR_SHOP {
+     Pos 768 256
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass CARDIOGRAM {
+     Pos 1024 256
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass CARGO_SHIP {
+     Pos 1280 256
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass CASINO {
+     Pos 1536 256
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass CIGARS {
+     Pos 1792 256
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass CIRCLE_MARKER {
+     Pos 2048 256
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass CLOSED {
+     Pos 2304 256
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass CLOTHING {
+     Pos 2560 256
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass COAL {
+     Pos 2816 256
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass COAL_2 {
+     Pos 3072 256
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass COCAINE {
+     Pos 3328 256
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass COCAINE_2 {
+     Pos 3584 256
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass COPPER_INGOT {
+     Pos 3840 256
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass COPPER_ORE {
+     Pos 0 512
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass COTTON {
+     Pos 256 512
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass COURTHOUSE {
+     Pos 512 512
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass CRIMINAL {
+     Pos 768 512
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass DANGER_TOXIC {
+     Pos 1024 512
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass DEATH {
+     Pos 1280 512
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass DEER {
+     Pos 1536 512
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass DELIVERY_POINT_DROPOFF {
+     Pos 1792 512
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass DELIVERY_POINT_JOB_START {
+     Pos 2048 512
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass DIAMOND {
+     Pos 2304 512
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass DIAMOND_ORE {
+     Pos 2560 512
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass DMV {
+     Pos 2816 512
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass DPW {
+     Pos 3072 512
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass DRIVERS_LICENSE {
+     Pos 3328 512
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass DRUG_DEALER {
+     Pos 3584 512
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass DRUGS {
+     Pos 3840 512
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass FABRIC {
+     Pos 0 768
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass FACTORY {
+     Pos 256 768
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass FALLEN_TREE {
+     Pos 512 768
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass FIRE_EXTINGUISHER {
+     Pos 768 768
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass FIRE_STATION {
+     Pos 1024 768
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass FIREFIGHTER {
+     Pos 1280 768
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass FLATBED {
+     Pos 1536 768
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass FLORIDA_FLAG {
+     Pos 1792 768
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass FLORIDA_HIGHWAY_PATROL_STATION {
+     Pos 2048 768
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass FURNACE {
+     Pos 2304 768
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass FURNITURE_STORE {
+     Pos 2560 768
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass GARAGE {
+     Pos 2816 768
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass GAS {
+     Pos 3072 768
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass GLASS {
+     Pos 3328 768
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass GOLD_BARS {
+     Pos 3584 768
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass GOLD_INGOT {
+     Pos 3840 768
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass GOLD_ORE {
+     Pos 0 1024
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass GOOSE {
+     Pos 256 1024
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass GUN {
+     Pos 512 1024
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass GUN_2 {
+     Pos 768 1024
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass HARDWARE {
+     Pos 1024 1024
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass HELICOPTER_SHOP {
+     Pos 1280 1024
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass HEROIN {
+     Pos 1536 1024
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass HONEY {
+     Pos 1792 1024
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass HOUSE {
+     Pos 2048 1024
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass IRON_INGOT {
+     Pos 2304 1024
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass KANGAROO {
+     Pos 2560 1024
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass LIFE_ALERT {
+     Pos 2816 1024
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass LOGGING {
+     Pos 3072 1024
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass LUMBER_MILL {
+     Pos 3328 1024
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass LVSO {
+     Pos 3584 1024
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass MINING {
+     Pos 3840 1024
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass MOUNTAIN_GOAT {
+     Pos 0 1280
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass OFFSHORE_PLATFORM {
+     Pos 256 1280
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass OIL_PUMP {
+     Pos 512 1280
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass OIL_RIG {
+     Pos 768 1280
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass OPEN {
+     Pos 1024 1280
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass OPIUM {
+     Pos 1280 1280
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass PEACH {
+     Pos 1536 1280
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass PLANE {
+     Pos 1792 1280
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass POLICE_BADGE {
+     Pos 2048 1280
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass PRISON {
+     Pos 2304 1280
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass RACING_FLAG {
+     Pos 2560 1280
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass REBEL {
+     Pos 2816 1280
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass RECORDS {
+     Pos 3072 1280
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass RUBY {
+     Pos 3328 1280
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass SAND_MINE {
+     Pos 3584 1280
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass SAWMILL {
+     Pos 3840 1280
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass SHOAL {
+     Pos 0 1536
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass SHOPPING {
+     Pos 256 1536
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass SHOPPING_CART {
+     Pos 512 1536
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass STORE {
+     Pos 768 1536
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass SWORDS {
+     Pos 1024 1536
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass TRASH {
+     Pos 1280 1536
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass TRUCK {
+     Pos 1536 1536
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass USCG {
+     Pos 1792 1536
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass WAYPOINT {
+     Pos 2048 1536
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass WEED {
+     Pos 2304 1536
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass WEED_BUD {
+     Pos 2560 1536
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass WEED_JOINT {
+     Pos 2816 1536
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass WILD_BOAR {
+     Pos 3072 1536
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass WOLF {
+     Pos 3328 1536
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass WRENCH {
+     Pos 3584 1536
+     Size 256 256
+     Flags 0 0
+    }
+   }
+  }
+ }
+}

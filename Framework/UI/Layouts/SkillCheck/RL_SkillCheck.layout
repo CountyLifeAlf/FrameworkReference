@@ -1,0 +1,110 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  SizeLayoutWidgetClass "{70A1B2C3D4E5FA03}" {
+   Name "centerSizer"
+   Slot FrameWidgetSlot "{70A1B2C3D4E5FA04}" {
+    Anchor 0.5 1 0.5 1
+    Alignment 0.5 1
+    PositionY -15
+    OffsetTop -15
+    SizeToContent 1
+   }
+   AllowWidthOverride 1
+   WidthOverride 200
+   AllowHeightOverride 1
+   HeightOverride 200
+   {
+    SizeLayoutWidgetClass "{70A1B2C3D4E5FA07}" {
+     Name "circleSizer"
+     Slot AlignableSlot "{70A1B2C3D4E5FA08}" {
+      HorizontalAlign 1
+      VerticalAlign 1
+     }
+     AllowWidthOverride 1
+     WidthOverride 200
+     AllowHeightOverride 1
+     HeightOverride 200
+     {
+      FrameWidgetClass "{70A1B2C3D4E5FA09}" {
+       Name "circleFrame"
+       Slot AlignableSlot "{70A1B2C3D4E5FA0A}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        ImageWidgetClass "{70A1B2C3D4E5FB01}" {
+         Name "bgCircle"
+         Slot FrameWidgetSlot "{70A1B2C3D4E5FB02}" {
+          Anchor 0 0 1 1
+          OffsetLeft 0
+          OffsetTop 0
+          OffsetRight 0
+          OffsetBottom 0
+         }
+         Color 1 1 1 1
+         Texture "{A1B2C3D4E5F60001}UI/Layouts/SkillCheck/skillcheck_bg_circle.edds"
+        }
+        OverlayWidgetClass "{70A1B2C3D4E5FA0B}" : "{FAB2995DB8E6D789}UI/layouts/Common/ProgressBars/RadialProgressBar.layout" {
+         Name "ringTrack"
+         Slot FrameWidgetSlot "{70A1B2C3D4E5FA0C}" {
+          Anchor 0 0 1 1
+          OffsetLeft 0
+          OffsetTop 0
+          OffsetRight 0
+          OffsetBottom 0
+         }
+        }
+        OverlayWidgetClass "{70A1B2C3D4E5FA0D}" : "{FAB2995DB8E6D789}UI/layouts/Common/ProgressBars/RadialProgressBar.layout" {
+         Name "arcHighlight"
+         Slot FrameWidgetSlot "{70A1B2C3D4E5FA0E}" {
+          Anchor 0 0 1 1
+          OffsetLeft 0
+          OffsetTop 0
+          OffsetRight 0
+          OffsetBottom 0
+         }
+        }
+        ImageWidgetClass "{70A1B2C3D4E5FA0F}" {
+         Name "indicatorDot"
+         Slot FrameWidgetSlot "{70A1B2C3D4E5FA10}" {
+          OffsetLeft 0
+          OffsetTop 0
+          SizeX 16
+          OffsetRight -16
+          SizeY 16
+          OffsetBottom -16
+         }
+         Color 0 0.85 1 1
+         Texture "{A1B2C3D4E5F60003}UI/Layouts/SkillCheck/skillcheck_indicator.edds"
+         Size 16 16
+        }
+        OverlayWidgetClass "{70A1B2C3D4E5FA20}" {
+         Name "centerContent"
+         Slot FrameWidgetSlot "{70A1B2C3D4E5FA21}" {
+          Anchor 0.5 0.5 0.5 0.5
+          Alignment 0.5 0.5
+          SizeToContent 1
+         }
+         {
+          ImageWidgetClass "{70A1B2C3D4E5FA11}" {
+           Name "keyPromptIcon"
+           Slot OverlayWidgetSlot "{70A1B2C3D4E5FA12}" {
+            HorizontalAlign 1
+            VerticalAlign 1
+           }
+           Opacity 0.9
+           Color 0.78 0.93 1 1
+           Texture "{800C9405F30F830E}UI/Layouts/SkillCheck/circle_arrow_left.edds"
+           Size 44 44
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

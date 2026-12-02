@@ -1,0 +1,174 @@
+OverlayWidgetClass {
+ Name "rootFrame"
+ {
+  SizeLayoutWidgetClass "{653773D4453978F4}" {
+   Name "SizeLayout0"
+   Slot OverlayWidgetSlot "{653773D0AFDCA37C}" {
+    Padding 0 10 0 0
+   }
+   WidthOverride 640
+   HeightOverride 320
+   {
+    VerticalLayoutWidgetClass "{653773D4453978F5}" {
+     Name "VerticalLayout0"
+     Slot OverlayWidgetSlot "{589F04968FC3B215}" {
+     }
+     {
+      OverlayWidgetClass "{653773D44526CECE}" {
+       Name "Overlay0"
+       {
+        ImageWidgetClass "{653773D445397689}" {
+         Name "Image0"
+         Slot OverlayWidgetSlot "{65380943B1941778}" {
+         }
+         Texture "{EEF1E1BD27EED638}UI/Layouts/Identity/Assets/id.edds"
+         Size 640 320
+        }
+        SizeLayoutWidgetClass "{653773D44526D34E}" {
+         Name "ContentSize"
+         Slot OverlayWidgetSlot "{6537210676E0A530}" {
+         }
+         AllowWidthOverride 1
+         WidthOverride 640
+         AllowHeightOverride 1
+         HeightOverride 320
+         {
+          HorizontalLayoutWidgetClass "{653773D44526D351}" {
+           Name "HorizontalLayout0"
+           Slot AlignableSlot "{653721067A572693}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+            Padding 0 80 20 0
+           }
+           Clipping True
+           {
+            VerticalLayoutWidgetClass "{65380943243FD97D}" {
+             Name "CharacterLayout"
+             Slot LayoutSlot "{62FCD09D891B3D30}" {
+              SizeMode Fill
+              FillWeight 0.33
+             }
+             {
+              ItemPreviewWidgetClass "{65380943243FD97F}" {
+               Name "characterPreview"
+               Slot LayoutSlot "{6303176F47F6B822}" {
+                Padding 0 -50 -100 -700
+                SizeMode Fill
+                FillWeight 1
+               }
+               "Z Order" 8
+               Clipping True
+               "Inherit Color" 1
+               "Use clear color" 1
+               "Blend mode" Blend
+              }
+             }
+            }
+            VerticalLayoutWidgetClass "{653773D44527A63B}" {
+             Name "InformationVLayout"
+             Slot LayoutSlot "{653AD5E007D286D3}" {
+              Padding 5 10 0 0
+              SizeMode Fill
+              FillWeight 0.33
+             }
+             {
+              TextWidgetClass "{653773D44527A638}" {
+               Name "LastName"
+               Slot LayoutSlot "{65372107C2993E7D}" {
+                Padding 0 0 0 10
+               }
+               Color 0 0 0 1
+               Text "Last"
+               FontProperties FontProperties "{653AD5F48E165DE1}" {
+                DisabledColor 0 0 0 1
+               }
+              }
+              TextWidgetClass "{653773D44527F081}" {
+               Name "FirstName"
+               Slot LayoutSlot "{65372107FC73D9F4}" {
+                Padding 0 0 0 10
+               }
+               Color 0 0 0 1
+               Text "First"
+               FontProperties FontProperties "{653AD5F46FC6B825}" {
+               }
+              }
+              TextWidgetClass "{653773D44527F080}" {
+               Name "Age"
+               Slot LayoutSlot "{65372107B40B0368}" {
+               }
+               Color 0 0 0 1
+               Text "DOB"
+               FontProperties FontProperties "{653AD5F4741DD68C}" {
+                DisabledColor 0 0 0 1
+               }
+              }
+              TextWidgetClass "{71E408F0BDB90747}" {
+               Name "CardNumber"
+               Slot LayoutSlot "{71E408F0BDB90748}" {
+                Padding 0 10 0 0
+               }
+               Color 0 0 0 1
+               Text ""
+               "Font Size" 16
+               "Min Font Size" 16
+               FontProperties FontProperties "{71E408F0BDB90749}" {
+                DisabledColor 0 0 0 1
+               }
+              }
+              TextWidgetClass "{71E408F0BDB9074A}" {
+               Name "IssueDate"
+               Slot LayoutSlot "{71E408F0BDB9074B}" {
+               }
+               Color 0 0 0 1
+               Text ""
+               "Font Size" 16
+               "Min Font Size" 16
+               FontProperties FontProperties "{71E408F0BDB9074C}" {
+                DisabledColor 0 0 0 1
+               }
+              }
+             }
+            }
+            VerticalLayoutWidgetClass "{653773D44527CB8E}" {
+             Name "VerticalLayout0"
+             Slot LayoutSlot "{653AD5E007D2861E}" {
+              Padding 0 10 0 0
+              SizeMode Fill
+              FillWeight 0.33
+             }
+             {
+              OverlayWidgetClass "{653773D445271011}" : "{F025BADCF5E12373}UI/Layouts/Identity/Widgets/LicensesListBox.layout" {
+               Name "LicensesListBox"
+               Slot LayoutSlot "{65375583FB2EF244}" {
+                HorizontalAlign 3
+                VerticalAlign 0
+               }
+               components {
+                SCR_ListBoxComponent "{566C9415BAA54E1B}" {
+                 m_sElementLayout "{4E677055D8135421}UI/Layouts/Identity/Widgets/RL_IdentityListBoxElement.layout"
+                }
+               }
+               {
+                ScrollLayoutWidgetClass "{653721059740F867}" {
+                 Prefab "{653721059740F867}"
+                 Slot OverlayWidgetSlot "{56691148E692437F}" {
+                  Padding 0 0 0 0
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

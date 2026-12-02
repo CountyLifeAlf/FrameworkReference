@@ -1,0 +1,62 @@
+FrameWidgetClass {
+ {
+  FrameWidgetClass "{610864686FD9BD50}" {
+   Prefab "{610864686FD9BD50}"
+   {
+    SizeLayoutWidgetClass "{60D8C023430A64D7}" {
+     Prefab "{60D8C023430A64D7}"
+     {
+      OverlayWidgetClass "{60D8C023430A642B}" {
+       Prefab "{60D8C023430A642B}"
+       {
+        SmartPanelWidgetClass "{60D8C023430A642D}" {
+         Prefab "{60D8C023430A642D}"
+         Color 0.0048 0.0048 0.006 0.97
+         style rounded_4px
+        }
+        ImageWidgetClass "{4E4C524900000040}" {
+         Name "NLR_TooltipAccent"
+         Slot OverlayWidgetSlot "{4E4C524900000041}" {
+          HorizontalAlign 3
+          VerticalAlign 0
+         }
+         Color 1 1 1 1
+         Texture "{166E0B91F7651AD8}UI/Textures/Inventory/NLR_InvGradientStrip.edds"
+         Image ""
+         Size 1 2
+        }
+        OverlayWidgetClass "{60D8C023430A6421}" {
+         Prefab "{60D8C023430A6421}"
+         {
+          VerticalLayoutWidgetClass "{60D8C020F9CA8909}" {
+           Prefab "{60D8C020F9CA8909}"
+           {
+            RichTextWidgetClass "{60D8C020BC34B216}" {
+             Prefab "{60D8C020BC34B216}"
+             FontProperties FontProperties "{4E4C524900000042}" {
+              Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+             }
+            }
+            HorizontalLayoutWidgetClass "{6108646B6B08865E}" {
+             Prefab "{6108646B6B08865E}"
+             {
+              RichTextWidgetClass "{60D8C020B4FEF683}" {
+               Prefab "{60D8C020B4FEF683}"
+               FontProperties FontProperties "{4E4C524900000043}" {
+                Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

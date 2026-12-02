@@ -1,0 +1,210 @@
+OverlayWidgetClass {
+ Name "rootFrame"
+ Slot OverlayWidgetSlot "{5A62E39F1F2DEDD2}" {
+  HorizontalAlign 3
+  VerticalAlign 3
+ }
+ components {
+  RL_BankWidget "{65C82EA0CF90FA3F}" {
+  }
+ }
+ {
+  FrameWidgetClass "{BB03DD04EE050001}" {
+   Name "bankFrame"
+   Slot OverlayWidgetSlot "{BB03DD04EE050002}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   {
+    ImageWidgetClass "{BB03DD04EE050003}" {
+     Name "bankBg"
+     Slot FrameWidgetSlot "{BB03DD04EE050004}" {
+      Anchor 0.0000 0.0000 1.0000 1.0000
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     Color 1 1 1 1
+     Texture "{E94C3050A06BA9CD}UI/Textures/Phone/Bank/NLR_BankAppBg.edds"
+     Image ""
+    }
+    TextWidgetClass "{BB03DD04EE050006}" {
+     Name "bankBalanceValue"
+     Slot FrameWidgetSlot "{BB03DD04EE050005}" {
+      Anchor 0.1037 0.2759 0.7328 0.3436
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     Color 1 1 1 1
+     Text "$0"
+     "Font Size" 46
+     "Min Font Size" 46
+     FontProperties FontProperties "{BB03DD04EE050007}" {
+      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+     }
+    }
+    OverlayWidgetClass "{BB03DD04EE050008}" {
+     Name "gangCard"
+     Slot FrameWidgetSlot "{BB03DD04EE050009}" {
+      Anchor 0.0451 0.3756 0.9572 0.5092
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     "Is Visible" 0
+     {
+      ImageWidgetClass "{BB03DD04EE05000A}" {
+       Name "gangCardBg"
+       Slot OverlayWidgetSlot "{BB03DD04EE05000B}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 1 1 1 1
+       Texture "{297EAF36DD04EFEF}UI/Textures/Phone/Bank/NLR_BankGangCard.edds"
+       Image ""
+      }
+      VerticalLayoutWidgetClass "{BB03DD04EE05000C}" {
+       Name "gangCardContent"
+       Slot OverlayWidgetSlot "{BB03DD04EE05000D}" {
+        HorizontalAlign 0
+        VerticalAlign 1
+        Padding 24 0 0 0
+       }
+       {
+        TextWidgetClass "{BB03DD04EE05000F}" {
+         Name "gangTitle"
+         Slot LayoutSlot "{BB03DD04EE05000E}" {
+          Padding 0 0 0 2
+         }
+         "Is Visible" 0
+         Color 1 1 1 1
+         Text "GANG BALANCE"
+         "Font Size" 26
+         "Min Font Size" 26
+         FontProperties FontProperties "{BB03DD04EE050010}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+        TextWidgetClass "{BB03DD04EE050012}" {
+         Name "gangBalanceValue"
+         Slot LayoutSlot "{BB03DD04EE050011}" {
+         }
+         "Is Visible" 0
+         Color 1 1 1 1
+         Text " "
+         "Font Size" 46
+         "Min Font Size" 46
+         FontProperties FontProperties "{BB03DD04EE050013}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+       }
+      }
+     }
+    }
+    EditBoxWidgetClass "{BB03DD04EE050014}" {
+     Name "AmountEditBox"
+     Slot FrameWidgetSlot "{BB03DD04EE050015}" {
+      Anchor 0.1556 0.6379 0.8343 0.6823
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     "Ignore Cursor" 0
+     Color 1 1 1 1
+     components {
+      EditBoxFilterComponent "{BB03DD04EE050016}" {
+       m_iCharacterLimit 8
+       m_bPunctuation 0
+       m_bASCIIchars 0
+       m_bUTFMultibyte 0
+      }
+     }
+     text "0"
+     "Font Size" 34
+     "Placeholder text" "0"
+     FontProperties FontProperties "{BB03DD04EE050017}" {
+      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+     }
+    }
+    ButtonWidgetClass "{A7B3C5D5E6F4809F}" : "{4B5AE6E64037FFB4}UI/layouts/WidgetLibrary/ComboBox/WLib_ComboBox.layout" {
+     Name "playerList"
+     Slot FrameWidgetSlot "{BB03DD04EE050018}" {
+      Anchor 0.0643 0.7432 0.9380 0.8067
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     components {
+      SCR_ComboBoxComponent "{546B1D464BC32853}" {
+       m_bUseLabel 0
+       m_BackgroundDefault 0.016 0.086 0.161 1
+      }
+     }
+    }
+    OverlayWidgetClass "{BB03DD04EE050019}" {
+     Name "transferLabelArea"
+     Slot FrameWidgetSlot "{BB03DD04EE05001A}" {
+      Anchor 0.0654 0.8670 0.9357 0.9569
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      TextWidgetClass "{BB03DD04EE05001C}" {
+       Name "transferLabel"
+       Slot OverlayWidgetSlot "{BB03DD04EE05001B}" {
+        HorizontalAlign 1
+        VerticalAlign 1
+        Padding 40 0 0 0
+       }
+       Color 1 1 1 1
+       Text "Transfer (10% Fee)"
+       "Font Size" 30
+       "Min Font Size" 30
+       FontProperties FontProperties "{BB03DD04EE05001D}" {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+     }
+    }
+    ButtonWidgetClass "{A7B3C5D6E7F480A1}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+     Name "TransferButton"
+     Slot FrameWidgetSlot "{BB03DD04EE05001E}" {
+      Anchor 0.0654 0.8670 0.9357 0.9569
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     components {
+      SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+       m_sActionName "MenuNavLeft_NoScroll"
+       m_sLabel ""
+       m_iHeightInPixel 40
+       m_ActionDefault 1 1 1 1
+       m_ActionHovered 0.957 0.816 0.435 1
+      }
+     }
+     {
+      HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+       Prefab "{5DB89B776AA9CEFF}"
+       Slot ButtonWidgetSlot "{5DB89B776AA9CEBD}" {
+        HorizontalAlign 0
+        VerticalAlign 1
+        Padding 24 0 0 0
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,46 @@
+HorizontalLayoutWidgetClass {
+ Name "reqRow"
+ Slot LayoutSlot {
+  HorizontalAlign 3
+  Padding 0 5 0 5
+ }
+ {
+  SizeLayoutWidgetClass {
+   Name "reqStatusSize"
+   Slot LayoutSlot {
+    VerticalAlign 1
+   }
+   AllowWidthOverride 1
+   WidthOverride 18
+   AllowHeightOverride 1
+   HeightOverride 18
+   {
+    ImageWidgetClass {
+     Name "reqStatus"
+     Slot AlignableSlot {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     Color 1 1 1 1
+    }
+   }
+  }
+  TextWidgetClass {
+   Name "reqText"
+   Slot LayoutSlot {
+    VerticalAlign 1
+    Padding 14 0 0 0
+    SizeMode Fill
+    FillWeight 1
+   }
+   Color 0.8308 0.8308 0.8714 1
+   Text ""
+   "Font Size" 16
+   "Min Font Size" 16
+   Wrap 1
+   FontProperties FontProperties {
+    Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+   }
+  }
+ }
+}

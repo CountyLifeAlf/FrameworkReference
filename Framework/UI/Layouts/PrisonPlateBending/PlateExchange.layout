@@ -1,0 +1,772 @@
+FrameWidgetClass {
+ Name "PlateExchangeRoot"
+ {
+  ImageWidgetClass "{6F3A2C9E1B0E0001}" {
+   Name "Backdrop"
+   Slot FrameWidgetSlot "{6F3A2C9E1B0E0002}" {
+    Anchor 0 0 1 1
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Color 0 0 0 0.45
+  }
+  SizeLayoutWidgetClass "{6F3A2C9E1B0E0003}" {
+   Name "CardSizer"
+   Slot FrameWidgetSlot "{6F3A2C9E1B0E0004}" {
+    Anchor 0.5 0.5 0.5 0.5
+    OffsetLeft 0
+    OffsetTop 0
+    SizeX 100
+    OffsetRight -100
+    SizeY 30
+    OffsetBottom -30
+    Alignment 0.5 0.5
+    SizeToContent 1
+   }
+   "Z Order" 2
+   AllowWidthOverride 1
+   WidthOverride 560
+   AllowHeightOverride 1
+   HeightOverride 640
+   {
+    OverlayWidgetClass "{6F3A2C9E1B0E0005}" {
+     Name "CardRoot"
+     Slot AlignableSlot "{6F3A2C9E1B0E0006}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      BlurWidgetClass "{6F3A2C9E1B0E0007}" {
+       Name "CardBlur"
+       Slot OverlayWidgetSlot "{6F3A2C9E1B0E0008}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Intensity 0.3
+      }
+      ImageWidgetClass "{6F3A2C9E1B0E0009}" {
+       Name "CardBg"
+       Slot OverlayWidgetSlot "{6F3A2C9E1B0E000A}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.008 0.007 0.016 0.98
+       Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+      }
+      VerticalLayoutWidgetClass "{6F3A2C9E1B0E000B}" {
+       Name "CardContent"
+       Slot OverlayWidgetSlot "{6F3A2C9E1B0E000C}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 24 22 24 24
+       }
+       {
+        HorizontalLayoutWidgetClass "{6F3A2C9E1B0E000D}" {
+         Name "HeaderRow"
+         Slot LayoutSlot "{6F3A2C9E1B0E000E}" {
+          HorizontalAlign 3
+          Padding 0 0 0 4
+         }
+         {
+          TextWidgetClass "{6F3A2C9E1B0E000F}" {
+           Name "HeaderTitle"
+           Slot LayoutSlot "{6F3A2C9E1B0E0010}" {
+            VerticalAlign 1
+            SizeMode Fill
+           }
+           Color 0.78 0.93 1 1
+           Text "PLATE EXCHANGE"
+           "Font Size" 22
+           "Min Font Size" 22
+           FontProperties FontProperties "{6F3A2C9E1B0E0011}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{6F3A2C9E1B0E0012}" {
+           Name "HeaderTag"
+           Slot LayoutSlot "{6F3A2C9E1B0E0013}" {
+            VerticalAlign 1
+           }
+           Color 0.95 0.55 0.15 1
+           Text "PRISON INDUSTRIES"
+           "Font Size" 10
+           "Min Font Size" 10
+           FontProperties FontProperties "{6F3A2C9E1B0E0014}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        TextWidgetClass "{6F3A2C9E1B0E0015}" {
+         Name "HeaderSubtitle"
+         Slot LayoutSlot "{6F3A2C9E1B0E0016}" {
+          Padding 0 0 0 14
+         }
+         Opacity 0.5
+         Color 1 1 1 1
+         Text "Trade pressed plates and rare finds for time off your sentence."
+         "Font Size" 12
+         "Min Font Size" 12
+         FontProperties FontProperties "{6F3A2C9E1B0E0017}" {
+          Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+         }
+        }
+        SizeLayoutWidgetClass "{6F3A2C9E1B0E0018}" {
+         Name "HeaderDivider"
+         Slot LayoutSlot "{6F3A2C9E1B0E0019}" {
+          HorizontalAlign 3
+          Padding 0 0 0 14
+         }
+         AllowHeightOverride 1
+         HeightOverride 1
+         {
+          ImageWidgetClass "{6F3A2C9E1B0E001A}" {
+           Slot AlignableSlot "{6F3A2C9E1B0E001B}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Opacity 0.07
+           Color 1 1 1 1
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{6F3A2C9E1B0E001C}" {
+         Name "StatsRow"
+         Slot LayoutSlot "{6F3A2C9E1B0E001D}" {
+          HorizontalAlign 3
+          Padding 0 0 0 10
+         }
+         {
+          OverlayWidgetClass "{6F3A2C9E1B0E001E}" {
+           Name "PlatesCard"
+           Slot LayoutSlot "{6F3A2C9E1B0E001F}" {
+            SizeMode Fill
+            FillWeight 1
+            Padding 0 0 4 0
+           }
+           {
+            ImageWidgetClass "{6F3A2C9E1B0E0020}" {
+             Slot OverlayWidgetSlot "{6F3A2C9E1B0E0021}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 0 0 0 0.4
+            }
+            SizeLayoutWidgetClass "{6F3A2C9E1B0E0022}" {
+             Slot OverlayWidgetSlot "{6F3A2C9E1B0E0023}" {
+              HorizontalAlign 0
+              VerticalAlign 3
+             }
+             AllowWidthOverride 1
+             WidthOverride 2
+             {
+              ImageWidgetClass "{6F3A2C9E1B0E0024}" {
+               Slot AlignableSlot "{6F3A2C9E1B0E0025}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 0.95 0.55 0.15 1
+              }
+             }
+            }
+            VerticalLayoutWidgetClass "{6F3A2C9E1B0E0026}" {
+             Slot OverlayWidgetSlot "{6F3A2C9E1B0E0027}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 16 12 16 12
+             }
+             {
+              TextWidgetClass "{6F3A2C9E1B0E0028}" {
+               Name "PlatesCardLabel"
+               Slot LayoutSlot "{6F3A2C9E1B0E0029}" {
+                Padding 0 0 0 4
+               }
+               Opacity 0.45
+               Color 1 1 1 1
+               Text "BLANK PLATES"
+               "Font Size" 10
+               "Min Font Size" 10
+               FontProperties FontProperties "{6F3A2C9E1B0E002A}" {
+                Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+               }
+              }
+              TextWidgetClass "{6F3A2C9E1B0E002B}" {
+               Name "PlatesValue"
+               Slot LayoutSlot "{6F3A2C9E1B0E002C}" {
+
+               }
+               Color 0.78 0.93 1 1
+               Text "0"
+               "Font Size" 26
+               "Min Font Size" 26
+               FontProperties FontProperties "{6F3A2C9E1B0E002D}" {
+                Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+               }
+              }
+             }
+            }
+           }
+          }
+          OverlayWidgetClass "{6F3A2C9E1B0E002E}" {
+           Name "SentenceCard"
+           Slot LayoutSlot "{6F3A2C9E1B0E002F}" {
+            SizeMode Fill
+            FillWeight 1
+            Padding 4 0 0 0
+           }
+           {
+            ImageWidgetClass "{6F3A2C9E1B0E0030}" {
+             Slot OverlayWidgetSlot "{6F3A2C9E1B0E0031}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 0 0 0 0.4
+            }
+            SizeLayoutWidgetClass "{6F3A2C9E1B0E0032}" {
+             Slot OverlayWidgetSlot "{6F3A2C9E1B0E0033}" {
+              HorizontalAlign 0
+              VerticalAlign 3
+             }
+             AllowWidthOverride 1
+             WidthOverride 2
+             {
+              ImageWidgetClass "{6F3A2C9E1B0E0034}" {
+               Slot AlignableSlot "{6F3A2C9E1B0E0035}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 0.95 0.55 0.15 1
+              }
+             }
+            }
+            VerticalLayoutWidgetClass "{6F3A2C9E1B0E0036}" {
+             Slot OverlayWidgetSlot "{6F3A2C9E1B0E0037}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 16 12 16 12
+             }
+             {
+              TextWidgetClass "{6F3A2C9E1B0E0038}" {
+               Name "SentenceCardLabel"
+               Slot LayoutSlot "{6F3A2C9E1B0E0039}" {
+                Padding 0 0 0 4
+               }
+               Opacity 0.45
+               Color 1 1 1 1
+               Text "SENTENCE REMAINING"
+               "Font Size" 10
+               "Min Font Size" 10
+               FontProperties FontProperties "{6F3A2C9E1B0E003A}" {
+                Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+               }
+              }
+              TextWidgetClass "{6F3A2C9E1B0E003B}" {
+               Name "SentenceValue"
+               Slot LayoutSlot "{6F3A2C9E1B0E003C}" {
+
+               }
+               Color 0.78 0.93 1 1
+               Text "0 min"
+               "Font Size" 26
+               "Min Font Size" 26
+               FontProperties FontProperties "{6F3A2C9E1B0E003D}" {
+                Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{6F3A2C9E1B0E003E}" {
+         Name "BonusRow"
+         Slot LayoutSlot "{6F3A2C9E1B0E003F}" {
+          HorizontalAlign 3
+          Padding 0 0 0 10
+         }
+         {
+          OverlayWidgetClass "{6F3A2C9E1B0E0040}" {
+           Name "SilverCard"
+           Slot LayoutSlot "{6F3A2C9E1B0E0041}" {
+            SizeMode Fill
+            FillWeight 1
+            Padding 0 0 4 0
+           }
+           {
+            ImageWidgetClass "{6F3A2C9E1B0E0042}" {
+             Slot OverlayWidgetSlot "{6F3A2C9E1B0E0043}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 0 0 0 0.4
+            }
+            SizeLayoutWidgetClass "{6F3A2C9E1B0E0044}" {
+             Slot OverlayWidgetSlot "{6F3A2C9E1B0E0045}" {
+              HorizontalAlign 0
+              VerticalAlign 3
+             }
+             AllowWidthOverride 1
+             WidthOverride 2
+             {
+              ImageWidgetClass "{6F3A2C9E1B0E0046}" {
+               Slot AlignableSlot "{6F3A2C9E1B0E0047}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 0.75 0.78 0.82 1
+              }
+             }
+            }
+            VerticalLayoutWidgetClass "{6F3A2C9E1B0E0048}" {
+             Slot OverlayWidgetSlot "{6F3A2C9E1B0E0049}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 16 12 16 12
+             }
+             {
+              TextWidgetClass "{6F3A2C9E1B0E004A}" {
+               Name "SilverCardLabel"
+               Slot LayoutSlot "{6F3A2C9E1B0E004B}" {
+                Padding 0 0 0 4
+               }
+               Opacity 0.45
+               Color 1 1 1 1
+               Text "SILVER  -  3 MIN"
+               "Font Size" 10
+               "Min Font Size" 10
+               FontProperties FontProperties "{6F3A2C9E1B0E004C}" {
+                Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+               }
+              }
+              TextWidgetClass "{6F3A2C9E1B0E004D}" {
+               Name "SilverValue"
+               Slot LayoutSlot "{6F3A2C9E1B0E004E}" {
+
+               }
+               Color 0.78 0.93 1 1
+               Text "0"
+               "Font Size" 20
+               "Min Font Size" 20
+               FontProperties FontProperties "{6F3A2C9E1B0E004F}" {
+                Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+               }
+              }
+             }
+            }
+           }
+          }
+          OverlayWidgetClass "{6F3A2C9E1B0E0050}" {
+           Name "GoldenCard"
+           Slot LayoutSlot "{6F3A2C9E1B0E0051}" {
+            SizeMode Fill
+            FillWeight 1
+            Padding 4 0 4 0
+           }
+           {
+            ImageWidgetClass "{6F3A2C9E1B0E0052}" {
+             Slot OverlayWidgetSlot "{6F3A2C9E1B0E0053}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 0 0 0 0.4
+            }
+            SizeLayoutWidgetClass "{6F3A2C9E1B0E0054}" {
+             Slot OverlayWidgetSlot "{6F3A2C9E1B0E0055}" {
+              HorizontalAlign 0
+              VerticalAlign 3
+             }
+             AllowWidthOverride 1
+             WidthOverride 2
+             {
+              ImageWidgetClass "{6F3A2C9E1B0E0056}" {
+               Slot AlignableSlot "{6F3A2C9E1B0E0057}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 1 0.78 0.2 1
+              }
+             }
+            }
+            VerticalLayoutWidgetClass "{6F3A2C9E1B0E0058}" {
+             Slot OverlayWidgetSlot "{6F3A2C9E1B0E0059}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 16 12 16 12
+             }
+             {
+              TextWidgetClass "{6F3A2C9E1B0E005A}" {
+               Name "GoldenCardLabel"
+               Slot LayoutSlot "{6F3A2C9E1B0E005B}" {
+                Padding 0 0 0 4
+               }
+               Opacity 0.45
+               Color 1 1 1 1
+               Text "GOLDEN  -  5 MIN"
+               "Font Size" 10
+               "Min Font Size" 10
+               FontProperties FontProperties "{6F3A2C9E1B0E005C}" {
+                Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+               }
+              }
+              TextWidgetClass "{6F3A2C9E1B0E005D}" {
+               Name "GoldenValue"
+               Slot LayoutSlot "{6F3A2C9E1B0E005E}" {
+
+               }
+               Color 0.78 0.93 1 1
+               Text "0"
+               "Font Size" 20
+               "Min Font Size" 20
+               FontProperties FontProperties "{6F3A2C9E1B0E005F}" {
+                Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+               }
+              }
+             }
+            }
+           }
+          }
+          OverlayWidgetClass "{6F3A2C9E1B0E0060}" {
+           Name "WardensCard"
+           Slot LayoutSlot "{6F3A2C9E1B0E0061}" {
+            SizeMode Fill
+            FillWeight 1
+            Padding 4 0 0 0
+           }
+           {
+            ImageWidgetClass "{6F3A2C9E1B0E0062}" {
+             Slot OverlayWidgetSlot "{6F3A2C9E1B0E0063}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 0 0 0 0.4
+            }
+            SizeLayoutWidgetClass "{6F3A2C9E1B0E0064}" {
+             Slot OverlayWidgetSlot "{6F3A2C9E1B0E0065}" {
+              HorizontalAlign 0
+              VerticalAlign 3
+             }
+             AllowWidthOverride 1
+             WidthOverride 2
+             {
+              ImageWidgetClass "{6F3A2C9E1B0E0066}" {
+               Slot AlignableSlot "{6F3A2C9E1B0E0067}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 0.9 0.25 0.25 1
+              }
+             }
+            }
+            VerticalLayoutWidgetClass "{6F3A2C9E1B0E0068}" {
+             Slot OverlayWidgetSlot "{6F3A2C9E1B0E0069}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 16 12 16 12
+             }
+             {
+              TextWidgetClass "{6F3A2C9E1B0E006A}" {
+               Name "WardensCardLabel"
+               Slot LayoutSlot "{6F3A2C9E1B0E006B}" {
+                Padding 0 0 0 4
+               }
+               Opacity 0.45
+               Color 1 1 1 1
+               Text "WARDEN'S  -  10 MIN"
+               "Font Size" 10
+               "Min Font Size" 10
+               FontProperties FontProperties "{6F3A2C9E1B0E006C}" {
+                Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+               }
+              }
+              TextWidgetClass "{6F3A2C9E1B0E006D}" {
+               Name "WardensValue"
+               Slot LayoutSlot "{6F3A2C9E1B0E006E}" {
+
+               }
+               Color 0.78 0.93 1 1
+               Text "0"
+               "Font Size" 20
+               "Min Font Size" 20
+               FontProperties FontProperties "{6F3A2C9E1B0E006F}" {
+                Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        TextWidgetClass "{6F3A2C9E1B0E0070}" {
+         Name "RateText"
+         Slot LayoutSlot "{6F3A2C9E1B0E0071}" {
+          Padding 0 0 0 14
+         }
+         Opacity 0.45
+         Color 1 1 1 1
+         Text "2 plates = 1 minute off. One plate every 1m 36s. Extra plates stay in your inventory."
+         "Font Size" 11
+         "Min Font Size" 11
+         FontProperties FontProperties "{6F3A2C9E1B0E0072}" {
+          Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+         }
+        }
+        SizeLayoutWidgetClass "{6F3A2C9E1B0E0073}" {
+         Name "RowsDivider"
+         Slot LayoutSlot "{6F3A2C9E1B0E0074}" {
+          HorizontalAlign 3
+          Padding 0 0 0 14
+         }
+         AllowHeightOverride 1
+         HeightOverride 1
+         {
+          ImageWidgetClass "{6F3A2C9E1B0E0075}" {
+           Slot AlignableSlot "{6F3A2C9E1B0E0076}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Opacity 0.07
+           Color 1 1 1 1
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{6F3A2C9E1B0E0077}" {
+         Name "UsedRow"
+         Slot LayoutSlot "{6F3A2C9E1B0E0078}" {
+          HorizontalAlign 3
+          Padding 0 0 0 8
+         }
+         {
+          TextWidgetClass "{6F3A2C9E1B0E0079}" {
+           Name "UsedRowLabel"
+           Slot LayoutSlot "{6F3A2C9E1B0E007A}" {
+            VerticalAlign 1
+            SizeMode Fill
+           }
+           Opacity 0.55
+           Color 1 1 1 1
+           Text "PLATES USED"
+           "Font Size" 12
+           "Min Font Size" 12
+           FontProperties FontProperties "{6F3A2C9E1B0E007B}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{6F3A2C9E1B0E007C}" {
+           Name "UsedValue"
+           Slot LayoutSlot "{6F3A2C9E1B0E007D}" {
+            VerticalAlign 1
+            HorizontalAlign 2
+           }
+           Color 1 1 1 1
+           Text "None"
+           "Font Size" 18
+           "Min Font Size" 18
+           FontProperties FontProperties "{6F3A2C9E1B0E007E}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{6F3A2C9E1B0E007F}" {
+         Name "TimeOffRow"
+         Slot LayoutSlot "{6F3A2C9E1B0E0080}" {
+          HorizontalAlign 3
+          Padding 0 0 0 8
+         }
+         {
+          TextWidgetClass "{6F3A2C9E1B0E0081}" {
+           Name "TimeOffRowLabel"
+           Slot LayoutSlot "{6F3A2C9E1B0E0082}" {
+            VerticalAlign 1
+            SizeMode Fill
+           }
+           Opacity 0.55
+           Color 1 1 1 1
+           Text "TIME OFF"
+           "Font Size" 12
+           "Min Font Size" 12
+           FontProperties FontProperties "{6F3A2C9E1B0E0083}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{6F3A2C9E1B0E0084}" {
+           Name "TimeOffValue"
+           Slot LayoutSlot "{6F3A2C9E1B0E0085}" {
+            VerticalAlign 1
+            HorizontalAlign 2
+           }
+           Color 0.35 0.9 0.5 1
+           Text "0 min"
+           "Font Size" 18
+           "Min Font Size" 18
+           FontProperties FontProperties "{6F3A2C9E1B0E0086}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{6F3A2C9E1B0E0087}" {
+         Name "KeptRow"
+         Slot LayoutSlot "{6F3A2C9E1B0E0088}" {
+          HorizontalAlign 3
+          Padding 0 0 0 8
+         }
+         {
+          TextWidgetClass "{6F3A2C9E1B0E0089}" {
+           Name "KeptRowLabel"
+           Slot LayoutSlot "{6F3A2C9E1B0E008A}" {
+            VerticalAlign 1
+            SizeMode Fill
+           }
+           Opacity 0.55
+           Color 1 1 1 1
+           Text "PLATES KEPT"
+           "Font Size" 12
+           "Min Font Size" 12
+           FontProperties FontProperties "{6F3A2C9E1B0E008B}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{6F3A2C9E1B0E008C}" {
+           Name "KeptValue"
+           Slot LayoutSlot "{6F3A2C9E1B0E008D}" {
+            VerticalAlign 1
+            HorizontalAlign 2
+           }
+           Color 1 1 1 1
+           Text "None"
+           "Font Size" 18
+           "Min Font Size" 18
+           FontProperties FontProperties "{6F3A2C9E1B0E008E}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{6F3A2C9E1B0E008F}" {
+         Name "NewSentenceRow"
+         Slot LayoutSlot "{6F3A2C9E1B0E0090}" {
+          HorizontalAlign 3
+          Padding 0 0 0 8
+         }
+         {
+          TextWidgetClass "{6F3A2C9E1B0E0091}" {
+           Name "NewSentenceRowLabel"
+           Slot LayoutSlot "{6F3A2C9E1B0E0092}" {
+            VerticalAlign 1
+            SizeMode Fill
+           }
+           Opacity 0.55
+           Color 1 1 1 1
+           Text "NEW SENTENCE"
+           "Font Size" 12
+           "Min Font Size" 12
+           FontProperties FontProperties "{6F3A2C9E1B0E0093}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+          TextWidgetClass "{6F3A2C9E1B0E0094}" {
+           Name "NewSentenceValue"
+           Slot LayoutSlot "{6F3A2C9E1B0E0095}" {
+            VerticalAlign 1
+            HorizontalAlign 2
+           }
+           Color 0 0.85 1 1
+           Text "0 min"
+           "Font Size" 18
+           "Min Font Size" 18
+           FontProperties FontProperties "{6F3A2C9E1B0E0096}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        TextWidgetClass "{6F3A2C9E1B0E0097}" {
+         Name "StatusText"
+         Slot LayoutSlot "{6F3A2C9E1B0E0098}" {
+          HorizontalAlign 3
+          Padding 0 10 0 0
+         }
+         Color 0.95 0.55 0.15 1
+         Text "Loading exchange..."
+         "Font Size" 13
+         "Min Font Size" 13
+         FontProperties FontProperties "{6F3A2C9E1B0E0099}" {
+          Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+         }
+        }
+        TextWidgetClass "{6F3A2C9E1B0E009A}" {
+         Name "TrialNote"
+         Slot LayoutSlot "{6F3A2C9E1B0E009B}" {
+          Padding 0 6 0 0
+         }
+         Opacity 0.35
+         Color 1 1 1 1
+         Text "Exchanges are final once confirmed."
+         "Font Size" 10
+         "Min Font Size" 10
+         FontProperties FontProperties "{6F3A2C9E1B0E009C}" {
+          Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+         }
+        }
+        HorizontalLayoutWidgetClass "{6F3A2C9E1B0E009D}" {
+         Name "ActionBar"
+         Slot LayoutSlot "{6F3A2C9E1B0E009E}" {
+          HorizontalAlign 3
+          Padding 0 18 0 0
+         }
+         {
+          OverlayWidgetClass "{6F3A2C9E1B0E009F}" : "{C001D00DCAFE2000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Secondary.layout" {
+           Name "CloseButtonRoot"
+           Slot LayoutSlot "{6F3A2C9E1B0E00A0}" {
+            SizeMode Fill
+            FillWeight 0.4
+            Padding 0 0 4 0
+           }
+           {
+            ButtonWidgetClass "{C001D00DCAFE0020}" {
+             Prefab "{C001D00DCAFE0020}"
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuBack"
+               m_sLabel "Close"
+               m_iHeightInPixel 44
+              }
+             }
+            }
+           }
+          }
+          OverlayWidgetClass "{6F3A2C9E1B0E00A1}" : "{C001D00DCAFE1000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Primary.layout" {
+           Name "ExchangeButtonRoot"
+           Slot LayoutSlot "{6F3A2C9E1B0E00A2}" {
+            SizeMode Fill
+            FillWeight 0.6
+            Padding 4 0 0 0
+           }
+           {
+            ButtonWidgetClass "{C001D00DCAFE0020}" {
+             Prefab "{C001D00DCAFE0020}"
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuSelectHold"
+               m_sLabel "Exchange Plates"
+               m_iHeightInPixel 44
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

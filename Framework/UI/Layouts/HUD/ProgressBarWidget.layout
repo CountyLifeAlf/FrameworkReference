@@ -1,0 +1,149 @@
+FrameWidgetClass {
+ Name "progressBar"
+ Clipping False
+ components {
+  RL_ProgressBarWidget "{64F0BD8EAB9E0A6D}" {
+  }
+ }
+ {
+  SizeLayoutWidgetClass "{B1A2C3D4E5F60701}" {
+   Name "SizeLayout0"
+   Slot FrameWidgetSlot "{B1A2C3D4E5F60702}" {
+    Anchor 0.5 0 0.5 0
+    PositionX -210
+    OffsetLeft -210
+    PositionY 0
+    OffsetTop 0
+    SizeX 420
+    OffsetRight -210
+    SizeY 0
+    OffsetBottom 0
+    SizeToContent 1
+   }
+   AllowWidthOverride 1
+   WidthOverride 420
+   MinDesiredHeight 60
+   MaxDesiredHeight 100
+   {
+    OverlayWidgetClass "{B1A2C3D4E5F60703}" {
+     Name "mainOverlay"
+     Slot AlignableSlot "{B1A2C3D4E5F60704}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+      Padding 0 6 0 6
+     }
+     {
+      BlurWidgetClass "{B1A2C3D4E5F60801}" {
+       Name "progressBlur"
+       Slot OverlayWidgetSlot "{B1A2C3D4E5F60802}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Intensity 0.3
+      }
+      ImageWidgetClass "{B1A2C3D4E5F60705}" {
+       Name "background"
+       Slot OverlayWidgetSlot "{B1A2C3D4E5F60706}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 1 1 1 1
+       Texture "{47F709F60C319E85}Assets/UI/HUD/NLR_HudGlassGradient.edds"
+      }
+      ImageWidgetClass "{4E4C524A00000005}" {
+       Name "NLR_ProgressSheen"
+       Slot OverlayWidgetSlot "{4E4C524A00000006}" {
+        HorizontalAlign 3
+        VerticalAlign 0
+       }
+       Opacity 0.22
+       Color 1 1 1 1
+       Size 1 1
+      }
+      ImageWidgetClass "{4E4C524A00000007}" {
+       Name "NLR_ProgressAccent"
+       Slot OverlayWidgetSlot "{4E4C524A00000008}" {
+        HorizontalAlign 3
+        VerticalAlign 2
+       }
+       Color 1 1 1 1
+       Texture "{166E0B91F7651AD8}UI/Textures/Inventory/NLR_InvGradientStrip.edds"
+       Size 1 2
+      }
+      HorizontalLayoutWidgetClass "{B1A2C3D4E5F60707}" {
+       Name "contentLayout"
+       Slot OverlayWidgetSlot "{B1A2C3D4E5F60708}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        TextWidgetClass "{B1A2C3D4E5F6070B}" {
+         Name "title"
+         Slot LayoutSlot "{B1A2C3D4E5F6070C}" {
+          SizeMode Fill
+          FillWeight 1
+          VerticalAlign 1
+          Padding 18 14 8 14
+         }
+         Color 1 1 1 1
+         Text "Processing..."
+         "Font Size" 18
+         "Min Font Size" 18
+         FontProperties FontProperties "{B1A2C3D4E5F6070D}" {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+          Bold 1
+         }
+        }
+        SizeLayoutWidgetClass "{B1A2C3D4E5F60711}" {
+         Name "circleSizer"
+         Slot LayoutSlot "{B1A2C3D4E5F60712}" {
+          VerticalAlign 1
+          Padding 0 10 14 10
+         }
+         AllowWidthOverride 1
+         WidthOverride 44
+         AllowHeightOverride 1
+         HeightOverride 44
+         {
+          OverlayWidgetClass "{B1A2C3D4E5F60713}" {
+           Name "circleOverlay"
+           Slot AlignableSlot "{B1A2C3D4E5F60714}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           {
+            OverlayWidgetClass "{B1A2C3D4E5F60715}" : "{FAB2995DB8E6D789}UI/layouts/Common/ProgressBars/RadialProgressBar.layout" {
+             Name "progressCircle"
+             Slot OverlayWidgetSlot "{B1A2C3D4E5F60716}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+            }
+            TextWidgetClass "{B1A2C3D4E5F6070E}" {
+             Name "percentage"
+             Slot OverlayWidgetSlot "{B1A2C3D4E5F6070F}" {
+              HorizontalAlign 1
+              VerticalAlign 1
+             }
+             Color 1 1 1 1
+             Text "0%"
+             "Font Size" 9
+             "Min Font Size" 9
+             "Horizontal Alignment" Center
+             FontProperties FontProperties "{B1A2C3D4E5F60710}" {
+              Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+              Bold 1
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

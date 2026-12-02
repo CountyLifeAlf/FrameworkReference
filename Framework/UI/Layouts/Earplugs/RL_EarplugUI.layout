@@ -1,0 +1,30 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  OverlayWidgetClass "{62E0BDFA3704B910}" {
+   Name "Overlay0"
+   Slot FrameWidgetSlot "{62E0BDFA3704BEB5}" {
+    Anchor 0.062 0.877 0.084 0.911
+    PositionX 0
+    OffsetLeft 0
+    PositionY 0
+    OffsetTop 0
+    SizeX -3.361
+    OffsetRight 0
+    SizeY 0
+    OffsetBottom 0
+   }
+   {
+    ImageWidgetClass "{62E0BDFA3C5C50A4}" {
+     Name "Earplug"
+     Slot OverlayWidgetSlot "{62E0BDFA3C5C5047}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     Texture "{EE5A5B83177E0D21}Assets/Racing/tex/earplug.edds"
+     Size 256 256
+    }
+   }
+  }
+ }
+}

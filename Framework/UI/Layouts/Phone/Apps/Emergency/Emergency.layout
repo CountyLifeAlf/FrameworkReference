@@ -1,0 +1,138 @@
+OverlayWidgetClass {
+ Name "rootFrame"
+ Slot OverlayWidgetSlot "{5A62E39F1F2DEDD2}" {
+  HorizontalAlign 3
+  VerticalAlign 3
+ }
+ components {
+  RL_EmergencyWidget "{654366CA2C574082}" {
+  }
+ }
+ {
+  VerticalLayoutWidgetClass "{65B6D62EDBB4D1D7}" {
+   Name "MainLayout"
+   Slot OverlayWidgetSlot "{5A62E39A8AF166D9}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+    Padding 15 15 15 15
+   }
+   {
+    VerticalLayoutWidgetClass "{65B6D62EDBB4D1E9}" {
+     Name "BodyLayout"
+     Slot LayoutSlot "{5EF2A2D8FAAC01C7}" {
+      SizeMode Fill
+     }
+     {
+      HorizontalLayoutWidgetClass "{65BAB622A92B9FB6}" {
+       Name "titleLayout0"
+       Slot LayoutSlot "{630B139F2B065AD8}" {
+        VerticalAlign 0
+        Padding 0 0 0 20
+        FillWeight 1
+       }
+       Clipping False
+       {
+        VerticalLayoutWidgetClass "{65BAB622A92B9FB1}" {
+         Name "VerticalLayout0"
+         Slot LayoutSlot "{65437C00C23BADF5}" {
+         }
+         {
+          TextWidgetClass "{65BAB622A92B9FB3}" {
+           Name "titleText"
+           Slot LayoutSlot "{630B13897563F465}" {
+            Padding 0 0 0 30
+            FillWeight 0.4
+           }
+           Clipping False
+           Text "911 Emergency"
+           "Font Size" 40
+           "Min Font Size" 40
+           "Vertical Alignment" Center
+           FontProperties FontProperties "{630B139C98288C50}" {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+          TextWidgetClass "{65FE1CFA3D638494}" {
+           Name "policeCountText"
+           Slot LayoutSlot "{65FE1CFA3D638532}" {
+            Padding 0 0 0 15
+           }
+          }
+          TextWidgetClass "{65FE1CFA019309B4}" {
+           Name "medicCountText"
+           Slot LayoutSlot "{65FE1CFA3D638532}" {
+           }
+          }
+          TextWidgetClass "{65FE1CFA019309C0}" {
+           Name "majorCrimeCooldownText"
+           Slot LayoutSlot "{65FE1CFA3D638532}" {
+            Padding 0 10 0 0
+           }
+          }
+         }
+        }
+       }
+      }
+      HorizontalLayoutWidgetClass "{65B6D62EDBB4E32A}" {
+       Name "contentLayout"
+       Slot LayoutSlot "{630B139F39A3721F}" {
+        SizeMode Fill
+       }
+       {
+        ButtonWidgetClass "{65B6D62E4CC5A848}" : "{97C4F8AF11039BCF}UI/layouts/WidgetLibrary/EditBox/WLib_EditBoxMultiline.layout" {
+         Name "EditBox"
+         Slot LayoutSlot "{65B6D62E4CC5A85F}" {
+          HorizontalAlign 3
+          VerticalAlign 2
+          Padding 4 4 4 20
+          SizeMode Fill
+         }
+         components {
+          SCR_EditBoxComponent "{59BA916B7193FCE6}" {
+           m_bUseLabel 0
+           m_fSizeWithoutLabel 300
+           m_bShowInvalidInputWarning 0
+           m_BackgroundDefault 0.012 0.012 0.012 1
+           m_BackgroundInteracting 0.016 0.016 0.016 1
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+    HorizontalLayoutWidgetClass "{65B6D62EDBB4E324}" {
+     Name "FooterLayout"
+     Slot LayoutSlot "{61485E306A203D31}" {
+      HorizontalAlign 2
+     }
+     {
+      ButtonWidgetClass "{65B6D62E6555C186}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+       Name "NotifyPolice"
+       Slot LayoutSlot "{65B6D62E6555C1E0}" {
+       }
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuRefresh"
+         m_sLabel "Notify Police"
+        }
+       }
+      }
+      ButtonWidgetClass "{65B6D62E64C7C18D}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+       Name "NotifyEMS"
+       Slot LayoutSlot "{65B6D62E64C7C1E1}" {
+        Padding 10 0 0 0
+       }
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuFavourite"
+         m_sLabel "Notify EMS"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,888 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  ImageWidgetClass {
+   Name "pageBackdrop"
+   Slot FrameWidgetSlot {
+    Anchor 0 0 1 1
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   "Z Order" -4
+   Color 1 1 1 1
+   Texture "{3FBFB89BDBC11A52}UI/Textures/MapLegend/map_backdrop.edds"
+   Image ""
+   Size 1 1
+  }
+  OverlayWidgetClass {
+   Name "menuCardRoot"
+   Slot FrameWidgetSlot {
+    Anchor 0 0 1 1
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   "Z Order" 10
+   {
+    VerticalLayoutWidgetClass {
+     Name "cardContent"
+     Slot OverlayWidgetSlot {
+      HorizontalAlign 3
+      VerticalAlign 3
+      Padding 40 26 40 20
+     }
+     {
+      HorizontalLayoutWidgetClass {
+       Name "pageHeader"
+       Slot LayoutSlot {
+        HorizontalAlign 3
+       }
+       {
+        SizeLayoutWidgetClass {
+         Name "logoSize"
+         Slot LayoutSlot {
+          VerticalAlign 1
+         }
+         AllowWidthOverride 1
+         WidthOverride 60
+         AllowHeightOverride 1
+         HeightOverride 60
+         {
+          ImageWidgetClass {
+           Name "logo"
+           Slot AlignableSlot {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 1 1 1 1
+           Texture "{37F0A4BA999CFF9D}UI/Textures/MapLegend/legend_logo.edds"
+           Image ""
+           Size 1 1
+          }
+         }
+        }
+        VerticalLayoutWidgetClass {
+         Name "titleBlock"
+         Slot LayoutSlot {
+          VerticalAlign 1
+          Padding 18 0 0 0
+          SizeMode Fill
+          FillWeight 1
+         }
+         {
+          TextWidgetClass {
+           Name "pageTitle"
+           Slot LayoutSlot {
+            HorizontalAlign 0
+           }
+           Color 0.8308 0.8308 0.8714 1
+           Text "SKILLS & PERKS"
+           "Font Size" 36
+           "Min Font Size" 36
+           FontProperties FontProperties {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+          TextWidgetClass {
+           Name "pageSubtitle"
+           Slot LayoutSlot {
+            HorizontalAlign 0
+           }
+           Color 1 0.4342 0 1
+           Text "YOUR CHARACTER PROGRESS"
+           "Font Size" 16
+           "Min Font Size" 16
+           FontProperties FontProperties {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+         }
+        }
+        VerticalLayoutWidgetClass {
+         Name "pointsDetail"
+         Slot LayoutSlot {
+          VerticalAlign 1
+          Padding 0 0 18 0
+         }
+         {
+          HorizontalLayoutWidgetClass {
+           Name "pointsSpentRow"
+           Slot LayoutSlot {
+            HorizontalAlign 2
+           }
+           {
+            TextWidgetClass {
+             Name "pointsCellSpentLabel"
+             Slot LayoutSlot {
+              VerticalAlign 1
+              Padding 0 0 6 0
+             }
+             Color 0.15 0.15 0.1878 1
+             Text "SPENT"
+             "Font Size" 13
+             "Min Font Size" 13
+             FontProperties FontProperties {
+              Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+             }
+            }
+            TextWidgetClass {
+             Name "pointsCellSpentValue"
+             Slot LayoutSlot {
+              VerticalAlign 1
+             }
+             Color 0.3231 0.3231 0.3813 1
+             Text "0"
+             "Font Size" 13
+             "Min Font Size" 13
+             FontProperties FontProperties {
+              Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+             }
+            }
+           }
+          }
+          HorizontalLayoutWidgetClass {
+           Name "pointsTotalRow"
+           Slot LayoutSlot {
+            HorizontalAlign 2
+           }
+           {
+            TextWidgetClass {
+             Name "pointsCellTotalLabel"
+             Slot LayoutSlot {
+              VerticalAlign 1
+              Padding 0 0 6 0
+             }
+             Color 0.15 0.15 0.1878 1
+             Text "EARNED"
+             "Font Size" 13
+             "Min Font Size" 13
+             FontProperties FontProperties {
+              Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+             }
+            }
+            TextWidgetClass {
+             Name "pointsCellTotalValue"
+             Slot LayoutSlot {
+              VerticalAlign 1
+             }
+             Color 0.3231 0.3231 0.3813 1
+             Text "0"
+             "Font Size" 13
+             "Min Font Size" 13
+             FontProperties FontProperties {
+              Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+             }
+            }
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass {
+         Name "perkPointsCell"
+         Slot LayoutSlot {
+          VerticalAlign 1
+         }
+         AllowWidthOverride 1
+         WidthOverride 300
+         AllowHeightOverride 1
+         HeightOverride 56
+         {
+          OverlayWidgetClass {
+           Name "perkPointsCellOverlay"
+           Slot AlignableSlot {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           {
+            ImageWidgetClass {
+             Name "perkPointsCellBg"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 1 1 1 1
+             Texture "{3FCFE9AA75E01A49}UI/Textures/SkillsPerks/sp_points.edds"
+             Image ""
+             Size 1 1
+            }
+            HorizontalLayoutWidgetClass {
+             Name "perkPointsCellContent"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 1
+              VerticalAlign 1
+             }
+             {
+              TextWidgetClass {
+               Name "perkPointsCellLabel"
+               Slot LayoutSlot {
+                VerticalAlign 1
+                Padding 0 0 14 0
+               }
+               Color 0.8308 0.8308 0.8714 1
+               Text "PERK POINTS"
+               "Font Size" 17
+               "Min Font Size" 17
+               FontProperties FontProperties {
+                Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+               }
+              }
+              TextWidgetClass {
+               Name "perkPointsCellValue"
+               Slot LayoutSlot {
+                VerticalAlign 1
+               }
+               Color 1 0.4342 0 1
+               Text "0"
+               "Font Size" 26
+               "Min Font Size" 26
+               FontProperties FontProperties {
+                Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+      SizeLayoutWidgetClass {
+       Name "headerLineSize"
+       Slot LayoutSlot {
+        HorizontalAlign 3
+        Padding 0 14 0 18
+       }
+       AllowHeightOverride 1
+       HeightOverride 2
+       {
+        ImageWidgetClass {
+         Name "headerLine"
+         Slot AlignableSlot {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 1 1 1 1
+         Texture "{D03328F9A0AFE1C3}UI/Textures/SkillsPerks/sp_flow_line.edds"
+         Image ""
+         Size 1 1
+        }
+       }
+      }
+      HorizontalLayoutWidgetClass {
+       Name "cardBody"
+       Slot LayoutSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+        SizeMode Fill
+        FillWeight 1
+       }
+       {
+        SizeLayoutWidgetClass {
+         Name "skillsRailSize"
+         Slot LayoutSlot {
+          VerticalAlign 3
+         }
+         AllowWidthOverride 1
+         WidthOverride 470
+         {
+          VerticalLayoutWidgetClass {
+           Name "skillsRailColumn"
+           Slot AlignableSlot {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           {
+            VerticalLayoutWidgetClass {
+             Name "characterHeroSlot"
+             Slot LayoutSlot {
+              HorizontalAlign 3
+              Padding 0 0 0 8
+             }
+            }
+            ScrollLayoutWidgetClass {
+             Name "skillsScroll"
+             Slot LayoutSlot {
+              HorizontalAlign 3
+              SizeMode Fill
+              FillWeight 1
+             }
+             style Blank
+             {
+              VerticalLayoutWidgetClass {
+               Name "skillsList"
+               Slot AlignableSlot {
+                HorizontalAlign 3
+                VerticalAlign 0
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        OverlayWidgetClass {
+         Name "perksPanel"
+         Slot LayoutSlot {
+          VerticalAlign 3
+          Padding 20 0 20 0
+          SizeMode Fill
+          FillWeight 1
+         }
+         {
+          VerticalLayoutWidgetClass {
+           Name "perksPanelBg"
+           Slot OverlayWidgetSlot {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           {
+            SizeLayoutWidgetClass {
+             Name "perksPanelBgTopSize"
+             Slot LayoutSlot {
+              HorizontalAlign 3
+             }
+             AllowHeightOverride 1
+             HeightOverride 24
+             {
+              ImageWidgetClass {
+               Name "perksPanelBgTop"
+               Slot AlignableSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 1 1 1 1
+               Texture "{71935054ACE8D69E}UI/Textures/SkillsPerks/sp_panel800_top.edds"
+               Image ""
+               Size 1 1
+              }
+             }
+            }
+            ImageWidgetClass {
+             Name "perksPanelBgMid"
+             Slot LayoutSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+              SizeMode Fill
+              FillWeight 1
+             }
+             Color 1 1 1 1
+             Texture "{DC1D934D57758A65}UI/Textures/SkillsPerks/sp_panel800_mid.edds"
+             Image ""
+             Size 1 1
+            }
+            SizeLayoutWidgetClass {
+             Name "perksPanelBgBotSize"
+             Slot LayoutSlot {
+              HorizontalAlign 3
+             }
+             AllowHeightOverride 1
+             HeightOverride 24
+             {
+              ImageWidgetClass {
+               Name "perksPanelBgBot"
+               Slot AlignableSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 1 1 1 1
+               Texture "{69FC48347C851421}UI/Textures/SkillsPerks/sp_panel800_bot.edds"
+               Image ""
+               Size 1 1
+              }
+             }
+            }
+           }
+          }
+          VerticalLayoutWidgetClass {
+           Name "mainColumn"
+           Slot OverlayWidgetSlot {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           {
+            HorizontalLayoutWidgetClass {
+             Name "categoryNav"
+             Slot LayoutSlot {
+              HorizontalAlign 3
+              Padding 14 10 14 0
+             }
+             {
+              ButtonWidgetClass : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+               Name "leftCategoryBumper"
+               Slot LayoutSlot {
+                VerticalAlign 1
+                Padding 0 0 8 0
+               }
+               components {
+                SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+                 m_sActionName "MenuNavLeft_NoScroll"
+                 m_sLabel ""
+                 m_iHeightInPixel 28
+                }
+               }
+              }
+              OverlayWidgetClass {
+               Name "tabsContainerOverlay"
+               Slot LayoutSlot {
+                VerticalAlign 1
+                SizeMode Fill
+                FillWeight 1
+               }
+               {
+                HorizontalLayoutWidgetClass {
+                 Name "tabsContainer"
+                 Slot OverlayWidgetSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                }
+               }
+              }
+              ButtonWidgetClass : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+               Name "rightCategoryBumper"
+               Slot LayoutSlot {
+                VerticalAlign 1
+                Padding 8 0 0 0
+               }
+               components {
+                SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+                 m_sActionName "MenuNavRight_NoScroll"
+                 m_sLabel ""
+                 m_iHeightInPixel 28
+                }
+               }
+              }
+             }
+            }
+            SizeLayoutWidgetClass {
+             Name "tabsDividerSize"
+             Slot LayoutSlot {
+              HorizontalAlign 3
+              Padding 16 0 16 0
+             }
+             AllowHeightOverride 1
+             HeightOverride 1
+             {
+              ImageWidgetClass {
+               Name "tabsDivider"
+               Slot AlignableSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 1 1 1 0.1
+              }
+             }
+            }
+            ScrollLayoutWidgetClass {
+             Name "perksScroll"
+             Slot LayoutSlot {
+              HorizontalAlign 3
+              SizeMode Fill
+              FillWeight 1
+              Padding 9 12 9 12
+             }
+             components {
+              SCR_GamepadScrollComponent {
+              }
+             }
+             style Blank
+             {
+              GridLayoutWidgetClass {
+               Name "perksGrid"
+               Slot AlignableSlot {
+                HorizontalAlign 3
+                VerticalAlign 0
+               }
+               RowFill {
+               }
+               ColumnFill {
+                1 1 1
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass {
+         Name "detailsPanelSize"
+         Slot LayoutSlot {
+          VerticalAlign 3
+         }
+         AllowWidthOverride 1
+         WidthOverride 440
+         {
+          OverlayWidgetClass {
+           Name "detailsPanel"
+           Slot AlignableSlot {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           {
+            VerticalLayoutWidgetClass {
+             Name "detailsPanelBg"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              SizeLayoutWidgetClass {
+               Name "detailsPanelBgTopSize"
+               Slot LayoutSlot {
+                HorizontalAlign 3
+               }
+               AllowHeightOverride 1
+               HeightOverride 24
+               {
+                ImageWidgetClass {
+                 Name "detailsPanelBgTop"
+                 Slot AlignableSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 1 1 1 1
+                 Texture "{EFCB2DE67B35A9D6}UI/Textures/SkillsPerks/sp_panel440_top.edds"
+                 Image ""
+                 Size 1 1
+                }
+               }
+              }
+              ImageWidgetClass {
+               Name "detailsPanelBgMid"
+               Slot LayoutSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+                SizeMode Fill
+                FillWeight 1
+               }
+               Color 1 1 1 1
+               Texture "{4245EEFF80A8F52D}UI/Textures/SkillsPerks/sp_panel440_mid.edds"
+               Image ""
+               Size 1 1
+              }
+              SizeLayoutWidgetClass {
+               Name "detailsPanelBgBotSize"
+               Slot LayoutSlot {
+                HorizontalAlign 3
+               }
+               AllowHeightOverride 1
+               HeightOverride 24
+               {
+                ImageWidgetClass {
+                 Name "detailsPanelBgBot"
+                 Slot AlignableSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 1 1 1 1
+                 Texture "{F7A43586AB586B69}UI/Textures/SkillsPerks/sp_panel440_bot.edds"
+                 Image ""
+                 Size 1 1
+                }
+               }
+              }
+             }
+            }
+            VerticalLayoutWidgetClass {
+             Name "detailsColumn"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              ScrollLayoutWidgetClass {
+               Name "detailsScroll"
+               Slot LayoutSlot {
+                HorizontalAlign 3
+                SizeMode Fill
+                FillWeight 1
+                Padding 22 20 22 12
+               }
+               style Blank
+               {
+                VerticalLayoutWidgetClass {
+                 Name "detailsContent"
+                 Slot AlignableSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 0
+                 }
+                 {
+                  SizeLayoutWidgetClass {
+                   Name "detailsHeroIconBoxSize"
+                   Slot LayoutSlot {
+                    HorizontalAlign 1
+                    Padding 0 6 0 0
+                   }
+                   AllowWidthOverride 1
+                   WidthOverride 152
+                   AllowHeightOverride 1
+                   HeightOverride 152
+                   {
+                    OverlayWidgetClass {
+                     Name "detailsHeroIconBox"
+                     Slot AlignableSlot {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     {
+                      ImageWidgetClass {
+                       Name "detailsHeroRing"
+                       Slot OverlayWidgetSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       Color 1 1 1 1
+                       Texture "{AEF43E65FB33592D}UI/Textures/SkillsPerks/sp_ring_flow.edds"
+                       Image ""
+                       Size 1 1
+                      }
+                      SizeLayoutWidgetClass {
+                       Name "detailsHeroIconSize"
+                       Slot OverlayWidgetSlot {
+                        HorizontalAlign 1
+                        VerticalAlign 1
+                       }
+                       AllowWidthOverride 1
+                       WidthOverride 80
+                       AllowHeightOverride 1
+                       HeightOverride 80
+                       {
+                        ImageWidgetClass {
+                         Name "detailsHeroIcon"
+                         Slot AlignableSlot {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 1 1 1 1
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  TextWidgetClass {
+                   Name "detailsMeta"
+                   Slot LayoutSlot {
+                    HorizontalAlign 1
+                    Padding 0 14 0 0
+                   }
+                   Color 0.3231 0.3231 0.3813 1
+                   Text ""
+                   "Font Size" 14
+                   "Min Font Size" 14
+                   FontProperties FontProperties {
+                    Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                   }
+                  }
+                  TextWidgetClass {
+                   Name "detailsName"
+                   Slot LayoutSlot {
+                    HorizontalAlign 1
+                    Padding 0 2 0 0
+                   }
+                   Color 0.8308 0.8308 0.8714 1
+                   Text "Select a Perk"
+                   "Font Size" 30
+                   "Min Font Size" 30
+                   Wrap 1
+                   FontProperties FontProperties {
+                    Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                   }
+                  }
+                  VerticalLayoutWidgetClass {
+                   Name "tierSection"
+                   Slot LayoutSlot {
+                    HorizontalAlign 3
+                    Padding 0 12 0 0
+                   }
+                   {
+                    HorizontalLayoutWidgetClass {
+                     Name "tierStepsRow"
+                     Slot LayoutSlot {
+                      HorizontalAlign 1
+                     }
+                    }
+                   }
+                  }
+                  TextWidgetClass {
+                   Name "detailsDesc"
+                   Slot LayoutSlot {
+                    HorizontalAlign 3
+                    Padding 0 16 0 0
+                   }
+                   Color 0.3231 0.3231 0.3813 1
+                   Text ""
+                   "Font Size" 16
+                   "Min Font Size" 16
+                   Wrap 1
+                   FontProperties FontProperties {
+                    Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                   }
+                  }
+                  VerticalLayoutWidgetClass {
+                   Name "reqSection"
+                   Slot LayoutSlot {
+                    HorizontalAlign 3
+                    Padding 0 16 0 0
+                   }
+                   {
+                    SizeLayoutWidgetClass {
+                     Name "reqSectionDividerSizer"
+                     Slot LayoutSlot {
+                      HorizontalAlign 3
+                      Padding 0 0 0 14
+                     }
+                     AllowHeightOverride 1
+                     HeightOverride 1
+                     {
+                      ImageWidgetClass {
+                       Name "reqSectionDivider"
+                       Slot AlignableSlot {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       Color 1 1 1 0.1
+                      }
+                     }
+                    }
+                    TextWidgetClass {
+                     Name "reqLabel"
+                     Slot LayoutSlot {
+                      HorizontalAlign 0
+                      Padding 0 0 0 8
+                     }
+                     Color 1 0.4342 0 1
+                     Text "REQUIREMENTS"
+                     "Font Size" 15
+                     "Min Font Size" 15
+                     FontProperties FontProperties {
+                      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                     }
+                    }
+                    VerticalLayoutWidgetClass {
+                     Name "reqList"
+                     Slot LayoutSlot {
+                      HorizontalAlign 3
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+              SizeLayoutWidgetClass {
+               Name "purchaseButtonSize"
+               Slot LayoutSlot {
+                HorizontalAlign 3
+                Padding 18 0 18 18
+               }
+               AllowHeightOverride 1
+               HeightOverride 52
+               {
+                OverlayWidgetClass : "{C001D00DCAFE1000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Primary.layout" {
+                 Name "purchaseButtonRoot"
+                 Slot AlignableSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 {
+                  ImageWidgetClass "{C001D00DCAFE0010}" {
+                   Prefab "{C001D00DCAFE0010}"
+                   Color 0.0033 0.0033 0.0044 1
+                  }
+                  ImageWidgetClass "{C001D00DCAFE0012}" {
+                   Prefab "{C001D00DCAFE0012}"
+                   Color 0.3916 0.0908 0.9301 0.45
+                  }
+                  ButtonWidgetClass "{C001D00DCAFE0020}" {
+                   Prefab "{C001D00DCAFE0020}"
+                   components {
+                    SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+                     m_sActionName "MenuSelectHold"
+                     m_sLabel "Unlock"
+                     m_iHeightInPixel 48
+                     m_ActionDefault 1 1 1 0.1
+                     m_ActionHovered 1 1 1 0.16
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+      SizeLayoutWidgetClass {
+       Name "footerLineSize"
+       Slot LayoutSlot {
+        HorizontalAlign 3
+        Padding 0 16 0 10
+       }
+       AllowHeightOverride 1
+       HeightOverride 1
+       {
+        ImageWidgetClass {
+         Name "footerLine"
+         Slot AlignableSlot {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 1 1 1 0.1
+        }
+       }
+      }
+      HorizontalLayoutWidgetClass {
+       Name "footerLayout"
+       Slot LayoutSlot {
+        HorizontalAlign 1
+       }
+       {
+        ButtonWidgetClass : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+         Name "levelUpButton"
+         Slot LayoutSlot {
+          VerticalAlign 1
+          Padding 0 0 36 0
+         }
+         components {
+          SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+           m_sActionName "MenuRefresh"
+           m_sLabel "Level up"
+           m_iHeightInPixel 44
+          }
+         }
+        }
+        ButtonWidgetClass : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+         Name "backButton"
+         Slot LayoutSlot {
+          VerticalAlign 1
+         }
+         components {
+          SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+           m_sActionName "MenuBack"
+           m_sLabel "Back"
+           m_iHeightInPixel 44
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

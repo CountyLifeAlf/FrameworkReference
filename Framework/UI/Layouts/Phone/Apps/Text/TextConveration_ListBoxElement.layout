@@ -1,0 +1,96 @@
+ButtonWidgetClass {
+ Name "ListBoxElement"
+ Slot AlignableSlot "{554ADB1D2D5974C0}" {
+  HorizontalAlign 3
+ }
+ components {
+  RL_ConversationListBoxElementComponent "{56CB58E7628E6533}" : "{2D2F81F501855B34}Configs/UI/ListBoxElement_ModularButtonComponent.conf" {
+  }
+ }
+ style blank
+ {
+  SizeLayoutWidgetClass "{64DA0B4912DAF909}" {
+   Name "SizeLayout"
+   Slot ButtonWidgetSlot "{5548E6E7E6AEDDC1}" {
+    HorizontalAlign 3
+   }
+   HeightOverride 60
+   {
+    OverlayWidgetClass "{64DA0B4912DAF9F5}" {
+     Name "Overlay"
+     Slot ButtonWidgetSlot "{5548E6E7F213FB11}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     Clipping False
+     {
+      PanelWidgetClass "{64DA0B4912DAF9F7}" {
+       Name "Border"
+       Slot OverlayWidgetSlot "{5548E6E7D859FCD2}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.761 0.386 0.08 1
+       style outline_2px
+      }
+      HorizontalLayoutWidgetClass "{64E741B33E21E0B9}" {
+       Name "HorizontalLayout0"
+       Slot OverlayWidgetSlot "{64E741B33E21E08F}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 8 2 8 2
+       }
+       {
+        ImageWidgetClass "{64E741B982D209A8}" {
+         Name "Image"
+         Slot LayoutSlot "{64E741B982D20A71}" {
+          VerticalAlign 0
+          Padding 0 0 8 0
+         }
+         Texture "{7B37EE007FDA0B32}UI/Layouts/Phone/Apps/Text/genericProfileImage.edds"
+         Size 32 32
+        }
+        VerticalLayoutWidgetClass "{64DA0B48C2CEF9CD}" {
+         Name "VerticalLayout0"
+         Slot LayoutSlot "{64E741B82BEE1BF0}" {
+          SizeMode Fill
+         }
+         {
+          TextWidgetClass "{64DA0B48C5B4594D}" : "{E64DA8292CD7DBDD}UI/layouts/WidgetLibrary/TextWidgets/Text_InteractiveSmall.layout" {
+           Name "TitleText"
+           Slot LayoutSlot "{64DA0B4CD88EEF04}" {
+            VerticalAlign 0
+           }
+           "Font Size" 32
+           "Min Font Size" 32
+           FontProperties FontProperties "{546AF489DFD25402}" {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+          TextWidgetClass "{64DA0B4912DAF9F6}" : "{E64DA8292CD7DBDD}UI/layouts/WidgetLibrary/TextWidgets/Text_InteractiveSmall.layout" {
+           Name "Text"
+           Slot LayoutSlot "{64DA0B4CD88EEFEF}" {
+            SizeMode Fill
+           }
+           "Font Size" 32
+           "Min Font Size" 32
+          }
+          ImageWidgetClass "{64E741BC31FBD736}" {
+           Name "BottomBorder"
+           Slot LayoutSlot "{64E741BC31FBD715}" {
+            VerticalAlign 2
+            Padding 0 8 0 0
+           }
+           Color 0.573 0.573 0.573 1
+           Size 32 1
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

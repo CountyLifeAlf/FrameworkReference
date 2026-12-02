@@ -1,0 +1,245 @@
+ButtonWidgetClass {
+ Name "TreeNodeElement"
+ Slot AlignableSlot "{5A4ADB1D2D5974C0}" {
+  HorizontalAlign 3
+ }
+ components {
+  RL_TreeNodeElementComponent "{6A280AEF37A0F186}" {
+   m_sTextWidgetName "NodeText"
+   m_sExpandIndicatorName "ExpandIndicator"
+   m_sIndentSpacerName "IndentSpacer"
+   m_sIconWidgetName "NodeIcon"
+   m_sBackgroundWidgetName "Background"
+   m_sBuyPriceWidgetName "BuyPriceText"
+   m_sSellPriceWidgetName "SellPriceText"
+   m_iIndentWidth 20
+   m_aEffects {
+    SCR_ButtonEffectColor "{6A3133D77A9A27A0}" {
+     m_eEvents 6144
+     m_sWidgetName "Background"
+     m_cDefault 0.01 0.008 0.02 0.3
+     m_cHovered 0.45 0.4 0.85 0.1
+     m_cActivated 0.45 0.4 0.85 1
+     m_cActivatedHovered 0.547 0.502 0.922 1
+     m_cDisabled 0.02 0.02 0.02 0.2
+     m_cDisabledActivated 0.02 0.02 0.02 0.2
+     m_cClicked 0.547 0.502 0.922 1
+     m_cFocusGained 0.45 0.4 0.85 1
+     m_cFocusLost 0.01 0.008 0.02 0.3
+     m_cToggledOn 0.45 0.4 0.85 1
+     m_cToggledOff 0.01 0.008 0.02 0.3
+    }
+   }
+  }
+ }
+ style blank
+ {
+  SizeLayoutWidgetClass "{6A280AEE51984075}" {
+   Name "SizeLayout"
+   Slot ButtonWidgetSlot "{5548E6E7E6AEDDC1}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   AllowHeightOverride 1
+   HeightOverride 38
+   {
+    OverlayWidgetClass "{6A280AEE51984077}" {
+     Name "Overlay"
+     Slot ButtonWidgetSlot "{5548E6E7F213FB11}" {
+      HorizontalAlign 3
+     }
+     Clipping True
+     {
+      ImageWidgetClass "{6A3140EE7E4D3F1A}" {
+       Name "Background"
+       Slot OverlayWidgetSlot "{6A280AEF032E6382}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.01 0.008 0.02 0.3
+      }
+      SizeLayoutWidgetClass "{EE01000000000001}" {
+       Name "AccentBarSize"
+       Slot OverlayWidgetSlot "{EE01000000000002}" {
+        HorizontalAlign 0
+        VerticalAlign 3
+       }
+       "Is Visible" 0
+       AllowWidthOverride 1
+       WidthOverride 3
+       {
+        ImageWidgetClass "{EE01000000000003}" {
+         Name "AccentBar"
+         Slot AlignableSlot "{EE01000000000004}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 0.45 0.4 0.85 1
+        }
+       }
+      }
+      HorizontalLayoutWidgetClass "{6A3133D66FA13FE1}" {
+       Name "ContentLayout"
+       Slot OverlayWidgetSlot "{6A3133D66FA13FCE}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 8 0 8 0
+       }
+       {
+        SizeLayoutWidgetClass "{6A3133D633E6C803}" {
+         Name "IndentSpacer"
+         Slot LayoutSlot "{6A3133D633E6C864}" {
+          VerticalAlign 1
+         }
+         AllowWidthOverride 1
+         WidthOverride 0
+         AllowHeightOverride 1
+         HeightOverride 30
+        }
+        SizeLayoutWidgetClass "{6A3133D633E6C804}" {
+         Name "ExpandIndicatorSize"
+         Slot LayoutSlot "{6A3133D633E6C865}" {
+          VerticalAlign 1
+         }
+         AllowWidthOverride 1
+         WidthOverride 20
+         AllowHeightOverride 1
+         HeightOverride 20
+         {
+          ImageWidgetClass "{6A3133D633E6C805}" {
+           Name "ExpandIndicator"
+           Slot AlignableSlot "{6A3133D633E6C866}" {
+            HorizontalAlign 1
+            VerticalAlign 1
+           }
+           Opacity 0.4
+           Color 1 1 1 1
+           Texture "{3262679C50EF4F01}UI/Textures/Icons/icons_wrapperUI-64.imageset"
+           Image "radialArrow"
+           Size 14 14
+          }
+         }
+        }
+        SizeLayoutWidgetClass "{6A3133D633E6C806}" {
+         Name "IconSize"
+         Slot LayoutSlot "{6A3133D633E6C867}" {
+          VerticalAlign 1
+          Padding 4 0 4 0
+         }
+         AllowWidthOverride 1
+         WidthOverride 22
+         AllowHeightOverride 1
+         HeightOverride 22
+         {
+          ImageWidgetClass "{6A3133D633E6C807}" {
+           Name "NodeIcon"
+           Slot AlignableSlot "{6A3133D633E6C868}" {
+            HorizontalAlign 1
+            VerticalAlign 1
+           }
+           "Is Visible" 0
+           Color 1 1 1 1
+           Size 18 18
+          }
+         }
+        }
+        SizeLayoutWidgetClass "{6B290002AAB22020}" {
+         Name "NodeTextSize"
+         Slot LayoutSlot "{6B290002AAB22021}" {
+          VerticalAlign 3
+          Padding 4 0 0 0
+          SizeMode Fill
+          FillWeight 1
+         }
+         {
+          OverlayWidgetClass "{6B290002AAB22030}" {
+           Name "NodeTextClip"
+           Slot AlignableSlot "{6B290002AAB22031}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Clipping True
+           {
+            TextWidgetClass "{6A280AEF9A8C24A5}" {
+             Name "NodeText"
+             Slot OverlayWidgetSlot "{6A3140ED106684F0}" {
+              HorizontalAlign 0
+              VerticalAlign 1
+             }
+             "Z Order" 8
+             Opacity 0.85
+             Text "Tree Node"
+             Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+             "Font Size" 15
+             "Vertical Alignment" Center
+            }
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass "{6B290002AAB22000}" {
+         Name "BuyPriceSize"
+         Slot LayoutSlot "{6B290002AAB22001}" {
+          VerticalAlign 1
+         }
+         "Is Visible" 0
+         AllowWidthOverride 1
+         WidthOverride 72
+         {
+          TextWidgetClass "{6B290002AAB22002}" {
+           Name "BuyPriceText"
+           Slot AlignableSlot "{6B290002AAB22003}" {
+            HorizontalAlign 2
+            VerticalAlign 1
+           }
+           Color 0 0.85 1 1
+           Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+           "Font Size" 13
+           "Vertical Alignment" Center
+          }
+         }
+        }
+        SizeLayoutWidgetClass "{6B290002AAB22010}" {
+         Name "SellPriceSize"
+         Slot LayoutSlot "{6B290002AAB22011}" {
+          VerticalAlign 1
+          Padding 0 0 8 0
+         }
+         "Is Visible" 0
+         AllowWidthOverride 1
+         WidthOverride 72
+         {
+          TextWidgetClass "{6B290002AAB22012}" {
+           Name "SellPriceText"
+           Slot AlignableSlot "{6B290002AAB22013}" {
+            HorizontalAlign 2
+            VerticalAlign 1
+           }
+           Color 1 0.45 0.4 1
+           Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+           "Font Size" 13
+           "Vertical Alignment" Center
+          }
+         }
+        }
+        TextWidgetClass "{EE01000000000010}" {
+         Name "StatusBadge"
+         Slot LayoutSlot "{EE01000000000011}" {
+          VerticalAlign 1
+          Padding 4 0 4 0
+         }
+         "Is Visible" 0
+         Opacity 0.6
+         Color 0 0.85 1 1
+         Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+         "Font Size" 9
+         "Vertical Alignment" Center
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

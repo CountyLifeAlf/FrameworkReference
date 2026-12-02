@@ -1,0 +1,114 @@
+OverlayWidgetClass {
+ Name "rootFrame"
+ Slot OverlayWidgetSlot "{5A62E39F1F2DEDD2}" {
+  HorizontalAlign 3
+  VerticalAlign 3
+ }
+ components {
+  RL_DrugMapsWidget "{65B8C9B1451F8B1B}" {
+  }
+ }
+ {
+  VerticalLayoutWidgetClass "{65B885CD470FF36E}" {
+   Name "MainLayout"
+   Slot OverlayWidgetSlot "{5A62E39A8AF166D9}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+    Padding 15 15 15 15
+   }
+   {
+    VerticalLayoutWidgetClass "{65B885CD470FF36C}" {
+     Name "BodyLayout"
+     Slot LayoutSlot "{5EF2A2D8FAAC01C7}" {
+      SizeMode Fill
+     }
+     {
+      HorizontalLayoutWidgetClass "{65B885CD470FF36B}" {
+       Name "titleLayout"
+       Slot LayoutSlot "{630B139F2B065AD8}" {
+        Padding 0 0 0 20
+       }
+       {
+        VerticalLayoutWidgetClass "{65B885CD470FF36A}" {
+         Name "VerticalLayout0"
+         Slot LayoutSlot "{65437C00C23BADF5}" {
+          SizeMode Fill
+         }
+         {
+          TextWidgetClass "{65B885CD470FF368}" {
+           Name "titleText"
+           Slot LayoutSlot "{630B13897563F465}" {
+           }
+           Text "Drug Maps"
+           "Font Size" 40
+           "Min Font Size" 40
+           "Vertical Alignment" Center
+           FontProperties FontProperties "{630B139C98288C50}" {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+         }
+        }
+       }
+      }
+      HorizontalLayoutWidgetClass "{65B885CD470FF377}" {
+       Name "contentLayout"
+       Slot LayoutSlot "{630B139F39A3721F}" {
+        SizeMode Fill
+       }
+       {
+        OverlayWidgetClass "{65B8C9B3A0C359FD}" : "{94CAAE4A601195D3}UI/layouts/ListBox/ListBox.layout" {
+         Name "offerList"
+         Slot LayoutSlot "{65B8C9B3A0C359D6}" {
+          SizeMode Fill
+         }
+         components {
+          SCR_ListBoxComponent "{566C9415BAA54E1B}" {
+           m_sElementLayout "{833CCBF08CB65886}UI/Layouts/Phone/Apps/DrugMaps/DrugMapsDealElement.layout"
+          }
+         }
+         {
+          ImageWidgetClass "{5DB6D18100D38307}" {
+           Prefab "{5DB6D18100D38307}"
+           "Is Visible" 0
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+    HorizontalLayoutWidgetClass "{65B885CD470FF373}" {
+     Name "FooterLayout"
+     Slot LayoutSlot "{61485E306A203D31}" {
+      HorizontalAlign 2
+     }
+     {
+      ButtonWidgetClass "{65B885CD47005D02}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+       Name "DeclineButton"
+       Slot LayoutSlot "{65B6D62E6555C1E0}" {
+       }
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuRefresh"
+         m_sLabel "Decline"
+        }
+       }
+      }
+      ButtonWidgetClass "{65B885CD47005D0E}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+       Name "AcceptButton"
+       Slot LayoutSlot "{65B6D62E64C7C1E1}" {
+       }
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuSelect"
+         m_sLabel "Accept"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

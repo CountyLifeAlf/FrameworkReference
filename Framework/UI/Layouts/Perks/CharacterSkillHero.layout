@@ -1,0 +1,226 @@
+OverlayWidgetClass {
+ Name "characterHeroRoot"
+ Slot LayoutSlot {
+  HorizontalAlign 3
+ }
+ {
+  VerticalLayoutWidgetClass {
+   Name "characterHeroBg"
+   Slot OverlayWidgetSlot {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   {
+    SizeLayoutWidgetClass {
+     Name "characterHeroBgTopSize"
+     Slot LayoutSlot {
+      HorizontalAlign 3
+     }
+     AllowHeightOverride 1
+     HeightOverride 12
+     {
+      ImageWidgetClass {
+       Name "characterHeroBgTop"
+       Slot AlignableSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 1 1 1 1
+       Texture "{C5E312ED52F73730}UI/Textures/SkillsPerks/sp_card_top.edds"
+       Image ""
+       Size 1 1
+      }
+     }
+    }
+    ImageWidgetClass {
+     Name "characterHeroBgMid"
+     Slot LayoutSlot {
+      HorizontalAlign 3
+      VerticalAlign 3
+      SizeMode Fill
+      FillWeight 1
+     }
+     Color 1 1 1 1
+     Texture "{686DD1F4A96A6BCB}UI/Textures/SkillsPerks/sp_card_mid.edds"
+     Image ""
+     Size 1 1
+    }
+    SizeLayoutWidgetClass {
+     Name "characterHeroBgBotSize"
+     Slot LayoutSlot {
+      HorizontalAlign 3
+     }
+     AllowHeightOverride 1
+     HeightOverride 12
+     {
+      ImageWidgetClass {
+       Name "characterHeroBgBot"
+       Slot AlignableSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 1 1 1 1
+       Texture "{DD8C0A8D829AF58F}UI/Textures/SkillsPerks/sp_card_bot.edds"
+       Image ""
+       Size 1 1
+      }
+     }
+    }
+   }
+  }
+  HorizontalLayoutWidgetClass {
+   Name "characterHeroContent"
+   Slot OverlayWidgetSlot {
+    HorizontalAlign 3
+    VerticalAlign 3
+    Padding 12 9 14 9
+   }
+   {
+    SizeLayoutWidgetClass {
+     Name "characterHeroRingSize"
+     Slot LayoutSlot {
+      VerticalAlign 1
+     }
+     AllowWidthOverride 1
+     WidthOverride 62
+     AllowHeightOverride 1
+     HeightOverride 62
+     {
+      OverlayWidgetClass {
+       Name "characterHeroRingBox"
+       Slot AlignableSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        ImageWidgetClass {
+         Name "characterHeroRing"
+         Slot OverlayWidgetSlot {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 1 1 1 1
+         Texture "{A0E7B0D03B3B0FAC}UI/Textures/SkillsPerks/sp_level_ring.edds"
+         Image ""
+         Size 1 1
+        }
+        TextWidgetClass {
+         Name "characterHeroLevel"
+         Slot OverlayWidgetSlot {
+          HorizontalAlign 1
+          VerticalAlign 1
+         }
+         Color 0.8308 0.8308 0.8714 1
+         Text "0"
+         "Font Size" 24
+         "Min Font Size" 24
+         FontProperties FontProperties {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+       }
+      }
+     }
+    }
+    VerticalLayoutWidgetClass {
+     Name "characterHeroText"
+     Slot LayoutSlot {
+      VerticalAlign 1
+      Padding 14 0 0 0
+      SizeMode Fill
+      FillWeight 1
+     }
+     {
+      TextWidgetClass {
+       Name "characterHeroName"
+       Slot LayoutSlot {
+        HorizontalAlign 0
+       }
+       Color 0.8308 0.8308 0.8714 1
+       Text "CHARACTER LEVEL"
+       "Font Size" 17
+       "Min Font Size" 17
+       FontProperties FontProperties {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+      SizeLayoutWidgetClass {
+       Name "characterHeroBarSize"
+       Slot LayoutSlot {
+        HorizontalAlign 3
+        Padding 0 6 0 0
+       }
+       AllowHeightOverride 1
+       HeightOverride 6
+       {
+        OverlayWidgetClass {
+         Name "characterHeroBarOverlay"
+         Slot AlignableSlot {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         {
+          ImageWidgetClass {
+           Name "characterHeroBarBg"
+           Slot OverlayWidgetSlot {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 1 1 1 1
+           Texture "{AF3E18276960F067}UI/Textures/SkillsPerks/sp_bar_track.edds"
+           Image ""
+           Size 1 1
+          }
+          HorizontalLayoutWidgetClass {
+           Name "characterHeroBarFillRow"
+           Slot OverlayWidgetSlot {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           {
+            ImageWidgetClass {
+             Name "characterHeroBarFill"
+             Slot LayoutSlot {
+              VerticalAlign 3
+              SizeMode Fill
+              FillWeight 0.5
+             }
+             Color 1 1 1 1
+             Texture "{2A2E252FD26BD0F9}UI/Textures/SkillsPerks/sp_bar_fill.edds"
+             Image ""
+             Size 1 1
+            }
+            OverlayWidgetClass {
+             Name "characterHeroBarSpacer"
+             Slot LayoutSlot {
+              VerticalAlign 3
+              SizeMode Fill
+              FillWeight 0.5
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+      TextWidgetClass {
+       Name "characterHeroXp"
+       Slot LayoutSlot {
+        HorizontalAlign 0
+        Padding 0 4 0 0
+       }
+       Color 0.3231 0.3231 0.3813 1
+       Text ""
+       "Font Size" 12
+       "Min Font Size" 12
+       FontProperties FontProperties {
+        Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

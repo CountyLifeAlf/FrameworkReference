@@ -1,0 +1,703 @@
+OverlayWidgetClass {
+ Name "skillRow"
+ Slot LayoutSlot {
+  HorizontalAlign 3
+  Padding 0 0 0 4
+ }
+ {
+  VerticalLayoutWidgetClass {
+   Name "skillRowBg"
+   Slot OverlayWidgetSlot {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   {
+    SizeLayoutWidgetClass {
+     Name "skillRowBgTopSize"
+     Slot LayoutSlot {
+      HorizontalAlign 3
+     }
+     AllowHeightOverride 1
+     HeightOverride 12
+     {
+      ImageWidgetClass {
+       Name "skillRowBgTop"
+       Slot AlignableSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 1 1 1 1
+       Texture "{C5E312ED52F73730}UI/Textures/SkillsPerks/sp_card_top.edds"
+       Image ""
+       Size 1 1
+      }
+     }
+    }
+    ImageWidgetClass {
+     Name "skillRowBgMid"
+     Slot LayoutSlot {
+      HorizontalAlign 3
+      VerticalAlign 3
+      SizeMode Fill
+      FillWeight 1
+     }
+     Color 1 1 1 1
+     Texture "{686DD1F4A96A6BCB}UI/Textures/SkillsPerks/sp_card_mid.edds"
+     Image ""
+     Size 1 1
+    }
+    SizeLayoutWidgetClass {
+     Name "skillRowBgBotSize"
+     Slot LayoutSlot {
+      HorizontalAlign 3
+     }
+     AllowHeightOverride 1
+     HeightOverride 12
+     {
+      ImageWidgetClass {
+       Name "skillRowBgBot"
+       Slot AlignableSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 1 1 1 1
+       Texture "{DD8C0A8D829AF58F}UI/Textures/SkillsPerks/sp_card_bot.edds"
+       Image ""
+       Size 1 1
+      }
+     }
+    }
+   }
+  }
+  VerticalLayoutWidgetClass {
+   Name "skillRowFocus"
+   Slot OverlayWidgetSlot {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   "Is Visible" 0
+   {
+    SizeLayoutWidgetClass {
+     Name "skillRowFocusTopSize"
+     Slot LayoutSlot {
+      HorizontalAlign 3
+     }
+     AllowHeightOverride 1
+     HeightOverride 12
+     {
+      ImageWidgetClass {
+       Name "skillRowFocusTop"
+       Slot AlignableSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 1 1 1 1
+       Texture "{9E4E360251924C21}UI/Textures/SkillsPerks/sp_cardfocus_top.edds"
+       Image ""
+       Size 1 1
+      }
+     }
+    }
+    ImageWidgetClass {
+     Name "skillRowFocusMid"
+     Slot LayoutSlot {
+      HorizontalAlign 3
+      VerticalAlign 3
+      SizeMode Fill
+      FillWeight 1
+     }
+     Color 1 1 1 1
+     Texture "{33C0F51BAA0F10DA}UI/Textures/SkillsPerks/sp_cardfocus_mid.edds"
+     Image ""
+     Size 1 1
+    }
+    SizeLayoutWidgetClass {
+     Name "skillRowFocusBotSize"
+     Slot LayoutSlot {
+      HorizontalAlign 3
+     }
+     AllowHeightOverride 1
+     HeightOverride 12
+     {
+      ImageWidgetClass {
+       Name "skillRowFocusBot"
+       Slot AlignableSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 1 1 1 1
+       Texture "{86212E6281FF8E9E}UI/Textures/SkillsPerks/sp_cardfocus_bot.edds"
+       Image ""
+       Size 1 1
+      }
+     }
+    }
+   }
+  }
+  VerticalLayoutWidgetClass {
+   Name "skillRowContent"
+   Slot OverlayWidgetSlot {
+    HorizontalAlign 3
+    VerticalAlign 3
+    Padding 10 6 12 6
+   }
+   {
+    HorizontalLayoutWidgetClass {
+     Name "skillMainRow"
+     Slot LayoutSlot {
+      HorizontalAlign 3
+     }
+     {
+      SizeLayoutWidgetClass {
+       Name "skillMarkerSize"
+       Slot LayoutSlot {
+        VerticalAlign 1
+        Padding 0 0 8 0
+       }
+       AllowWidthOverride 1
+       WidthOverride 8
+       AllowHeightOverride 1
+       HeightOverride 8
+       {
+        ImageWidgetClass {
+         Name "skillMarker"
+         Slot AlignableSlot {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 1 1 1 1
+         Texture "{2B48256F40C7B64C}UI/Textures/MapLegend/legend_diamond.edds"
+         Image ""
+         Size 1 1
+        }
+       }
+      }
+      SizeLayoutWidgetClass {
+       Name "skillIconTileSize"
+       Slot LayoutSlot {
+        VerticalAlign 1
+       }
+       AllowWidthOverride 1
+       WidthOverride 34
+       AllowHeightOverride 1
+       HeightOverride 34
+       {
+        OverlayWidgetClass {
+         Name "skillIconTile"
+         Slot AlignableSlot {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         {
+          ImageWidgetClass {
+           Name "skillIconTileBg"
+           Slot OverlayWidgetSlot {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 1 1 1 0.16
+           Texture "{73ABF372B0C8B3D0}UI/Textures/SkillsPerks/sp_tile_fill.edds"
+           Image ""
+           Size 1 1
+          }
+          ImageWidgetClass {
+           Name "skillIconTileEdge"
+           Slot OverlayWidgetSlot {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 1 1 1 1
+           Texture "{7F3F0F08437C0764}UI/Textures/SkillsPerks/sp_tile_edge.edds"
+           Image ""
+           Size 1 1
+          }
+          SizeLayoutWidgetClass {
+           Name "skillIconSize"
+           Slot OverlayWidgetSlot {
+            HorizontalAlign 1
+            VerticalAlign 1
+           }
+           AllowWidthOverride 1
+           WidthOverride 22
+           AllowHeightOverride 1
+           HeightOverride 22
+           {
+            ImageWidgetClass {
+             Name "skillIcon"
+             Slot AlignableSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 1 1 1 1
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+      VerticalLayoutWidgetClass {
+       Name "skillText"
+       Slot LayoutSlot {
+        VerticalAlign 1
+        Padding 10 0 0 0
+        SizeMode Fill
+        FillWeight 1
+       }
+       {
+        HorizontalLayoutWidgetClass {
+         Name "skillTopRow"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+         }
+         {
+          TextWidgetClass {
+           Name "skillName"
+           Slot LayoutSlot {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           Color 0.8308 0.8308 0.8714 1
+           Text ""
+           "Font Size" 15
+           "Min Font Size" 15
+           FontProperties FontProperties {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+          TextWidgetClass {
+           Name "skillXp"
+           Slot LayoutSlot {
+            VerticalAlign 1
+            Padding 0 0 12 0
+           }
+           Color 0.3231 0.3231 0.3813 1
+           Text ""
+           "Font Size" 12
+           "Min Font Size" 12
+           FontProperties FontProperties {
+            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+           }
+          }
+          HorizontalLayoutWidgetClass {
+           Name "skillLevelGroup"
+           Slot LayoutSlot {
+            VerticalAlign 1
+           }
+           {
+            TextWidgetClass {
+             Name "skillLevelLabel"
+             Slot LayoutSlot {
+              VerticalAlign 1
+              Padding 0 0 5 0
+             }
+             Color 0.3231 0.3231 0.3813 1
+             Text "LVL"
+             "Font Size" 12
+             "Min Font Size" 12
+             FontProperties FontProperties {
+              Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+             }
+            }
+            TextWidgetClass {
+             Name "skillLevel"
+             Slot LayoutSlot {
+              VerticalAlign 1
+             }
+             Color 0.8308 0.8308 0.8714 1
+             Text "0"
+             "Font Size" 15
+             "Min Font Size" 15
+             FontProperties FontProperties {
+              Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+             }
+            }
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass {
+         Name "skillRankRow"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+          Padding 0 4 0 0
+         }
+         "Is Visible" 0
+         {
+          SizeLayoutWidgetClass {
+           Name "skillRankBadgeSize"
+           Slot LayoutSlot {
+            VerticalAlign 1
+           }
+           AllowHeightOverride 1
+           HeightOverride 22
+           {
+            OverlayWidgetClass {
+             Name "skillRankBadge"
+             Slot AlignableSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              ImageWidgetClass {
+               Name "skillRankBadgeBg"
+               Slot OverlayWidgetSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 1 1 1 1
+               Texture "{F2BE6D6E4F496382}UI/Textures/SkillsPerks/sp_badge.edds"
+               Image ""
+               Size 1 1
+              }
+              TextWidgetClass {
+               Name "skillRankName"
+               Slot OverlayWidgetSlot {
+                HorizontalAlign 1
+                VerticalAlign 1
+                Padding 10 0 10 0
+               }
+               Color 0.8308 0.8308 0.8714 1
+               Text ""
+               "Font Size" 12
+               "Min Font Size" 12
+               FontProperties FontProperties {
+                Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+               }
+              }
+             }
+            }
+           }
+          }
+          HorizontalLayoutWidgetClass {
+           Name "skillRankPips"
+           Slot LayoutSlot {
+            VerticalAlign 1
+            Padding 12 0 0 0
+           }
+           {
+            SizeLayoutWidgetClass {
+             Name "skillRankPipSize0"
+             Slot LayoutSlot {
+              VerticalAlign 1
+              Padding 0 0 6 0
+             }
+             AllowWidthOverride 1
+             WidthOverride 9
+             AllowHeightOverride 1
+             HeightOverride 9
+             {
+              ImageWidgetClass {
+               Name "skillRankPip0"
+               Slot AlignableSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 1 1 1 1
+               Texture "{2B48256F40C7B64C}UI/Textures/MapLegend/legend_diamond.edds"
+               Image ""
+               Size 1 1
+              }
+             }
+            }
+            SizeLayoutWidgetClass {
+             Name "skillRankPipSize1"
+             Slot LayoutSlot {
+              VerticalAlign 1
+              Padding 0 0 6 0
+             }
+             AllowWidthOverride 1
+             WidthOverride 9
+             AllowHeightOverride 1
+             HeightOverride 9
+             {
+              ImageWidgetClass {
+               Name "skillRankPip1"
+               Slot AlignableSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 1 1 1 1
+               Texture "{2B48256F40C7B64C}UI/Textures/MapLegend/legend_diamond.edds"
+               Image ""
+               Size 1 1
+              }
+             }
+            }
+            SizeLayoutWidgetClass {
+             Name "skillRankPipSize2"
+             Slot LayoutSlot {
+              VerticalAlign 1
+              Padding 0 0 6 0
+             }
+             AllowWidthOverride 1
+             WidthOverride 9
+             AllowHeightOverride 1
+             HeightOverride 9
+             {
+              ImageWidgetClass {
+               Name "skillRankPip2"
+               Slot AlignableSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 1 1 1 1
+               Texture "{2B48256F40C7B64C}UI/Textures/MapLegend/legend_diamond.edds"
+               Image ""
+               Size 1 1
+              }
+             }
+            }
+            SizeLayoutWidgetClass {
+             Name "skillRankPipSize3"
+             Slot LayoutSlot {
+              VerticalAlign 1
+              Padding 0 0 6 0
+             }
+             AllowWidthOverride 1
+             WidthOverride 9
+             AllowHeightOverride 1
+             HeightOverride 9
+             {
+              ImageWidgetClass {
+               Name "skillRankPip3"
+               Slot AlignableSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 1 1 1 1
+               Texture "{2B48256F40C7B64C}UI/Textures/MapLegend/legend_diamond.edds"
+               Image ""
+               Size 1 1
+              }
+             }
+            }
+            SizeLayoutWidgetClass {
+             Name "skillRankPipSize4"
+             Slot LayoutSlot {
+              VerticalAlign 1
+              Padding 0 0 6 0
+             }
+             AllowWidthOverride 1
+             WidthOverride 9
+             AllowHeightOverride 1
+             HeightOverride 9
+             {
+              ImageWidgetClass {
+               Name "skillRankPip4"
+               Slot AlignableSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 1 1 1 1
+               Texture "{2B48256F40C7B64C}UI/Textures/MapLegend/legend_diamond.edds"
+               Image ""
+               Size 1 1
+              }
+             }
+            }
+            SizeLayoutWidgetClass {
+             Name "skillRankPipSize5"
+             Slot LayoutSlot {
+              VerticalAlign 1
+              Padding 0 0 6 0
+             }
+             AllowWidthOverride 1
+             WidthOverride 9
+             AllowHeightOverride 1
+             HeightOverride 9
+             {
+              ImageWidgetClass {
+               Name "skillRankPip5"
+               Slot AlignableSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 1 1 1 1
+               Texture "{2B48256F40C7B64C}UI/Textures/MapLegend/legend_diamond.edds"
+               Image ""
+               Size 1 1
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass {
+         Name "skillBarSize"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+          Padding 0 6 0 0
+         }
+         AllowHeightOverride 1
+         HeightOverride 5
+         {
+          OverlayWidgetClass {
+           Name "skillBarOverlay"
+           Slot AlignableSlot {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           {
+            ImageWidgetClass {
+             Name "skillBarBg"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 1 1 1 1
+             Texture "{AF3E18276960F067}UI/Textures/SkillsPerks/sp_bar_track.edds"
+             Image ""
+             Size 1 1
+            }
+            HorizontalLayoutWidgetClass {
+             Name "skillBarFillRow"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              ImageWidgetClass {
+               Name "skillBarFill"
+               Slot LayoutSlot {
+                VerticalAlign 3
+                SizeMode Fill
+                FillWeight 0.5
+               }
+               Color 1 1 1 1
+               Texture "{2A2E252FD26BD0F9}UI/Textures/SkillsPerks/sp_bar_fill.edds"
+               Image ""
+               Size 1 1
+              }
+              OverlayWidgetClass {
+               Name "skillBarSpacer"
+               Slot LayoutSlot {
+                VerticalAlign 3
+                SizeMode Fill
+                FillWeight 0.5
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+    HorizontalLayoutWidgetClass {
+     Name "skillLevelUpRow"
+     Slot LayoutSlot {
+      HorizontalAlign 3
+      Padding 40 6 0 2
+     }
+     "Is Visible" 0
+     {
+      SizeLayoutWidgetClass {
+       Name "skillLevelUpSize"
+       Slot LayoutSlot {
+        VerticalAlign 1
+       }
+       AllowWidthOverride 1
+       WidthOverride 168
+       AllowHeightOverride 1
+       HeightOverride 42
+       {
+        ButtonWidgetClass {
+         Name "skillLevelUpButton"
+         Slot AlignableSlot {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         components {
+          SCR_ModularButtonComponent {
+           m_bFocusOnMouseEnter 1
+           m_aEffects {
+            SCR_ButtonEffectColor {
+             m_eEvents 6144
+             m_sWidgetName "skillLevelUpFocus"
+             m_fAnimationTime 0.1
+             m_cFocusGained 1 1 1 1
+             m_cFocusLost 1 1 1 0
+            }
+           }
+          }
+         }
+         style blank
+         {
+          OverlayWidgetClass {
+           Name "skillLevelUpOverlay"
+           Slot ButtonWidgetSlot {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           {
+            ImageWidgetClass {
+             Name "skillLevelUpBg"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 1 1 1 1
+             Texture "{3D8A1EBF417ADFB3}UI/Textures/SkillsPerks/sp_levelup.edds"
+             Image ""
+             Size 1 1
+            }
+            ImageWidgetClass {
+             Name "skillLevelUpFocus"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 1 1 1 0
+             Texture "{06CDA3BE8DE7ECDF}UI/Textures/SkillsPerks/sp_levelup_focus.edds"
+             Image ""
+             Size 1 1
+            }
+            TextWidgetClass {
+             Name "skillLevelUpLabel"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 1
+              VerticalAlign 1
+             }
+             Color 1 0.4342 0 1
+             Text "LEVEL UP"
+             "Font Size" 15
+             "Min Font Size" 15
+             FontProperties FontProperties {
+              Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+      TextWidgetClass {
+       Name "skillLevelUpCaption"
+       Slot LayoutSlot {
+        VerticalAlign 1
+        Padding 12 0 0 0
+        SizeMode Fill
+        FillWeight 1
+       }
+       Color 0.3231 0.3231 0.3813 1
+       Text ""
+       "Font Size" 12
+       "Min Font Size" 12
+       Wrap 1
+       FontProperties FontProperties {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

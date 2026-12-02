@@ -1,0 +1,62 @@
+OverlayWidgetClass {
+ Name "RL_CoolButtonRoot"
+ components {
+  RL_CoolButtonComponent "{C001D00DCAFE0001}" {
+  }
+ }
+ {
+  ImageWidgetClass "{C001D00DCAFE0010}" {
+   Name "RLButtonBg"
+   Slot OverlayWidgetSlot "{C001D00DCAFE0011}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   Color 0.45 0.4 0.85 1
+   Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+  }
+  ImageWidgetClass "{C001D00DCAFE0012}" {
+   Name "RLButtonHover"
+   Slot OverlayWidgetSlot "{C001D00DCAFE0013}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   Opacity 0
+   Color 0.55 0.5 0.92 1
+   Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+  }
+  ButtonWidgetClass "{C001D00DCAFE0020}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+   Name "InnerInputButton"
+   Slot OverlayWidgetSlot "{C001D00DCAFE0021}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+  components {
+   SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+    m_ActionDefault 0 0 0 0.30
+    m_ActionHovered 0 0 0 0.40
+    m_iHeightInPixel 32
+   }
+  }
+  {
+   HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+    Prefab "{5DB89B776AA9CEFF}"
+    {
+     HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+      Prefab "{5D8A71797D491473}"
+      Slot LayoutSlot "{5DB89B74C13DF965}" {
+       Padding 0 0 8 0
+      }
+     }
+     RichTextWidgetClass "{5DB89B776317E2A7}" {
+      Prefab "{5DB89B776317E2A7}"
+      Slot LayoutSlot "{5DB89B776317E281}" {
+       HorizontalAlign 1
+       SizeMode Fill
+      }
+     }
+    }
+   }
+  }
+  }
+ }
+}

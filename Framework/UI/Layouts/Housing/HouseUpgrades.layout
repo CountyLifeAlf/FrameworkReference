@@ -1,0 +1,206 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  FrameWidgetClass "{645E11755DC01D57}" {
+   Name "houseUpgradesFrame"
+   Slot FrameWidgetSlot "{645E11755DC01D17}" {
+    Anchor 0.5 0.5 0.5 0.5
+    OffsetLeft 0
+    OffsetTop 0
+    SizeX 100
+    OffsetRight -100
+    SizeY 30
+    OffsetBottom -30
+    Alignment 0.5 0.5
+    SizeToContent 1
+   }
+   {
+    SizeLayoutWidgetClass "{645E117416F0F107}" {
+     Name "houseUpgradesSize"
+     Slot FrameWidgetSlot "{62FCD098789B9258}" {
+      Anchor 0.5 0.5 0.5 0.5
+      OffsetLeft 0
+      OffsetTop 0
+      SizeX 100
+      OffsetRight -100
+      SizeY 30
+      OffsetBottom -30
+      Alignment 0.5 0.5
+      SizeToContent 1
+     }
+     "Z Order" 2
+     AllowWidthOverride 1
+     WidthOverride 800
+     AllowHeightOverride 1
+     HeightOverride 400
+     {
+      OverlayWidgetClass "{645E117416F0F106}" {
+       Name "Overlay0"
+       Slot AlignableSlot "{62FCD09816EFDACA}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        ImageWidgetClass "{645E117416F0F101}" {
+         Name "Image0"
+         Slot OverlayWidgetSlot "{62FCD0E323D626B9}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 0.007 0.012 0.014 1
+        }
+        VerticalLayoutWidgetClass "{645E117416F0F103}" {
+         Name "VerticalLayout0"
+         Slot OverlayWidgetSlot "{62FCD0E323D62685}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+          Padding 30 30 30 30
+         }
+         {
+          HorizontalLayoutWidgetClass "{645E117416F0F102}" {
+           Name "Title"
+           Slot LayoutSlot "{62FCD09B000D655F}" {
+            VerticalAlign 0
+            Padding 0 0 0 0
+           }
+           {
+            SizeLayoutWidgetClass "{645E117416F0B281}" {
+             Name "SizeLayout0"
+             Slot LayoutSlot "{62FCD09B2FD4E081}" {
+              HorizontalAlign 0
+             }
+             {
+              TextWidgetClass "{645E117416F0B28F}" {
+               Name "houseUpgradesTitle"
+               Slot AlignableSlot "{62FCD09A4C95085B}" {
+                HorizontalAlign 0
+                VerticalAlign 3
+               }
+               Text "HOUSE UPGRADES"
+               "Font Size" 40
+               "Min Font Size" 40
+               FontProperties FontProperties "{62FCD09A06F8CBB6}" {
+                Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+               }
+              }
+             }
+            }
+           }
+          }
+          HorizontalLayoutWidgetClass "{645E11728CE9213F}" {
+           Name "bodyLayout"
+           Slot LayoutSlot "{630B139F39A3721F}" {
+            Padding 0 18 0 18
+            SizeMode Fill
+           }
+           {
+            OverlayWidgetClass "{645E11728CE92121}" : "{94CAAE4A601195D3}UI/layouts/ListBox/ListBox.layout" {
+             Name "houseUpgradesList"
+             Slot LayoutSlot "{63121121E36BD453}" {
+              SizeMode Fill
+             }
+             components {
+              SCR_ListBoxComponent "{566C9415BAA54E1B}" {
+               m_sElementLayout "{BE635F44351278D8}UI/Layouts/Respawn/Respawn_ListBoxElement_Text.layout"
+              }
+             }
+             {
+              ScrollLayoutWidgetClass "{56691148E692435A}" {
+               Prefab "{56691148E692435A}"
+               Slot OverlayWidgetSlot "{56691148E692437F}" {
+                Padding 6 0 6 0
+               }
+              }
+              ImageWidgetClass "{5DB6D18100D38307}" {
+               Prefab "{5DB6D18100D38307}"
+               Slot OverlayWidgetSlot "{5D4689B6AE06DFBA}" {
+                VerticalAlign 0
+               }
+               "Is Visible" 0
+               Opacity 0.43
+               Color 0 0 0 1
+               Mask "{12B6C6BD1A72A47F}UI/Textures/Common/gradientTexture_Dither_up_512.edds"
+              }
+             }
+            }
+           }
+          }
+          HorizontalLayoutWidgetClass "{645E117416F137DF}" {
+           Name "HorizontalLayout2"
+           Slot LayoutSlot "{62FCD0E24506D4C8}" {
+            VerticalAlign 2
+            Padding 0 0 0 0
+           }
+           {
+            ButtonWidgetClass "{645E117416F137C1}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+             Name "CancelButton"
+             Slot LayoutSlot "{630B7CD6273AC048}" {
+              HorizontalAlign 0
+              SizeMode Fill
+              FillWeight 0.5
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuBack"
+               m_sLabel "Cancel"
+              }
+             }
+             {
+              HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+               Prefab "{5DB89B776AA9CEFF}"
+               {
+                HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+                 Prefab "{5D8A71797D491473}"
+                 Slot LayoutSlot "{5DB89B74C13DF965}" {
+                 }
+                }
+               }
+              }
+             }
+            }
+            ButtonWidgetClass "{645E117416F137C4}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+             Name "BuyButton"
+             Slot LayoutSlot "{630B7CD6273AC048}" {
+              HorizontalAlign 2
+              SizeMode Fill
+              FillWeight 0.5
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuSelectHold"
+               m_sLabel "Buy Upgrade"
+              }
+             }
+             {
+              HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+               Prefab "{5DB89B776AA9CEFF}"
+               {
+                HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+                 Prefab "{5D8A71797D491473}"
+                 Slot LayoutSlot "{5DB89B74C13DF965}" {
+                  Padding 0 -10 -10 -10
+                 }
+                }
+                RichTextWidgetClass "{5DB89B776317E2A7}" {
+                 Prefab "{5DB89B776317E2A7}"
+                 Slot LayoutSlot "{5DB89B776317E281}" {
+                  HorizontalAlign 0
+                  SizeMode Fill
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+} 

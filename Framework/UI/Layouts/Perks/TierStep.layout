@@ -1,0 +1,47 @@
+SizeLayoutWidgetClass {
+ Name "tierStepSize"
+ Slot LayoutSlot {
+  VerticalAlign 1
+  Padding 4 0 4 0
+ }
+ AllowWidthOverride 1
+ WidthOverride 64
+ AllowHeightOverride 1
+ HeightOverride 36
+ {
+  OverlayWidgetClass {
+   Name "tierStep"
+   Slot AlignableSlot {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   {
+    ImageWidgetClass {
+     Name "tierStepBg"
+     Slot OverlayWidgetSlot {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     Color 1 1 1 1
+     Texture "{659EF92B99D3D20C}UI/Textures/SkillsPerks/sp_tier.edds"
+     Image ""
+     Size 1 1
+    }
+    TextWidgetClass {
+     Name "tierStepRoman"
+     Slot OverlayWidgetSlot {
+      HorizontalAlign 1
+      VerticalAlign 1
+     }
+     Color 0.3231 0.3231 0.3813 1
+     Text "I"
+     "Font Size" 16
+     "Min Font Size" 16
+     FontProperties FontProperties {
+      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+     }
+    }
+   }
+  }
+ }
+}

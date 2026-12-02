@@ -1,0 +1,160 @@
+ButtonWidgetClass {
+ Name "ListBoxElement"
+ Slot AlignableSlot "{554ADB1D2D5974C0}" {
+  HorizontalAlign 3
+ }
+ components {
+  SCR_ListBoxElementComponent "{56CB58E7628E6533}" : "{2D2F81F501855B34}Configs/UI/ListBoxElement_ModularButtonComponent.conf" {
+   m_aEffects {
+    SCR_ButtonEffectColor "{653133D77A9A27A0}" {
+     m_eEvents 6144
+     m_sWidgetName "Image0"
+     m_cDefault 0.0452 0.0452 0.0452 1
+     m_cHovered 0.1 0.1 0.1 1
+     m_cActivated 0.1 0.1 0.1 1
+     m_cActivatedHovered 0.1 0.1 0.1 1
+     m_cDisabled 0.1 0.1 0.1 1
+     m_cDisabledActivated 0.1 0.1 0.1 1
+     m_cClicked 0.1 0.1 0.1 1
+     m_cFocusGained 0.2 0.2 0.2 1
+     m_cFocusLost 0.0452 0.0452 0.0452 1
+     m_cToggledOn 0.15 0.15 0.15 1
+     m_cToggledOff 0.0452 0.0452 0.0452 1
+    }
+   }
+  }
+  RL_DrugDealWidget "{65B938C3FB025DCB}" {
+  }
+ }
+ style blank
+ {
+  SizeLayoutWidgetClass "{65B885CBF1CC4274}" {
+   Name "SizeLayout"
+   Slot ButtonWidgetSlot "{5548E6E7E6AEDDC1}" {
+    HorizontalAlign 3
+   }
+   HeightOverride 36
+   {
+    OverlayWidgetClass "{65B885CBF1CC4272}" {
+     Name "Overlay"
+     Slot ButtonWidgetSlot "{5548E6E7F213FB11}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     Clipping False
+     {
+      ImageWidgetClass "{65B885CBF1CC4273}" {
+       Name "Image0"
+       Slot OverlayWidgetSlot "{65494640FF4EAC47}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.0452 0.0452 0.0452 1
+      }
+      HorizontalLayoutWidgetClass "{65B885CBF1CCD816}" {
+       Name "HorizontalLayout0"
+       Slot OverlayWidgetSlot "{654501CC2A7BFBB3}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 5 5 0 5
+       }
+       {
+        TextWidgetClass "{65B8C9B324FEA744}" {
+         Name "status"
+         Slot LayoutSlot "{65B8C9B324FEA6A4}" {
+         }
+         Color 0.5029 0.5029 0.5029 1
+         Text "Pending"
+         "Font Size" 16
+         "Min Font Size" 16
+         "Horizontal Alignment" Center
+         "Vertical Alignment" Center
+        }
+        TextWidgetClass "{65B8C9B33C5AF692}" {
+         Name "spacer1"
+         Slot LayoutSlot "{65B8C9B33C5AF6F0}" {
+         }
+         Text " | "
+         "Font Size" 16
+         "Min Font Size" 16
+         "Horizontal Alignment" Center
+         "Vertical Alignment" Center
+        }
+        TextWidgetClass "{65B8C9B30A8F8175}" {
+         Name "clientName"
+         Slot LayoutSlot "{65B8C9B324FEA6A4}" {
+         }
+         Text "Name"
+         "Font Size" 16
+         "Min Font Size" 16
+         "Horizontal Alignment" Center
+         "Vertical Alignment" Center
+        }
+        TextWidgetClass "{65B8C9B313143CA4}" {
+         Name "spacer2"
+         Slot LayoutSlot "{65B8C9B33C5AF6F0}" {
+         }
+         Text " | "
+         "Font Size" 16
+         "Min Font Size" 16
+         "Horizontal Alignment" Center
+         "Vertical Alignment" Center
+        }
+        TextWidgetClass "{65B8C9B2E64E2BB7}" {
+         Name "quantity"
+         Slot LayoutSlot "{65B8C9B324FEA6A4}" {
+         }
+         Text "4"
+         "Font Size" 16
+         "Min Font Size" 16
+         "Horizontal Alignment" Center
+         "Vertical Alignment" Center
+        }
+        TextWidgetClass "{65B8C9B29E6693F9}" {
+         Name "spacerQuantity"
+         Slot LayoutSlot "{65B8C9B33C5AF6F0}" {
+         }
+         Text "x "
+         "Font Size" 16
+         "Min Font Size" 16
+         "Horizontal Alignment" Center
+         "Vertical Alignment" Center
+        }
+        TextWidgetClass "{65B8C9B311C98993}" {
+         Name "drugName"
+         Slot LayoutSlot "{65B8C9B324FEA6A4}" {
+         }
+         Text "Cocaine"
+         "Font Size" 16
+         "Min Font Size" 16
+         "Horizontal Alignment" Center
+         "Vertical Alignment" Center
+        }
+        TextWidgetClass "{65B8C9B2FE350798}" {
+         Name "spacer4"
+         Slot LayoutSlot "{65B8C9B33C5AF6F0}" {
+         }
+         Text " | "
+         "Font Size" 16
+         "Min Font Size" 16
+         "Horizontal Alignment" Center
+         "Vertical Alignment" Center
+        }
+        TextWidgetClass "{65B8C9B2C0D877CC}" {
+         Name "timeRemaining"
+         Slot LayoutSlot "{65B8C9B324FEA6A4}" {
+         }
+         Text "0"
+         "Font Size" 16
+         "Min Font Size" 16
+         "Horizontal Alignment" Center
+         "Vertical Alignment" Center
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

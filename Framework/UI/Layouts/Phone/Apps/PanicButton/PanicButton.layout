@@ -1,0 +1,119 @@
+OverlayWidgetClass {
+ Name "rootFrame"
+ Slot OverlayWidgetSlot "{5A62E39F1F2DEDD2}" {
+  HorizontalAlign 3
+  VerticalAlign 3
+ }
+ components {
+  RL_PanicButtonWidget "{686B3391FAF60010}" {
+  }
+ }
+ {
+  VerticalLayoutWidgetClass "{65B6D62EDBB4D1D7}" {
+   Name "MainLayout"
+   Slot OverlayWidgetSlot "{5A62E39A8AF166D9}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+    Padding 15 15 15 15
+   }
+   {
+    VerticalLayoutWidgetClass "{65B6D62EDBB4D1E9}" {
+     Name "BodyLayout"
+     Slot LayoutSlot "{5EF2A2D8FAAC01C7}" {
+      SizeMode Fill
+     }
+     {
+      HorizontalLayoutWidgetClass "{65BAB622A92B9FB6}" {
+       Name "titleLayout0"
+       Slot LayoutSlot "{630B139F2B065AD8}" {
+        HorizontalAlign 1
+        VerticalAlign 0
+        Padding 0 0 0 20
+        FillWeight 1
+       }
+       Clipping False
+       {
+        TextWidgetClass "{65BAB622A92B9FB3}" {
+         Name "titleText"
+         Slot LayoutSlot "{630B13897563F465}" {
+          HorizontalAlign 1
+          Padding 0 0 0 10
+          FillWeight 0.4
+         }
+         Clipping False
+         Text "PANIC BUTTON"
+         "Font Size" 32
+         "Min Font Size" 32
+         "Vertical Alignment" Center
+         "Horizontal Alignment" Center
+         FontProperties FontProperties "{630B139C98288C50}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+       }
+      }
+      OverlayWidgetClass "{65B6D62EDBB4E32B}" {
+       Name "ButtonContainer"
+       Slot LayoutSlot "{630B139F39A3721F}" {
+        HorizontalAlign 1
+        VerticalAlign 1
+        SizeMode Fill
+       }
+       {
+        ButtonWidgetClass "{65B6D62E6555C186}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+         Name "PanicButton"
+         Slot OverlayWidgetSlot "{65B6D62E6555C1E0}" {
+          HorizontalAlign 1
+          VerticalAlign 1
+         }
+         Size 200 120
+         components {
+          SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+           m_sActionName "MenuSelectHold"
+           m_sLabel "PANIC"
+          }
+         }
+         {
+          HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+           Prefab "{5DB89B776AA9CEFF}"
+           {
+            HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+             Prefab "{5D8A71797D491473}"
+             Slot LayoutSlot "{5DB89B74C13DF965}" {
+              Padding 0 -10 -10 -10
+             }
+            }
+            RichTextWidgetClass "{5DB89B776317E2A7}" {
+             Prefab "{5DB89B776317E2A7}"
+             Slot LayoutSlot "{5DB89B776317E281}" {
+              HorizontalAlign 1
+              SizeMode Fill
+             }
+             "Font Size" 24
+             "Min Font Size" 24
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+      TextWidgetClass "{65B6D62EDBB4E32C}" {
+       Name "WarningText"
+       Slot LayoutSlot "{65B6D62EDBB4E32D}" {
+        HorizontalAlign 1
+        Padding 0 20 0 0
+       }
+       Color 0.8 0.3 0.3 1
+       Text "Press to alert all officers you are in distress."
+       "Font Size" 14
+       "Min Font Size" 14
+       "Horizontal Alignment" Center
+       Wrap 1
+      }
+     }
+    }
+   }
+  }
+ }
+}

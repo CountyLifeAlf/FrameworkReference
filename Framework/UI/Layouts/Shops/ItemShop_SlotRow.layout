@@ -1,0 +1,50 @@
+VerticalLayoutWidgetClass {
+ Name "SlotRowRoot"
+ {
+  TextWidgetClass "{A1945135A79B53F8}" {
+   Name "SlotLabel"
+   Slot LayoutSlot "{F71BEAFDCED0DAA2}" {
+    Padding 0 0 0 4
+   }
+   Color 0.3419 0.3763 0.4342 0.95
+   Text "OPTICS"
+   "Font Size" 10
+   "Min Font Size" 10
+   FontProperties FontProperties "{4DEF10DC41D83709}" {
+    Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+   }
+  }
+  SizeLayoutWidgetClass "{D5823353A1992611}" {
+   Name "SlotComboSize"
+   Slot LayoutSlot "{A07A3C359B724E2D}" {
+    HorizontalAlign 3
+    Padding 0 0 0 12
+   }
+   AllowHeightOverride 1
+   HeightOverride 40
+   {
+              ButtonWidgetClass "{F204115D41A59B9F}" : "{4B5AE6E64037FFB4}UI/layouts/WidgetLibrary/ComboBox/WLib_ComboBox.layout" {
+               Name "SlotCombo"
+               Slot AlignableSlot "{0D80E9AD6D0974F8}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               components {
+                SCR_ComboBoxComponent "{546B1D464BC32853}" {
+                 m_bUseLabel 0
+                 m_fSizeWithoutLabel 100
+                 m_BackgroundDefault 0 0 0 1
+                }
+                SCR_ModularButtonComponent "{A760A67731D4D1D7}" {
+                 m_aEffects {
+                  SCR_ButtonEffectColor "{6415C7CDE6B1A257}" : "{E2EDEE30988DF7D9}Configs/WLib/ModularButtonEffects/ModularButtonEffect_Color_LineHighlight.conf" {
+                   m_cFocusGained 0.9131 0.3813 0.0168 1
+                  }
+                 }
+                }
+               }
+              }
+   }
+  }
+ }
+}

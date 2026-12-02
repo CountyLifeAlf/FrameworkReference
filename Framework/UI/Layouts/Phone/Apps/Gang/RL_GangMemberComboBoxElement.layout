@@ -1,0 +1,64 @@
+ButtonWidgetClass "{654501CC748003C9}" {
+ Name "Button"
+ Slot AlignableSlot "{554ADB1D2D5974C0}" {
+  HorizontalAlign 3
+ }
+ components {
+  SCR_ButtonTextComponent "{5548F0143AE99095}" {
+   m_sSoundClicked ""
+   m_fAnimationTime 0.2
+   m_bMouseOverToFocus 1
+   m_bCanBeToggled 1
+   m_bUseColorization 0
+   m_BackgroundDefault 0 0 0 0.784
+   m_BackgroundHovered 0.761 0.386 0.08 1
+   m_BackgroundSelected 0 0 0 0.784
+   m_BackgroundSelectedHovered 0.761 0.386 0.08 1
+   m_BackgroundClicked 0.761 0.386 0.08 1
+   m_bShowBorderOnFocus 0
+   m_sText "Button"
+   m_bUseTextColorization 1
+  }
+  SCR_ModularButtonComponent "{5E5AF592363A7044}" {
+   m_aEffects {
+    SCR_ButtonEffectColor "{5E5AF5925B1F75F1}" : "{E2EDEE30988DF7D9}Configs/WLib/ModularButtonEffects/ModularButtonEffect_Color_LineHighlight.conf" {
+    }
+   }
+  }
+ }
+ style blank
+ {
+  SizeLayoutWidgetClass "{654501CC748003CB}" {
+   Name "SizeLayout"
+   Slot ButtonWidgetSlot "{5548E6E7E6AEDDC1}" {
+    HorizontalAlign 3
+   }
+   {
+    OverlayWidgetClass "{654501CC748003CE}" {
+     Name "Overlay"
+     Slot ButtonWidgetSlot "{5548E6E7F213FB11}" {
+      HorizontalAlign 3
+     }
+     {
+      ImageWidgetClass "{654501CC748003C1}" : "{E679D416053194D7}UI/layouts/WidgetLibrary/BaseElements/WLib_LineHighlight.layout" {
+       Name "LineHighlight"
+       Slot OverlayWidgetSlot "{5DB8C57A14F7A8AF}" {
+       }
+       Mask "{4B3647E0194A40F6}UI/Textures/Common/GradientTexture_Dither_1024x64.edds"
+       Progress 0.465
+      }
+      TextWidgetClass "{654501CC74801BBD}" : "{E64DA8292CD7DBDD}UI/layouts/WidgetLibrary/TextWidgets/Text_InteractiveSmall.layout" {
+       Name "Text"
+       Slot OverlayWidgetSlot "{5548F014E72FB9F6}" {
+        HorizontalAlign 0
+        Padding 10 8 10 8
+       }
+       "Font Size" 16
+       "Min Font Size" 14
+      }
+     }
+    }
+   }
+  }
+ }
+}

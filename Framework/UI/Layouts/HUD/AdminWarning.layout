@@ -1,0 +1,145 @@
+FrameWidgetClass {
+ Name "AdminWarning"
+ {
+  SizeLayoutWidgetClass "{65DC95D55927271D}" {
+   Name "SizeLayout0"
+   Slot FrameWidgetSlot "{5A616DD956855E86}" {
+    Anchor 0.5 0.5 0.5 0.5
+    PositionX -190
+    OffsetLeft -190
+    OffsetTop 0
+    SizeX 0
+    OffsetRight 190
+    SizeY 0
+    OffsetBottom 0
+    SizeToContent 1
+   }
+   AllowWidthOverride 1
+   WidthOverride 450
+   HeightOverride 240
+   MinDesiredWidth 240
+   AllowMinDesiredHeight 1
+   MinDesiredHeight 120
+   MaxDesiredWidth 500
+   MaxDesiredHeight 200
+   {
+    OverlayWidgetClass "{65DC95D55927271C}" {
+     Name "Overlay0"
+     Slot AlignableSlot "{6467035747E0A17D}" {
+      HorizontalAlign 3
+      VerticalAlign 2
+      Padding 0 10 0 0
+     }
+     {
+      ImageWidgetClass "{65DC95D55927271B}" {
+       Name "background"
+       Slot OverlayWidgetSlot "{630B139F46A39514}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.008 0.012 0.016 1
+      }
+      HorizontalLayoutWidgetClass "{65DC95D559272719}" {
+       Name "HorizontalLayout0"
+       Slot OverlayWidgetSlot "{646703417F049E7C}" {
+        HorizontalAlign 3
+        Padding 15 30 40 30
+       }
+       {
+        ImageWidgetClass "{65DC95D559272718}" {
+         Name "icon"
+         Slot LayoutSlot "{646703568F6984BF}" {
+          HorizontalAlign 1
+          VerticalAlign 0
+          Padding 0 0 10 0
+          FillWeight 0.2
+         }
+         Texture "{A396563FE005983C}Assets/UI/narcos.edds"
+         Size 32 32
+        }
+        VerticalLayoutWidgetClass "{65DC95D559272766}" {
+         Name "VerticalLayout0"
+         Slot LayoutSlot "{646703563AC18E18}" {
+          SizeMode Fill
+          FillWeight 1
+         }
+         {
+          TextWidgetClass "{65DC95D559272765}" {
+           Name "title"
+           Slot LayoutSlot "{646703569DEBF97F}" {
+            FillWeight 1
+           }
+           Text "STAFF WARNING"
+           "Font Size" 20
+           "Min Font Size" 20
+           FontProperties FontProperties "{6467035609DA8DAF}" {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+          TextWidgetClass "{65DC95D559288B6A}" {
+           Name "content"
+           Slot LayoutSlot "{646703569DEBF97F}" {
+            Padding 0 5 0 0
+            FillWeight 1
+           }
+           Text "Please join the #waiting-for-support channel in Discord ASAP."
+           "Font Size" 18
+           "Min Font Size" 18
+           Wrap 1
+           FontProperties FontProperties "{64670357E8E43EA2}" {
+            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+           }
+          }
+          TextWidgetClass "{65DC95DACC97FEB9}" {
+           Name "content0"
+           Slot LayoutSlot "{646703569DEBF97F}" {
+            Padding 0 10 0 0
+            FillWeight 1
+           }
+           Text "If you are in an RP situation, wait until after."
+           "Font Size" 18
+           "Min Font Size" 18
+           Wrap 1
+           FontProperties FontProperties "{64670357E8E43EA2}" {
+            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+           }
+          }
+          TextWidgetClass "{65DC95DA29F9407E}" {
+           Name "content2"
+           Slot LayoutSlot "{646703569DEBF97F}" {
+            Padding 0 20 0 0
+            FillWeight 1
+           }
+           Text "https://discord.gg/narcosliferp"
+           "Font Size" 18
+           "Min Font Size" 18
+           Wrap 1
+           FontProperties FontProperties "{64670357E8E43EA2}" {
+            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+           }
+          }
+          TextWidgetClass "{65DC95DA7DFD804D}" {
+           Name "content1"
+           Slot LayoutSlot "{646703569DEBF97F}" {
+            Padding 0 20 0 0
+            FillWeight 1
+           }
+           Color 0.502 0 0 1
+           Text "Failure to do so will result in bans."
+           "Font Size" 18
+           "Min Font Size" 18
+           Wrap 1
+           FontProperties FontProperties "{64670357E8E43EA2}" {
+            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

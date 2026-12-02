@@ -1,0 +1,21 @@
+OverlayWidgetClass : "{C001D00DCAFE0000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton.layout" {
+ {
+  ImageWidgetClass "{C001D00DCAFE0010}" {
+   Prefab "{C001D00DCAFE0010}"
+   Color 0.30 0.28 0.50 1
+  }
+  ImageWidgetClass "{C001D00DCAFE0012}" {
+   Prefab "{C001D00DCAFE0012}"
+   Color 0.40 0.38 0.60 1
+  }
+  ButtonWidgetClass "{C001D00DCAFE0020}" {
+   Prefab "{C001D00DCAFE0020}"
+   components {
+    SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+     m_ActionDefault 0.13 0.11 0.28 0.45
+     m_ActionHovered 0.18 0.16 0.33 0.55
+    }
+   }
+  }
+ }
+}

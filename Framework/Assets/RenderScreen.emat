@@ -1,0 +1,10 @@
+MatCommon {
+ Cull none
+ CastShadow 0
+ ReceiveShadow 0
+ OccludeRain 0
+ OccludeWetness 0
+ CrossFade 0
+ AlbedoMap "$rendertarget"
+ DisablePrexposure 1
+}

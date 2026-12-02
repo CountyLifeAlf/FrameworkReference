@@ -1,0 +1,41 @@
+OverlayWidgetClass {
+ Name "TreeView"
+ Slot FrameWidgetSlot "{6B280AEA8D53AF98}" {
+  HorizontalAlign 3
+  VerticalAlign 3
+ }
+ components {
+  RL_TreeViewComponent "{6B277920D628C02B}" {
+   m_sListContainerName "TreeList"
+  }
+ }
+ {
+  ImageWidgetClass "{6B277922FA360AB9}" {
+   Name "TreeBackground"
+   Slot OverlayWidgetSlot "{6B277922FA360A99}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   Color 0.015 0.015 0.015 0.95
+  }
+  ScrollLayoutWidgetClass "{6B280AEE4A967E31}" {
+   Name "ScrollLayout"
+   Slot OverlayWidgetSlot "{6B691148E692437F}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+    Padding 2 2 2 2
+   }
+   Color 0.02 0.02 0.02 1
+   style Small
+   {
+    VerticalLayoutWidgetClass "{6B280AEE4A967E3E}" {
+     Name "TreeList"
+     Slot AlignableSlot "{6B691148E013D9A9}" {
+      HorizontalAlign 3
+      VerticalAlign 0
+     }
+    }
+   }
+  }
+ }
+}

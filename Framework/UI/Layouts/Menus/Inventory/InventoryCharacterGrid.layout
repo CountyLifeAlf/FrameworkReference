@@ -1,0 +1,14 @@
+OverlayWidgetClass {
+ "Ignore Cursor" 1
+ {
+  SizeLayoutWidgetClass "{60F4E3A91E3D8906}" {
+   Prefab "{60F4E3A91E3D8906}"
+   {
+    GridLayoutWidgetClass "{60F4E3A91E3D8918}" {
+     Prefab "{60F4E3A91E3D8918}"
+     "Ignore Cursor" 1
+    }
+   }
+  }
+ }
+}

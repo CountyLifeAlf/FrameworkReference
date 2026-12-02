@@ -1,0 +1,10 @@
+Particle {
+ AlbedoMap "{CA6624B5D9F44D48}Assets/Nightclub/Textures/NARC_ClubGlow_Radial.edds"
+ Ambient 1 1 1 1
+ Emissive 1 1 1 0
+ EmissiveLV 1.05
+ EmissiveAbsoluteLV 0
+ AlphaToEmissiveLV FromAlphaCurves
+ ReceiveShadow 0
+ BlendMode Additive_AlphaModulate
+}

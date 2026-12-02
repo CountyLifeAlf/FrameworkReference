@@ -1,0 +1,52 @@
+EffectDef {
+ Version 2
+ Emitters {
+  EmitterDef fan_rays {
+   ShapeType Sphere
+   ShapeSize 0.12 0.12 0.12
+   Angles 0 0 0
+   LocalTransform 1
+   ConeAngle 8 0 28
+   MaxNum 44
+   BirthRate 192.1
+   BirthRateRND 20.63
+   LodMin 0
+   LodMax 1
+   Material "{CB2E981DC6767BAF}Assets/Nightclub/Materials/M_NARC_ClubBeam.emat"
+   SizeMultiplier 0.05
+   SizeRND 0.083
+   RotMultiplier 0
+   VelAngle 1
+   FlipU Random
+   StretchMultiplier 3
+   StreakFullUV 1
+   BillboardingType LockedAxis
+   Velocity 9.5
+   VelocityRND 0.76
+   AirResistance 0.05
+   AirResistanceRND 0.02
+   GravityMultiply 0
+   Lifetime 0.16
+   LifetimeRND 0.02
+   Color {
+    0 0.05 1.0 0.15 0.5 0.35 1.0 0.25 1 0.02 0.6 0.08
+   }
+   Alpha {
+    0 0
+    0.06 0.6
+    0.7 0.43
+    1 0
+   }
+   Size {
+    0 0.8
+    0.15 1
+    1 0.9
+   }
+   EmittingTime 100
+   Repeat 1
+  }
+ }
+ MinFPS 30
+ LightClipEV -18
+ LightRadius 24
+}

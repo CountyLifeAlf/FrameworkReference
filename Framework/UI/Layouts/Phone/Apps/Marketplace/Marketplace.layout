@@ -1,0 +1,590 @@
+OverlayWidgetClass {
+ Name "rootFrame"
+ Slot OverlayWidgetSlot {
+  HorizontalAlign 3
+  VerticalAlign 3
+ }
+ components {
+  RL_MarketplaceWidget {
+  }
+ }
+ {
+  FrameWidgetClass {
+   Name "marketFrame"
+   Slot OverlayWidgetSlot {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   {
+    ImageWidgetClass {
+     Name "marketBg"
+     Slot FrameWidgetSlot {
+      Anchor 0.0000 0.0000 1.0000 1.0000
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     Color 1 1 1 1
+     Texture "{7504560BA5839924}UI/Textures/Phone/Marketplace/NLR_MarketplaceAppBg.edds"
+     Image ""
+    }
+    HorizontalLayoutWidgetClass {
+     Name "titleRow"
+     Slot FrameWidgetSlot {
+      Anchor 0.0605 0.1898 0.9395 0.2228
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      OverlayWidgetClass {
+       Name "titleIcon"
+       Slot LayoutSlot {
+        VerticalAlign 1
+        Padding 0 0 8 0
+       }
+       {
+        ImageWidgetClass {
+         Name "titleIconBg"
+         Slot OverlayWidgetSlot {
+          HorizontalAlign 1
+          VerticalAlign 1
+         }
+         "Is Visible" 0
+         Image ""
+         Size 26 26
+        }
+        ImageWidgetClass {
+         Name "titleIconGlyph"
+         Slot OverlayWidgetSlot {
+          HorizontalAlign 1
+          VerticalAlign 1
+         }
+         "Is Visible" 0
+         Image ""
+         Size 26 26
+        }
+       }
+      }
+      TextWidgetClass {
+       Name "viewTitle"
+       Slot LayoutSlot {
+        VerticalAlign 1
+        SizeMode Fill
+       }
+       Color 0.871 0.906 0.955 1
+       Text "CATEGORIES"
+       "Font Size" 24
+       "Min Font Size" 16
+       "Vertical Alignment" Center
+       FontProperties FontProperties {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+      TextWidgetClass {
+       Name "viewCount"
+       Slot LayoutSlot {
+        VerticalAlign 1
+       }
+       Color 0.955 0.604 0.061 1
+       Text ""
+       "Font Size" 16
+       "Min Font Size" 12
+       "Horizontal Alignment" Right
+       "Vertical Alignment" Center
+       FontProperties FontProperties {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+     }
+    }
+    ImageWidgetClass {
+     Name "accentLine"
+     Slot FrameWidgetSlot {
+      Anchor 0.0605 0.2262 0.9395 0.2278
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     Color 0.955 0.604 0.061 1
+    }
+    FrameWidgetClass {
+     Name "homeView"
+     Slot FrameWidgetSlot {
+      Anchor 0.0547 0.2380 0.9453 0.8780
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      ScrollLayoutWidgetClass {
+       Name "homeScroll"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.0000 1.0000 1.0000
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       components {
+        SCR_GamepadScrollComponent {
+        }
+       }
+       {
+        VerticalLayoutWidgetClass {
+         Name "homeList"
+         Slot AlignableSlot {
+          HorizontalAlign 3
+          VerticalAlign 0
+          Padding 0 0 4 0
+         }
+         {
+          HorizontalLayoutWidgetClass {
+           Name "tileRow0"
+           Slot LayoutSlot {
+            HorizontalAlign 3
+           }
+          }
+          HorizontalLayoutWidgetClass {
+           Name "tileRow1"
+           Slot LayoutSlot {
+            HorizontalAlign 3
+           }
+          }
+          HorizontalLayoutWidgetClass {
+           Name "tileRow2"
+           Slot LayoutSlot {
+            HorizontalAlign 3
+           }
+          }
+          HorizontalLayoutWidgetClass {
+           Name "tileRow3"
+           Slot LayoutSlot {
+            HorizontalAlign 3
+           }
+          }
+          HorizontalLayoutWidgetClass {
+           Name "tileRow4"
+           Slot LayoutSlot {
+            HorizontalAlign 3
+           }
+          }
+          HorizontalLayoutWidgetClass {
+           Name "tileRowMine"
+           Slot LayoutSlot {
+            HorizontalAlign 3
+            Padding 0 4 0 0
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+    FrameWidgetClass {
+     Name "listView"
+     Slot FrameWidgetSlot {
+      Anchor 0.0547 0.2380 0.9453 0.8780
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     "Is Visible" 0
+     {
+      ScrollLayoutWidgetClass {
+       Name "listScroll"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.0000 1.0000 1.0000
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       components {
+        SCR_GamepadScrollComponent {
+        }
+       }
+       {
+        VerticalLayoutWidgetClass {
+         Name "listLayout"
+         Slot AlignableSlot {
+          HorizontalAlign 3
+          VerticalAlign 0
+          Padding 0 0 4 0
+         }
+        }
+       }
+      }
+      TextWidgetClass {
+       Name "listStatus"
+       Slot FrameWidgetSlot {
+        Anchor 0.0400 0.0400 0.9600 0.2400
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       Color 0.305 0.392 0.552 1
+       Text "Loading listings..."
+       "Font Size" 18
+       "Min Font Size" 14
+       "Horizontal Alignment" Center
+       "Vertical Alignment" Center
+       Wrap 1
+       FontProperties FontProperties {
+        Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+       }
+      }
+     }
+    }
+    FrameWidgetClass {
+     Name "composeView"
+     Slot FrameWidgetSlot {
+      Anchor 0.0547 0.2380 0.9453 0.8780
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     "Is Visible" 0
+     {
+      ImageWidgetClass {
+       Name "composeIconBg"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.0050 0.0750 0.0620
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       Image ""
+      }
+      ImageWidgetClass {
+       Name "composeIconGlyph"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.0050 0.0750 0.0620
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       Image ""
+      }
+      TextWidgetClass {
+       Name "composeHeading"
+       Slot FrameWidgetSlot {
+        Anchor 0.0950 0.0000 1.0000 0.0360
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       Text "Posting in"
+       "Font Size" 18
+       "Min Font Size" 13
+       "Vertical Alignment" Center
+       FontProperties FontProperties {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+      TextWidgetClass {
+       Name "composeSub"
+       Slot FrameWidgetSlot {
+        Anchor 0.0950 0.0360 1.0000 0.0660
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       Color 0.305 0.392 0.552 1
+       Text ""
+       "Font Size" 13
+       "Min Font Size" 11
+       "Vertical Alignment" Center
+       FontProperties FontProperties {
+        Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+       }
+      }
+      TextWidgetClass {
+       Name "labelTitle"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.0850 1.0000 0.1150
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       Color 0.402 0.479 0.617 1
+       Text "TITLE"
+       "Font Size" 13
+       "Min Font Size" 11
+       "Vertical Alignment" Center
+       FontProperties FontProperties {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+      ButtonWidgetClass : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+       Name "TitleBox"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.1180 1.0000 0.1950
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       components {
+        SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+         m_bUseLabel 0
+         m_bShowInvalidInputWarning 0
+        }
+       }
+      }
+      TextWidgetClass {
+       Name "labelDescription"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.2150 1.0000 0.2450
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       Color 0.402 0.479 0.617 1
+       Text "DESCRIPTION"
+       "Font Size" 13
+       "Min Font Size" 11
+       "Vertical Alignment" Center
+       FontProperties FontProperties {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+      ButtonWidgetClass : "{97C4F8AF11039BCF}UI/layouts/WidgetLibrary/EditBox/WLib_EditBoxMultiline.layout" {
+       Name "DescriptionBox"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.2480 1.0000 0.4300
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       components {
+        SCR_EditBoxComponent "{59BA916B7193FCE6}" {
+         m_bUseLabel 0
+         m_bShowInvalidInputWarning 0
+        }
+       }
+      }
+      TextWidgetClass {
+       Name "labelLocation"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.4500 1.0000 0.4800
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       Color 0.402 0.479 0.617 1
+       Text "GENERAL LOCATION"
+       "Font Size" 13
+       "Min Font Size" 11
+       "Vertical Alignment" Center
+       FontProperties FontProperties {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+      ButtonWidgetClass : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+       Name "LocationBox"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.4830 1.0000 0.5600
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       components {
+        SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+         m_bUseLabel 0
+         m_bShowInvalidInputWarning 0
+        }
+       }
+      }
+      TextWidgetClass {
+       Name "labelPrice"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.5800 1.0000 0.6100
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       Color 0.402 0.479 0.617 1
+       Text "PRICE ($, OPTIONAL)"
+       "Font Size" 13
+       "Min Font Size" 11
+       "Vertical Alignment" Center
+       FontProperties FontProperties {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+      ButtonWidgetClass : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+       Name "PriceBox"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.6130 1.0000 0.6900
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       components {
+        SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+         m_bUseLabel 0
+         m_bShowInvalidInputWarning 0
+        }
+       }
+      }
+      TextWidgetClass {
+       Name "composeStatus"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.7150 1.0000 0.8000
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       Text ""
+       "Font Size" 15
+       "Min Font Size" 12
+       "Horizontal Alignment" Center
+       "Vertical Alignment" Center
+       Wrap 1
+       FontProperties FontProperties {
+        Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+       }
+      }
+     }
+    }
+    TextWidgetClass {
+     Name "noticeText"
+     Slot FrameWidgetSlot {
+      Anchor 0.0605 0.8810 0.9395 0.9100
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     "Is Visible" 0
+     Text ""
+     "Font Size" 15
+     "Min Font Size" 11
+     "Horizontal Alignment" Center
+     "Vertical Alignment" Center
+     FontProperties FontProperties {
+      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+     }
+    }
+    HorizontalLayoutWidgetClass {
+     Name "footer"
+     Slot FrameWidgetSlot {
+      Anchor 0.0600 0.9180 0.9400 0.9730
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      ButtonWidgetClass : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+       Name "SelectHint"
+       Slot LayoutSlot {
+        VerticalAlign 1
+        Padding 0 0 10 0
+       }
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuSelect"
+         m_sLabel "Open"
+         m_iHeightInPixel 22
+        }
+       }
+      }
+      ButtonWidgetClass : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+       Name "NewButton"
+       Slot LayoutSlot {
+        VerticalAlign 1
+        Padding 0 0 10 0
+       }
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuFavourite"
+         m_sLabel "New post"
+         m_iHeightInPixel 22
+        }
+       }
+      }
+      ButtonWidgetClass : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+       Name "PostButton"
+       Slot LayoutSlot {
+        VerticalAlign 1
+        Padding 0 0 10 0
+       }
+       "Is Visible" 0
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuFavourite"
+         m_sLabel "Post"
+         m_iHeightInPixel 22
+        }
+       }
+      }
+      ButtonWidgetClass : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+       Name "RefreshButton"
+       Slot LayoutSlot {
+        VerticalAlign 1
+        Padding 0 0 10 0
+       }
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuRefresh"
+         m_sLabel "Refresh"
+         m_iHeightInPixel 22
+        }
+       }
+      }
+      ButtonWidgetClass : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+       Name "DeleteButton"
+       Slot LayoutSlot {
+        VerticalAlign 1
+        Padding 0 0 10 0
+       }
+       "Is Visible" 0
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuDelete"
+         m_sLabel "Delete"
+         m_iHeightInPixel 22
+        }
+       }
+      }
+      ButtonWidgetClass : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+       Name "BackHint"
+       Slot LayoutSlot {
+        VerticalAlign 1
+       }
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuTabLeft"
+         m_sLabel "Back"
+         m_iHeightInPixel 22
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

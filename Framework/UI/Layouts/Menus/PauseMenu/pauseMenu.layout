@@ -1,0 +1,49 @@
+FrameWidgetClass {
+ {
+  OverlayWidgetClass "{5DB8B556919FE5F2}" {
+   Prefab "{5DB8B556919FE5F2}"
+   {
+    VerticalLayoutWidgetClass "{5DB8B556919FE5EE}" {
+     Prefab "{5DB8B556919FE5EE}"
+     {
+      VerticalLayoutWidgetClass "{91AA000000080020}" {
+       Name "NarcosBranding"
+       Slot LayoutSlot "{91AA000000080021}" {
+        HorizontalAlign 0
+        VerticalAlign 1
+        Padding 48 40 0 16
+       }
+       {
+        ImageWidgetClass "{91AA000000080010}" {
+         Name "NarcosBrandingIcon"
+         Slot LayoutSlot "{91AA000000080012}" {
+          HorizontalAlign 0
+          VerticalAlign 1
+         }
+         Texture "{A396563FE005983C}Assets/UI/narcos.edds"
+         Image ""
+         Size 110 110
+        }
+        TextWidgetClass "{91AA000000080001}" {
+         Name "NarcosBrandingText"
+         Slot LayoutSlot "{91AA000000080003}" {
+          HorizontalAlign 0
+          VerticalAlign 1
+          Padding 0 8 0 0
+         }
+         Text "NARCOS LIFE"
+         Color 1 1 1 1
+         "Font Size" 28
+         "Min Font Size" 28
+         FontProperties FontProperties "{91AA000000080004}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,65 @@
+ButtonWidgetClass {
+ Name "ListBoxElement"
+ Slot AlignableSlot "{554ADB1D2D5974C0}" {
+  HorizontalAlign 3
+  Padding 0 0 0 5
+ }
+ components {
+  RL_ItemShopListBoxElementComponent "{56CB58E7628E6533}" : "{2D2F81F501855B34}Configs/UI/ListBoxElement_ModularButtonComponent.conf" {
+   m_aEffects {
+    SCR_ButtonEffectColor "{56CB3D5CE25CF07B}" {
+     m_cToggledOn 0.45 0.4 0.85 1
+    }
+   }
+  }
+ }
+ style blank
+ {
+  SizeLayoutWidgetClass "{64A108B98958995A}" {
+   Name "SizeLayout"
+   Slot ButtonWidgetSlot "{5548E6E7E6AEDDC1}" {
+    HorizontalAlign 3
+   }
+   AllowHeightOverride 1
+   HeightOverride 40
+   {
+    OverlayWidgetClass "{64A108B989589944}" {
+     Name "Overlay"
+     Slot ButtonWidgetSlot "{5548E6E7F213FB11}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     Clipping False
+     {
+      ImageWidgetClass "{64A108BD70326718}" {
+       Name "Border"
+       Slot OverlayWidgetSlot "{64A1089B767DD993}" {
+        HorizontalAlign 3
+        VerticalAlign 2
+       }
+       Color 0.45 0.4 0.85 1
+       Tiling None
+       Mask "{099C73E0F66A5F28}UI/Textures/Common/gradientTexture_Dither_down_512.edds"
+       "Transition width" 0.83
+       Progress 0.1
+      }
+      TextWidgetClass "{6598B577B47BC664}" : "{E64DA8292CD7DBDD}UI/layouts/WidgetLibrary/TextWidgets/Text_InteractiveSmall.layout" {
+       Name "Text"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 0
+        VerticalAlign 0
+        Padding 0 0 0 0
+       }
+       "Z Order" 8
+       "Font Size" 32
+       "Min Font Size" 32
+       FontProperties FontProperties "{6598B577B47BC665}" {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,904 @@
+FrameWidgetClass {
+ Name "LegendRoot"
+ Slot FrameWidgetSlot {
+  Anchor 0 0 1 1
+  OffsetLeft 0
+  OffsetTop 0
+  OffsetRight 0
+  OffsetBottom 0
+ }
+ components {
+  RL_MapLegendComponent {
+  }
+ }
+ {
+  OverlayWidgetClass {
+   Name "Panel"
+   Slot FrameWidgetSlot {
+    SizeToContent 1
+   }
+   {
+    VerticalLayoutWidgetClass {
+     Name "PanelBg"
+     Slot OverlayWidgetSlot {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      ImageWidgetClass {
+       Name "PanelBgTop"
+       Slot LayoutSlot {
+        HorizontalAlign 3
+       }
+       Color 1 1 1 1
+       Texture "{E0994E9F4A3D86E0}UI/Textures/MapLegend/legend_panel_top.edds"
+       Image ""
+       Size 1 24
+      }
+      ImageWidgetClass {
+       Name "PanelBgMid"
+       Slot LayoutSlot {
+        HorizontalAlign 3
+        SizeMode Fill
+       }
+       Color 1 1 1 1
+       Texture "{4D178D86B1A0DA1B}UI/Textures/MapLegend/legend_panel_mid.edds"
+       Image ""
+       Size 1 1
+      }
+      ImageWidgetClass {
+       Name "PanelBgBot"
+       Slot LayoutSlot {
+        HorizontalAlign 3
+       }
+       Color 1 1 1 1
+       Texture "{F8F656FF9A50445F}UI/Textures/MapLegend/legend_panel_bot.edds"
+       Image ""
+       Size 1 24
+      }
+     }
+    }
+    SizeLayoutWidgetClass {
+     Name "PanelWidth"
+     Slot OverlayWidgetSlot {
+      HorizontalAlign 0
+      VerticalAlign 0
+     }
+     AllowWidthOverride 1
+     WidthOverride 436
+     {
+      VerticalLayoutWidgetClass {
+       Name "Content"
+       Slot AlignableSlot {
+        HorizontalAlign 3
+        VerticalAlign 0
+       }
+       {
+        HorizontalLayoutWidgetClass {
+         Name "Header"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+          Padding 18 18 18 14
+         }
+         {
+          OverlayWidgetClass {
+           Name "LogoBox"
+           Slot LayoutSlot {
+            VerticalAlign 1
+           }
+           {
+            ImageWidgetClass {
+             Name "LogoTile"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 1
+              VerticalAlign 1
+             }
+             Color 1 1 1 1
+             Texture "{1CCF85940979A841}UI/Textures/MapLegend/legend_tile.edds"
+             Image ""
+             Size 52 52
+            }
+            ImageWidgetClass {
+             Name "Logo"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 1
+              VerticalAlign 1
+             }
+             Color 1 1 1 1
+             Texture "{37F0A4BA999CFF9D}UI/Textures/MapLegend/legend_logo.edds"
+             Image ""
+             Size 36 36
+            }
+           }
+          }
+          VerticalLayoutWidgetClass {
+           Name "Titles"
+           Slot LayoutSlot {
+            VerticalAlign 1
+            SizeMode Fill
+            Padding 13 0 0 0
+           }
+           {
+            RichTextWidgetClass {
+             Name "Brand"
+             Slot LayoutSlot {
+             }
+             Color 0.8070 0.8388 0.8796 1
+             Text "NARCOS LIFE"
+             "Font Size" 13
+             "Min Font Size" 13
+             FontProperties FontProperties {
+              Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+             }
+            }
+            TextWidgetClass {
+             Name "Title"
+             Slot LayoutSlot {
+              Padding 0 3 0 0
+             }
+             Color 1 1 1 1
+             Text "MAP LEGEND"
+             "Font Size" 26
+             "Min Font Size" 26
+             FontProperties FontProperties {
+              Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+             }
+            }
+            TextWidgetClass {
+             Name "Subtitle"
+             Slot LayoutSlot {
+              Padding 0 4 0 0
+             }
+             Color 0.9047 0.6308 0.1590 1
+             Text "FILTER AND FIND PLACES"
+             "Font Size" 12
+             "Min Font Size" 12
+             FontProperties FontProperties {
+              Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+             }
+            }
+           }
+          }
+          ButtonWidgetClass {
+           Name "CenterButton"
+           Slot LayoutSlot {
+            VerticalAlign 1
+            Padding 0 0 8 0
+           }
+           components {
+            RL_MapLegendItemComponent {
+            }
+           }
+           style blank
+           {
+            SizeLayoutWidgetClass {
+             Name "CenterSizer"
+             Slot ButtonWidgetSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             AllowWidthOverride 1
+             WidthOverride 34
+             AllowHeightOverride 1
+             HeightOverride 34
+             {
+              OverlayWidgetClass {
+               Name "CenterContent"
+               Slot AlignableSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               {
+                ImageWidgetClass {
+                 Name "CenterTile"
+                 Slot OverlayWidgetSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 1 1 1 1
+                 Texture "{1CCF85940979A841}UI/Textures/MapLegend/legend_tile.edds"
+                 Image ""
+                }
+                ImageWidgetClass {
+                 Name "CenterIcon"
+                 Slot OverlayWidgetSlot {
+                  HorizontalAlign 1
+                  VerticalAlign 1
+                 }
+                 Color 1 1 1 1
+                 Image ""
+                 Size 22 22
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+          ButtonWidgetClass {
+           Name "HideButton"
+           Slot LayoutSlot {
+            VerticalAlign 1
+           }
+           components {
+            RL_MapLegendItemComponent {
+            }
+           }
+           style blank
+           {
+            SizeLayoutWidgetClass {
+             Name "HideSizer"
+             Slot ButtonWidgetSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             AllowWidthOverride 1
+             WidthOverride 34
+             AllowHeightOverride 1
+             HeightOverride 34
+             {
+              OverlayWidgetClass {
+               Name "HideContent"
+               Slot AlignableSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               {
+                ImageWidgetClass {
+                 Name "HideTile"
+                 Slot OverlayWidgetSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 1 1 1 1
+                 Texture "{1CCF85940979A841}UI/Textures/MapLegend/legend_tile.edds"
+                 Image ""
+                }
+                TextWidgetClass {
+                 Name "HideText"
+                 Slot OverlayWidgetSlot {
+                  HorizontalAlign 1
+                  VerticalAlign 1
+                 }
+                 Color 0.3325 0.3663 0.4287 1
+                 Text "<<"
+                 "Font Size" 16
+                 "Min Font Size" 16
+                 FontProperties FontProperties {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        ImageWidgetClass {
+         Name "Strip"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+         }
+         Color 1 1 1 1
+         Texture "{166E0B91F7651AD8}UI/Textures/Inventory/NLR_InvGradientStrip.edds"
+         Image ""
+         Size 1 2
+        }
+        VerticalLayoutWidgetClass {
+         Name "Body"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+          Padding 16 16 16 0
+         }
+         {
+          ButtonWidgetClass {
+           Name "SearchButton"
+           Slot LayoutSlot {
+            HorizontalAlign 3
+           }
+           components {
+            RL_MapLegendItemComponent {
+            }
+           }
+           style blank
+           {
+            SizeLayoutWidgetClass {
+             Name "SearchSizer"
+             Slot ButtonWidgetSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             AllowHeightOverride 1
+             HeightOverride 46
+             {
+              OverlayWidgetClass {
+               Name "SearchContent"
+               Slot AlignableSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               {
+                ImageWidgetClass {
+                 Name "SearchBg"
+                 Slot OverlayWidgetSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 1 1 1 1
+                 Texture "{E262E00361144D0E}UI/Textures/MapLegend/legend_search.edds"
+                 Image ""
+                }
+                ImageWidgetClass {
+                 Name "SearchFocus"
+                 Slot OverlayWidgetSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 "Is Visible" 0
+                 Color 1 1 1 1
+                 Texture "{64E7A272C4447BFF}UI/Textures/MapLegend/legend_search_focus.edds"
+                 Image ""
+                }
+                HorizontalLayoutWidgetClass {
+                 Name "SearchRow"
+                 Slot OverlayWidgetSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                  Padding 14 0 10 0
+                 }
+                 {
+                  ImageWidgetClass {
+                   Name "SearchIcon"
+                   Slot LayoutSlot {
+                    VerticalAlign 1
+                   }
+                   Color 0.3325 0.3663 0.4287 1
+                   Texture "{2ECA7859B7262D88}UI/Textures/MapLegend/legend_search_icon.edds"
+                   Image ""
+                   Size 19 19
+                  }
+                  EditBoxWidgetClass {
+                   Name "SearchEdit"
+                   Slot LayoutSlot {
+                    VerticalAlign 1
+                    SizeMode Fill
+                    Padding 10 0 6 0
+                   }
+                   Clipping True
+                   Color 1 1 1 1
+                   style blank
+                   "Font Size" 17
+                   "Use placeholder text" 1
+                   "Placeholder text" "Search places: ATM, garage, mine..."
+                   FontProperties FontProperties {
+                    Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+          HorizontalLayoutWidgetClass {
+           Name "Hints"
+           Slot LayoutSlot {
+            HorizontalAlign 3
+            Padding 2 12 0 0
+           }
+           "Is Visible" 0
+           {
+            ButtonWidgetClass : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+             Name "HintSelect"
+             Slot LayoutSlot {
+              VerticalAlign 1
+              Padding 0 0 12 0
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuSelect"
+               m_sLabel "Open"
+               m_iHeightInPixel 28
+              }
+             }
+            }
+            ButtonWidgetClass : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+             Name "HintAlt"
+             Slot LayoutSlot {
+              VerticalAlign 1
+              Padding 0 0 12 0
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuRefresh"
+               m_sLabel "All on/off"
+               m_iHeightInPixel 28
+              }
+             }
+            }
+            ButtonWidgetClass : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+             Name "HintSearch"
+             Slot LayoutSlot {
+              VerticalAlign 1
+              Padding 0 0 12 0
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "RL_MapLegendSearch"
+               m_sLabel "Search"
+               m_iHeightInPixel 28
+              }
+             }
+            }
+            ButtonWidgetClass : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+             Name "HintPlaces"
+             Slot LayoutSlot {
+              VerticalAlign 1
+              Padding 0 0 12 0
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuRight"
+               m_sLabel "Places"
+               m_iHeightInPixel 28
+              }
+             }
+            }
+            ButtonWidgetClass : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+             Name "HintBack"
+             Slot LayoutSlot {
+              VerticalAlign 1
+              Padding 0 0 12 0
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "RL_MapLegendBack"
+               m_sLabel "Map"
+               m_iHeightInPixel 28
+              }
+             }
+            }
+            ButtonWidgetClass : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+             Name "HintFocus"
+             Slot LayoutSlot {
+              VerticalAlign 1
+              Padding 0 0 12 0
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "RL_MapLegendFocus"
+               m_sLabel "Use legend"
+               m_iHeightInPixel 28
+              }
+             }
+            }
+           }
+          }
+          HorizontalLayoutWidgetClass {
+           Name "Summary"
+           Slot LayoutSlot {
+            HorizontalAlign 3
+            Padding 2 15 2 0
+           }
+           {
+            RichTextWidgetClass {
+             Name "SummaryText"
+             Slot LayoutSlot {
+              VerticalAlign 1
+              SizeMode Fill
+             }
+             Color 0.3325 0.3663 0.4287 1
+             Text "SHOWING 0 OF 0 PLACES"
+             "Font Size" 12
+             "Min Font Size" 12
+             FontProperties FontProperties {
+              Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+             }
+            }
+            TextWidgetClass {
+             Name "SavedText"
+             Slot LayoutSlot {
+              VerticalAlign 1
+             }
+             Color 0.3325 0.3663 0.4287 1
+             Text "SAVED"
+             "Font Size" 12
+             "Min Font Size" 12
+             FontProperties FontProperties {
+              Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+             }
+            }
+           }
+          }
+          SizeLayoutWidgetClass {
+           Name "BarSizer"
+           Slot LayoutSlot {
+            HorizontalAlign 3
+            Padding 2 10 2 12
+           }
+           AllowHeightOverride 1
+           HeightOverride 4
+           {
+            OverlayWidgetClass {
+             Name "Bar"
+             Slot AlignableSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              ImageWidgetClass {
+               Name "BarBg"
+               Slot OverlayWidgetSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 0.0103 0.0103 0.0137 1
+               Image ""
+              }
+              HorizontalLayoutWidgetClass {
+               Name "BarRow"
+               Slot OverlayWidgetSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               {
+                ImageWidgetClass {
+                 Name "BarFill"
+                 Slot LayoutSlot {
+                  VerticalAlign 3
+                  SizeMode Fill
+                  FillWeight 1
+                 }
+                 Color 1 1 1 1
+                 Texture "{166E0B91F7651AD8}UI/Textures/Inventory/NLR_InvGradientStrip.edds"
+                 Image ""
+                 Size 1 4
+                }
+                ImageWidgetClass {
+                 Name "BarRest"
+                 Slot LayoutSlot {
+                  VerticalAlign 3
+                  SizeMode Fill
+                  FillWeight 1
+                 }
+                 Color 0 0 0 0
+                 Image ""
+                 Size 1 4
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+          SizeLayoutWidgetClass {
+           Name "ListSizer"
+           Slot LayoutSlot {
+            HorizontalAlign 3
+           }
+           AllowHeightOverride 1
+           HeightOverride 300
+           {
+            ScrollLayoutWidgetClass {
+             Name "ListScroll"
+             Slot AlignableSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              VerticalLayoutWidgetClass {
+               Name "ListContent"
+               Slot AlignableSlot {
+                HorizontalAlign 3
+                VerticalAlign 0
+                Padding 0 0 4 0
+               }
+               {
+                VerticalLayoutWidgetClass {
+                 Name "GroupList"
+                 Slot LayoutSlot {
+                  HorizontalAlign 3
+                 }
+                }
+                VerticalLayoutWidgetClass {
+                 Name "ResultList"
+                 Slot LayoutSlot {
+                  HorizontalAlign 3
+                 }
+                }
+                HorizontalLayoutWidgetClass {
+                 Name "ResultFoot"
+                 Slot LayoutSlot {
+                  HorizontalAlign 3
+                  Padding 10 8 10 4
+                 }
+                 "Is Visible" 0
+                 {
+                  ImageWidgetClass {
+                   Name "ResultFootEye"
+                   Slot LayoutSlot {
+                    VerticalAlign 1
+                    Padding 0 0 8 0
+                   }
+                   Color 0.3325 0.3663 0.4287 1
+                   Texture "{913EF121BAAA1A26}UI/Textures/MapLegend/legend_eye_off.edds"
+                   Image ""
+                   Size 16 16
+                  }
+                  TextWidgetClass {
+                   Name "ResultFootText"
+                   Slot LayoutSlot {
+                    VerticalAlign 1
+                    SizeMode Fill
+                   }
+                   Color 0.3325 0.3663 0.4287 1
+                   Text ""
+                   "Font Size" 13
+                   "Min Font Size" 13
+                   FontProperties FontProperties {
+                    Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        VerticalLayoutWidgetClass {
+         Name "Footer"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+          Padding 16 12 16 16
+         }
+         {
+          ImageWidgetClass {
+           Name "FooterLine"
+           Slot LayoutSlot {
+            HorizontalAlign 3
+           }
+           Color 1.0000 1.0000 1.0000 0.06
+           Image ""
+           Size 1 1
+          }
+          ButtonWidgetClass {
+           Name "ResetButton"
+           Slot LayoutSlot {
+            HorizontalAlign 3
+            Padding 0 12 0 0
+           }
+           components {
+            RL_MapLegendItemComponent {
+            }
+           }
+           style blank
+           {
+            SizeLayoutWidgetClass {
+             Name "ResetSizer"
+             Slot ButtonWidgetSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             AllowHeightOverride 1
+             HeightOverride 44
+             {
+              OverlayWidgetClass {
+               Name "ResetContent"
+               Slot AlignableSlot {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               {
+                ImageWidgetClass {
+                 Name "ResetBg"
+                 Slot OverlayWidgetSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 1 1 1 1
+                 Texture "{421DE6DDF2F1A99A}UI/Textures/MapLegend/legend_reset.edds"
+                 Image ""
+                }
+                ImageWidgetClass {
+                 Name "ResetFocus"
+                 Slot OverlayWidgetSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 "Is Visible" 0
+                 Color 1 1 1 1
+                 Texture "{1D275F9EEA52DAFC}UI/Textures/MapLegend/legend_reset_focus.edds"
+                 Image ""
+                }
+                HorizontalLayoutWidgetClass {
+                 Name "ResetRow"
+                 Slot OverlayWidgetSlot {
+                  HorizontalAlign 1
+                  VerticalAlign 1
+                 }
+                 {
+                  TextWidgetClass {
+                   Name "ResetText"
+                   Slot LayoutSlot {
+                    VerticalAlign 1
+                   }
+                   Color 0.8070 0.8388 0.8796 1
+                   Text "RESET ALL FILTERS"
+                   "Font Size" 14
+                   "Min Font Size" 14
+                   FontProperties FontProperties {
+                    Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                   }
+                  }
+                  ButtonWidgetClass : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+                   Name "ResetHoldHint"
+                   Slot LayoutSlot {
+                    VerticalAlign 1
+                    Padding 10 0 0 0
+                   }
+                   components {
+                    SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+                     m_sActionName "MenuSelectHold"
+                     m_sLabel "Hold"
+                     m_iHeightInPixel 24
+                    }
+                   }
+                   "Is Visible" 0
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  ButtonWidgetClass {
+   Name "Tab"
+   Slot FrameWidgetSlot {
+    SizeToContent 1
+   }
+   components {
+    RL_MapLegendItemComponent {
+    }
+   }
+   "Is Visible" 0
+   style blank
+   {
+    OverlayWidgetClass {
+     Name "TabContent"
+     Slot ButtonWidgetSlot {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      VerticalLayoutWidgetClass {
+       Name "TabBg"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        ImageWidgetClass {
+         Name "TabBgTop"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+         }
+         Color 1 1 1 1
+         Texture "{E0994E9F4A3D86E0}UI/Textures/MapLegend/legend_panel_top.edds"
+         Image ""
+         Size 1 24
+        }
+        ImageWidgetClass {
+         Name "TabBgMid"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+          SizeMode Fill
+         }
+         Color 1 1 1 1
+         Texture "{4D178D86B1A0DA1B}UI/Textures/MapLegend/legend_panel_mid.edds"
+         Image ""
+         Size 1 1
+        }
+        ImageWidgetClass {
+         Name "TabBgBot"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+         }
+         Color 1 1 1 1
+         Texture "{F8F656FF9A50445F}UI/Textures/MapLegend/legend_panel_bot.edds"
+         Image ""
+         Size 1 24
+        }
+       }
+      }
+      HorizontalLayoutWidgetClass {
+       Name "TabRow"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 10 6 14 6
+       }
+       {
+        OverlayWidgetClass {
+         Name "TabLogoBox"
+         Slot LayoutSlot {
+          VerticalAlign 1
+         }
+         {
+          ImageWidgetClass {
+           Name "TabLogoTile"
+           Slot OverlayWidgetSlot {
+            HorizontalAlign 1
+            VerticalAlign 1
+           }
+           Color 1 1 1 1
+           Texture "{1CCF85940979A841}UI/Textures/MapLegend/legend_tile.edds"
+           Image ""
+           Size 40 40
+          }
+          ImageWidgetClass {
+           Name "TabLogo"
+           Slot OverlayWidgetSlot {
+            HorizontalAlign 1
+            VerticalAlign 1
+           }
+           Color 1 1 1 1
+           Texture "{37F0A4BA999CFF9D}UI/Textures/MapLegend/legend_logo.edds"
+           Image ""
+           Size 28 28
+          }
+         }
+        }
+        TextWidgetClass {
+         Name "TabText"
+         Slot LayoutSlot {
+          VerticalAlign 1
+          SizeMode Fill
+          Padding 12 0 0 0
+         }
+         Color 1 1 1 1
+         Text "MAP LEGEND"
+         "Font Size" 18
+         "Min Font Size" 18
+         FontProperties FontProperties {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+        TextWidgetClass {
+         Name "TabArrow"
+         Slot LayoutSlot {
+          VerticalAlign 1
+         }
+         Color 0.3325 0.3663 0.4287 1
+         Text ">>"
+         "Font Size" 16
+         "Min Font Size" 16
+         FontProperties FontProperties {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

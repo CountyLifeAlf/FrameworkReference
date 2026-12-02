@@ -1,0 +1,29 @@
+OverlayWidgetClass {
+ Name "ListBox"
+ components {
+  SCR_ListBoxComponent "{566C9415BAA54E1B}" {
+   m_sElementLayout "{3121BDD71C35E46D}UI/layouts/ListBox/ListBoxElement_Text.layout"
+  }
+ }
+ {
+  ScrollLayoutWidgetClass "{653721059740F867}" {
+   Name "ScrollLayout0"
+   Slot OverlayWidgetSlot "{56691148E692437F}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+    Padding 0 6 6 6
+   }
+   Color 0.074 0.074 0.074 1
+   style Small
+   {
+    VerticalLayoutWidgetClass "{653721059740F861}" {
+     Name "List"
+     Slot AlignableSlot "{56691148E013D9A9}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+    }
+   }
+  }
+ }
+}

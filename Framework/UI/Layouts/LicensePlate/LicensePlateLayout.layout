@@ -1,0 +1,72 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  RTTextureWidgetClass "{68702CD058C3BD33}" {
+   Name "RTTexture0"
+   Slot FrameWidgetSlot "{68702CD058C3BD34}" {
+    OffsetLeft 0
+    OffsetTop 0
+    SizeX 512
+    OffsetRight -512
+    SizeY 256
+    OffsetBottom -256
+   }
+   format LDR
+   {
+    ImageWidgetClass "{68702CD058C3BD35}" {
+     Name "Background"
+     Slot FrameWidgetSlot "{68702CD058C3BD36}" {
+      Anchor 0 0 1 1
+      PositionX 0
+      OffsetLeft 0
+      PositionY 0
+      OffsetTop 0
+      SizeX 0
+      OffsetRight 0
+      SizeY 0
+      OffsetBottom 0
+     }
+     Color 0.1878 0.1878 0.1878 1
+     Texture "{020F831CB130BB92}UI/Layouts/LicensePlate/hill_LP.edds"
+     Size 512 256
+     Filter 0
+     Mask "{020F831CB130BB92}UI/Layouts/LicensePlate/hill_LP.edds"
+    }
+    OverlayWidgetClass "{68702CD058C3BD40}" {
+     Name "TextOverlay"
+     Slot FrameWidgetSlot "{68702CD058C3BD41}" {
+      Anchor 0.5 0.5 0.5 0.5
+      PositionX -256
+      OffsetLeft -256
+      PositionY -64
+      OffsetTop -64
+      SizeX 512
+      OffsetRight -256
+      SizeY 128
+      OffsetBottom -64
+     }
+     Color 0 0 0 1
+     {
+      TextWidgetClass "{68702CD058C3BD37}" {
+       Name "PlateText"
+       Slot OverlayWidgetSlot "{68702CD058C3BD42}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.05 0.05 0.05 1
+       "Inherit Color" 1
+       Text "ABC1234"
+       "Font Size" 100
+       "Min Font Size" 100
+       "Horizontal Alignment" Center
+       "Vertical Alignment" Center
+       FontProperties FontProperties "{68702CD058C3BD39}" {
+        Font "{074B60704128C520}UI/Layouts/LicensePlate/huli.fnt"
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

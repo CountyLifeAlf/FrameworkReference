@@ -1,0 +1,42 @@
+HorizontalLayoutWidgetClass {
+ Name "HorizontalLayout0"
+ {
+  OverlayWidgetClass "{64D6015A84EB1191}" {
+   Name "Overlay1"
+   Slot LayoutSlot "{64D6015A84EB118A}" {
+    SizeMode Fill
+    FillWeight 0.5
+   }
+  }
+  OverlayWidgetClass "{64D6015AC903D144}" {
+   Name "Overlay0"
+   Slot LayoutSlot "{64D6015AC903D127}" {
+    SizeMode Fill
+    FillWeight 0.5
+   }
+   {
+    ImageWidgetClass "{64D6015ADEF2EC90}" {
+     Name "Image0"
+     Slot OverlayWidgetSlot "{64D6015ADEF2ED64}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     Color 0.488 0.488 0.488 1
+    }
+    RichTextWidgetClass "{64D6015B449FFFBF}" {
+     Name "Text"
+     Slot OverlayWidgetSlot "{64D62979E4F5F989}" {
+     }
+     Clipping False
+     Text ""
+     "Font Size" 20
+     "Min Font Size" 20
+     FontProperties FontProperties "{546AF489DFD25402}" {
+      Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+     }
+     "Line Spacing" 10
+    }
+   }
+  }
+ }
+}

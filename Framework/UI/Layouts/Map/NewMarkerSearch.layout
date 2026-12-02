@@ -1,0 +1,150 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ Slot FrameWidgetSlot "{65F135CA725BB433}" {
+  Anchor 0 0 1 1
+  PositionX 0
+  OffsetLeft 0
+  PositionY 0
+  OffsetTop 0
+  SizeX -1820
+  OffsetRight 0
+  SizeY -1050
+  OffsetBottom 0
+ }
+ components {
+  RL_MapMarkerSearchWidgetComponent "{65F135C82731089A}" {
+  }
+ }
+ {
+  OverlayWidgetClass "{65F0FE5ACCE621CB}" {
+   Name "Overlay0"
+   Slot FrameWidgetSlot "{65F0FE5ACCE62267}" {
+    Anchor 0.5 1 0.5 1
+    PositionX -250
+    OffsetLeft -250
+    PositionY -210
+    OffsetTop -210
+    SizeX 500
+    OffsetRight -250
+    SizeY 200
+    OffsetBottom 10
+   }
+   {
+    ImageWidgetClass "{65F11610C140BC22}" {
+     Name "Image0"
+     Slot OverlayWidgetSlot "{65F135C85F745B47}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     Color 0.0078 0.0118 0.0157 1
+    }
+    SizeLayoutWidgetClass "{65F11610DA041600}" {
+     Name "SizeLayout0"
+     Slot OverlayWidgetSlot "{65F11610DA0416E2}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      VerticalLayoutWidgetClass "{65F116104674BBC4}" {
+       Name "VerticalLayout0"
+       Slot AlignableSlot "{65F116104674BBBF}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        ButtonWidgetClass "{65F116105237A0C6}" : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+         Name "SearchInput"
+         Slot LayoutSlot "{65F116105237A0AD}" {
+          HorizontalAlign 3
+          VerticalAlign 0
+          Padding 4 4 4 4
+          SizeMode Fill
+          FillWeight 0.2
+         }
+         components {
+          SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+           m_bUseLabel 0
+           m_fSizeWithoutLabel 40
+          }
+         }
+         {
+          VerticalLayoutWidgetClass "{5AA4D27F39EB2514}" {
+           Prefab "{5AA4D27F39EB2514}"
+           {
+            SizeLayoutWidgetClass "{5538C205B27B0F5D}" {
+             Prefab "{5538C205B27B0F5D}"
+             HeightOverride 40
+             {
+              OverlayWidgetClass "{55367D8E531FD623}" {
+               Prefab "{55367D8E531FD623}"
+               {
+                HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+                 Prefab "{55367D8E4592BC6E}"
+                 {
+                  OverlayWidgetClass "{5538C2059A570E94}" {
+                   Prefab "{5538C2059A570E94}"
+                   {
+                    HorizontalLayoutWidgetClass "{58D095EE846E2B93}" {
+                     Prefab "{58D095EE846E2B93}"
+                     {
+                      ScaleWidgetClass "{553AB38C60AA560D}" {
+                       Prefab "{553AB38C60AA560D}"
+                       {
+                        ButtonWidgetClass "{5E08E3A68C685A4A}" {
+                         Prefab "{5E08E3A68C685A4A}"
+                         {
+                          ImageWidgetClass "{5538C2078EC8DD38}" {
+                           Prefab "{5538C2078EC8DD38}"
+                           Size 30 30
+                          }
+                         }
+                        }
+                       }
+                      }
+                      EditBoxWidgetClass "{5538C2058B18F877}" {
+                       Prefab "{5538C2058B18F877}"
+                       "Placeholder text" "SEARCH"
+                       FontProperties FontProperties "{554896CC8367BD77}" {
+                        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        OverlayWidgetClass "{65F116102F53E27A}" : "{94CAAE4A601195D3}UI/layouts/ListBox/ListBox.layout" {
+         Name "ResultList"
+         Slot LayoutSlot "{65F116102F53E25C}" {
+          Padding 5 10 0 5
+          SizeMode Fill
+         }
+         components {
+          SCR_ListBoxComponent "{566C9415BAA54E1B}" {
+           m_sElementLayout "{CD838E947896D002}UI/Layouts/Map/NewMarkerResult.layout"
+          }
+         }
+         {
+          ImageWidgetClass "{5DB6D18100D38307}" {
+           Prefab "{5DB6D18100D38307}"
+           Progress 0.29
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

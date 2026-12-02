@@ -1,0 +1,135 @@
+OverlayWidgetClass {
+ Name "cardRoot"
+ Slot LayoutSlot "{7363D0584E21732E}" {
+  HorizontalAlign 3
+  Padding 0 0 0 8
+ }
+ components {
+  RL_ChatterBaitCardComponent "{AFAC6A75207C24D9}" {
+  }
+ }
+ {
+  VerticalLayoutWidgetClass "{C5D1F67F9C963EBF}" {
+   Name "frame"
+   Slot OverlayWidgetSlot "{BF587600FA3D4F96}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   {
+    ImageWidgetClass "{F99D1113543E9FA4}" {
+     Name "frameTop"
+     Slot LayoutSlot "{25E465F4142807AB}" {
+      HorizontalAlign 3
+     }
+     Image ""
+     Size 1 15
+    }
+    ImageWidgetClass "{252D0A0011F290B1}" {
+     Name "frameMid"
+     Slot LayoutSlot "{0D9EC518EE4EB7D8}" {
+      HorizontalAlign 3
+      SizeMode Fill
+     }
+     Image ""
+     Size 1 1
+    }
+    ImageWidgetClass "{59D112D983441125}" {
+     Name "frameBot"
+     Slot LayoutSlot "{C77E3B90EF4FBDD6}" {
+      HorizontalAlign 3
+     }
+     Image ""
+     Size 1 15
+    }
+   }
+  }
+  HorizontalLayoutWidgetClass "{D4C5276FB6D46687}" {
+   Name "content"
+   Slot OverlayWidgetSlot "{0EDB47ECB418E84C}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+    Padding 12 10 14 11
+   }
+   {
+    ImageWidgetClass "{390EBA7E7A9EE286}" {
+     Name "badgeImage"
+     Slot LayoutSlot "{380B4F11B0F41311}" {
+      VerticalAlign 1
+      Padding 0 0 10 0
+     }
+     "Is Visible" 0
+     Image ""
+     Size 40 40
+    }
+    VerticalLayoutWidgetClass "{4AA5CB35E2665BA5}" {
+     Name "textColumn"
+     Slot LayoutSlot "{E864140982455905}" {
+      VerticalAlign 1
+      SizeMode Fill
+     }
+     {
+      HorizontalLayoutWidgetClass "{DC2752930F4C8B4A}" {
+       Name "header"
+       Slot LayoutSlot "{39917228365DDE86}" {
+       }
+       {
+        TextWidgetClass "{D593CCED26B7B94B}" {
+         Name "authorText"
+         Slot LayoutSlot "{08B0C7A90449F76D}" {
+          VerticalAlign 1
+         }
+         Color 1 1 1 1
+         Text "Name"
+         "Font Size" 20
+         "Min Font Size" 16
+         FontProperties FontProperties "{82A844098BB73520}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+        ImageWidgetClass "{5E3E923C0AC86D72}" {
+         Name "departmentImage"
+         Slot LayoutSlot "{CD25FA69658FDD55}" {
+          VerticalAlign 1
+          Padding 6 0 0 0
+         }
+         "Is Visible" 0
+         Image ""
+         Size 22 22
+        }
+        TextWidgetClass "{9149D624C7134111}" {
+         Name "timeText"
+         Slot LayoutSlot "{E9AAABE08F316A6E}" {
+          VerticalAlign 1
+          Padding 8 2 0 0
+         }
+         Color 0.6 0.65 0.75 1
+         Text "now"
+         "Font Size" 15
+         "Min Font Size" 13
+         FontProperties FontProperties "{4E91419C3F689FE5}" {
+          Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+         }
+        }
+       }
+      }
+      TextWidgetClass "{EB7B2EFEB34BCA40}" {
+       Name "bodyText"
+       Slot LayoutSlot "{AAF9270E8839DE20}" {
+        HorizontalAlign 3
+        Padding 0 3 0 0
+       }
+       Color 0.86 0.88 0.92 1
+       Text ""
+       "Font Size" 17
+       "Min Font Size" 15
+       Wrap 1
+       FontProperties FontProperties "{1FC1622A81963A44}" {
+        Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,137 @@
+GenericWorldEntity {
+ ID "21224D34270FA710"
+ coords 0 0 0
+ boundMins 0 0 0
+ boundMaxs 0 0 0
+ blockSize 200 1500 200
+ SkyPreset "{4DADE4751B107945}UI/Materials/HDRi_inventory.emat"
+ ShadowPreset Custom
+ CustomShadowPreset "ItemPreview"
+ DisableDistantShadows 1
+ {
+  $grp GenericWorldPPEffect {
+   PP_SSDO_0 {
+    ID "1272BA5D3B6E351C"
+    coords 0 0 0
+    Camera 0
+    Priority 8
+    Material "{8CA9E4DEF1A3F1F6}Common/Postprocess/SSDO_inventory.emat"
+   }
+   PP_SSDO_1 {
+    ID "915675D6B104CD69"
+    Camera 1
+    Priority 9
+    Material "{8CA9E4DEF1A3F1F6}Common/Postprocess/SSDO_inventory.emat"
+   }
+   PP_HBAO_2 {
+    ID "DEA16574F6A7A709"
+    coords 0 0 0
+    Camera 2
+    Priority 7
+    Material "{39A761CAF2F80BB7}Common/Postprocess/HBAO_Inventory.emat"
+   }
+   PP_HDR_0 {
+    ID "F213FC10075750DF"
+    Camera 0
+    Priority 11
+    Material "{D743FAED167BF821}Common/Postprocess/HDR_inventory.emat"
+   }
+   PP_HDR_1 {
+    ID "2DEBE02285F7161A"
+    Camera 1
+    Priority 12
+    Material "{D743FAED167BF821}Common/Postprocess/HDR_inventory.emat"
+   }
+   PP_SSDO_2 {
+    ID "ECBB8DAA4F924410"
+    Camera 2
+    Priority 10
+    Material "{8CA9E4DEF1A3F1F6}Common/Postprocess/SSDO_inventory.emat"
+   }
+   PP_HBAO_0 {
+    ID "E86AE600F8722165"
+    Camera 0
+    Priority 5
+    Material "{39A761CAF2F80BB7}Common/Postprocess/HBAO_Inventory.emat"
+   }
+   PP_HBAO_1 {
+    ID "A218F1F4339F07AC"
+    Camera 1
+    Priority 6
+    Material "{39A761CAF2F80BB7}Common/Postprocess/HBAO_Inventory.emat"
+   }
+   PP_SMAA_0 {
+    ID "76A0DD3A08A104C6"
+    coords 0 0 0
+    Camera 0
+    Priority 18
+    Material "{CE543C0DB56915C8}Common/Postprocess/SMAAHigh.emat"
+   }
+   PP_SMAA_1 {
+    ID "2B19F8637F4D8EF8"
+    Camera 1
+    Priority 15
+    Material "{CE543C0DB56915C8}Common/Postprocess/SMAAHigh.emat"
+   }
+   PP_HDR_2 {
+    ID "19F4BE6C6310A215"
+    coords 0 0 0
+    Camera 2
+    Priority 13
+    Material "{D743FAED167BF821}Common/Postprocess/HDR_inventory.emat"
+   }
+   PP_SMAA_2 {
+    ID "AA448C1D5E23D142"
+    Camera 2
+    Priority 16
+    Material "{CE543C0DB56915C8}Common/Postprocess/SMAAHigh.emat"
+   }
+   PP_SSDO_3 {
+    ID "4A8061F8015A15AE"
+    coords 3.43 -2.055 0.018
+    Camera 3
+    Priority 1
+    Material "{8CA9E4DEF1A3F1F6}Common/Postprocess/SSDO_inventory.emat"
+   }
+   PP_HDR_3 {
+    ID "301F5B1D5555BC0B"
+    coords 3.43 -2.055 0.018
+    Camera 3
+    Priority 2
+    Material "{D743FAED167BF821}Common/Postprocess/HDR_inventory.emat"
+   }
+   PP_SMAA_3 {
+    ID "80D2D7FCB11244F3"
+    coords 3.43 -2.055 0.018
+    Camera 3
+    Priority 3
+    Material "{CE543C0DB56915C8}Common/Postprocess/SMAAHigh.emat"
+   }
+   PP_HBAO_3 {
+    ID "97DE4CB6071DA45C"
+    coords 3.43 -2.055 0.018
+    Camera 3
+    Priority 0
+    Material "{39A761CAF2F80BB7}Common/Postprocess/HBAO_Inventory.emat"
+   }
+  }
+  GenericWorldLightEntity {
+   ID "DFE9390139F0AEA3"
+   coords 3.974 4.836 1.45
+   angles -80 0 0
+   SunAngularSize 4
+   DirectLightLV 3.5
+   DirectLightColor 0.9 0.95 1 0
+   IndirectLightLV 1
+   IndirectLightColor 0.94 0.97 1 0
+   ProbeReflectionEV 4.5
+   ProbeReflectionDesaturation 0.3
+   ProbeDiffuseEV 1.5
+   ProbeDiffuseDesaturation 0.5
+   "GlobalAOPower " 1
+   TargetEV 0
+   ManualHDRBrightness always
+   ManualHDRBrightnessLV 1
+  }
+ }
+}

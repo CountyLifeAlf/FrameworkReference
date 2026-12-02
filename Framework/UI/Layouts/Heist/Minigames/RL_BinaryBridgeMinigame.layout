@@ -1,0 +1,692 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  SizeLayoutWidgetClass "{6AA1B2C3D4E5F901}" {
+   Name "SizeLayout0"
+   Slot FrameWidgetSlot "{6AA1B2C3D4E5F902}" {
+    Anchor 0.5 0.5 0.5 0.5
+    OffsetLeft 0
+    OffsetTop 0
+    SizeX 100
+    OffsetRight -100
+    SizeY 30
+    OffsetBottom -30
+    Alignment 0.5 0.5
+    SizeToContent 1
+   }
+   "Z Order" 2
+   AllowWidthOverride 1
+   WidthOverride 750
+   AllowHeightOverride 1
+   HeightOverride 600
+   {
+    VerticalLayoutWidgetClass "{6AA1B2C3D4E5F903}" {
+     Name "VerticalLayout0"
+     Slot AlignableSlot "{6AA1B2C3D4E5F904}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      OverlayWidgetClass "{6AA1B2C3D4E5F905}" {
+       Name "Overlay0"
+       Slot LayoutSlot "{6AA1B2C3D4E5F906}" {
+        SizeMode Fill
+       }
+       {
+        ImageWidgetClass "{6AA1B2C3D4E5F907}" {
+         Name "Background"
+         Slot OverlayWidgetSlot "{6AA1B2C3D4E5F908}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 0.007 0.012 0.014 0.95
+        }
+        VerticalLayoutWidgetClass "{6AA1B2C3D4E5F909}" {
+         Name "ContentLayout"
+         Slot OverlayWidgetSlot "{6AA1B2C3D4E5F90A}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+          Padding 30 30 30 30
+         }
+         {
+          TextWidgetClass "{6AA1B2C3D4E5F90B}" {
+           Name "Title"
+           Slot LayoutSlot "{6AA1B2C3D4E5F90C}" {
+            HorizontalAlign 1
+            Padding 0 0 0 15
+           }
+           Text "DECRYPT DATA PACKET"
+           "Font Size" 28
+           "Min Font Size" 28
+           "Horizontal Alignment" Center
+           FontProperties FontProperties "{6AA1B2C3D4E5F90D}" {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+          SizeLayoutWidgetClass "{6AA1B2C3D4E5F90E}" {
+           Name "TimerSize"
+           Slot LayoutSlot "{6AA1B2C3D4E5F90F}" {
+            HorizontalAlign 1
+            Padding 0 0 0 15
+           }
+           AllowWidthOverride 1
+           WidthOverride 550
+           AllowHeightOverride 1
+           HeightOverride 20
+           {
+            OverlayWidgetClass "{6AA1B2C3D4E5F910}" {
+             Name "TimerOverlay"
+             Slot AlignableSlot "{6AA1B2C3D4E5F911}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              ImageWidgetClass "{6AA1B2C3D4E5F912}" {
+               Name "TimerBackground"
+               Slot OverlayWidgetSlot "{6AA1B2C3D4E5F913}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 0.1 0.1 0.1 1
+              }
+              ImageWidgetClass "{6AA1B2C3D4E5F914}" {
+               Name "TimerBar"
+               Slot OverlayWidgetSlot "{6AA1B2C3D4E5F915}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 0.8 0.4 0 1
+               Mask "{E51397FF913CA498}UI/Textures/Common/GradientTexture_Dither_Linear_LeftToRight_1024x64.edds"
+               "Transition width" 0.05
+               Progress 0
+              }
+             }
+            }
+           }
+          }
+          TextWidgetClass "{6AA1B2C3D4E5F916}" {
+           Name "TargetLabel"
+           Slot LayoutSlot "{6AA1B2C3D4E5F917}" {
+            HorizontalAlign 1
+            Padding 0 15 0 5
+           }
+           Text "TARGET:"
+           "Font Size" 20
+           "Min Font Size" 20
+           "Horizontal Alignment" Center
+           FontProperties FontProperties "{6AA1B2C3D4E5F918}" {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+          TextWidgetClass "{6AA1B2C3D4E5F919}" {
+           Name "TargetValue"
+           Slot LayoutSlot "{6AA1B2C3D4E5F91A}" {
+            HorizontalAlign 1
+            Padding 0 0 0 15
+           }
+           Color 0.2 0.8 1 1
+           Text "42"
+           "Font Size" 48
+           "Min Font Size" 48
+           "Horizontal Alignment" Center
+           FontProperties FontProperties "{6AA1B2C3D4E5F91B}" {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+          HorizontalLayoutWidgetClass "{6AA1B2C3D4E5F91C}" {
+           Name "BitBoxesLayout"
+           Slot LayoutSlot "{6AA1B2C3D4E5F91D}" {
+            HorizontalAlign 1
+            Padding 0 5 0 5
+           }
+           {
+            VerticalLayoutWidgetClass "{6AA1B2C3D4E5F91E}" {
+             Name "Bit5Container"
+             Slot LayoutSlot "{6AA1B2C3D4E5F91F}" {
+              HorizontalAlign 1
+              Padding 0 0 8 0
+             }
+             {
+              SizeLayoutWidgetClass "{6AA1B2C3D4E5F920}" {
+               Name "Bit5Size"
+               Slot LayoutSlot "{6AA1B2C3D4E5F921}" {
+                HorizontalAlign 1
+               }
+               AllowWidthOverride 1
+               WidthOverride 60
+               AllowHeightOverride 1
+               HeightOverride 60
+               {
+                OverlayWidgetClass "{6AA1B2C3D4E5F922}" {
+                 Name "Bit5Overlay"
+                 Slot AlignableSlot "{6AA1B2C3D4E5F923}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 {
+                  ImageWidgetClass "{6AA1B2C3D4E5F924}" {
+                   Name "Bit5Background"
+                   Slot OverlayWidgetSlot "{6AA1B2C3D4E5F925}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.15 0.15 0.15 1
+                  }
+                  ImageWidgetClass "{6AA1B2C3D4E5F926}" {
+                   Name "Bit5Border"
+                   Slot OverlayWidgetSlot "{6AA1B2C3D4E5F927}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.3 0.3 0.3 1
+                   Size 60 60
+                  }
+                  TextWidgetClass "{6AA1B2C3D4E5F928}" {
+                   Name "Bit5Value"
+                   Slot OverlayWidgetSlot "{6AA1B2C3D4E5F929}" {
+                    HorizontalAlign 1
+                    VerticalAlign 1
+                   }
+                   Text "0"
+                   "Font Size" 32
+                   "Min Font Size" 32
+                   "Horizontal Alignment" Center
+                   FontProperties FontProperties "{6AA1B2C3D4E5F92A}" {
+                    Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                   }
+                  }
+                 }
+                }
+               }
+              }
+              TextWidgetClass "{6AA1B2C3D4E5F92B}" {
+               Name "Bit5Weight"
+               Slot LayoutSlot "{6AA1B2C3D4E5F92C}" {
+                HorizontalAlign 1
+                Padding 0 5 0 0
+               }
+               Color 0.6 0.6 0.6 1
+               Text "32"
+               "Font Size" 16
+               "Min Font Size" 16
+               "Horizontal Alignment" Center
+               FontProperties FontProperties "{6AA1B2C3D4E5F92D}" {
+                Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+               }
+              }
+             }
+            }
+            VerticalLayoutWidgetClass "{6AA1B2C3D4E5F92E}" {
+             Name "Bit4Container"
+             Slot LayoutSlot "{6AA1B2C3D4E5F92F}" {
+              HorizontalAlign 1
+              Padding 0 0 8 0
+             }
+             {
+              SizeLayoutWidgetClass "{6AA1B2C3D4E5F930}" {
+               Name "Bit4Size"
+               Slot LayoutSlot "{6AA1B2C3D4E5F931}" {
+                HorizontalAlign 1
+               }
+               AllowWidthOverride 1
+               WidthOverride 60
+               AllowHeightOverride 1
+               HeightOverride 60
+               {
+                OverlayWidgetClass "{6AA1B2C3D4E5F932}" {
+                 Name "Bit4Overlay"
+                 Slot AlignableSlot "{6AA1B2C3D4E5F933}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 {
+                  ImageWidgetClass "{6AA1B2C3D4E5F934}" {
+                   Name "Bit4Background"
+                   Slot OverlayWidgetSlot "{6AA1B2C3D4E5F935}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.15 0.15 0.15 1
+                  }
+                  ImageWidgetClass "{6AA1B2C3D4E5F936}" {
+                   Name "Bit4Border"
+                   Slot OverlayWidgetSlot "{6AA1B2C3D4E5F937}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.3 0.3 0.3 1
+                   Size 60 60
+                  }
+                  TextWidgetClass "{6AA1B2C3D4E5F938}" {
+                   Name "Bit4Value"
+                   Slot OverlayWidgetSlot "{6AA1B2C3D4E5F939}" {
+                    HorizontalAlign 1
+                    VerticalAlign 1
+                   }
+                   Text "0"
+                   "Font Size" 32
+                   "Min Font Size" 32
+                   "Horizontal Alignment" Center
+                   FontProperties FontProperties "{6AA1B2C3D4E5F93A}" {
+                    Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                   }
+                  }
+                 }
+                }
+               }
+              }
+              TextWidgetClass "{6AA1B2C3D4E5F93B}" {
+               Name "Bit4Weight"
+               Slot LayoutSlot "{6AA1B2C3D4E5F93C}" {
+                HorizontalAlign 1
+                Padding 0 5 0 0
+               }
+               Color 0.6 0.6 0.6 1
+               Text "16"
+               "Font Size" 16
+               "Min Font Size" 16
+               "Horizontal Alignment" Center
+               FontProperties FontProperties "{6AA1B2C3D4E5F93D}" {
+                Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+               }
+              }
+             }
+            }
+            VerticalLayoutWidgetClass "{6AA1B2C3D4E5F93E}" {
+             Name "Bit3Container"
+             Slot LayoutSlot "{6AA1B2C3D4E5F93F}" {
+              HorizontalAlign 1
+              Padding 0 0 8 0
+             }
+             {
+              SizeLayoutWidgetClass "{6AA1B2C3D4E5F940}" {
+               Name "Bit3Size"
+               Slot LayoutSlot "{6AA1B2C3D4E5F941}" {
+                HorizontalAlign 1
+               }
+               AllowWidthOverride 1
+               WidthOverride 60
+               AllowHeightOverride 1
+               HeightOverride 60
+               {
+                OverlayWidgetClass "{6AA1B2C3D4E5F942}" {
+                 Name "Bit3Overlay"
+                 Slot AlignableSlot "{6AA1B2C3D4E5F943}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 {
+                  ImageWidgetClass "{6AA1B2C3D4E5F944}" {
+                   Name "Bit3Background"
+                   Slot OverlayWidgetSlot "{6AA1B2C3D4E5F945}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.15 0.15 0.15 1
+                  }
+                  ImageWidgetClass "{6AA1B2C3D4E5F946}" {
+                   Name "Bit3Border"
+                   Slot OverlayWidgetSlot "{6AA1B2C3D4E5F947}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.3 0.3 0.3 1
+                   Size 60 60
+                  }
+                  TextWidgetClass "{6AA1B2C3D4E5F948}" {
+                   Name "Bit3Value"
+                   Slot OverlayWidgetSlot "{6AA1B2C3D4E5F949}" {
+                    HorizontalAlign 1
+                    VerticalAlign 1
+                   }
+                   Text "0"
+                   "Font Size" 32
+                   "Min Font Size" 32
+                   "Horizontal Alignment" Center
+                   FontProperties FontProperties "{6AA1B2C3D4E5F94A}" {
+                    Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                   }
+                  }
+                 }
+                }
+               }
+              }
+              TextWidgetClass "{6AA1B2C3D4E5F94B}" {
+               Name "Bit3Weight"
+               Slot LayoutSlot "{6AA1B2C3D4E5F94C}" {
+                HorizontalAlign 1
+                Padding 0 5 0 0
+               }
+               Color 0.6 0.6 0.6 1
+               Text "8"
+               "Font Size" 16
+               "Min Font Size" 16
+               "Horizontal Alignment" Center
+               FontProperties FontProperties "{6AA1B2C3D4E5F94D}" {
+                Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+               }
+              }
+             }
+            }
+            VerticalLayoutWidgetClass "{6AA1B2C3D4E5F94E}" {
+             Name "Bit2Container"
+             Slot LayoutSlot "{6AA1B2C3D4E5F94F}" {
+              HorizontalAlign 1
+              Padding 0 0 8 0
+             }
+             {
+              SizeLayoutWidgetClass "{6AA1B2C3D4E5F950}" {
+               Name "Bit2Size"
+               Slot LayoutSlot "{6AA1B2C3D4E5F951}" {
+                HorizontalAlign 1
+               }
+               AllowWidthOverride 1
+               WidthOverride 60
+               AllowHeightOverride 1
+               HeightOverride 60
+               {
+                OverlayWidgetClass "{6AA1B2C3D4E5F952}" {
+                 Name "Bit2Overlay"
+                 Slot AlignableSlot "{6AA1B2C3D4E5F953}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 {
+                  ImageWidgetClass "{6AA1B2C3D4E5F954}" {
+                   Name "Bit2Background"
+                   Slot OverlayWidgetSlot "{6AA1B2C3D4E5F955}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.15 0.15 0.15 1
+                  }
+                  ImageWidgetClass "{6AA1B2C3D4E5F956}" {
+                   Name "Bit2Border"
+                   Slot OverlayWidgetSlot "{6AA1B2C3D4E5F957}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.3 0.3 0.3 1
+                   Size 60 60
+                  }
+                  TextWidgetClass "{6AA1B2C3D4E5F958}" {
+                   Name "Bit2Value"
+                   Slot OverlayWidgetSlot "{6AA1B2C3D4E5F959}" {
+                    HorizontalAlign 1
+                    VerticalAlign 1
+                   }
+                   Text "0"
+                   "Font Size" 32
+                   "Min Font Size" 32
+                   "Horizontal Alignment" Center
+                   FontProperties FontProperties "{6AA1B2C3D4E5F95A}" {
+                    Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                   }
+                  }
+                 }
+                }
+               }
+              }
+              TextWidgetClass "{6AA1B2C3D4E5F95B}" {
+               Name "Bit2Weight"
+               Slot LayoutSlot "{6AA1B2C3D4E5F95C}" {
+                HorizontalAlign 1
+                Padding 0 5 0 0
+               }
+               Color 0.6 0.6 0.6 1
+               Text "4"
+               "Font Size" 16
+               "Min Font Size" 16
+               "Horizontal Alignment" Center
+               FontProperties FontProperties "{6AA1B2C3D4E5F95D}" {
+                Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+               }
+              }
+             }
+            }
+            VerticalLayoutWidgetClass "{6AA1B2C3D4E5F95E}" {
+             Name "Bit1Container"
+             Slot LayoutSlot "{6AA1B2C3D4E5F95F}" {
+              HorizontalAlign 1
+              Padding 0 0 8 0
+             }
+             {
+              SizeLayoutWidgetClass "{6AA1B2C3D4E5F960}" {
+               Name "Bit1Size"
+               Slot LayoutSlot "{6AA1B2C3D4E5F961}" {
+                HorizontalAlign 1
+               }
+               AllowWidthOverride 1
+               WidthOverride 60
+               AllowHeightOverride 1
+               HeightOverride 60
+               {
+                OverlayWidgetClass "{6AA1B2C3D4E5F962}" {
+                 Name "Bit1Overlay"
+                 Slot AlignableSlot "{6AA1B2C3D4E5F963}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 {
+                  ImageWidgetClass "{6AA1B2C3D4E5F964}" {
+                   Name "Bit1Background"
+                   Slot OverlayWidgetSlot "{6AA1B2C3D4E5F965}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.15 0.15 0.15 1
+                  }
+                  ImageWidgetClass "{6AA1B2C3D4E5F966}" {
+                   Name "Bit1Border"
+                   Slot OverlayWidgetSlot "{6AA1B2C3D4E5F967}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.3 0.3 0.3 1
+                   Size 60 60
+                  }
+                  TextWidgetClass "{6AA1B2C3D4E5F968}" {
+                   Name "Bit1Value"
+                   Slot OverlayWidgetSlot "{6AA1B2C3D4E5F969}" {
+                    HorizontalAlign 1
+                    VerticalAlign 1
+                   }
+                   Text "0"
+                   "Font Size" 32
+                   "Min Font Size" 32
+                   "Horizontal Alignment" Center
+                   FontProperties FontProperties "{6AA1B2C3D4E5F96A}" {
+                    Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                   }
+                  }
+                 }
+                }
+               }
+              }
+              TextWidgetClass "{6AA1B2C3D4E5F96B}" {
+               Name "Bit1Weight"
+               Slot LayoutSlot "{6AA1B2C3D4E5F96C}" {
+                HorizontalAlign 1
+                Padding 0 5 0 0
+               }
+               Color 0.6 0.6 0.6 1
+               Text "2"
+               "Font Size" 16
+               "Min Font Size" 16
+               "Horizontal Alignment" Center
+               FontProperties FontProperties "{6AA1B2C3D4E5F96D}" {
+                Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+               }
+              }
+             }
+            }
+            VerticalLayoutWidgetClass "{6AA1B2C3D4E5F96E}" {
+             Name "Bit0Container"
+             Slot LayoutSlot "{6AA1B2C3D4E5F96F}" {
+              HorizontalAlign 1
+             }
+             {
+              SizeLayoutWidgetClass "{6AA1B2C3D4E5F970}" {
+               Name "Bit0Size"
+               Slot LayoutSlot "{6AA1B2C3D4E5F971}" {
+                HorizontalAlign 1
+               }
+               AllowWidthOverride 1
+               WidthOverride 60
+               AllowHeightOverride 1
+               HeightOverride 60
+               {
+                OverlayWidgetClass "{6AA1B2C3D4E5F972}" {
+                 Name "Bit0Overlay"
+                 Slot AlignableSlot "{6AA1B2C3D4E5F973}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 {
+                  ImageWidgetClass "{6AA1B2C3D4E5F974}" {
+                   Name "Bit0Background"
+                   Slot OverlayWidgetSlot "{6AA1B2C3D4E5F975}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.15 0.15 0.15 1
+                  }
+                  ImageWidgetClass "{6AA1B2C3D4E5F976}" {
+                   Name "Bit0Border"
+                   Slot OverlayWidgetSlot "{6AA1B2C3D4E5F977}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.3 0.3 0.3 1
+                   Size 60 60
+                  }
+                  TextWidgetClass "{6AA1B2C3D4E5F978}" {
+                   Name "Bit0Value"
+                   Slot OverlayWidgetSlot "{6AA1B2C3D4E5F979}" {
+                    HorizontalAlign 1
+                    VerticalAlign 1
+                   }
+                   Text "0"
+                   "Font Size" 32
+                   "Min Font Size" 32
+                   "Horizontal Alignment" Center
+                   FontProperties FontProperties "{6AA1B2C3D4E5F97A}" {
+                    Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                   }
+                  }
+                 }
+                }
+               }
+              }
+              TextWidgetClass "{6AA1B2C3D4E5F97B}" {
+               Name "Bit0Weight"
+               Slot LayoutSlot "{6AA1B2C3D4E5F97C}" {
+                HorizontalAlign 1
+                Padding 0 5 0 0
+               }
+               Color 0.6 0.6 0.6 1
+               Text "1"
+               "Font Size" 16
+               "Min Font Size" 16
+               "Horizontal Alignment" Center
+               FontProperties FontProperties "{6AA1B2C3D4E5F97D}" {
+                Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+               }
+              }
+             }
+            }
+           }
+          }
+          TextWidgetClass "{6AA1B2C3D4E5F97E}" {
+           Name "CurrentValueText"
+           Slot LayoutSlot "{6AA1B2C3D4E5F97F}" {
+            HorizontalAlign 1
+            Padding 0 10 0 10
+           }
+           Text "= 0"
+           "Font Size" 32
+           "Min Font Size" 32
+           "Horizontal Alignment" Center
+           FontProperties FontProperties "{6AA1B2C3D4E5F980}" {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+          TextWidgetClass "{6AA1B2C3D4E5F981}" {
+           Name "PacketsText"
+           Slot LayoutSlot "{6AA1B2C3D4E5F982}" {
+            HorizontalAlign 1
+            Padding 0 5 0 5
+           }
+           Text "Packets: 0/4"
+           "Font Size" 22
+           "Min Font Size" 22
+           "Horizontal Alignment" Center
+           FontProperties FontProperties "{6AA1B2C3D4E5F983}" {
+            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+           }
+          }
+          TextWidgetClass "{6AA1B2C3D4E5F984}" {
+           Name "FeedbackText"
+           Slot LayoutSlot "{6AA1B2C3D4E5F985}" {
+            HorizontalAlign 1
+            Padding 0 5 0 10
+           }
+           Color 1 1 1 1
+           Text ""
+           "Font Size" 26
+           "Min Font Size" 26
+           "Horizontal Alignment" Center
+           FontProperties FontProperties "{6AA1B2C3D4E5F986}" {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+          HorizontalLayoutWidgetClass "{6AA1B2C3D4E5F987}" {
+           Name "ButtonsLayout"
+           Slot LayoutSlot "{6AA1B2C3D4E5F988}" {
+            HorizontalAlign 1
+            Padding 0 10 0 0
+           }
+           {
+            ButtonWidgetClass "{6AA1B2C3D4E5F98B}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+             Name "ToggleButton"
+             Slot LayoutSlot "{6AA1B2C3D4E5F98C}" {
+              HorizontalAlign 1
+              Padding 0 0 10 0
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuSelect"
+               m_sLabel "TOGGLE"
+              }
+             }
+            }
+            ButtonWidgetClass "{6AA1B2C3D4E5F98D}" : "{08CF3B69CB1ACBC4}UI/layouts/WidgetLibrary/Buttons/WLib_NavigationButton.layout" {
+             Name "CancelButton"
+             Slot LayoutSlot "{6AA1B2C3D4E5F98E}" {
+              HorizontalAlign 1
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sSoundClicked "SOUND_FE_BUTTON_CANCEL"
+               m_sActionName "MenuBack"
+               m_sLabel "Cancel"
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  OverlayWidgetClass "{6AA1B2C3D4E5F98F}" {
+   Name "BackgroundOverlay0"
+   Slot FrameWidgetSlot "{6AA1B2C3D4E5F990}" {
+   }
+  }
+ }
+}

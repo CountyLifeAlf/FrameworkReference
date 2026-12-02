@@ -1,0 +1,151 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  FrameWidgetClass "{65EF5144DE447484}" {
+   Name "Frame0"
+   Slot FrameWidgetSlot "{65EF5144DE447564}" {
+    Anchor 0.5 0.5 0.5 0.5
+    PositionX -217.5
+    OffsetLeft -217.5
+    PositionY -450
+    OffsetTop -450
+    SizeX 435
+    OffsetRight -217.5
+    SizeY 900
+    OffsetBottom -450
+   }
+   {
+    SizeLayoutWidgetClass "{65EF51467E48F457}" {
+     Name "SizeLayout0"
+     Slot FrameWidgetSlot "{65EF51467E48F449}" {
+      Anchor 0.5 0.5 0.5 0.5
+      PositionX -220
+      OffsetLeft -220
+      PositionY -450
+      OffsetTop -450
+      SizeX 440
+      OffsetRight -220
+      SizeY 900
+      OffsetBottom -450
+     }
+     {
+      OverlayWidgetClass "{65EF51465C55EF9A}" {
+       Name "Overlay0"
+       Slot AlignableSlot "{65EF51465C55E078}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        ImageWidgetClass "{65EF51465E5BFAEB}" {
+         Name "Image0"
+         Slot OverlayWidgetSlot "{65EF51465E5BFABD}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Texture "{9B55AC12D6F5EBEB}phone_BC.edds"
+         Size 1691 3416
+        }
+        VerticalLayoutWidgetClass "{65EF514604DB9CE5}" {
+         Name "VerticalLayout0"
+         Slot OverlayWidgetSlot "{65EF514604DB9CDB}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+          Padding 20 50 20 50
+         }
+         {
+          HorizontalLayoutWidgetClass "{65EF5147EEE0BCC1}" {
+           Name "PhoneHeader"
+           Slot LayoutSlot "{65EF5147EEE0BCAE}" {
+           }
+           {
+            ButtonWidgetClass "{65EF5147B26BD9D3}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+             Name "BackButton"
+             Slot LayoutSlot "{65EF5147B26BD9B1}" {
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sLabel "Exit"
+               m_iHeightInPixel 60
+              }
+             }
+            }
+            SizeLayoutWidgetClass "{67A1B2C3D4E5F678}" {
+             Name "HeaderSpacer"
+             Slot LayoutSlot "{67A1B2C3D4E5F679}" {
+              SizeMode Fill
+              FillWeight 1
+             }
+            }
+            TextWidgetClass "{67A1B2C3D4E5F67A}" {
+             Name "PhoneTimeText"
+             Slot LayoutSlot "{67A1B2C3D4E5F67B}" {
+              VerticalAlign 1
+              Padding 0 0 10 0
+             }
+             Text "00:00"
+             "Font Size" 22
+             FontProperties FontProperties "{67A1B2C3D4E5F67C}" {
+              Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+             }
+            }
+           }
+          }
+          SizeLayoutWidgetClass "{65EF514F7A6F3A84}" {
+           Name "SizeLayout0"
+           Slot LayoutSlot "{65EF514F7A6F3B58}" {
+            SizeMode Fill
+           }
+           WidthOverride 430
+           HeightOverride 900
+           {
+            OverlayWidgetClass "{65EF514F3C7EB4F9}" {
+             Name "PhoneContentLayout"
+             Slot AlignableSlot "{65EF514F3C7EB4C8}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              VerticalLayoutWidgetClass "{65EF5148DE01EBCD}" {
+               Name "PhoneAppGrids"
+               Slot OverlayWidgetSlot "{65EF5148DE01EB85}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               {
+                GridLayoutWidgetClass "{65EF514761BB2E2F}" {
+                 Name "PhoneAppGrid"
+                 Slot LayoutSlot "{65EF51489F93A451}" {
+                  VerticalAlign 2
+                  SizeMode Fill
+                  FillWeight 1
+                 }
+                 RowFill {
+                 }
+                }
+                GridLayoutWidgetClass "{65EF514EB023C493}" {
+                 Name "PhoneAppBottomGrid"
+                 Slot LayoutSlot "{65EF51489F93A435}" {
+                  HorizontalAlign 1
+                  Padding 0 10 0 0
+                  SizeMode Fill
+                  FillWeight 0.18
+                 }
+                 RowFill {
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

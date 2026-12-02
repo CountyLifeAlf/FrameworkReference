@@ -1,0 +1,90 @@
+SizeLayoutWidgetClass {
+ Name "perkCategoryTabSize"
+ Slot LayoutSlot {
+  VerticalAlign 3
+  Padding 4 0 4 0
+  SizeMode Fill
+  FillWeight 1
+ }
+ AllowHeightOverride 1
+ HeightOverride 44
+ {
+  ButtonWidgetClass {
+   Name "perkCategoryTab"
+   Slot AlignableSlot {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   components {
+    SCR_ModularButtonComponent {
+     m_bFocusOnMouseEnter 1
+     m_aEffects {
+      SCR_ButtonEffectColor {
+       m_eEvents 6144
+       m_sWidgetName "tabFocus"
+       m_fAnimationTime 0.1
+       m_cFocusGained 1 1 1 0.07
+       m_cFocusLost 1 1 1 0
+      }
+     }
+    }
+   }
+   style blank
+   {
+    OverlayWidgetClass {
+     Name "perkCategoryTabOverlay"
+     Slot ButtonWidgetSlot {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      ImageWidgetClass {
+       Name "tabFocus"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 1 1 1 0
+      }
+      TextWidgetClass {
+       Name "tabLabel"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 1
+        VerticalAlign 1
+       }
+       Color 0.3231 0.3231 0.3813 1
+       Text ""
+       "Font Size" 16
+       "Min Font Size" 16
+       FontProperties FontProperties {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+      SizeLayoutWidgetClass {
+       Name "tabBgSize"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 3
+        VerticalAlign 2
+       }
+       AllowHeightOverride 1
+       HeightOverride 3
+       {
+        ImageWidgetClass {
+         Name "tabBg"
+         Slot AlignableSlot {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 1 1 1 0
+         Texture "{BBAF8A988F9B74C9}UI/Textures/SkillsPerks/sp_tab_line.edds"
+         Image ""
+         Size 1 1
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

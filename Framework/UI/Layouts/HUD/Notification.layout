@@ -1,0 +1,169 @@
+FrameWidgetClass {
+ Name "notificationItem"
+ Clipping False
+ components {
+  RL_NotificationWidget "{7A2B3C4D5E6F1234}" {
+  }
+ }
+ {
+  SizeLayoutWidgetClass "{5A616DD7CAFE516B}" {
+   Name "SizeLayout0"
+   Slot FrameWidgetSlot "{5A616DD956855E86}" {
+    Anchor 1 0 1 0
+    PositionX -420
+    OffsetLeft -420
+    PositionY 0
+    OffsetTop 0
+    SizeX 0
+    OffsetRight 420
+    SizeY 0
+    OffsetBottom 0
+    SizeToContent 1
+   }
+   AllowWidthOverride 1
+   WidthOverride 420
+   MinDesiredHeight 50
+   MaxDesiredHeight 200
+   {
+    OverlayWidgetClass "{7A2B4C5D6E7FA001}" {
+     Name "mainOverlay"
+     Slot AlignableSlot "{7A2B4C5D6E7FA002}" {
+      HorizontalAlign 3
+      VerticalAlign 2
+      Padding 0 5 0 5
+     }
+     {
+      BlurWidgetClass "{7A2B4C5D6E7FB001}" {
+       Name "notificationBlur"
+       Slot OverlayWidgetSlot "{7A2B4C5D6E7FB002}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Intensity 0.3
+      }
+      ImageWidgetClass "{7A2B4C5D6E7FA003}" {
+       Name "background"
+       Slot OverlayWidgetSlot "{7A2B4C5D6E7FA004}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 1 1 1 1
+       Texture "{47F709F60C319E85}Assets/UI/HUD/NLR_HudGlassGradient.edds"
+      }
+      ImageWidgetClass "{4E4C524A00000001}" {
+       Name "NLR_NotificationSheen"
+       Slot OverlayWidgetSlot "{4E4C524A00000002}" {
+        HorizontalAlign 3
+        VerticalAlign 0
+       }
+       Opacity 0.22
+       Color 1 1 1 1
+       Size 1 1
+      }
+      ImageWidgetClass "{4E4C524A00000003}" {
+       Name "NLR_NotificationAccent"
+       Slot OverlayWidgetSlot "{4E4C524A00000004}" {
+        HorizontalAlign 3
+        VerticalAlign 2
+       }
+       Color 1 1 1 1
+       Texture "{166E0B91F7651AD8}UI/Textures/Inventory/NLR_InvGradientStrip.edds"
+       Size 1 2
+      }
+      HorizontalLayoutWidgetClass "{7A2B4C5D6E7FA005}" {
+       Name "contentLayout"
+       Slot OverlayWidgetSlot "{7A2B4C5D6E7FA006}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        HorizontalLayoutWidgetClass "{7A2B4C5D6E7FA007}" {
+         Name "header"
+         Slot LayoutSlot "{7A2B4C5D6E7FA008}" {
+          Padding 16 12 8 18
+          SizeMode Fill
+          FillWeight 1
+         }
+         {
+          ImageWidgetClass "{7A2B4C5D6E7FA009}" {
+           Name "icon"
+           Slot LayoutSlot "{7A2B4C5D6E7FA00A}" {
+            VerticalAlign 1
+            Padding 0 0 10 0
+           }
+           Opacity 0.85
+           Color 0 0.85 1 1
+           Texture "{6980E83C053C9B5D}UI/Textures/Icons/icons_wrapperUI-128-glow.imageset"
+           Image "detailsCircle"
+           Size 24 24
+          }
+          VerticalLayoutWidgetClass "{7A2B4C5D6E7FA00B}" {
+           Name "textLayout"
+           Slot LayoutSlot "{7A2B4C5D6E7FA00C}" {
+            Padding 0 0 1 0
+            SizeMode Fill
+            FillWeight 1
+           }
+           {
+            TextWidgetClass "{7A2B4C5D6E7FA00D}" {
+             Name "title"
+             Slot LayoutSlot "{7A2B4C5D6E7FA00E}" {
+              Padding 0 0 0 4
+             }
+             Color 1 1 1 1
+             Text "Notification"
+             "Font Size" 18
+             "Min Font Size" 18
+             FontProperties FontProperties "{7A2B4C5D6E7FA00F}" {
+              Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+              Bold 1
+             }
+            }
+            TextWidgetClass "{7A2B4C5D6E7FA010}" {
+             Name "content"
+             Slot LayoutSlot "{7A2B4C5D6E7FA011}" {
+              SizeMode Fill
+              FillWeight 1
+             }
+             Color 1 1 1 1
+             Text ""
+             "Font Size" 16
+             "Min Font Size" 16
+             Wrap 1
+             FontProperties FontProperties "{7A2B4C5D6E7FA012}" {
+              Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+              Bold 1
+             }
+            }
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass "{7A2B4C5D6E7FA015}" {
+         Name "circleSizer"
+         Slot LayoutSlot "{7A2B4C5D6E7FA016}" {
+          VerticalAlign 1
+          Padding 0 18 14 18
+         }
+         AllowWidthOverride 1
+         WidthOverride 36
+         AllowHeightOverride 1
+         HeightOverride 36
+         {
+          OverlayWidgetClass "{7A2B4C5D6E7FA017}" : "{FAB2995DB8E6D789}UI/layouts/Common/ProgressBars/RadialProgressBar.layout" {
+           Name "countdownCircle"
+           Slot AlignableSlot "{7A2B4C5D6E7FA018}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

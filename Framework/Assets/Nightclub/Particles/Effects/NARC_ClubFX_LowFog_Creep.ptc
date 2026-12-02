@@ -1,0 +1,94 @@
+EffectDef {
+ Version 2
+ Emitters {
+  EmitterDef fog_body {
+   ShapeType Box
+   ShapeSize 12 0.15 9
+   ConeAngle 360 82 98
+   ConeAngleRndRange 20
+   MaxNum 18
+   BirthRate 2.6
+   BirthRateRND 0.6
+   Offset 0 0.18 0
+   LocalTransform 0
+   LodMin 0
+   LodMax 2
+   Material "{959B2BA2112FB9C5}Particles/_Materials/Smoke_loop_dense_01.emat"
+   SizeMultiplier 4
+   SizeRND 1.6
+   CenterY 0.3
+   RotMultiplier 1
+   RotRND 2.5
+   RandomRotDir 1
+   RandomAngle 1
+   BillboardingType Full
+   FlipU Random
+   FlipV Random
+   Velocity 1.1
+   VelocityRND 0.5
+   AirResistance 1.6
+   AirResistanceRND 0.4
+   WindInfluence 0.09
+   GravityMultiply 0.012
+   AnimFPS 16
+   LifetimeByAnim 0
+   Lifetime 13
+   LifetimeRND 3
+   Color {
+    0 0.7 0.72 0.78
+   }
+   Alpha {
+    0 0 0.16 0.18 0.72 0.11 1 0
+   }
+   Size {
+    0 0.4 0.3 1 1 1.6
+   }
+   EmittingTime 100
+   Repeat 1
+  }
+  EmitterDef fog_wisps {
+   ShapeType Box
+   ShapeSize 13 0.1 10
+   ConeAngle 360 85 95
+   MaxNum 10
+   BirthRate 1.6
+   BirthRateRND 0.5
+   Offset 0 0.1 0
+   LocalTransform 0
+   LodMin 0
+   LodMax 1
+   Material "{6F3B3B621B6B6137}Particles/_Materials/Gas/Smoke_Cloud_Anim.emat"
+   SizeMultiplier 2
+   SizeRND 1
+   RotMultiplier 2.5
+   RotRND 5
+   RandomRotDir 1
+   RandomAngle 1
+   BillboardingType Full
+   FlipU Random
+   Velocity 1.5
+   VelocityRND 0.6
+   AirResistance 2.2
+   WindInfluence 0.14
+   GravityMultiply 0.008
+   AnimFPS 22
+   LifetimeByAnim 0
+   Lifetime 9
+   LifetimeRND 2.5
+   Color {
+    0 0.72 0.74 0.8
+   }
+   Alpha {
+    0 0 0.2 0.1 0.7 0.06 1 0
+   }
+   Size {
+    0 0.5 0.3 1 1 1.5
+   }
+   EmittingTime 100
+   Repeat 1
+  }
+ }
+ MinFPS 30
+ LightClipEV -16
+ LightRadius 22
+}

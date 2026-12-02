@@ -1,0 +1,85 @@
+ButtonWidgetClass {
+ Name "TabRoot"
+ components {
+  RL_ItemShopTabComponent "{01CC94C62CBBDEEC}" {
+  }
+ }
+ style blank
+ {
+  OverlayWidgetClass "{B4EA694080CDE07B}" {
+   Name "TabBody"
+   Slot ButtonWidgetSlot "{A92B625A21C2254C}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   {
+    ImageWidgetClass "{8905F9B137F9C0DD}" {
+     Name "TabHover"
+     Slot OverlayWidgetSlot "{ED37425AA524F87D}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     Color 1 1 1 0.06
+     Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+    }
+    HorizontalLayoutWidgetClass "{54FC6F98D4FA3293}" {
+     Name "TabContent"
+     Slot OverlayWidgetSlot "{292B173E0D4B2A80}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+      Padding 14 8 14 10
+     }
+     {
+      TextWidgetClass "{5C45857B71B1BD9D}" {
+       Name "TabLabel"
+       Slot LayoutSlot "{6AFBF0E6D30065BE}" {
+        VerticalAlign 1
+        Padding 0 0 6 0
+       }
+       Color 0.8469 0.8632 0.8963 0.75
+       Text "CATEGORY"
+       "Font Size" 14
+       "Min Font Size" 14
+       FontProperties FontProperties "{0E13B7287CFEAFB4}" {
+        Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+       }
+      }
+      TextWidgetClass "{89B42A4BD4FD565A}" {
+       Name "TabCount"
+       Slot LayoutSlot "{6B58A7114B99F9EF}" {
+        VerticalAlign 1
+       }
+       Color 0.3419 0.3763 0.4342 0.8
+       Text "0"
+       "Font Size" 11
+       "Min Font Size" 11
+       FontProperties FontProperties "{10ACC8D4FFEB54ED}" {
+        Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+       }
+      }
+     }
+    }
+    SizeLayoutWidgetClass "{F7829E505026ECDA}" {
+     Name "TabUnderlineSize"
+     Slot OverlayWidgetSlot "{EA5B8738F4F1AC6A}" {
+      HorizontalAlign 3
+      VerticalAlign 2
+      Padding 10 0 10 0
+     }
+     AllowHeightOverride 1
+     HeightOverride 3
+     {
+      ImageWidgetClass "{B9CA563CBD82A77C}" {
+       Name "TabUnderline"
+       Slot AlignableSlot "{2B13CFFC59FCC911}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.9131 0.3813 0.0168 1
+      }
+     }
+    }
+   }
+  }
+ }
+}

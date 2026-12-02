@@ -1,0 +1,163 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  OverlayWidgetClass "{65CF70626CA58B98}" {
+   Name "Overlay1"
+   Slot FrameWidgetSlot "{65CF70626CA58C7E}" {
+    Anchor 1 1 1 1
+    PositionX -250
+    OffsetLeft -250
+    PositionY -90
+    OffsetTop -90
+    OffsetRight 150
+    SizeY 100
+    OffsetBottom -10
+    SizeToContent 1
+   }
+   "Z Order" 10
+   {
+    VerticalLayoutWidgetClass "{65CF70639CB978BA}" {
+     Name "VerticalLayout0"
+     Slot OverlayWidgetSlot "{65CF70639CB97887}" {
+     }
+     "Z Order" 10
+     {
+      ButtonWidgetClass "{65CF70638E254D17}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+       Name "RespawnButton"
+       Slot LayoutSlot "{65CF707A991C3D2C}" {
+        VerticalAlign 0
+        SizeMode Auto
+       }
+       "Z Order" 10
+       "Is Enabled" 0
+       "Is Visible" 0
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuSelectHold"
+         m_sLabel "Respawn"
+        }
+       }
+       "no focus" 0
+       {
+        HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+         Prefab "{5DB89B776AA9CEFF}"
+         {
+          HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+           Prefab "{5D8A71797D491473}"
+           Slot LayoutSlot "{5DB89B74C13DF965}" {
+            Padding 0 -10 -10 -10
+           }
+          }
+          RichTextWidgetClass "{5DB89B776317E2A7}" {
+           Prefab "{5DB89B776317E2A7}"
+           Slot LayoutSlot "{5DB89B776317E281}" {
+            HorizontalAlign 0
+            SizeMode Fill
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  OverlayWidgetClass "{6522BECF94CD4B58}" {
+   Name "infoOverlay"
+   Slot FrameWidgetSlot "{6522BECF94CD4B61}" {
+    Anchor 0.5 1 0.5 1
+    PositionX -384
+    OffsetLeft -384
+    PositionY -200
+    OffsetTop -200
+    SizeX 760
+    OffsetRight -376
+    SizeY 150
+    OffsetBottom 50
+   }
+   {
+    HorizontalLayoutWidgetClass "{65E5645DCA10C4D1}" {
+     Name "HorizontalLayout0"
+     Slot OverlayWidgetSlot "{65E5645DCA10C489}" {
+      HorizontalAlign 3
+     }
+     {
+      TextWidgetClass "{65E5645DCFF7FC02}" {
+       Name "KillerCharacterId"
+       Slot LayoutSlot "{65E5645DCFF7FCED}" {
+        HorizontalAlign 0
+        VerticalAlign 2
+        SizeMode Fill
+        FillWeight 0.15
+       }
+       Text ""
+       "Font Size" 20
+       "Min Font Size" 20
+      }
+      VerticalLayoutWidgetClass "{6536AA75C459EE69}" {
+       Name "VerticalLayout0"
+       Slot LayoutSlot "{65E564548F9A639D}" {
+        SizeMode Fill
+        FillWeight 0.7
+       }
+       {
+        TextWidgetClass "{6522BECFAD43A44E}" {
+         Name "Header"
+         Slot LayoutSlot "{6546BD9EC03A5CD7}" {
+          HorizontalAlign 1
+          Padding 0 0 0 5
+         }
+         Color 0.6276 0 0 1
+         Text "INCAPACITATED"
+         "Font Size" 50
+         "Min Font Size" 50
+         FontProperties FontProperties "{6522FB5942A8A6D3}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+        TextWidgetClass "{6536AA757E157DD6}" {
+         Name "Subheader"
+         Slot LayoutSlot "{6536AA75C73474D4}" {
+          HorizontalAlign 1
+         }
+         Text "Please wait for a medic to arrive."
+         "Font Size" 25
+         "Min Font Size" 20
+         FontProperties FontProperties "{6522FB5942A8A6D3}" {
+          Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+         }
+        }
+        TextWidgetClass "{6536AA75C734757A}" {
+         Name "BleedingOutTimer"
+         Slot LayoutSlot "{6536AA75C73474D4}" {
+          HorizontalAlign 1
+          Padding 0 20 0 0
+         }
+         Text " "
+         "Font Size" 50
+         "Min Font Size" 50
+         FontProperties FontProperties "{6522FB5942A8A6D3}" {
+          Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+         }
+        }
+       }
+      }
+      TextWidgetClass "{65E5645DAF85509B}" {
+       Name "Time"
+       Slot LayoutSlot "{65E5645DCFF7FCED}" {
+        HorizontalAlign 2
+        VerticalAlign 2
+        SizeMode Fill
+        FillWeight 0.15
+       }
+       Text ""
+       "Font Size" 20
+       "Min Font Size" 20
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,3339 @@
+AudioClass {
+ signals {
+  SignalClass "46093" {
+   id 46093
+   name "Signal 45"
+   tl 321.333 -6393.904
+   res "{43C50EB8DB8DE747}Sounds/_SharedData/Signals/Weapons/Weapon_Shooting_Directivity.sig"
+   inputsport {
+    1
+   }
+   outputsport {
+    5
+   }
+   inputvalues {
+    0
+   }
+   inputvaluesmin {
+    0
+   }
+   inputvaluesmax {
+    1
+   }
+   path "{43C50EB8DB8DE747}Sounds/_SharedData/Signals/Weapons/Weapon_Shooting_Directivity.sig"
+  }
+  SignalClass "98317" {
+   id 98317
+   name "Signal 96"
+   tl -1036.408 -6183.674
+   res "{7EDA4F9655075B93}Sounds/Character/Character_Voice_Breathing.sig"
+   inputsport {
+    27
+   }
+   outputsport {
+    28
+   }
+   inputvalues {
+    1
+   }
+   inputvaluesmin {
+    0
+   }
+   inputvaluesmax {
+    1
+   }
+   path "{7EDA4F9655075B93}Sounds/Character/Character_Voice_Breathing.sig"
+  }
+  SignalClass "105485" {
+   id 105485
+   name "Signal 103"
+   tl 604 -6645.333
+   res "{2DE6099BBD60C620}Sounds/_SharedData/Signals/Character/Character_Occlusion.sig"
+   inputsport {
+    2 8 20 50
+   }
+   outputsport {
+    36
+   }
+   inputvalues {
+    0 1 0 0
+   }
+   inputvaluesmin {
+    0 0 0 0
+   }
+   inputvaluesmax {
+    1 1 1 10000
+   }
+   path "{2DE6099BBD60C620}Sounds/_SharedData/Signals/Character/Character_Occlusion.sig"
+  }
+  SignalClass "228365" {
+   id 228365
+   name "RadioProtocol_CallSign"
+   tl -1542.5 -2042.305
+   res "{1885339839FB3B9A}Sounds/RadioProtocol/RadioProtocol_Callsign.sig"
+   inputsport {
+    1 3 5 10 11 12 13 15
+   }
+   outputsport {
+    2 4 6 7 8 9 14 16
+   }
+   inputvalues {
+    0 0 0 0 0 0 0 0
+   }
+   inputvaluesmin {
+    0 0 0 0 0 0 0 0
+   }
+   inputvaluesmax {
+    1 1 1 1 1 1 15 1
+   }
+   path "{1885339839FB3B9A}Sounds/RadioProtocol/RadioProtocol_Callsign.sig"
+  }
+  SignalClass "234509" {
+   id 234509
+   name "Seed"
+   tl -1036.408 -1654.712
+   res "{3FA9C6AA5B19608E}Sounds/RadioProtocol/RadioProtocol_Seed.sig"
+   inputsport {
+    1
+   }
+   outputsport {
+    2
+   }
+   inputvalues {
+    0
+   }
+   inputvaluesmin {
+    0
+   }
+   inputvaluesmax {
+    1
+   }
+   path "{3FA9C6AA5B19608E}Sounds/RadioProtocol/RadioProtocol_Seed.sig"
+  }
+  SignalClass "235533" {
+   id 235533
+   name "IsAI"
+   tl -285.285 -1992.048
+   res "{9912E53F44AB8EC2}Sounds/_SharedData/Signals/OneSignal/IsAI.sig"
+   inputsport {
+    1
+   }
+   outputsport {
+    2
+   }
+   inputvalues {
+    0
+   }
+   inputvaluesmin {
+    0
+   }
+   inputvaluesmax {
+    1
+   }
+   path "{9912E53F44AB8EC2}Sounds/_SharedData/Signals/OneSignal/IsAI.sig"
+  }
+  SignalClass "243725" {
+   id 243725
+   name "Signal 210"
+   tl -1726.333 -6195.674
+   res "{83682B34590341BC}Sounds/_SharedData/Signals/Character/Character_Voice_IdentityVoice.sig"
+   inputsport {
+    1 16
+   }
+   outputsport {
+    2 8
+   }
+   inputvalues {
+    0 0
+   }
+   inputvaluesmin {
+    0 0
+   }
+   inputvaluesmax {
+    200 2
+   }
+   path "{83682B34590341BC}Sounds/_SharedData/Signals/Character/Character_Voice_IdentityVoice.sig"
+  }
+  SignalClass "259085" {
+   id 259085
+   name "Signal Spatial Factor"
+   tl 604 -6983.667
+   res "{A801B27A708153A6}Sounds/_SharedData/Signals/Character/Character_Spatiality.sig"
+   inputsport {
+    3
+   }
+   outputsport {
+    9
+   }
+   inputvalues {
+    0
+   }
+   inputvaluesmin {
+    0
+   }
+   inputvaluesmax {
+    1
+   }
+   path "{A801B27A708153A6}Sounds/_SharedData/Signals/Character/Character_Spatiality.sig"
+  }
+  SignalClass "286733" {
+   id 286733
+   name "Character_Voice_Hit"
+   tl -1542.5 -2784.868
+   res "{61A7846A4868B649}Sounds/_SharedData/Signals/Character/Character_Voice_Hit.sig"
+   inputsport {
+    1 11
+   }
+   outputsport {
+    4 12
+   }
+   inputvalues {
+    0 0
+   }
+   inputvaluesmin {
+    0 0
+   }
+   inputvaluesmax {
+    4 2
+   }
+   path "{61A7846A4868B649}Sounds/_SharedData/Signals/Character/Character_Voice_Hit.sig"
+  }
+  SignalClass "330765" {
+   id 330765
+   name "Signal Reverb"
+   tl 1844.454 -4834.351
+   res "{90D469F083C44823}Sounds/_SharedData/Signals/Reverb/Reverb_Character.sig"
+   inputsport {
+    1 35 112 136
+   }
+   outputsport {
+    39 105 106 107 110
+   }
+   inputvalues {
+    0 0 0 0
+   }
+   inputvaluesmin {
+    0 0 0 0
+   }
+   inputvaluesmax {
+    100 1 16000 1
+   }
+   path "{90D469F083C44823}Sounds/_SharedData/Signals/Reverb/Reverb_Character.sig"
+  }
+ }
+ sounds {
+  SoundClass "7177" : "{F15CE4B7EFD759CD}Sounds/_SharedData/Configs/Sound/RadioProtocol/Sound_RadioProtocol_AI.conf" {
+   id 7177
+   name "SOUND_BREATH_IN"
+   version 5
+   tl 594.823 -6017.519
+   parent "{F15CE4B7EFD759CD}Sounds/_SharedData/Configs/Sound/RadioProtocol/Sound_RadioProtocol_AI.conf"
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "33810:65" {
+       id 33810
+       port 65
+      }
+     }
+    }
+   }
+   volume_dB 10
+   outState 35851
+   outStatePort 19463
+  }
+  SoundClass "99337" : "{F15CE4B7EFD759CD}Sounds/_SharedData/Configs/Sound/RadioProtocol/Sound_RadioProtocol_AI.conf" {
+   id 99337
+   name "SOUND_BREATH_OUT"
+   version 5
+   tl 604 -5218.556
+   parent "{F15CE4B7EFD759CD}Sounds/_SharedData/Configs/Sound/RadioProtocol/Sound_RadioProtocol_AI.conf"
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "100370:65" {
+       id 100370
+       port 65
+      }
+     }
+    }
+   }
+   volume_dB 5
+   outState 35851
+   outStatePort 19463
+  }
+  SoundClass "176137" : "{F15CE4B7EFD759CD}Sounds/_SharedData/Configs/Sound/RadioProtocol/Sound_RadioProtocol_AI.conf" {
+   id 176137
+   name "SOUND_BREATH_END"
+   version 5
+   tl 604 -3252.75
+   parent "{F15CE4B7EFD759CD}Sounds/_SharedData/Configs/Sound/RadioProtocol/Sound_RadioProtocol_AI.conf"
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "177170:65" {
+       id 177170
+       port 65
+      }
+     }
+    }
+   }
+   volume_dB -5
+   outState 35851
+   outStatePort 19463
+  }
+  SoundClass "204809" : "{F15CE4B7EFD759CD}Sounds/_SharedData/Configs/Sound/RadioProtocol/Sound_RadioProtocol_AI.conf" {
+   id 204809
+   name "SOUND_BREATH_REG_IN"
+   version 5
+   tl 604 -4482.691
+   parent "{F15CE4B7EFD759CD}Sounds/_SharedData/Configs/Sound/RadioProtocol/Sound_RadioProtocol_AI.conf"
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "203794:65" {
+       id 203794
+       port 65
+      }
+     }
+    }
+   }
+   volume_dB -6
+   outState 35851
+   outStatePort 19463
+  }
+  SoundClass "211977" : "{F15CE4B7EFD759CD}Sounds/_SharedData/Configs/Sound/RadioProtocol/Sound_RadioProtocol_AI.conf" {
+   id 211977
+   name "SOUND_BREATH_REG_OUT"
+   version 5
+   tl 604 -3744.829
+   parent "{F15CE4B7EFD759CD}Sounds/_SharedData/Configs/Sound/RadioProtocol/Sound_RadioProtocol_AI.conf"
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "214034:65" {
+       id 214034
+       port 65
+      }
+     }
+    }
+   }
+   volume_dB -4
+   outState 35851
+   outStatePort 19463
+  }
+  SoundClass "222217" : "{F15CE4B7EFD759CD}Sounds/_SharedData/Configs/Sound/RadioProtocol/Sound_RadioProtocol_AI.conf" {
+   id 222217
+   name "SOUND_HIT"
+   version 5
+   tl 604 -1917.703
+   parent "{F15CE4B7EFD759CD}Sounds/_SharedData/Configs/Sound/RadioProtocol/Sound_RadioProtocol_AI.conf"
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "223250:65" {
+       id 223250
+       port 65
+      }
+     }
+    }
+   }
+   outState 35851
+   outStatePort 19463
+  }
+  SoundClass "306185" : "{F15CE4B7EFD759CD}Sounds/_SharedData/Configs/Sound/RadioProtocol/Sound_RadioProtocol_AI.conf" {
+   id 306185
+   name "SOUND_DEATH"
+   version 5
+   tl 604 -2643.675
+   parent "{F15CE4B7EFD759CD}Sounds/_SharedData/Configs/Sound/RadioProtocol/Sound_RadioProtocol_AI.conf"
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "307218:65" {
+       id 307218
+       port 65
+      }
+     }
+    }
+   }
+   outState 35851
+   outStatePort 19463
+  }
+ }
+ selectors {
+  SelectorClass "188422" {
+   id 188422
+   name "Selector 184"
+   version 5
+   tl -1036.408 -5271.556
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "98317:28" {
+       id 98317
+       port 28
+      }
+     }
+    }
+    ConnectionsClass "con:210183025" {
+     id 210183025
+     links {
+      ConnectionClass "187396:65" {
+       id 187396
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:210184394" {
+     id 210184394
+     links {
+      ConnectionClass "186372:65" {
+       id 186372
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:210185763" {
+     id 210185763
+     links {
+      ConnectionClass "185348:65" {
+       id 185348
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:210187132" {
+     id 210187132
+     links {
+      ConnectionClass "184324:65" {
+       id 184324
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:210188501" {
+     id 210188501
+     links {
+      ConnectionClass "183300:65" {
+       id 183300
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1334118417" {
+     id 1334118417
+     links {
+      ConnectionClass "182276:65" {
+       id 182276
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   ports {
+    PortClass ms500 {
+     max 600
+    }
+    PortClass ms600 {
+     min 600
+     max 700
+    }
+    PortClass ms700 {
+     min 700
+     max 800
+    }
+    PortClass ms800 {
+     min 800
+     max 900
+    }
+    PortClass ms900 {
+     min 900
+     max 1000
+    }
+    PortClass ms1000 {
+     min 1000
+     max 10000
+    }
+   }
+  }
+  SelectorClass "195590" {
+   id 195590
+   name "Selector 184"
+   version 5
+   tl -1036.408 -6046.047
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "98317:28" {
+       id 98317
+       port 28
+      }
+     }
+    }
+    ConnectionsClass "con:210183025" {
+     id 210183025
+     links {
+      ConnectionClass "194564:65" {
+       id 194564
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:210184394" {
+     id 210184394
+     links {
+      ConnectionClass "193540:65" {
+       id 193540
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:210185763" {
+     id 210185763
+     links {
+      ConnectionClass "192516:65" {
+       id 192516
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:210187132" {
+     id 210187132
+     links {
+      ConnectionClass "191492:65" {
+       id 191492
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:210188501" {
+     id 210188501
+     links {
+      ConnectionClass "190468:65" {
+       id 190468
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1334118417" {
+     id 1334118417
+     links {
+      ConnectionClass "189444:65" {
+       id 189444
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   ports {
+    PortClass ms500 {
+     max 600
+    }
+    PortClass ms600 {
+     min 600
+     max 700
+    }
+    PortClass ms700 {
+     min 700
+     max 800
+    }
+    PortClass ms800 {
+     min 800
+     max 900
+    }
+    PortClass ms900 {
+     min 900
+     max 1000
+    }
+    PortClass ms1000 {
+     min 1000
+     max 10000
+    }
+   }
+  }
+  SelectorClass "202758" {
+   id 202758
+   name "Selector 184"
+   version 5
+   tl -1036.408 -4530.691
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "98317:28" {
+       id 98317
+       port 28
+      }
+     }
+    }
+    ConnectionsClass "con:210183025" {
+     id 210183025
+     links {
+      ConnectionClass "196612:65" {
+       id 196612
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:210184394" {
+     id 210184394
+     links {
+      ConnectionClass "197636:65" {
+       id 197636
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:210185763" {
+     id 210185763
+     links {
+      ConnectionClass "198660:65" {
+       id 198660
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:210187132" {
+     id 210187132
+     links {
+      ConnectionClass "199684:65" {
+       id 199684
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:210188501" {
+     id 210188501
+     links {
+      ConnectionClass "200708:65" {
+       id 200708
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1334118417" {
+     id 1334118417
+     links {
+      ConnectionClass "201732:65" {
+       id 201732
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   ports {
+    PortClass ms500 {
+     max 600
+    }
+    PortClass ms600 {
+     min 600
+     max 700
+    }
+    PortClass ms700 {
+     min 700
+     max 800
+    }
+    PortClass ms800 {
+     min 800
+     max 900
+    }
+    PortClass ms900 {
+     min 900
+     max 1000
+    }
+    PortClass ms1000 {
+     min 1000
+     max 10000
+    }
+   }
+  }
+  SelectorClass "212998" {
+   id 212998
+   name "Selector 184"
+   version 5
+   tl -1036.408 -3797.829
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "98317:28" {
+       id 98317
+       port 28
+      }
+     }
+    }
+    ConnectionsClass "con:210183025" {
+     id 210183025
+     links {
+      ConnectionClass "205828:65" {
+       id 205828
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:210184394" {
+     id 210184394
+     links {
+      ConnectionClass "206852:65" {
+       id 206852
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:210185763" {
+     id 210185763
+     links {
+      ConnectionClass "207876:65" {
+       id 207876
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:210187132" {
+     id 210187132
+     links {
+      ConnectionClass "208900:65" {
+       id 208900
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:210188501" {
+     id 210188501
+     links {
+      ConnectionClass "209924:65" {
+       id 209924
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1334118417" {
+     id 1334118417
+     links {
+      ConnectionClass "210948:65" {
+       id 210948
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   ports {
+    PortClass ms500 {
+     max 600
+    }
+    PortClass ms600 {
+     min 600
+     max 700
+    }
+    PortClass ms700 {
+     min 700
+     max 800
+    }
+    PortClass ms800 {
+     min 800
+     max 900
+    }
+    PortClass ms900 {
+     min 900
+     max 1000
+    }
+    PortClass ms1000 {
+     min 1000
+     max 10000
+    }
+   }
+  }
+  SelectorClass "227334" {
+   id 227334
+   name "Seed Selector"
+   version 5
+   tl -1036.408 -1588.155
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "234509:2" {
+       id 234509
+       port 2
+      }
+     }
+    }
+    ConnectionsClass "con:3120" {
+     id 3120
+     links {
+      ConnectionClass "302084:65" {
+       id 302084
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:3121" {
+     id 3121
+     links {
+      ConnectionClass "293892:65" {
+       id 293892
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:3122" {
+     id 3122
+     links {
+      ConnectionClass "291844:65" {
+       id 291844
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   ports {
+    PortClass S1 {
+     max 1
+    }
+    PortClass S2 {
+     min 1
+     max 2
+    }
+    PortClass S3 {
+     min 2
+     max 3
+    }
+   }
+  }
+  SelectorClass "233478" {
+   id 233478
+   name "Selector 228"
+   version 5
+   tl -785.678 -2608.374
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "286733:12" {
+       id 286733
+       port 12
+      }
+     }
+    }
+    ConnectionsClass "con:140192825" {
+     id 140192825
+     links {
+      ConnectionClass "287748:65" {
+       id 287748
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:147899772" {
+     id 147899772
+     links {
+      ConnectionClass "294916:65" {
+       id 294916
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1239021137" {
+     id 1239021137
+     links {
+      ConnectionClass "290820:65" {
+       id 290820
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   ports {
+    PortClass Light {
+     max 1
+    }
+    PortClass Medium {
+     min 1
+     max 2
+    }
+    PortClass Heavy {
+     min 2
+     max 3
+     default 1
+    }
+   }
+  }
+  SelectorClass "236550" {
+   id 236550
+   name "Selector 231"
+   version 5
+   tl -284.285 -1922.703
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "235533:2" {
+       id 235533
+       port 2
+      }
+     }
+    }
+    ConnectionsClass "con:2478" {
+     id 2478
+     links {
+      ConnectionClass "282630:65" {
+       id 282630
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1460041493" {
+     id 1460041493
+     links {
+      ConnectionClass "233478:65" {
+       id 233478
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   ports {
+    PortClass Player {
+     max 1
+    }
+    PortClass AI {
+     min 1
+     max 2
+    }
+   }
+  }
+  SelectorClass "238598" {
+   id 238598
+   name "Selector 233"
+   version 5
+   tl 50.571 -1946.703
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "286733:4" {
+       id 286733
+       port 4
+      }
+     }
+    }
+    ConnectionsClass "con:4107064" {
+     id 4107064
+     links {
+      ConnectionClass "325637:65" {
+       id 325637
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:154080694" {
+     id 154080694
+     links {
+      ConnectionClass "233478:65" {
+       id 233478
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:206053347" {
+     id 206053347
+     links {
+      ConnectionClass "236550:65" {
+       id 236550
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1280751085" {
+     id 1280751085
+     links {
+      ConnectionClass "233478:65" {
+       id 233478
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   ports {
+    PortClass None {
+     min -1
+     default 1
+    }
+    PortClass Default {
+     max 3
+    }
+    PortClass Kinetic {
+     min 3
+     max 4
+    }
+    PortClass Other {
+     min 4
+     max 8
+    }
+   }
+  }
+  SelectorClass "282630" {
+   id 282630
+   name "Selector 41"
+   version 5
+   tl -536.554 -1922.703
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "228365:14" {
+       id 228365
+       port 14
+      }
+     }
+    }
+    ConnectionsClass "con:610018705" {
+     id 610018705
+     links {
+      ConnectionClass "322584:65" {
+       id 322584
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1115433382" {
+     id 1115433382
+     links {
+      ConnectionClass "283672:65" {
+       id 283672
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   ports {
+    PortClass CallSign {
+     max 9
+     default 1
+    }
+    PortClass NoCallSign {
+     min 9
+     max 1000
+    }
+   }
+  }
+ }
+ generators {
+  GeneratorClass "323589" {
+   id 323589
+   name "100ms Silence"
+   version 6
+   tl -785.678 -2000.417
+   function Silence
+   time 100
+  }
+  GeneratorClass "325637" {
+   id 325637
+   name "1ms Silence"
+   version 6
+   tl 48.571 -2010.571
+   function Silence
+   time 1
+  }
+ }
+ mixers {
+  MixerClass "35851" {
+   id 35851
+   name "OutputState"
+   version 4
+   tl 1844.454 -4511.571
+   res "{B764D803219C775E}Sounds/FinalMix.afm"
+   ins {
+    ConnectionsClass "con:19463" {
+     id 19463
+     links {
+      ConnectionClass "7177:65" {
+       id 7177
+       port 65
+      }
+      ConnectionClass "99337:65" {
+       id 99337
+       port 65
+      }
+      ConnectionClass "204809:65" {
+       id 204809
+       port 65
+      }
+      ConnectionClass "211977:65" {
+       id 211977
+       port 65
+      }
+      ConnectionClass "176137:65" {
+       id 176137
+       port 65
+      }
+      ConnectionClass "306185:65" {
+       id 306185
+       port 65
+      }
+      ConnectionClass "222217:65" {
+       id 222217
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:197639" {
+     id 197639
+     links {
+      ConnectionClass "280605:65" {
+       id 280605
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:338951" {
+     id 338951
+     links {
+      ConnectionClass "328733:65" {
+       id 328733
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:339975" {
+     id 339975
+     links {
+      ConnectionClass "329757:65" {
+       id 329757
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:340999" {
+     id 340999
+     links {
+      ConnectionClass "327709:65" {
+       id 327709
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    -532676352 0
+   }
+   path "{B764D803219C775E}Sounds/FinalMix.afm"
+   inputs {
+    "WPN_Handling" "WPN_Shots" "WPN_Explosions" "WNP_BulletHits" "CHAR" "ENV_AMB_2D" "VEH_Animations" "Impacts" "Dialog" "ENV_Doors" "VEH_Engine" "VEH_Tires" "VON" "SFX" "SFX_Reverb_OBSOLETE" "VON_Reverb_Small" "Dialog_Reverb" "Impacts_EXT" "ENV_AMB_3D" "WPN_SonicCracks" "CHAR_Gear" "PA" "SFX_Reverb_Exterior" "ENV_AMB_3D_Reverb_Exterior" "SFX_Direct" "SFX_Reverb_Small" "SFX_Reverb_Medium" "SFX_Reverb_Large" "WPN_Shots_Player" "Dialog_Reverb_Small" "Dialog_Reverb_Medium" "Dialog_Reverb_Large" "WPN_TravelingProjectile" "Dialog_Delay_Exterior" "SFX_Reverb_InCabin" "VON_Reverb_Medium" "VON_Reverb_Large"
+   }
+  }
+ }
+ shaders {
+  ShaderClass "33810" {
+   id 33810
+   name "SOUND_BREATH_Shader"
+   version 5
+   tl 321.333 -6017.047
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "103452:65" {
+       id 103452
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "31763:65" {
+       id 31763
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "32789:65" {
+       id 32789
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "195590:65" {
+       id 195590
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    23 0
+   }
+  }
+  ShaderClass "100370" {
+   id 100370
+   name "Shader 98"
+   version 5
+   tl 321.333 -5242.556
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "103452:65" {
+       id 103452
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "31763:65" {
+       id 31763
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "32789:65" {
+       id 32789
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "188422:65" {
+       id 188422
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    23 0
+   }
+  }
+  ShaderClass "177170" {
+   id 177170
+   name "Shader 173"
+   version 5
+   tl 321.333 -3276.75
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "103452:65" {
+       id 103452
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "31763:65" {
+       id 31763
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "32789:65" {
+       id 32789
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "178180:65" {
+       id 178180
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    23 0
+   }
+  }
+  ShaderClass "203794" {
+   id 203794
+   name "Shader 199"
+   version 5
+   tl 321.333 -4506.691
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "103452:65" {
+       id 103452
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "31763:65" {
+       id 31763
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "32789:65" {
+       id 32789
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "202758:65" {
+       id 202758
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    23 0
+   }
+  }
+  ShaderClass "214034" {
+   id 214034
+   name "Shader 199"
+   version 5
+   tl 321.333 -3768.829
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "103452:65" {
+       id 103452
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "31763:65" {
+       id 31763
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "32789:65" {
+       id 32789
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "212998:65" {
+       id 212998
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    23 0
+   }
+  }
+  ShaderClass "223250" {
+   id 223250
+   name "Shader 218"
+   version 5
+   tl 321.333 -1929.703
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "317468:65" {
+       id 317468
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "31763:65" {
+       id 31763
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "32789:65" {
+       id 32789
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "238598:65" {
+       id 238598
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    7 0
+   }
+  }
+  ShaderClass "307218" {
+   id 307218
+   name "Shader 213"
+   version 5
+   tl 321.333 -2664.953
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "103452:65" {
+       id 103452
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "31763:65" {
+       id 31763
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "32789:65" {
+       id 32789
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "233478:65" {
+       id 233478
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    23 0
+   }
+  }
+ }
+ amplitudes {
+  AmplitudeClass "31763" : "{2D5607FF1ED3F5D3}Sounds/_SharedData/Configs/Amplitude/_SharedData/Amplitude_-35LUFS_to_-30LUFS.conf" {
+   id 31763
+   version 5
+   tl 604 -6723.667
+   ctl 0 -21
+   parent "{2D5607FF1ED3F5D3}Sounds/_SharedData/Configs/Amplitude/_SharedData/Amplitude_-35LUFS_to_-30LUFS.conf"
+  }
+ }
+ frequency {
+  FrequencyClass "32789" : "{85F92D98658CB0F5}Sounds/_SharedData/Configs/Frequency/Character/Frequency_Character_Voice.conf" {
+   id 32789
+   version 5
+   tl 604 -6412.333
+   parent "{85F92D98658CB0F5}Sounds/_SharedData/Configs/Frequency/Character/Frequency_Character_Voice.conf"
+   ins {
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "46093:5" {
+       id 46093
+       port 5
+      }
+     }
+    }
+    ConnectionsClass "con:4" {
+     id 4
+     links {
+      ConnectionClass "105485:36" {
+       id 105485
+       port 36
+      }
+     }
+    }
+   }
+   pi {
+    20 0
+   }
+   directivityFactor 0.75
+  }
+ }
+ playlist {
+  PlaylistClass "283672" {
+   id 283672
+   name "Playlist 277"
+   version 5
+   tl -785.678 -1576.155
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "233478:65" {
+       id 233478
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "323589:65" {
+       id 323589
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "227334:65" {
+       id 227334
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    14 0
+   }
+   portsCount 3
+  }
+  PlaylistClass "322584" {
+   id 322584
+   name "Playlist 315"
+   version 5
+   tl -785.678 -1934.703
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "233478:65" {
+       id 233478
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "323589:65" {
+       id 323589
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "300036:65" {
+       id 300036
+       port 65
+      }
+     }
+    }
+    ConnectionsClass "con:4" {
+     id 4
+     links {
+      ConnectionClass "227334:65" {
+       id 227334
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    30 0
+   }
+   portsCount 4
+  }
+ }
+ replacer {
+  ReplacerClass "321561" {
+   id 321561
+   name "Replacer 146"
+   version 5
+   tl -1542.5 -6183.674
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "243725:2" {
+       id 243725
+       port 2
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   stringToReplace "Eng/Male1"
+   replacementStrings {
+    ReplacementStringClass "Rus/Male1" {
+     signalValue 101
+     replacementString "Rus/Male1"
+    }
+    ReplacementStringClass "Rus/Male2" {
+     signalValue 102
+     replacementString "Rus/Male2"
+    }
+    ReplacementStringClass "Eng/Male2" {
+     signalValue 2
+     replacementString "Eng/Male2"
+    }
+    ReplacementStringClass "Cz/Male1" {
+     signalValue 201
+     replacementString "Cz/Male1"
+    }
+    ReplacementStringClass "Cz/Male2" {
+     signalValue 202
+     replacementString "Cz/Male2"
+    }
+   }
+  }
+ }
+ banks_local {
+  BankLocalClass "178180" {
+   id 178180
+   name "Breath End"
+   version 7
+   tl -1346.25 -3233.75
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_End_01.wav" {
+     Filename "{A8F73EAA8CF8D698}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_End_01.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_End_02.wav" {
+     Filename "{31E98733911FE708}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_End_02.wav"
+     Probability 100
+     Index 1
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_End_03.wav" {
+     Filename "{46E3EFBB65BD0878}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_End_03.wav"
+     Probability 100
+     Index 2
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_End_04.wav" {
+     Filename "{412415EA033BB2B5}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_End_04.wav"
+     Probability 100
+     Index 3
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_End_05.wav" {
+     Filename "{362E7D62F7995DC5}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_End_05.wav"
+     Probability 100
+     Index 4
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_End_06.wav" {
+     Filename "{AF30C4FBEA7E6C55}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_End_06.wav"
+     Probability 100
+     Index 5
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "182276" {
+   id 182276
+   name "Out 1000"
+   version 7
+   tl -1346.25 -4889.445
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_Out_1000_01.wav" {
+     Filename "{143018C1AF21630B}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Out_1000_01.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "183300" {
+   id 183300
+   name "Out 900"
+   version 7
+   tl -1346.25 -4991.667
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_Out_900_01.wav" {
+     Filename "{A18D514DBCE65A8C}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Out_900_01.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "184324" {
+   id 184324
+   name "Out 800"
+   version 7
+   tl -1346.25 -5097.222
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_Out_800_01.wav" {
+     Filename "{5F8D110849B436C8}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Out_800_01.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "185348" {
+   id 185348
+   name "Out 700"
+   version 7
+   tl -1346.25 -5199.556
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_Out_700_02.wav" {
+     Filename "{C753ECC993D7BAA0}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Out_700_02.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_Out_700_01.wav" {
+     Filename "{5E4D55508E308B10}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Out_700_01.wav"
+     Probability 100
+     Index 1
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "186372" {
+   id 186372
+   name "Out 600"
+   version 7
+   tl -1346.25 -5304.286
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_Out_600_01.wav" {
+     Filename "{A04D15157B62E744}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Out_600_01.wav"
+     Probability 100
+     Index 1
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_Out_600_02.wav" {
+     Filename "{3953AC8C6685D6D4}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Out_600_02.wav"
+     Probability 100
+     Index 2
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_Out_600_03.wav" {
+     Filename "{4E59C404922739A4}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Out_600_03.wav"
+     Probability 100
+     Index 3
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "187396" {
+   id 187396
+   name "Out 500"
+   version 7
+   tl -1346.25 -5421.921
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_Out_500_01.wav" {
+     Filename "{E0BD3430CD7E6505}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Out_500_01.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_Out_500_02.wav" {
+     Filename "{79A38DA9D0995495}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Out_500_02.wav"
+     Probability 100
+     Index 1
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_Out_500_03.wav" {
+     Filename "{0EA9E521243BBBE5}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Out_500_03.wav"
+     Probability 100
+     Index 2
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_Out_500_04.wav" {
+     Filename "{096E1F7042BD0128}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Out_500_04.wav"
+     Probability 100
+     Index 3
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "189444" {
+   id 189444
+   name "In 1000"
+   version 7
+   tl -1346.25 -5674.44
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_In_1000_01.wav" {
+     Filename "{12EA143C7A211621}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_In_1000_01.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "190468" {
+   id 190468
+   name "In 900"
+   version 7
+   tl -1346.25 -5781.727
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_In_900_01.wav" {
+     Filename "{57C1E18A0648B0A5}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_In_900_01.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "191492" {
+   id 191492
+   name "In 800"
+   version 7
+   tl -1346.25 -5876.805
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_In_800_01.wav" {
+     Filename "{A9C1A1CFF31ADCE9}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_In_800_01.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "192516" {
+   id 192516
+   name "In 700"
+   version 7
+   tl -1346.25 -5974.047
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_In_700_01.wav" {
+     Filename "{A801E597349E6121}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_In_700_01.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_In_700_02.wav" {
+     Filename "{311F5C0E297950B1}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_In_700_02.wav"
+     Probability 100
+     Index 1
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "193540" {
+   id 193540
+   name "In 600"
+   version 7
+   tl -1346.25 -6084.583
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_In_600_05.wav" {
+     Filename "{C8D8E61ABAAD8640}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_In_600_05.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_In_600_01.wav" {
+     Filename "{5601A5D2C1CC0D6D}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_In_600_01.wav"
+     Probability 100
+     Index 1
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_In_600_02.wav" {
+     Filename "{CF1F1C4BDC2B3CFD}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_In_600_02.wav"
+     Probability 100
+     Index 2
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_In_600_03.wav" {
+     Filename "{B81574C32889D38D}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_In_600_03.wav"
+     Probability 100
+     Index 3
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_In_600_04.wav" {
+     Filename "{BFD28E924E0F6950}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_In_600_04.wav"
+     Probability 100
+     Index 4
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "194564" {
+   id 194564
+   name "In 500"
+   version 7
+   tl -1346.25 -6183.674
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_In_500_06.wav" {
+     Filename "{11367EA6115635E9}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_In_500_06.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_In_500_01.wav" {
+     Filename "{16F184F777D08F2C}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_In_500_01.wav"
+     Probability 100
+     Index 1
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_In_500_02.wav" {
+     Filename "{8FEF3D6E6A37BEBC}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_In_500_02.wav"
+     Probability 100
+     Index 2
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_In_500_03.wav" {
+     Filename "{F8E555E69E9551CC}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_In_500_03.wav"
+     Probability 100
+     Index 3
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "196612" {
+   id 196612
+   name "Reg In 500"
+   version 7
+   tl -1346.25 -4675.333
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_Regenerate_In_500_01.wav" {
+     Filename "{D1D62BCA5A59C67B}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Regenerate_In_500_01.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_Regenerate_In_500_02.wav" {
+     Filename "{48C8925347BEF7EB}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Regenerate_In_500_02.wav"
+     Probability 100
+     Index 1
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "197636" {
+   id 197636
+   name "Reg In 600"
+   version 7
+   tl -1346.25 -4560.953
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_Regenerate_In_600_01.wav" {
+     Filename "{91260AEFEC45443E}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Regenerate_In_600_01.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_Regenerate_In_600_02.wav" {
+     Filename "{0838B376F1A275AE}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Regenerate_In_600_02.wav"
+     Probability 100
+     Index 1
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "198660" {
+   id 198660
+   name "Reg In 700"
+   version 7
+   tl -1346.25 -4458.691
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_Regenerate_In_700_01.wav" {
+     Filename "{6F264AAA19172872}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Regenerate_In_700_01.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_Regenerate_In_700_02.wav" {
+     Filename "{F638F33304F019E2}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Regenerate_In_700_02.wav"
+     Probability 100
+     Index 1
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_Regenerate_In_700_03.wav" {
+     Filename "{81329BBBF052F692}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Regenerate_In_700_03.wav"
+     Probability 100
+     Index 2
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "199684" {
+   id 199684
+   name "Reg In 800"
+   version 7
+   tl -1346.25 -4364.404
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_Regenerate_In_800_01.wav" {
+     Filename "{6EE60EF2DE9395BA}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Regenerate_In_800_01.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "200708" {
+   id 200708
+   name "Reg In 900"
+   version 7
+   tl -1346.25 -4264.167
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_Regenerate_In_900_01.wav" {
+     Filename "{90E64EB72BC1F9F6}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Regenerate_In_900_01.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "201732" {
+   id 201732
+   name "Reg In 1000"
+   version 7
+   tl -1346.25 -4162.5
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_Regenerate_In_1000_01.wav" {
+     Filename "{97988ABD904AA5A9}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Regenerate_In_1000_01.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_Regenerate_In_1000_02.wav" {
+     Filename "{0E8633248DAD9439}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Regenerate_In_1000_02.wav"
+     Probability 100
+     Index 1
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "205828" {
+   id 205828
+   name "Reg Out 500"
+   version 7
+   tl -1346.25 -3945.334
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_Regenerate_Out_500_01.wav" {
+     Filename "{65CFAAB12715D68D}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Regenerate_Out_500_01.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_Regenerate_Out_500_02.wav" {
+     Filename "{FCD113283AF2E71D}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Regenerate_Out_500_02.wav"
+     Probability 100
+     Index 1
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "206852" {
+   id 206852
+   name "Reg Out 600"
+   version 7
+   tl -1346.25 -3834.629
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_Regenerate_Out_600_01.wav" {
+     Filename "{253F8B94910954CC}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Regenerate_Out_600_01.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_Regenerate_Out_600_02.wav" {
+     Filename "{BC21320D8CEE655C}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Regenerate_Out_600_02.wav"
+     Probability 100
+     Index 1
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "207876" {
+   id 207876
+   name "Reg Out 700"
+   version 7
+   tl -1346.25 -3725.829
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_Regenerate_Out_700_01.wav" {
+     Filename "{DB3FCBD1645B3888}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Regenerate_Out_700_01.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_Regenerate_Out_700_02.wav" {
+     Filename "{4221724879BC0918}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Regenerate_Out_700_02.wav"
+     Probability 100
+     Index 1
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_Regenerate_Out_700_03.wav" {
+     Filename "{352B1AC08D1EE668}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Regenerate_Out_700_03.wav"
+     Probability 100
+     Index 2
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "208900" {
+   id 208900
+   name "Reg Out 800"
+   version 7
+   tl -1346.25 -3619.886
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_Regenerate_Out_800_01.wav" {
+     Filename "{DAFF8F89A3DF8550}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Regenerate_Out_800_01.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "209924" {
+   id 209924
+   name "Reg Out 900"
+   version 7
+   tl -1346.25 -3512.514
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_Regenerate_Out_900_01.wav" {
+     Filename "{24FFCFCC568DE904}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Regenerate_Out_900_01.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "210948" {
+   id 210948
+   name "Reg Out 1000"
+   version 7
+   tl -1346.25 -3399.429
+   ins {
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    8 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_Breath_Regenerate_Out_1000_01.wav" {
+     Filename "{9B97FB451E08458C}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Regenerate_Out_1000_01.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_Breath_Regenerate_Out_1000_02.wav" {
+     Filename "{028942DC03EF741C}Sounds/Character/Voice/Samples/Eng/Male1/Breath/Character_Voice_Breath_Regenerate_Out_1000_02.wav"
+     Probability 100
+     Index 1
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "287748" {
+   id 287748
+   name "Pain_Heavy"
+   version 7
+   tl -1346.25 -2531.623
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "243725:8" {
+       id 243725
+       port 8
+      }
+     }
+    }
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    10 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_TakingDamage_Heavy_01.wav" {
+     Filename "{2CB3D5FCD8034D57}Sounds/Character/Voice/Samples/Rus/Male1/Taking_Damage/TakingDamage_Heavy/Character_Voice_TakingDamage_Heavy_01.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_TakingDamage_Heavy_02.wav" {
+     Filename "{B5AD6C65C5E47CC7}Sounds/Character/Voice/Samples/Rus/Male1/Taking_Damage/TakingDamage_Heavy/Character_Voice_TakingDamage_Heavy_02.wav"
+     Probability 100
+     Index 1
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_TakingDamage_Heavy_03.wav" {
+     Filename "{C2A704ED314693B7}Sounds/Character/Voice/Samples/Rus/Male1/Taking_Damage/TakingDamage_Heavy/Character_Voice_TakingDamage_Heavy_03.wav"
+     Probability 100
+     Index 2
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_TakingDamage_Heavy_04.wav" {
+     Filename "{C560FEBC57C02974}Sounds/Character/Voice/Samples/Rus/Male1/Taking_Damage/TakingDamage_Heavy/Character_Voice_TakingDamage_Heavy_04.wav"
+     Probability 100
+     Index 3
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_TakingDamage_Heavy_05.wav" {
+     Filename "{B26A9634A362C604}Sounds/Character/Voice/Samples/Rus/Male1/Taking_Damage/TakingDamage_Heavy/Character_Voice_TakingDamage_Heavy_05.wav"
+     Probability 100
+     Index 4
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_TakingDamage_Heavy_06.wav" {
+     Filename "{2B742FADBE85F794}Sounds/Character/Voice/Samples/Rus/Male1/Taking_Damage/TakingDamage_Heavy/Character_Voice_TakingDamage_Heavy_06.wav"
+     Probability 100
+     Index 5
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_TakingDamage_Heavy_07.wav" {
+     Filename "{5C7E47254A2718E4}Sounds/Character/Voice/Samples/Rus/Male1/Taking_Damage/TakingDamage_Heavy/Character_Voice_TakingDamage_Heavy_07.wav"
+     Probability 100
+     Index 6
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_TakingDamage_Heavy_08.wav" {
+     Filename "{24FBDB0F73888212}Sounds/Character/Voice/Samples/Rus/Male1/Taking_Damage/TakingDamage_Heavy/Character_Voice_TakingDamage_Heavy_08.wav"
+     Probability 100
+     Index 7
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "290820" {
+   id 290820
+   name "Pain_Mid"
+   version 7
+   tl -1346.25 -2615.615
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "243725:8" {
+       id 243725
+       port 8
+      }
+     }
+    }
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    10 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_TakingDamage_Mid_01.wav" {
+     Filename "{381A34DCC5437720}Sounds/Character/Voice/Samples/Rus/Male1/Taking_Damage/TakingDamage_Mid/Character_Voice_TakingDamage_Mid_01.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_TakingDamage_Mid_02.wav" {
+     Filename "{A1048D45D8A446B0}Sounds/Character/Voice/Samples/Rus/Male1/Taking_Damage/TakingDamage_Mid/Character_Voice_TakingDamage_Mid_02.wav"
+     Probability 100
+     Index 1
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_TakingDamage_Mid_03.wav" {
+     Filename "{D60EE5CD2C06A9C0}Sounds/Character/Voice/Samples/Rus/Male1/Taking_Damage/TakingDamage_Mid/Character_Voice_TakingDamage_Mid_03.wav"
+     Probability 100
+     Index 2
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_TakingDamage_Mid_04.wav" {
+     Filename "{D1C91F9C4A801303}Sounds/Character/Voice/Samples/Rus/Male1/Taking_Damage/TakingDamage_Mid/Character_Voice_TakingDamage_Mid_04.wav"
+     Probability 100
+     Index 3
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_TakingDamage_Mid_05.wav" {
+     Filename "{A6C37714BE22FC73}Sounds/Character/Voice/Samples/Rus/Male1/Taking_Damage/TakingDamage_Mid/Character_Voice_TakingDamage_Mid_05.wav"
+     Probability 100
+     Index 4
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_TakingDamage_Mid_06.wav" {
+     Filename "{3FDDCE8DA3C5CDE3}Sounds/Character/Voice/Samples/Rus/Male1/Taking_Damage/TakingDamage_Mid/Character_Voice_TakingDamage_Mid_06.wav"
+     Probability 100
+     Index 5
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_TakingDamage_Mid_07.wav" {
+     Filename "{48D7A60557672293}Sounds/Character/Voice/Samples/Rus/Male1/Taking_Damage/TakingDamage_Mid/Character_Voice_TakingDamage_Mid_07.wav"
+     Probability 100
+     Index 6
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_TakingDamage_Mid_08.wav" {
+     Filename "{30523A2F6EC8B865}Sounds/Character/Voice/Samples/Rus/Male1/Taking_Damage/TakingDamage_Mid/Character_Voice_TakingDamage_Mid_08.wav"
+     Probability 100
+     Index 7
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "291844" {
+   id 291844
+   name "REPORTS_STATUS_HIT_S3_P1"
+   version 7
+   tl -1346.25 -1425.381
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "243725:8" {
+       id 243725
+       port 8
+      }
+     }
+    }
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    10 0
+   }
+   Samples {
+    AudioBankSampleClass "CP_REPORTS_STATUS_HIT_S3_P1_V2.wav" {
+     Filename "{4C8A830FD47CA10C}Sounds/RadioProtocol/Samples/Eng/Male1/Reports/Status/CP_REPORTS_STATUS_HIT_S3_P1_V2.wav"
+     Probability 100
+     Index 0
+     SampleMetadata "#AR-Comm_Reports_Status_Hit_3_US"
+    }
+    AudioBankSampleClass "CP_REPORTS_STATUS_HIT_S3_P1_V1.wav" {
+     Filename "{D5943A96C99B909C}Sounds/RadioProtocol/Samples/Eng/Male1/Reports/Status/CP_REPORTS_STATUS_HIT_S3_P1_V1.wav"
+     Probability 100
+     Index 1
+     SampleMetadata "#AR-Comm_Reports_Status_Hit_3_US"
+    }
+   }
+  }
+  BankLocalClass "293892" {
+   id 293892
+   name "REPORTS_STATUS_HIT_S2_P1"
+   version 7
+   tl -1346.25 -1564.155
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "243725:8" {
+       id 243725
+       port 8
+      }
+     }
+    }
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    10 0
+   }
+   Samples {
+    AudioBankSampleClass "CP_REPORTS_STATUS_HIT_S2_P1_V2.wav" {
+     Filename "{94C6C137E17F6E98}Sounds/RadioProtocol/Samples/Eng/Male1/Reports/Status/CP_REPORTS_STATUS_HIT_S2_P1_V2.wav"
+     Probability 100
+     Index 0
+     SampleMetadata "#AR-Comm_Reports_Status_Hit_2_US"
+    }
+    AudioBankSampleClass "CP_REPORTS_STATUS_HIT_S2_P1_V1.wav" {
+     Filename "{0DD878AEFC985F08}Sounds/RadioProtocol/Samples/Eng/Male1/Reports/Status/CP_REPORTS_STATUS_HIT_S2_P1_V1.wav"
+     Probability 100
+     Index 1
+     SampleMetadata "#AR-Comm_Reports_Status_Hit_2_US"
+    }
+   }
+  }
+  BankLocalClass "294916" {
+   id 294916
+   name "Pain_Light"
+   version 7
+   tl -1346.25 -2727.107
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "243725:8" {
+       id 243725
+       port 8
+      }
+     }
+    }
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    10 0
+   }
+   Samples {
+    AudioBankSampleClass "Character_Voice_TakingDamage_Light_01.wav" {
+     Filename "{1E670B0EAAD4CCC1}Sounds/Character/Voice/Samples/Rus/Male1/Taking_Damage/TakingDamage_Light/Character_Voice_TakingDamage_Light_01.wav"
+     Probability 100
+     Index 0
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_TakingDamage_Light_02.wav" {
+     Filename "{8779B297B733FD51}Sounds/Character/Voice/Samples/Rus/Male1/Taking_Damage/TakingDamage_Light/Character_Voice_TakingDamage_Light_02.wav"
+     Probability 100
+     Index 1
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_TakingDamage_Light_03.wav" {
+     Filename "{F073DA1F43911221}Sounds/Character/Voice/Samples/Rus/Male1/Taking_Damage/TakingDamage_Light/Character_Voice_TakingDamage_Light_03.wav"
+     Probability 100
+     Index 2
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_TakingDamage_Light_04.wav" {
+     Filename "{F7B4204E2517A8E2}Sounds/Character/Voice/Samples/Rus/Male1/Taking_Damage/TakingDamage_Light/Character_Voice_TakingDamage_Light_04.wav"
+     Probability 100
+     Index 3
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_TakingDamage_Light_05.wav" {
+     Filename "{80BE48C6D1B54792}Sounds/Character/Voice/Samples/Rus/Male1/Taking_Damage/TakingDamage_Light/Character_Voice_TakingDamage_Light_05.wav"
+     Probability 100
+     Index 4
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_TakingDamage_Light_06.wav" {
+     Filename "{19A0F15FCC527602}Sounds/Character/Voice/Samples/Rus/Male1/Taking_Damage/TakingDamage_Light/Character_Voice_TakingDamage_Light_06.wav"
+     Probability 100
+     Index 5
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_TakingDamage_Light_07.wav" {
+     Filename "{6EAA99D738F09972}Sounds/Character/Voice/Samples/Rus/Male1/Taking_Damage/TakingDamage_Light/Character_Voice_TakingDamage_Light_07.wav"
+     Probability 100
+     Index 6
+     SampleMetadata ""
+    }
+    AudioBankSampleClass "Character_Voice_TakingDamage_Light_08.wav" {
+     Filename "{162F05FD015F0384}Sounds/Character/Voice/Samples/Rus/Male1/Taking_Damage/TakingDamage_Light/Character_Voice_TakingDamage_Light_08.wav"
+     Probability 100
+     Index 7
+     SampleMetadata ""
+    }
+   }
+  }
+  BankLocalClass "300036" {
+   id 300036
+   name "SoldierCaller"
+   version 7
+   tl -1346.25 -1922.703
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "243725:8" {
+       id 243725
+       port 8
+      }
+     }
+    }
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "228365:14" {
+       id 228365
+       port 14
+      }
+     }
+    }
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    14 0
+   }
+   Selection CustomSignalIndex
+   Samples {
+    AudioBankSampleClass "Soldier_Team_V2.wav" {
+     Filename "{810A87AD16BF3C3E}Sounds/RadioProtocol/Samples/Eng/Male1/General/Soldier/Soldier_Team_V2.wav"
+     Probability 100
+     Index 1000
+     SampleMetadata "#AR-Comm_Variable_Soldier_Team_US"
+    }
+    AudioBankSampleClass "Soldier_1_V2.wav" {
+     Filename "{43937F66DC69CBDA}Sounds/RadioProtocol/Samples/Eng/Male1/General/Soldier/Soldier_1_V2.wav"
+     Probability 100
+     Index 0
+     SampleMetadata "#AR-Comm_Variable_Soldier_1_US"
+    }
+    AudioBankSampleClass "Soldier_2_V2.wav" {
+     Filename "{F1443D8D83CBF842}Sounds/RadioProtocol/Samples/Eng/Male1/General/Soldier/Soldier_2_V2.wav"
+     Probability 100
+     Index 1
+     SampleMetadata "#AR-Comm_Variable_Soldier_2_US"
+    }
+    AudioBankSampleClass "Soldier_3_V2.wav" {
+     Filename "{9F0903D4B6AA16CA}Sounds/RadioProtocol/Samples/Eng/Male1/General/Soldier/Soldier_3_V2.wav"
+     Probability 100
+     Index 2
+     SampleMetadata "#AR-Comm_Variable_Soldier_3_US"
+    }
+    AudioBankSampleClass "Soldier_4_V2.wav" {
+     Filename "{D61A59B09565A9E1}Sounds/RadioProtocol/Samples/Eng/Male1/General/Soldier/Soldier_4_V2.wav"
+     Probability 100
+     Index 3
+     SampleMetadata "#AR-Comm_Variable_Soldier_4_US"
+    }
+    AudioBankSampleClass "Soldier_5_V2.wav" {
+     Filename "{B85767E9A0044769}Sounds/RadioProtocol/Samples/Eng/Male1/General/Soldier/Soldier_5_V2.wav"
+     Probability 100
+     Index 4
+     SampleMetadata "#AR-Comm_Variable_Soldier_5_US"
+    }
+    AudioBankSampleClass "Soldier_6_V2.wav" {
+     Filename "{0A802502FFA674F1}Sounds/RadioProtocol/Samples/Eng/Male1/General/Soldier/Soldier_6_V2.wav"
+     Probability 100
+     Index 5
+     SampleMetadata "#AR-Comm_Variable_Soldier_6_US"
+    }
+    AudioBankSampleClass "Soldier_7_V2.wav" {
+     Filename "{64CD1B5BCAC79A79}Sounds/RadioProtocol/Samples/Eng/Male1/General/Soldier/Soldier_7_V2.wav"
+     Probability 100
+     Index 6
+     SampleMetadata "#AR-Comm_Variable_Soldier_7_US"
+    }
+    AudioBankSampleClass "Soldier_8_V2.wav" {
+     Filename "{98A691CAB8390AA7}Sounds/RadioProtocol/Samples/Eng/Male1/General/Soldier/Soldier_8_V2.wav"
+     Probability 100
+     Index 7
+     SampleMetadata "#AR-Comm_Variable_Soldier_8_US"
+    }
+    AudioBankSampleClass "Soldier_9_V2.wav" {
+     Filename "{F6EBAF938D58E42F}Sounds/RadioProtocol/Samples/Eng/Male1/General/Soldier/Soldier_9_V2.wav"
+     Probability 100
+     Index 8
+     SampleMetadata "#AR-Comm_Variable_Soldier_9_US"
+    }
+   }
+  }
+  BankLocalClass "302084" {
+   id 302084
+   name "REPORTS_STATUS_HIT_S1_P1"
+   version 7
+   tl -1346.25 -1693.891
+   ins {
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "243725:8" {
+       id 243725
+       port 8
+      }
+     }
+    }
+    ConnectionsClass "con:3" {
+     id 3
+     links {
+      ConnectionClass "321561:65" {
+       id 321561
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    10 0
+   }
+   Samples {
+    AudioBankSampleClass "CP_REPORTS_STATUS_HIT_S1_P1_V2.wav" {
+     Filename "{BEE2E694179108B7}Sounds/RadioProtocol/Samples/Eng/Male1/Reports/Status/CP_REPORTS_STATUS_HIT_S1_P1_V2.wav"
+     Probability 100
+     Index 0
+     SampleMetadata "#AR-Comm_Reports_Status_Hit_1_US"
+    }
+    AudioBankSampleClass "CP_REPORTS_STATUS_HIT_S1_P1_V1.wav" {
+     Filename "{27FC5F0D0A763927}Sounds/RadioProtocol/Samples/Eng/Male1/Reports/Status/CP_REPORTS_STATUS_HIT_S1_P1_V1.wav"
+     Probability 100
+     Index 1
+     SampleMetadata "#AR-Comm_Reports_Status_Hit_1_US"
+    }
+   }
+  }
+ }
+ spatialities {
+  SpatialityClass "103452" : "{E7A5A6AD7326FC7B}Sounds/_SharedData/Configs/Spatiality/Spatiality_Signal.conf" {
+   id 103452
+   version 5
+   tl 604 -6883.667
+   parent "{E7A5A6AD7326FC7B}Sounds/_SharedData/Configs/Spatiality/Spatiality_Signal.conf"
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "259085:9" {
+       id 259085
+       port 9
+      }
+     }
+    }
+   }
+   pi + {
+    0
+   }
+  }
+  SpatialityClass "317468" : "{68C6E66C2A370788}Sounds/_SharedData/Configs/Spatiality/Spatiality_Signal_Update.conf" {
+   id 317468
+   version 5
+   tl 604 -6803.667
+   parent "{68C6E66C2A370788}Sounds/_SharedData/Configs/Spatiality/Spatiality_Signal_Update.conf"
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "259085:9" {
+       id 259085
+       port 9
+      }
+     }
+    }
+   }
+   pi + {
+    0
+   }
+  }
+ }
+ auxOuts {
+  AuxOutClass "280605" {
+   id 280605
+   name "AuxOut Reverb EXT"
+   version 5
+   tl 1844.454 -4600.335
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "7177:5" {
+       id 7177
+       port 5
+      }
+      ConnectionClass "99337:5" {
+       id 99337
+       port 5
+      }
+      ConnectionClass "204809:5" {
+       id 204809
+       port 5
+      }
+      ConnectionClass "211977:5" {
+       id 211977
+       port 5
+      }
+      ConnectionClass "176137:5" {
+       id 176137
+       port 5
+      }
+      ConnectionClass "306185:5" {
+       id 306185
+       port 5
+      }
+      ConnectionClass "222217:5" {
+       id 222217
+       port 5
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "330765:105" {
+       id 330765
+       port 105
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+   OSPort 197639
+  }
+  AuxOutClass "327709" {
+   id 327709
+   name "AuxOut Rev Large"
+   version 5
+   tl 1844.454 -4113.58
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "7177:5" {
+       id 7177
+       port 5
+      }
+      ConnectionClass "99337:5" {
+       id 99337
+       port 5
+      }
+      ConnectionClass "204809:5" {
+       id 204809
+       port 5
+      }
+      ConnectionClass "211977:5" {
+       id 211977
+       port 5
+      }
+      ConnectionClass "176137:5" {
+       id 176137
+       port 5
+      }
+      ConnectionClass "306185:5" {
+       id 306185
+       port 5
+      }
+      ConnectionClass "222217:5" {
+       id 222217
+       port 5
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "330765:110" {
+       id 330765
+       port 110
+      }
+     }
+    }
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "330765:39" {
+       id 330765
+       port 39
+      }
+     }
+    }
+   }
+   pi {
+    7 0
+   }
+   OSPort 302087
+  }
+  AuxOutClass "328733" {
+   id 328733
+   name "AuxOut Rev Small"
+   version 5
+   tl 1844.454 -4345.943
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "7177:5" {
+       id 7177
+       port 5
+      }
+      ConnectionClass "99337:5" {
+       id 99337
+       port 5
+      }
+      ConnectionClass "204809:5" {
+       id 204809
+       port 5
+      }
+      ConnectionClass "211977:5" {
+       id 211977
+       port 5
+      }
+      ConnectionClass "176137:5" {
+       id 176137
+       port 5
+      }
+      ConnectionClass "306185:5" {
+       id 306185
+       port 5
+      }
+      ConnectionClass "222217:5" {
+       id 222217
+       port 5
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "330765:107" {
+       id 330765
+       port 107
+      }
+     }
+    }
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "330765:39" {
+       id 330765
+       port 39
+      }
+     }
+    }
+   }
+   pi {
+    7 0
+   }
+   OSPort 300039
+  }
+  AuxOutClass "329757" {
+   id 329757
+   name "AuxOut Rev Medium"
+   version 5
+   tl 1844.454 -4226.125
+   ins {
+    ConnectionsClass "con:0" {
+     id 0
+     links {
+      ConnectionClass "7177:5" {
+       id 7177
+       port 5
+      }
+      ConnectionClass "99337:5" {
+       id 99337
+       port 5
+      }
+      ConnectionClass "204809:5" {
+       id 204809
+       port 5
+      }
+      ConnectionClass "211977:5" {
+       id 211977
+       port 5
+      }
+      ConnectionClass "176137:5" {
+       id 176137
+       port 5
+      }
+      ConnectionClass "306185:5" {
+       id 306185
+       port 5
+      }
+      ConnectionClass "222217:5" {
+       id 222217
+       port 5
+      }
+     }
+    }
+    ConnectionsClass "con:1" {
+     id 1
+     links {
+      ConnectionClass "330765:106" {
+       id 330765
+       port 106
+      }
+     }
+    }
+    ConnectionsClass "con:2" {
+     id 2
+     links {
+      ConnectionClass "330765:39" {
+       id 330765
+       port 39
+      }
+     }
+    }
+   }
+   pi {
+    7 0
+   }
+   OSPort 301063
+  }
+ }
+ groups {
+  GroupClass {
+   id 318467
+   name "Breathing"
+   children {
+    33810 197636 188422 196612 183300 214034 209924 194564 185348 187396 100370 98317 210948 211977 177170 207876 99337 190468 201732 192516 205828 7177 193540 186372 198660 176137 178180 191492 206852 182276 200708 195590 199684 184324 202758 208900 204809 189444 203794 212998
+   }
+   parent -1
+   Color 0.6 0.6 0.6 0.251
+  }
+  GroupClass {
+   id 319491
+   name "Pain"
+   children {
+    307218 233478 306185 303108 289796 304132 287748 294916 290820
+   }
+   parent -1
+   Color 0.6 0.6 0.6 0.251
+  }
+  GroupClass {
+   id 320515
+   name "Hit"
+   children {
+    234509 296964 250885 249880 299012 291844 305156 308229 251910 252934 310278 282630 227334 223250 293892 301060 283672 258054 230424 300036 244742 236550 235533 284696 222217 285702 302084 238598 322584 323589 325637
+   }
+   parent -1
+   Color 0.6 0.6 0.6 0.251
+  }
+  GroupClass {
+   id 324611
+   name "Mixing and output"
+   children {
+    314381 316445 35851 261149 280605 315421 328733 327709 329757
+   }
+   parent -1
+   Color 0.6 0.6 0.6 0.251
+  }
+ }
+ version 1
+ listenerWindowModel "{9F3AF591CD6DFE1A}Assets/Characters/Basebody/Basebody_Male_01.xob"
+}

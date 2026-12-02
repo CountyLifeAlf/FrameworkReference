@@ -1,0 +1,145 @@
+HorizontalLayoutWidgetClass {
+ Name "reqRow"
+ Slot LayoutSlot "{91CF000000030001}" {
+  HorizontalAlign 3
+  Padding 0 6 0 6
+ }
+ {
+  SizeLayoutWidgetClass "{91CF000000030002}" {
+   Name "reqIcoSize"
+   Slot LayoutSlot "{91CF000000030003}" {
+    VerticalAlign 1
+    Padding 0 0 12 0
+   }
+   AllowWidthOverride 1
+   AllowHeightOverride 1
+   WidthOverride 32
+   HeightOverride 32
+   {
+    OverlayWidgetClass "{91CF000000030004}" {
+     Name "reqIco"
+     Slot AlignableSlot "{91CF000000030005}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      ImageWidgetClass "{91CF000000030006}" {
+       Name "reqIcoBg"
+       Slot OverlayWidgetSlot "{91CF000000030007}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0 0 0 0.45
+      }
+      ItemPreviewWidgetClass "{91CF000000030008}" {
+       Name "reqIcoPreview"
+       Slot OverlayWidgetSlot "{91CF000000030009}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       "Is Visible" 0
+       "Use clear color" 1
+       "Clear Color" 0 0 0 0
+       "Blend mode" Blend
+       offset 10
+      }
+      ImageWidgetClass "{91CF00000003000A}" {
+       Name "reqIcoSkill"
+       Slot OverlayWidgetSlot "{91CF00000003000B}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       "Is Visible" 0
+       Color 1 1 1 1
+       Texture "{F5A85B3176986520}UI/Imagesets/PhoneIcons/phoneAppIcons.imageset"
+       Image "PERKS"
+       Size 18 18
+      }
+     }
+    }
+   }
+  }
+  TextWidgetClass "{91CF00000003000F}" {
+   Name "reqText"
+   Slot LayoutSlot "{91CF000000030010}" {
+    VerticalAlign 1
+    SizeMode Fill
+    FillWeight 1
+    Padding 0 0 8 0
+   }
+   Clipping True
+   Color 0.78 0.93 1 0.85
+   Text "-"
+   "Font Size" 13
+   "Min Font Size" 13
+   FontProperties FontProperties "{91CF000000030011}" {
+    Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+   }
+  }
+  SizeLayoutWidgetClass "{91CF000000030012}" {
+   Name "reqCountSize"
+   Slot LayoutSlot "{91CF000000030013}" {
+    VerticalAlign 1
+   }
+   AllowWidthOverride 1
+   AllowHeightOverride 1
+   WidthOverride 78
+   HeightOverride 26
+   {
+    OverlayWidgetClass "{91CF000000030014}" {
+     Name "reqCount"
+     Slot AlignableSlot "{91CF000000030015}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      ImageWidgetClass "{91CF000000030016}" {
+       Name "reqCountBg"
+       Slot OverlayWidgetSlot "{91CF000000030017}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0 0.85 1 0.18
+      }
+      SizeLayoutWidgetClass "{91CF00000003001B}" {
+       Name "reqCountAccentSize"
+       Slot OverlayWidgetSlot "{91CF00000003001C}" {
+        HorizontalAlign 0
+        VerticalAlign 3
+       }
+       AllowWidthOverride 1
+       WidthOverride 2
+       {
+        ImageWidgetClass "{91CF00000003001D}" {
+         Name "reqCountAccent"
+         Slot AlignableSlot "{91CF00000003001E}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 0 0.85 1 1
+        }
+       }
+      }
+      TextWidgetClass "{91CF000000030018}" {
+       Name "reqCountText"
+       Slot OverlayWidgetSlot "{91CF000000030019}" {
+        HorizontalAlign 1
+        VerticalAlign 1
+        Padding 8 0 8 0
+       }
+       Color 0 0.85 1 1
+       Text "0/0"
+       "Font Size" 13
+       "Min Font Size" 13
+       "Horizontal Alignment" Center
+       "Vertical Alignment" Center
+       FontProperties FontProperties "{91CF00000003001A}" {
+        Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

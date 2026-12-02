@@ -1,0 +1,51 @@
+ButtonWidgetClass : "{3121BDD71C35E46D}UI/layouts/ListBox/ListBoxElement_Text.layout" {
+ components {
+  SCR_ListBoxElementComponent "{56CB58E7628E6533}" {
+   m_aEffects {
+    SCR_ButtonEffectOpacity "{56CB58E73F3CBC38}" {
+     m_bEnabled 0
+     m_fClicked 0
+    }
+   }
+  }
+ }
+ {
+  SizeLayoutWidgetClass "{5695158BB3AC4EA5}" {
+   Prefab "{5695158BB3AC4EA5}"
+   AllowHeightOverride 0
+   HeightOverride 0
+   {
+    OverlayWidgetClass "{5695158BB3AC4EA0}" {
+     Prefab "{5695158BB3AC4EA0}"
+     Slot ButtonWidgetSlot "{5548E6E7F213FB11}" {
+      HorizontalAlign 3
+     }
+     {
+      ImageWidgetClass "{64EEB460767A5FDC}" {
+       Name "BottomBorder"
+       Slot OverlayWidgetSlot "{64EEB4754244D1B9}" {
+        HorizontalAlign 3
+        VerticalAlign 2
+       }
+       Color 0.573 0.573 0.573 1
+       Size 32 1
+      }
+      PanelWidgetClass "{5695158BB3AC4EA1}" {
+       Prefab "{5695158BB3AC4EA1}"
+       "Is Visible" 0
+      }
+      TextWidgetClass "{5695158BB3AC4EBC}" {
+       Prefab "{5695158BB3AC4EBC}"
+       Slot OverlayWidgetSlot "{569519C7FDE79DBD}" {
+        HorizontalAlign 0
+       }
+       Text "Warrant"
+       "Font Size" 20
+       "Min Font Size" 20
+      }
+     }
+    }
+   }
+  }
+ }
+}

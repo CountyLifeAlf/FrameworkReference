@@ -1,0 +1,468 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  OverlayWidgetClass "{6620550E0598C8A7}" {
+   Name "Frame0"
+   Slot FrameWidgetSlot "{62FCD0BB39F58746}" {
+    Anchor 0 0 1 1
+    PositionX 0
+    OffsetLeft 100
+    PositionY 0
+    OffsetTop 100
+    SizeX -1820
+    OffsetRight 100
+    SizeY -1050
+    OffsetBottom 100
+   }
+   "Z Order" 5
+   {
+    VerticalLayoutWidgetClass "{6620550E0598C8A5}" {
+     Name "VerticalLayout0"
+     Slot OverlayWidgetSlot "{646421643FB405F1}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     "Fill Origin" Bottom
+     {
+      HorizontalLayoutWidgetClass "{6620550E0598C8A4}" {
+       Name "HorizontalLayout0"
+       Slot LayoutSlot "{646421643FB4058A}" {
+        SizeMode Fill
+       }
+       {
+        VerticalLayoutWidgetClass "{6620550E05976FA4}" {
+         Name "leftSide"
+         Slot LayoutSlot "{64660355B4EFB833}" {
+          SizeMode Fill
+          FillWeight 0.2
+         }
+         {
+          OverlayWidgetClass "{6620550E05976FA2}" {
+           Name "Overlay"
+           Slot LayoutSlot "{64660355B4EFB801}" {
+            SizeMode Fill
+           }
+           {
+            ImageWidgetClass "{6620550E0597E253}" {
+             Name "background"
+             Slot OverlayWidgetSlot "{630B139F46A39514}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 0.008 0.012 0.016 1
+            }
+            VerticalLayoutWidgetClass "{6620550E0597E250}" {
+             Name "VerticalLayout0"
+             Slot OverlayWidgetSlot "{630B139F764AD4D2}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 20 20 20 20
+             }
+             {
+              HorizontalLayoutWidgetClass "{6620550E05961C74}" {
+               Name "titleLayout"
+               Slot LayoutSlot "{630B139F2B065AD8}" {
+               }
+               {
+                TextWidgetClass "{6620550E05961C75}" {
+                 Name "shopTitle"
+                 Slot LayoutSlot "{630B13897563F465}" {
+                  Padding 0 0 0 20
+                 }
+                 "Z Order" 1
+                 Text "VEHICLE COLOR"
+                 "Font Size" 40
+                 "Min Font Size" 40
+                 "Vertical Alignment" Center
+                 FontProperties FontProperties "{630B139C98288C50}" {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+               }
+              }
+              OverlayWidgetClass "{6620550E05964E47}" : "{94CAAE4A601195D3}UI/layouts/ListBox/ListBox.layout" {
+               Name "partList"
+               Slot LayoutSlot "{63121121E36BD453}" {
+                SizeMode Fill
+               }
+               components {
+                SCR_ListBoxComponent "{566C9415BAA54E1B}" {
+                 m_sElementLayout "{2431BA238801A2A8}UI/Layouts/VehicleMod/VehicleColorListElement.layout"
+                }
+               }
+               {
+                ImageWidgetClass "{5DB6D18100D38307}" {
+                 Prefab "{5DB6D18100D38307}"
+                 "Is Visible" 0
+                }
+               }
+              }
+              ImageWidgetClass "{66205516AEB56460}" {
+               Name "ARGBColor"
+               Slot LayoutSlot "{66205516AEB56406}" {
+               }
+              }
+              ButtonWidgetClass "{66205516DC67AE7C}" : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+               Name "ARGBEditBoxR"
+               Slot LayoutSlot "{66205516DC67AE6A}" {
+                HorizontalAlign 3
+                Padding 4 4 4 0
+               }
+               components {
+                SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+                 m_sLabel "R"
+                }
+               }
+              }
+              ButtonWidgetClass "{BB01010101010103}" : "{4A41296C0E9A889F}UI/layouts/WidgetLibrary/WLib_Slider.layout" {
+               Name "SliderR"
+               Slot LayoutSlot "{BB01010101010104}" {
+                HorizontalAlign 3
+                Padding 4 0 4 4
+               }
+               components {
+                SCR_SliderComponent "{548294960C7399D9}" {
+                 m_bUseLabel 0
+                }
+                SCR_SliderComponent "{BB01010101010105}" {
+                 m_sLabel ""
+                }
+               }
+              }
+              ButtonWidgetClass "{662152EF8E0B05D4}" : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+               Name "ARGBEditBoxG"
+               Slot LayoutSlot "{66205516DC67AE6A}" {
+                HorizontalAlign 3
+                Padding 4 4 4 0
+               }
+               components {
+                SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+                 m_sLabel "G"
+                }
+               }
+              }
+              ButtonWidgetClass "{BB02020202020203}" : "{4A41296C0E9A889F}UI/layouts/WidgetLibrary/WLib_Slider.layout" {
+               Name "SliderG"
+               Slot LayoutSlot "{BB02020202020204}" {
+                HorizontalAlign 3
+                Padding 4 0 4 4
+               }
+               components {
+                SCR_SliderComponent "{548294960C7399D9}" {
+                 m_bUseLabel 0
+                }
+                SCR_SliderComponent "{BB02020202020205}" {
+                 m_sLabel ""
+                }
+               }
+              }
+              ButtonWidgetClass "{662152EF92E64DE8}" : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+               Name "ARGBEditBoxB"
+               Slot LayoutSlot "{66205516DC67AE6A}" {
+                HorizontalAlign 3
+                Padding 4 4 4 0
+               }
+               components {
+                SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+                 m_sLabel "B"
+                }
+               }
+              }
+              ButtonWidgetClass "{BB03030303030303}" : "{4A41296C0E9A889F}UI/layouts/WidgetLibrary/WLib_Slider.layout" {
+               Name "SliderB"
+               Slot LayoutSlot "{BB03030303030304}" {
+                HorizontalAlign 3
+                Padding 4 0 4 4
+               }
+               components {
+                SCR_SliderComponent "{548294960C7399D9}" {
+                 m_bMouseOverToFocus 0
+                 m_bUseLabel 0
+                }
+                SCR_SliderComponent "{BB03030303030305}" {
+                 m_sLabel ""
+                }
+               }
+              }
+              ButtonWidgetClass "{662152EF92E64DE9}" : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+               Name "BrightnessEditBox"
+               Slot LayoutSlot "{66205516DC67AE6A}" {
+                HorizontalAlign 3
+                Padding 4 4 4 0
+               }
+               components {
+                SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+                 m_sLabel "Brightness %"
+                }
+               }
+              }
+              ButtonWidgetClass "{BB04040404040403}" : "{4A41296C0E9A889F}UI/layouts/WidgetLibrary/WLib_Slider.layout" {
+               Name "SliderBrightness"
+               Slot LayoutSlot "{BB04040404040404}" {
+                HorizontalAlign 3
+                Padding 4 0 4 4
+               }
+               components {
+                SCR_SliderComponent "{548294960C7399D9}" {
+                 m_bUseLabel 0
+                }
+                SCR_SliderComponent "{BB04040404040405}" {
+                 m_sLabel ""
+                }
+               }
+              }
+              HorizontalLayoutWidgetClass "{AA20550E05961C80}" {
+               Name "CopyPasteLayout"
+               Slot LayoutSlot "{AA20550E05961C81}" {
+                Padding 0 5 0 5
+               }
+               {
+                ButtonWidgetClass "{AA2207D473D266E0}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+                 Name "CopyColors"
+                 Slot LayoutSlot "{AA0B7CD6273AC040}" {
+                  Padding 0 0 4 0
+                  SizeMode Fill
+                 }
+                 components {
+                  SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+                   m_sActionName "MenuRefresh"
+                   m_sLabel "Copy"
+                  }
+                 }
+                 {
+                  HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+                   Prefab "{5DB89B776AA9CEFF}"
+                   {
+                    HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+                     Prefab "{5D8A71797D491473}"
+                     Slot LayoutSlot "{5DB89B74C13DF965}" {
+                      Padding 0 -10 -10 -10
+                     }
+                    }
+                    RichTextWidgetClass "{5DB89B776317E2A7}" {
+                     Prefab "{5DB89B776317E2A7}"
+                     Slot LayoutSlot "{5DB89B776317E281}" {
+                      HorizontalAlign 0
+                      SizeMode Fill
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+                ButtonWidgetClass "{AA2207D473D266E1}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+                 Name "PasteColors"
+                 Slot LayoutSlot "{AA0B7CD6273AC041}" {
+                  Padding 4 0 0 0
+                  SizeMode Fill
+                 }
+                 components {
+                  SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+                   m_sActionName "MenuFavourite"
+                   m_sLabel "Paste"
+                  }
+                 }
+                 {
+                  HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+                   Prefab "{5DB89B776AA9CEFF}"
+                   {
+                    HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+                     Prefab "{5D8A71797D491473}"
+                     Slot LayoutSlot "{5DB89B74C13DF965}" {
+                      Padding 0 -10 -10 -10
+                     }
+                    }
+                    RichTextWidgetClass "{5DB89B776317E2A7}" {
+                     Prefab "{5DB89B776317E2A7}"
+                     Slot LayoutSlot "{5DB89B776317E281}" {
+                      HorizontalAlign 0
+                      SizeMode Fill
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+              ButtonWidgetClass "{662207D473D266E7}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+               Name "SetColors"
+               Slot LayoutSlot "{630B7CD6273AC048}" {
+                Padding 0 5 0 0
+                FillWeight 0
+               }
+               components {
+                SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+                 m_sActionName "MenuSelectHold"
+                 m_sLabel "Set Colors"
+                }
+               }
+               {
+                HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+                 Prefab "{5DB89B776AA9CEFF}"
+                 {
+                  HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+                   Prefab "{5D8A71797D491473}"
+                   Slot LayoutSlot "{5DB89B74C13DF965}" {
+                    Padding 0 -10 -10 -10
+                   }
+                  }
+                  RichTextWidgetClass "{5DB89B776317E2A7}" {
+                   Prefab "{5DB89B776317E2A7}"
+                   Slot LayoutSlot "{5DB89B776317E281}" {
+                    HorizontalAlign 0
+                    SizeMode Fill
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        OverlayWidgetClass "{6620550E05964E46}" {
+         Name "divider"
+         Slot LayoutSlot "{646421643FB40637}" {
+          SizeMode Fill
+          FillWeight 0.6
+         }
+         "Z Order" 1
+         Clipping True
+         Color 0.635 0.635 0.635 1
+         "Inherit Color" 1
+        }
+        VerticalLayoutWidgetClass "{6620550E05964E45}" {
+         Name "RightSide"
+         Slot LayoutSlot "{6466034E3A0003D3}" {
+          HorizontalAlign 2
+          SizeMode Fill
+          FillWeight 0.2
+         }
+         "Z Order" 3
+         {
+          SizeLayoutWidgetClass "{6620550E0596D876}" {
+           Name "sizeLayout"
+           Slot LayoutSlot "{64660355B4EFB6FF}" {
+            VerticalAlign 0
+           }
+           "Is Visible" 0
+           AllowWidthOverride 1
+           WidthOverride 400
+           AllowHeightOverride 1
+           HeightOverride 300
+           {
+            OverlayWidgetClass "{6620550E0596D877}" {
+             Name "Overlay"
+             Slot AlignableSlot "{630B139F91FB8521}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              ImageWidgetClass "{6620550E05953DE7}" {
+               Name "background"
+               Slot OverlayWidgetSlot "{630B139F46A39514}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 0.008 0.012 0.016 1
+              }
+              VerticalLayoutWidgetClass "{6620550E05953DE0}" {
+               Name "VerticalLayout0"
+               Slot OverlayWidgetSlot "{630B139F764AD4D2}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+                Padding 20 20 20 20
+               }
+               {
+                VerticalLayoutWidgetClass "{6620550E05955220}" {
+                 Name "ShopInfoLayout"
+                 Slot LayoutSlot "{646421643FB406F2}" {
+                  VerticalAlign 0
+                 }
+                 "Z Order" 5
+                 Color 1 0 0 1
+                 "Inherit Color" 1
+                 {
+                  TextWidgetClass "{6620550E05955221}" {
+                   Name "Text3"
+                   Slot LayoutSlot "{62D605E688A8AD4E}" {
+                    Padding 0 15 0 0
+                   }
+                   Text "Top Speed: 120mph"
+                   FontProperties FontProperties "{62D605E5E010ACC0}" {
+                    Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                   }
+                  }
+                  TextWidgetClass "{6620550E0595F4AF}" {
+                   Name "Text2"
+                   Slot LayoutSlot "{62D605E6802143B6}" {
+                    Padding 0 15 0 0
+                   }
+                   Text "Horsepower: 200"
+                   FontProperties FontProperties "{62D605E42E8605D6}" {
+                    Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                   }
+                  }
+                  TextWidgetClass "{6620550E0595F4AC}" {
+                   Name "Text0"
+                   Slot LayoutSlot "{62D605E6802143B6}" {
+                    Padding 0 15 0 0
+                   }
+                   Text "Price: $20,000"
+                   FontProperties FontProperties "{62D605E42E8605D6}" {
+                    Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                   }
+                  }
+                 }
+                }
+                VerticalLayoutWidgetClass "{6620550E0594193F}" {
+                 Name "ShopActionsLayout"
+                 Slot LayoutSlot "{646421643FB40689}" {
+                  VerticalAlign 2
+                  Padding 0 25 0 0
+                  SizeMode Fill
+                 }
+                 "Z Order" 5
+                 "Fill Origin" Bottom
+                 {
+                  CheckBoxWidgetClass "{6620550E0594193E}" {
+                   Name "insureCheckbox"
+                   Slot LayoutSlot "{62D605E632486319}" {
+                    Padding 0 0 0 15
+                   }
+                   "Z Order" 7
+                   text "Insure Vehicle ($2000)"
+                   FontProperties FontProperties "{62D605E46FECF082}" {
+                    Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+    ScaleWidgetClass "{6620550E05946D20}" {
+     Name "Scale0"
+     Slot OverlayWidgetSlot "{646421643FB407DD}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     "Scale Mode" "Scale to fill"
+    }
+   }
+  }
+ }
+}

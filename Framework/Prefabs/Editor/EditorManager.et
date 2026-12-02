@@ -1,0 +1,34 @@
+SCR_EditorManagerEntity {
+ ID "5078954CACA87B8E"
+ components {
+  SCR_AccessKeysEditorComponent "{50D4A7CA12E8C27F}" {
+   Enabled 0
+  }
+  SCR_BudgetEditorComponent "{52E0FB2C390D0A12}" {
+   m_MaxBudgets {
+    SCR_EntityBudgetValue "{5306F54A7AE0611C}" {
+     m_BudgetType RANK_RENEGADE
+     m_Value 1
+    }
+    SCR_EntityBudgetValue "{5306F54A7A7EEB80}" {
+     m_BudgetType RANK_PRIVATE
+     m_Value 1
+    }
+    SCR_EntityBudgetValue "{5306F54A7A31EB3E}" {
+     m_BudgetType RANK_CORPORAL
+     m_Value 1
+    }
+    SCR_EntityBudgetValue "{5306F54A7DD23D3C}" {
+     m_BudgetType RANK_SERGEANT
+     m_Value 1
+    }
+   }
+  }
+  SCR_DebugEditorComponent "{50D2D1D1D817CA46}" {
+   Enabled 0
+  }
+  SCR_PauseGameTimeEditorComponent "{5DBCA9ED4C347506}" {
+   Enabled 0
+  }
+ }
+}

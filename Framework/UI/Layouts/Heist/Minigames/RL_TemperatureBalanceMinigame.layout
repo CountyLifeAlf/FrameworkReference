@@ -1,0 +1,388 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  SizeLayoutWidgetClass "{68A1B2C3D4E5F701}" {
+   Name "SizeLayout0"
+   Slot FrameWidgetSlot "{68A1B2C3D4E5F702}" {
+    Anchor 0.5 0.5 0.5 0.5
+    OffsetLeft 0
+    OffsetTop 0
+    SizeX 100
+    OffsetRight -100
+    SizeY 30
+    OffsetBottom -30
+    Alignment 0.5 0.5
+    SizeToContent 1
+   }
+   "Z Order" 2
+   AllowWidthOverride 1
+   WidthOverride 650
+   AllowHeightOverride 1
+   HeightOverride 570
+   {
+    VerticalLayoutWidgetClass "{68A1B2C3D4E5F703}" {
+     Name "VerticalLayout0"
+     Slot AlignableSlot "{68A1B2C3D4E5F704}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      OverlayWidgetClass "{68A1B2C3D4E5F705}" {
+       Name "Overlay0"
+       Slot LayoutSlot "{68A1B2C3D4E5F706}" {
+        SizeMode Fill
+       }
+       {
+        ImageWidgetClass "{68A1B2C3D4E5F707}" {
+         Name "Background"
+         Slot OverlayWidgetSlot "{68A1B2C3D4E5F708}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 0.007 0.012 0.014 0.95
+        }
+        VerticalLayoutWidgetClass "{68A1B2C3D4E5F709}" {
+         Name "ContentLayout"
+         Slot OverlayWidgetSlot "{68A1B2C3D4E5F70A}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+          Padding 30 30 30 30
+         }
+         {
+          TextWidgetClass "{68A1B2C3D4E5F70B}" {
+           Name "Title"
+           Slot LayoutSlot "{68A1B2C3D4E5F70C}" {
+            HorizontalAlign 1
+            Padding 0 0 0 15
+           }
+           Text "COOLANT MANAGEMENT"
+           "Font Size" 28
+           "Min Font Size" 28
+           "Horizontal Alignment" Center
+           FontProperties FontProperties "{68A1B2C3D4E5F70D}" {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+          SizeLayoutWidgetClass "{68A1B2C3D4E5F70E}" {
+           Name "TimerSize"
+           Slot LayoutSlot "{68A1B2C3D4E5F70F}" {
+            HorizontalAlign 1
+            Padding 0 0 0 15
+           }
+           AllowWidthOverride 1
+           WidthOverride 550
+           AllowHeightOverride 1
+           HeightOverride 20
+           {
+            OverlayWidgetClass "{68A1B2C3D4E5F710}" {
+             Name "TimerOverlay"
+             Slot AlignableSlot "{68A1B2C3D4E5F711}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              ImageWidgetClass "{68A1B2C3D4E5F712}" {
+               Name "TimerBackground"
+               Slot OverlayWidgetSlot "{68A1B2C3D4E5F713}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 0.1 0.1 0.1 1
+              }
+              ImageWidgetClass "{68A1B2C3D4E5F714}" {
+               Name "TimerBar"
+               Slot OverlayWidgetSlot "{68A1B2C3D4E5F715}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 0.8 0.4 0 1
+               Mask "{E51397FF913CA498}UI/Textures/Common/GradientTexture_Dither_Linear_LeftToRight_1024x64.edds"
+               "Transition width" 0.05
+               Progress 0
+              }
+             }
+            }
+           }
+          }
+          HorizontalLayoutWidgetClass "{68A1B2C3D4E5F716}" {
+           Name "GaugesLayout"
+           Slot LayoutSlot "{68A1B2C3D4E5F717}" {
+            HorizontalAlign 1
+            Padding 0 10 0 10
+           }
+           {
+            VerticalLayoutWidgetClass "{68A1B2C3D4E5F718}" {
+             Name "PressureContainer"
+             Slot LayoutSlot "{68A1B2C3D4E5F719}" {
+              HorizontalAlign 1
+              Padding 0 0 40 0
+             }
+             {
+              TextWidgetClass "{68A1B2C3D4E5F71A}" {
+               Name "PressureLabel"
+               Slot LayoutSlot "{68A1B2C3D4E5F71B}" {
+                HorizontalAlign 1
+                Padding 0 0 0 8
+               }
+               Text "PRESSURE"
+               "Font Size" 18
+               "Min Font Size" 18
+               "Horizontal Alignment" Center
+               FontProperties FontProperties "{68A1B2C3D4E5F71C}" {
+                Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+               }
+              }
+              SizeLayoutWidgetClass "{68A1B2C3D4E5F71D}" {
+               Name "PressureGaugeSize"
+               Slot LayoutSlot "{68A1B2C3D4E5F71E}" {
+                HorizontalAlign 1
+               }
+               AllowWidthOverride 1
+               WidthOverride 80
+               AllowHeightOverride 1
+               HeightOverride 180
+               {
+                OverlayWidgetClass "{68A1B2C3D4E5F71F}" {
+                 Name "PressureGaugeOverlay"
+                 Slot AlignableSlot "{68A1B2C3D4E5F720}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 {
+                  ImageWidgetClass "{68A1B2C3D4E5F721}" {
+                   Name "PressureBackground"
+                   Slot OverlayWidgetSlot "{68A1B2C3D4E5F722}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.15 0.15 0.15 1
+                  }
+                  ImageWidgetClass "{68A1B2C3D4E5F723}" {
+                   Name "PressureSafeZone"
+                   Slot OverlayWidgetSlot "{68A1B2C3D4E5F724}" {
+                    HorizontalAlign 3
+                    VerticalAlign 0
+                   }
+                   Color 0 0.6 0.2 0.8
+                   Size 80 54
+                  }
+                  ImageWidgetClass "{68A1B2C3D4E5F725}" {
+                   Name "PressureIndicator"
+                   Slot OverlayWidgetSlot "{68A1B2C3D4E5F726}" {
+                    HorizontalAlign 3
+                    VerticalAlign 0
+                   }
+                   Color 1 1 1 1
+                   Size 80 6
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+            VerticalLayoutWidgetClass "{68A1B2C3D4E5F727}" {
+             Name "TemperatureContainer"
+             Slot LayoutSlot "{68A1B2C3D4E5F728}" {
+              HorizontalAlign 1
+              Padding 40 0 0 0
+             }
+             {
+              TextWidgetClass "{68A1B2C3D4E5F729}" {
+               Name "TemperatureLabel"
+               Slot LayoutSlot "{68A1B2C3D4E5F72A}" {
+                HorizontalAlign 1
+                Padding 0 0 0 8
+               }
+               Text "TEMPERATURE"
+               "Font Size" 18
+               "Min Font Size" 18
+               "Horizontal Alignment" Center
+               FontProperties FontProperties "{68A1B2C3D4E5F72B}" {
+                Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+               }
+              }
+              SizeLayoutWidgetClass "{68A1B2C3D4E5F72C}" {
+               Name "TemperatureGaugeSize"
+               Slot LayoutSlot "{68A1B2C3D4E5F72D}" {
+                HorizontalAlign 1
+               }
+               AllowWidthOverride 1
+               WidthOverride 80
+               AllowHeightOverride 1
+               HeightOverride 180
+               {
+                OverlayWidgetClass "{68A1B2C3D4E5F72E}" {
+                 Name "TemperatureGaugeOverlay"
+                 Slot AlignableSlot "{68A1B2C3D4E5F72F}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 {
+                  ImageWidgetClass "{68A1B2C3D4E5F730}" {
+                   Name "TemperatureBackground"
+                   Slot OverlayWidgetSlot "{68A1B2C3D4E5F731}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.15 0.15 0.15 1
+                  }
+                  ImageWidgetClass "{68A1B2C3D4E5F732}" {
+                   Name "TemperatureSafeZone"
+                   Slot OverlayWidgetSlot "{68A1B2C3D4E5F733}" {
+                    HorizontalAlign 3
+                    VerticalAlign 0
+                   }
+                   Color 0 0.6 0.2 0.8
+                   Size 80 54
+                  }
+                  ImageWidgetClass "{68A1B2C3D4E5F734}" {
+                   Name "TemperatureIndicator"
+                   Slot OverlayWidgetSlot "{68A1B2C3D4E5F735}" {
+                    HorizontalAlign 3
+                    VerticalAlign 0
+                   }
+                   Color 1 1 1 1
+                   Size 80 6
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+          SizeLayoutWidgetClass "{68A1B2C3D4E5F736}" {
+           Name "StabilizeTimerSize"
+           Slot LayoutSlot "{68A1B2C3D4E5F737}" {
+            HorizontalAlign 1
+            Padding 0 5 0 5
+           }
+           AllowWidthOverride 1
+           WidthOverride 300
+           AllowHeightOverride 1
+           HeightOverride 16
+           {
+            OverlayWidgetClass "{68A1B2C3D4E5F738}" {
+             Name "StabilizeOverlay"
+             Slot AlignableSlot "{68A1B2C3D4E5F739}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              ImageWidgetClass "{68A1B2C3D4E5F73A}" {
+               Name "StabilizeBackground"
+               Slot OverlayWidgetSlot "{68A1B2C3D4E5F73B}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 0.1 0.1 0.1 1
+              }
+              ImageWidgetClass "{68A1B2C3D4E5F73C}" {
+               Name "StabilizeBar"
+               Slot OverlayWidgetSlot "{68A1B2C3D4E5F73D}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 0.2 0.8 0.3 1
+               Mask "{E51397FF913CA498}UI/Textures/Common/GradientTexture_Dither_Linear_LeftToRight_1024x64.edds"
+               "Transition width" 0.05
+               Progress 1
+              }
+             }
+            }
+           }
+          }
+          TextWidgetClass "{68A1B2C3D4E5F73E}" {
+           Name "StabilizeText"
+           Slot LayoutSlot "{68A1B2C3D4E5F73F}" {
+            HorizontalAlign 1
+            Padding 0 0 0 5
+           }
+           Text "Stabilize: 0.0 sec"
+           "Font Size" 20
+           "Min Font Size" 20
+           "Horizontal Alignment" Center
+           FontProperties FontProperties "{68A1B2C3D4E5F740}" {
+            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+           }
+          }
+          TextWidgetClass "{68A1B2C3D4E5F741}" {
+           Name "FeedbackText"
+           Slot LayoutSlot "{68A1B2C3D4E5F742}" {
+            HorizontalAlign 1
+            Padding 0 5 0 10
+           }
+           Color 1 1 1 1
+           Text ""
+           "Font Size" 24
+           "Min Font Size" 24
+           "Horizontal Alignment" Center
+           FontProperties FontProperties "{68A1B2C3D4E5F743}" {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+          HorizontalLayoutWidgetClass "{68A1B2C3D4E5F744}" {
+           Name "ButtonsLayout"
+           Slot LayoutSlot "{68A1B2C3D4E5F745}" {
+            HorizontalAlign 1
+            Padding 0 10 0 0
+           }
+           {
+            ButtonWidgetClass "{68A1B2C3D4E5F746}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+             Name "CoolButton"
+             Slot LayoutSlot "{68A1B2C3D4E5F747}" {
+              HorizontalAlign 1
+              Padding 0 0 10 0
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+              m_sActionName "MenuLeft"
+              m_sLabel "COOL"
+              }
+             }
+            }
+            ButtonWidgetClass "{68A1B2C3D4E5F748}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+             Name "VentButton"
+             Slot LayoutSlot "{68A1B2C3D4E5F749}" {
+              HorizontalAlign 1
+              Padding 0 0 10 0
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+              m_sActionName "MenuRight"
+              m_sLabel "VENT"
+              }
+             }
+            }
+            ButtonWidgetClass "{68A1B2C3D4E5F74A}" : "{08CF3B69CB1ACBC4}UI/layouts/WidgetLibrary/Buttons/WLib_NavigationButton.layout" {
+             Name "CancelButton"
+             Slot LayoutSlot "{68A1B2C3D4E5F74B}" {
+              HorizontalAlign 1
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sSoundClicked "SOUND_FE_BUTTON_CANCEL"
+               m_sActionName "MenuBack"
+               m_sLabel "Cancel"
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  OverlayWidgetClass "{68A1B2C3D4E5F74C}" {
+   Name "BackgroundOverlay0"
+   Slot FrameWidgetSlot "{68A1B2C3D4E5F74D}" {
+   }
+  }
+ }
+}

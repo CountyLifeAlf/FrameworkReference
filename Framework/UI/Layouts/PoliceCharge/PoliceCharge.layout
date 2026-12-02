@@ -1,0 +1,3386 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  ImageWidgetClass "{6A1C5E000000002E}" {
+   Name "dimBg"
+   Slot FrameWidgetSlot "{6A1C5E000000002F}" {
+    Anchor 0 0 1 1
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Color 0 0.0009 0.0024 0.55
+  }
+  SizeLayoutWidgetClass "{6A1C5E0000000030}" {
+   Name "windowSizer"
+   Slot FrameWidgetSlot "{6A1C5E0000000031}" {
+    Anchor 0.5 0.5 0.5 0.5
+    OffsetLeft 0
+    OffsetTop 0
+    SizeX 100
+    OffsetRight -100
+    SizeY 30
+    OffsetBottom -30
+    Alignment 0.5 0.5
+    SizeToContent 1
+   }
+   "Z Order" 2
+   AllowWidthOverride 1
+   WidthOverride 1560
+   AllowHeightOverride 1
+   HeightOverride 900
+   {
+    OverlayWidgetClass "{6A1C5E0000000032}" {
+     Name "window"
+     Slot AlignableSlot "{6A1C5E0000000033}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      ImageWidgetClass "{6A1C5E0000000034}" {
+       Name "windowBorder"
+       Slot OverlayWidgetSlot "{6A1C5E0000000035}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.016 0.0409 0.1022 1
+      }
+      ImageWidgetClass "{6A1C5E0000000036}" {
+       Name "windowBg"
+       Slot OverlayWidgetSlot "{6A1C5E0000000037}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 2 2 2 2
+       }
+       Color 0.0024 0.007 0.016 0.98
+      }
+      VerticalLayoutWidgetClass "{6A1C5E0000000038}" {
+       Name "windowContent"
+       Slot OverlayWidgetSlot "{6A1C5E0000000039}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 2 2 2 2
+       }
+       {
+        SizeLayoutWidgetClass "{6A1C5E000000003A}" {
+         Name "headerSizer"
+         Slot LayoutSlot "{6A1C5E000000003B}" {
+          HorizontalAlign 3
+         }
+         AllowHeightOverride 1
+         HeightOverride 128
+         {
+          OverlayWidgetClass "{6A1C5E000000003C}" {
+           Name "header"
+           Slot AlignableSlot "{6A1C5E000000003D}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           {
+            ImageWidgetClass "{6A1C5E000000003E}" {
+             Name "headerBg"
+             Slot OverlayWidgetSlot "{6A1C5E000000003F}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 0.0015 0.0037 0.008 1
+            }
+            HorizontalLayoutWidgetClass "{6A1C5E0000000040}" {
+             Name "headerRow"
+             Slot OverlayWidgetSlot "{6A1C5E0000000041}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 22 12 18 12
+             }
+             {
+              SizeLayoutWidgetClass "{6A1C5E0000000042}" {
+               Name "sealSizer"
+               Slot LayoutSlot "{6A1C5E0000000043}" {
+                VerticalAlign 1
+               }
+               AllowWidthOverride 1
+               WidthOverride 104
+               AllowHeightOverride 1
+               HeightOverride 104
+               {
+                ImageWidgetClass "{6A1C5E0000000044}" {
+                 Name "seal"
+                 Slot AlignableSlot "{6A1C5E0000000045}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 1 1 1 1
+                 Texture "{8EBEE776FD34C688}UI/Layouts/Identity/Assets/DPSCLEEAR.edds"
+                 Image ""
+                 Size 1 1
+                }
+               }
+              }
+              VerticalLayoutWidgetClass "{6A1C5E0000000046}" {
+               Name "titleBlock"
+               Slot LayoutSlot "{6A1C5E0000000047}" {
+                VerticalAlign 1
+                Padding 22 0 0 0
+                SizeMode Fill
+                FillWeight 1
+               }
+               {
+                TextWidgetClass "{6A1C5E0000000048}" {
+                 Name "headerTitle"
+                 Slot LayoutSlot "{6A1C5E0000000049}" {
+                 }
+                 Color 1 1 1 1
+                 Text "LVSO / ARREST PROCESSING"
+                 "Font Size" 48
+                 "Min Font Size" 48
+                 FontProperties FontProperties "{6A1C5E0000000001}" {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+                TextWidgetClass "{6A1C5E000000004A}" {
+                 Name "headerSubtitle"
+                 Slot LayoutSlot "{6A1C5E000000004B}" {
+                  Padding 0 2 0 0
+                 }
+                 Color 0.8879 0.5395 0.0296 1
+                 Text "LAKESIDE VALLEY DEPARTMENT OF PUBLIC SAFETY"
+                 "Font Size" 23
+                 "Min Font Size" 23
+                 FontProperties FontProperties "{6A1C5E0000000002}" {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+               }
+              }
+              VerticalLayoutWidgetClass "{6A1C5E000000004C}" {
+               Name "headerRight"
+               Slot LayoutSlot "{6A1C5E000000004D}" {
+                VerticalAlign 1
+                Padding 0 0 18 0
+               }
+               {
+                TextWidgetClass "{6A1C5E000000004E}" {
+                 Name "headerMotto"
+                 Slot LayoutSlot "{6A1C5E000000004F}" {
+                  HorizontalAlign 2
+                 }
+                 Color 0.2623 0.3372 0.4621 1
+                 Text "INTEGRITY    KNOWLEDGE    COURAGE"
+                 "Font Size" 16
+                 "Min Font Size" 16
+                 FontProperties FontProperties "{6A1C5E0000000003}" {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+                TextWidgetClass "{6A1C5E0000000050}" {
+                 Name "headerTagline"
+                 Slot LayoutSlot "{6A1C5E0000000051}" {
+                  HorizontalAlign 2
+                  Padding 0 12 0 0
+                 }
+                 Color 0.2623 0.3372 0.4621 1
+                 Text "SERVING A SAFER LAKESIDE VALLEY"
+                 "Font Size" 17
+                 "Min Font Size" 17
+                 FontProperties FontProperties "{6A1C5E0000000004}" {
+                  Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                 }
+                }
+               }
+              }
+              SizeLayoutWidgetClass "{6A1C5E0000000052}" {
+               Name "CloseButtonSizer"
+               Slot LayoutSlot "{6A1C5E0000000053}" {
+                VerticalAlign 0
+               }
+               AllowWidthOverride 1
+               WidthOverride 42
+               AllowHeightOverride 1
+               HeightOverride 42
+               {
+                ButtonWidgetClass "{6A1C5E0000000054}" {
+                 Name "CloseButton"
+                 Slot AlignableSlot "{6A1C5E0000000055}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 components {
+                  SCR_ModularButtonComponent "{6A1C5E0000000056}" {
+                   m_aEffects {
+                    SCR_ButtonEffectColor "{6A1C5E0000000057}" {
+                     m_eEvents 6144
+                     m_sWidgetName "CloseButtonFocusFill"
+                     m_fAnimationTime 0.1
+                     m_cFocusGained 1 1 1 0.22
+                     m_cFocusLost 0 0 0 0
+                    }
+                   }
+                   m_bFocusOnMouseEnter 1
+                  }
+                 }
+                 style blank
+                 "no focus" 1
+                 {
+                  OverlayWidgetClass "{6A1C5E0000000058}" {
+                   Slot ButtonWidgetSlot "{6A1C5E0000000059}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   {
+                    ImageWidgetClass "{6A1C5E000000005A}" {
+                     Name "CloseButtonBg"
+                     Slot OverlayWidgetSlot "{6A1C5E000000005B}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     Color 0.0056 0.016 0.0423 1
+                     Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                     Image ""
+                     Size 1 1
+                    }
+                    ImageWidgetClass "{6A1C5E000000005C}" {
+                     Name "CloseButtonFocusFill"
+                     Slot OverlayWidgetSlot "{6A1C5E000000005D}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     Color 0 0 0 0
+                     Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                     Image ""
+                     Size 1 1
+                    }
+                    TextWidgetClass "{6A1C5E000000005E}" {
+                     Name "CloseButtonText"
+                     Slot OverlayWidgetSlot "{6A1C5E000000005F}" {
+                      HorizontalAlign 1
+                      VerticalAlign 1
+                     }
+                     Color 1 1 1 1
+                     Text "X"
+                     "Font Size" 22
+                     "Min Font Size" 22
+                     FontProperties FontProperties "{6A1C5E0000000005}" {
+                      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass "{6A1C5E0000000060}" {
+         Name "headerLineSizer"
+         Slot LayoutSlot "{6A1C5E0000000061}" {
+          HorizontalAlign 3
+         }
+         AllowHeightOverride 1
+         HeightOverride 2
+         {
+          ImageWidgetClass "{6A1C5E0000000062}" {
+           Name "headerLine"
+           Slot AlignableSlot "{6A1C5E0000000063}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Opacity 0.7
+           Color 0.8879 0.5395 0.0296 1
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{6A1C5E0000000064}" {
+         Name "columns"
+         Slot LayoutSlot "{6A1C5E0000000065}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+          Padding 14 14 14 0
+          SizeMode Fill
+          FillWeight 1
+         }
+         {
+          OverlayWidgetClass "{6A1C5E0000000066}" {
+           Name "bookingPanel"
+           Slot LayoutSlot "{6A1C5E0000000067}" {
+            VerticalAlign 3
+            Padding 0 0 0 0
+            SizeMode Fill
+            FillWeight 0.27
+           }
+           {
+            ImageWidgetClass "{6A1C5E0000000068}" {
+             Name "bookingPanelBorder"
+             Slot OverlayWidgetSlot "{6A1C5E0000000069}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 0.011 0.0273 0.0648 1
+            }
+            ImageWidgetClass "{6A1C5E000000006A}" {
+             Name "bookingPanelBg"
+             Slot OverlayWidgetSlot "{6A1C5E000000006B}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 1 1 1 1
+             }
+             Color 0.0033 0.0103 0.0252 1
+            }
+            VerticalLayoutWidgetClass "{6A1C5E000000006C}" {
+             Name "bookingPanelContent"
+             Slot OverlayWidgetSlot "{6A1C5E000000006D}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 18 12 18 14
+             }
+             {
+              HorizontalLayoutWidgetClass "{6A1C5E000000006E}" {
+               Name "bookingPanelTitleRow"
+               Slot LayoutSlot "{6A1C5E000000006F}" {
+                HorizontalAlign 3
+               }
+               {
+                TextWidgetClass "{6A1C5E0000000070}" {
+                 Name "bookingPanelTitle"
+                 Slot LayoutSlot "{6A1C5E0000000071}" {
+                  VerticalAlign 1
+                  SizeMode Fill
+                  FillWeight 1
+                 }
+                 Color 1 1 1 1
+                 Text "BOOKING DETAILS"
+                 "Font Size" 26
+                 "Min Font Size" 26
+                 FontProperties FontProperties "{6A1C5E0000000019}" {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+               }
+              }
+              SizeLayoutWidgetClass "{6A1C5E0000000072}" {
+               Name "bookingPanelDividerSizer"
+               Slot LayoutSlot "{6A1C5E0000000073}" {
+                HorizontalAlign 3
+                Padding 0 8 0 12
+               }
+               AllowHeightOverride 1
+               HeightOverride 1
+               {
+                ImageWidgetClass "{6A1C5E0000000074}" {
+                 Name "bookingPanelDivider"
+                 Slot AlignableSlot "{6A1C5E0000000075}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0.011 0.0273 0.0648 1
+                }
+               }
+              }
+              TextWidgetClass "{6A1C5E0000000076}" {
+               Name "suspectInfoTitle"
+               Slot LayoutSlot "{6A1C5E0000000077}" {
+                Padding 0 0 0 8
+               }
+               Color 0.2623 0.3372 0.4621 1
+               Text "SUSPECT INFORMATION"
+               "Font Size" 16
+               "Min Font Size" 16
+               FontProperties FontProperties "{6A1C5E0000000007}" {
+                Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+               }
+              }
+              HorizontalLayoutWidgetClass "{6A1C5E0000000078}" {
+               Name "suspectRow"
+               Slot LayoutSlot "{6A1C5E0000000079}" {
+                HorizontalAlign 3
+                Padding 0 0 0 10
+               }
+               {
+                SizeLayoutWidgetClass "{6A1C5E000000007A}" {
+                 Name "previewSizer"
+                 Slot LayoutSlot "{6A1C5E000000007B}" {
+                  VerticalAlign 0
+                 }
+                 AllowWidthOverride 1
+                 WidthOverride 104
+                 AllowHeightOverride 1
+                 HeightOverride 120
+                 {
+                  OverlayWidgetClass "{6A1C5E000000007C}" {
+                   Name "previewFrame"
+                   Slot AlignableSlot "{6A1C5E000000007D}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   {
+                    ImageWidgetClass "{6A1C5E000000007E}" {
+                     Name "previewBorder"
+                     Slot OverlayWidgetSlot "{6A1C5E000000007F}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     Color 0.0194 0.0513 0.1144 1
+                    }
+                    ImageWidgetClass "{6A1C5E0000000080}" {
+                     Name "previewBg"
+                     Slot OverlayWidgetSlot "{6A1C5E0000000081}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                      Padding 1 1 1 1
+                     }
+                     Color 0.0015 0.0044 0.0097 1
+                    }
+                    ItemPreviewWidgetClass "{6A1C5E0000000082}" {
+                     Name "characterPreview"
+                     Slot OverlayWidgetSlot "{6A1C5E0000000083}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                      Padding 1 1 1 1
+                     }
+                     "Z Order" 8
+                     Clipping True
+                     "Inherit Color" 1
+                     "Use clear color" 1
+                     "Blend mode" Blend
+                    }
+                   }
+                  }
+                 }
+                }
+                VerticalLayoutWidgetClass "{6A1C5E0000000084}" {
+                 Name "suspectInfo"
+                 Slot LayoutSlot "{6A1C5E0000000085}" {
+                  VerticalAlign 0
+                  Padding 14 0 0 0
+                  SizeMode Fill
+                  FillWeight 1
+                 }
+                 {
+                  TextWidgetClass "{6A1C5E0000000086}" {
+                   Name "suspectLabel"
+                   Slot LayoutSlot "{6A1C5E0000000087}" {
+                    Padding 0 0 0 4
+                   }
+                   Color 0.7157 0.7682 0.8388 1
+                   Text "Suspect name"
+                   "Font Size" 17
+                   "Min Font Size" 17
+                   FontProperties FontProperties "{6A1C5E0000000008}" {
+                    Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                   }
+                  }
+                  ButtonWidgetClass "{6A1C5E0000000088}" : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+                   Name "SuspectNameEditBox"
+                   Slot LayoutSlot "{6A1C5E0000000089}" {
+                    HorizontalAlign 3
+                   }
+                   Color 0 0 0 0
+                   "Left rule" Escape
+                   "Right rule" Escape
+                   components {
+                    SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+                     m_bUseLabel 0
+                     m_sLabel ""
+                     m_fSizeWithLabel 40
+                     m_fSizeWithoutLabel 40
+                     m_BackgroundDefault 0.0015 0.0044 0.0097 1
+                     m_BackgroundInteracting 0.004 0.0144 0.0395 1
+                    }
+                   }
+                  {
+                   VerticalLayoutWidgetClass "{5AA4D27F39EB2514}" {
+                    Prefab "{5AA4D27F39EB2514}"
+                    {
+                     SizeLayoutWidgetClass "{5538C205B27B0F5D}" {
+                      Prefab "{5538C205B27B0F5D}"
+                      Slot LayoutSlot "{5AA4D278E4FF4B3D}" {
+                      }
+                      HeightOverride 40
+                      {
+                       OverlayWidgetClass "{55367D8E531FD623}" {
+                        Prefab "{55367D8E531FD623}"
+                        Slot AlignableSlot "{55367D8E531FD640}" {
+                         Padding 0 0 0 0
+                        }
+                        {
+                         HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+                          Prefab "{55367D8E4592BC6E}"
+                          Slot OverlayWidgetSlot "{55367D8E4592B383}" {
+                           Padding 0 0 0 0
+                          }
+                          {
+                           OverlayWidgetClass "{5538C2059A570E94}" {
+                            Prefab "{5538C2059A570E94}"
+                            {
+                             HorizontalLayoutWidgetClass "{58D095EE846E2B93}" {
+                              Prefab "{58D095EE846E2B93}"
+                              {
+                               EditBoxWidgetClass "{5538C2058B18F877}" {
+                                Prefab "{5538C2058B18F877}"
+                                Slot LayoutSlot "{58D095EE83997D18}" {
+                                 VerticalAlign 1
+                                 Padding 10 4 10 4
+                                 SizeMode Fill
+                                }
+                                components {
+                                 EditBoxFilterComponent "{5538D70DF38310BC}" {
+                                  m_iCharacterLimit 50
+                                 }
+                                }
+                                text ""
+                                "Font Size" 20
+                                "Placeholder text" "Name given / on their ID"
+                                FontProperties FontProperties "{554896CC8367BD77}" {
+                                 Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                                }
+                               }
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  }
+                  SizeLayoutWidgetClass "{6A1C5E000000008A}" {
+                   Name "suspectNameSizer"
+                   Slot LayoutSlot "{6A1C5E000000008B}" {
+                    HorizontalAlign 3
+                   }
+                   "Is Visible" 0
+                   AllowHeightOverride 1
+                   HeightOverride 40
+                   {
+                    OverlayWidgetClass "{6A1C5E000000008C}" {
+                     Name "suspectNameBox"
+                     Slot AlignableSlot "{6A1C5E000000008D}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     {
+                      ImageWidgetClass "{6A1C5E000000008E}" {
+                       Name "suspectNameBoxBorder"
+                       Slot OverlayWidgetSlot "{6A1C5E000000008F}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       Color 0.0194 0.0513 0.1144 1
+                      }
+                      ImageWidgetClass "{6A1C5E0000000090}" {
+                       Name "suspectNameBoxBg"
+                       Slot OverlayWidgetSlot "{6A1C5E0000000091}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                        Padding 1 1 1 1
+                       }
+                       Color 0.0015 0.0044 0.0097 1
+                      }
+                      TextWidgetClass "{6A1C5E0000000092}" {
+                       Name "suspectName"
+                       Slot OverlayWidgetSlot "{6A1C5E0000000093}" {
+                        HorizontalAlign 0
+                        VerticalAlign 1
+                        Padding 11 0 10 0
+                       }
+                       Color 1 1 1 1
+                       Text ""
+                       "Font Size" 20
+                       "Min Font Size" 20
+                       FontProperties FontProperties "{6A1C5E0000000006}" {
+                        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  TextWidgetClass "{6A1C5E0000000094}" {
+                   Name "suspectNameHint"
+                   Slot LayoutSlot "{6A1C5E0000000095}" {
+                    HorizontalAlign 3
+                    Padding 0 4 0 0
+                   }
+                   Color 0.2623 0.3372 0.4621 1
+                   Text "Not fingerprinted - free text"
+                   "Font Size" 14
+                   "Min Font Size" 14
+                   Wrap 1
+                   FontProperties FontProperties "{6A1C5E0000000009}" {
+                    Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                   }
+                  }
+                 }
+                }
+               }
+              }
+              HorizontalLayoutWidgetClass "{6A1C5E0000000096}" {
+               Name "amountRow"
+               Slot LayoutSlot "{6A1C5E0000000097}" {
+                HorizontalAlign 3
+               }
+               {
+                VerticalLayoutWidgetClass "{6A1C5E0000000098}" {
+                 Name "ticketGroup"
+                 Slot LayoutSlot "{6A1C5E0000000099}" {
+                  SizeMode Fill
+                  FillWeight 0.5
+                 }
+                 {
+                  TextWidgetClass "{6A1C5E000000009A}" {
+                   Name "ticketGroupLabel"
+                   Slot LayoutSlot "{6A1C5E000000009B}" {
+                    Padding 0 0 0 4
+                   }
+                   Color 0.7157 0.7682 0.8388 1
+                   Text "Ticket ($)"
+                   "Font Size" 17
+                   "Min Font Size" 17
+                   FontProperties FontProperties "{6A1C5E000000000A}" {
+                    Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                   }
+                  }
+                  ButtonWidgetClass "{6A1C5E000000009C}" : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+                   Name "TicketEditBox"
+                   Slot LayoutSlot "{6A1C5E000000009D}" {
+                    HorizontalAlign 3
+                   }
+                   Color 0 0 0 0
+                   "Left rule" Escape
+                   "Right rule" Escape
+                   components {
+                    SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+                     m_bUseLabel 0
+                     m_sLabel ""
+                     m_fSizeWithLabel 40
+                     m_fSizeWithoutLabel 40
+                     m_BackgroundDefault 0.0015 0.0044 0.0097 1
+                     m_BackgroundInteracting 0.004 0.0144 0.0395 1
+                    }
+                   }
+                  {
+                   VerticalLayoutWidgetClass "{5AA4D27F39EB2514}" {
+                    Prefab "{5AA4D27F39EB2514}"
+                    {
+                     SizeLayoutWidgetClass "{5538C205B27B0F5D}" {
+                      Prefab "{5538C205B27B0F5D}"
+                      Slot LayoutSlot "{5AA4D278E4FF4B3D}" {
+                      }
+                      HeightOverride 40
+                      {
+                       OverlayWidgetClass "{55367D8E531FD623}" {
+                        Prefab "{55367D8E531FD623}"
+                        Slot AlignableSlot "{55367D8E531FD640}" {
+                         Padding 0 0 0 0
+                        }
+                        {
+                         HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+                          Prefab "{55367D8E4592BC6E}"
+                          Slot OverlayWidgetSlot "{55367D8E4592B383}" {
+                           Padding 0 0 0 0
+                          }
+                          {
+                           OverlayWidgetClass "{5538C2059A570E94}" {
+                            Prefab "{5538C2059A570E94}"
+                            {
+                             HorizontalLayoutWidgetClass "{58D095EE846E2B93}" {
+                              Prefab "{58D095EE846E2B93}"
+                              {
+                               EditBoxWidgetClass "{5538C2058B18F877}" {
+                                Prefab "{5538C2058B18F877}"
+                                Slot LayoutSlot "{58D095EE83997D18}" {
+                                 VerticalAlign 1
+                                 Padding 10 4 10 4
+                                 SizeMode Fill
+                                }
+                                components {
+                                 EditBoxFilterComponent "{5538D70DF38310BC}" {
+                                  m_iCharacterLimit 8
+                                  m_bPunctuation 0
+                                  m_bASCIIchars 0
+                                  m_bUTFMultibyte 0
+                                 }
+                                }
+                                text ""
+                                "Font Size" 20
+                                "Placeholder text" "0"
+                                FontProperties FontProperties "{554896CC8367BD77}" {
+                                 Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                                }
+                               }
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  }
+                 }
+                }
+                VerticalLayoutWidgetClass "{6A1C5E000000009E}" {
+                 Name "jailGroup"
+                 Slot LayoutSlot "{6A1C5E000000009F}" {
+                  Padding 10 0 0 0
+                  SizeMode Fill
+                  FillWeight 0.5
+                 }
+                 {
+                  TextWidgetClass "{6A1C5E00000000A0}" {
+                   Name "jailGroupLabel"
+                   Slot LayoutSlot "{6A1C5E00000000A1}" {
+                    Padding 0 0 0 4
+                   }
+                   Color 0.7157 0.7682 0.8388 1
+                   Text "Jail (Months)"
+                   "Font Size" 17
+                   "Min Font Size" 17
+                   FontProperties FontProperties "{6A1C5E000000000B}" {
+                    Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                   }
+                  }
+                  ButtonWidgetClass "{6A1C5E00000000A2}" : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+                   Name "JailEditBox"
+                   Slot LayoutSlot "{6A1C5E00000000A3}" {
+                    HorizontalAlign 3
+                   }
+                   Color 0 0 0 0
+                   "Left rule" Escape
+                   "Right rule" Escape
+                   components {
+                    SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+                     m_bUseLabel 0
+                     m_sLabel ""
+                     m_fSizeWithLabel 40
+                     m_fSizeWithoutLabel 40
+                     m_BackgroundDefault 0.0015 0.0044 0.0097 1
+                     m_BackgroundInteracting 0.004 0.0144 0.0395 1
+                    }
+                   }
+                  {
+                   VerticalLayoutWidgetClass "{5AA4D27F39EB2514}" {
+                    Prefab "{5AA4D27F39EB2514}"
+                    {
+                     SizeLayoutWidgetClass "{5538C205B27B0F5D}" {
+                      Prefab "{5538C205B27B0F5D}"
+                      Slot LayoutSlot "{5AA4D278E4FF4B3D}" {
+                      }
+                      HeightOverride 40
+                      {
+                       OverlayWidgetClass "{55367D8E531FD623}" {
+                        Prefab "{55367D8E531FD623}"
+                        Slot AlignableSlot "{55367D8E531FD640}" {
+                         Padding 0 0 0 0
+                        }
+                        {
+                         HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+                          Prefab "{55367D8E4592BC6E}"
+                          Slot OverlayWidgetSlot "{55367D8E4592B383}" {
+                           Padding 0 0 0 0
+                          }
+                          {
+                           OverlayWidgetClass "{5538C2059A570E94}" {
+                            Prefab "{5538C2059A570E94}"
+                            {
+                             HorizontalLayoutWidgetClass "{58D095EE846E2B93}" {
+                              Prefab "{58D095EE846E2B93}"
+                              {
+                               EditBoxWidgetClass "{5538C2058B18F877}" {
+                                Prefab "{5538C2058B18F877}"
+                                Slot LayoutSlot "{58D095EE83997D18}" {
+                                 VerticalAlign 1
+                                 Padding 10 4 10 4
+                                 SizeMode Fill
+                                }
+                                components {
+                                 EditBoxFilterComponent "{5538D70DF38310BC}" {
+                                  m_iCharacterLimit 3
+                                  m_bPunctuation 0
+                                  m_bASCIIchars 0
+                                  m_bUTFMultibyte 0
+                                 }
+                                }
+                                text ""
+                                "Font Size" 20
+                                "Placeholder text" "0 = ticket"
+                                FontProperties FontProperties "{554896CC8367BD77}" {
+                                 Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                                }
+                               }
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  }
+                 }
+                }
+               }
+              }
+              TextWidgetClass "{6A1C5E00000000A4}" {
+               Name "sentenceHint"
+               Slot LayoutSlot "{6A1C5E00000000A5}" {
+                HorizontalAlign 3
+                Padding 0 4 0 8
+               }
+               Color 0.2623 0.3372 0.4621 1
+               Text ""
+               "Font Size" 14
+               "Min Font Size" 14
+               Wrap 1
+               FontProperties FontProperties "{6A1C5E000000000C}" {
+                Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+               }
+              }
+              HorizontalLayoutWidgetClass "{6A1C5E00000000A6}" {
+               Name "searchRow"
+               Slot LayoutSlot "{6A1C5E00000000A7}" {
+                HorizontalAlign 3
+                Padding 0 0 0 6
+               }
+               {
+                VerticalLayoutWidgetClass "{6A1C5E00000000A8}" {
+                 Name "searchGroup"
+                 Slot LayoutSlot "{6A1C5E00000000A9}" {
+                  SizeMode Fill
+                  FillWeight 0.6
+                 }
+                 {
+                  TextWidgetClass "{6A1C5E00000000AA}" {
+                   Name "searchGroupLabel"
+                   Slot LayoutSlot "{6A1C5E00000000AB}" {
+                    Padding 0 0 0 4
+                   }
+                   Color 0.7157 0.7682 0.8388 1
+                   Text "Charge  (search or browse)"
+                   "Font Size" 17
+                   "Min Font Size" 17
+                   FontProperties FontProperties "{6A1C5E000000000E}" {
+                    Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                   }
+                  }
+                  ButtonWidgetClass "{6A1C5E00000000AC}" : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+                   Name "SearchEditBox"
+                   Slot LayoutSlot "{6A1C5E00000000AD}" {
+                    HorizontalAlign 3
+                   }
+                   Color 0 0 0 0
+                   "Left rule" Escape
+                   "Right rule" Escape
+                   components {
+                    SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+                     m_bUseLabel 0
+                     m_sLabel ""
+                     m_fSizeWithLabel 40
+                     m_fSizeWithoutLabel 40
+                     m_BackgroundDefault 0.0015 0.0044 0.0097 1
+                     m_BackgroundInteracting 0.004 0.0144 0.0395 1
+                    }
+                   }
+                  {
+                   VerticalLayoutWidgetClass "{5AA4D27F39EB2514}" {
+                    Prefab "{5AA4D27F39EB2514}"
+                    {
+                     SizeLayoutWidgetClass "{5538C205B27B0F5D}" {
+                      Prefab "{5538C205B27B0F5D}"
+                      Slot LayoutSlot "{5AA4D278E4FF4B3D}" {
+                      }
+                      HeightOverride 40
+                      {
+                       OverlayWidgetClass "{55367D8E531FD623}" {
+                        Prefab "{55367D8E531FD623}"
+                        Slot AlignableSlot "{55367D8E531FD640}" {
+                         Padding 0 0 0 0
+                        }
+                        {
+                         HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+                          Prefab "{55367D8E4592BC6E}"
+                          Slot OverlayWidgetSlot "{55367D8E4592B383}" {
+                           Padding 0 0 0 0
+                          }
+                          {
+                           OverlayWidgetClass "{5538C2059A570E94}" {
+                            Prefab "{5538C2059A570E94}"
+                            {
+                             HorizontalLayoutWidgetClass "{58D095EE846E2B93}" {
+                              Prefab "{58D095EE846E2B93}"
+                              {
+                               EditBoxWidgetClass "{5538C2058B18F877}" {
+                                Prefab "{5538C2058B18F877}"
+                                Slot LayoutSlot "{58D095EE83997D18}" {
+                                 VerticalAlign 1
+                                 Padding 10 4 10 4
+                                 SizeMode Fill
+                                }
+                                components {
+                                 EditBoxFilterComponent "{5538D70DF38310BC}" {
+                                  m_iCharacterLimit 40
+                                 }
+                                }
+                                text ""
+                                "Font Size" 20
+                                "Placeholder text" "Search crimes..."
+                                FontProperties FontProperties "{554896CC8367BD77}" {
+                                 Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                                }
+                               }
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  }
+                 }
+                }
+                VerticalLayoutWidgetClass "{6A1C5E00000000AE}" {
+                 Name "chargeTypeGroup"
+                 Slot LayoutSlot "{6A1C5E00000000AF}" {
+                  Padding 10 0 0 0
+                  SizeMode Fill
+                  FillWeight 0.4
+                 }
+                 {
+                  TextWidgetClass "{6A1C5E00000000B0}" {
+                   Name "chargeTypeGroupLabel"
+                   Slot LayoutSlot "{6A1C5E00000000B1}" {
+                    Padding 0 0 0 4
+                   }
+                   Color 0.7157 0.7682 0.8388 1
+                   Text "Charge type"
+                   "Font Size" 17
+                   "Min Font Size" 17
+                   FontProperties FontProperties "{6A1C5E000000000D}" {
+                    Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                   }
+                  }
+                  SizeLayoutWidgetClass "{6A1C5E00000000B2}" {
+                   Name "chargeTypeSelectorSizer"
+                   Slot LayoutSlot "{6A1C5E00000000B3}" {
+                    HorizontalAlign 3
+                   }
+                   AllowHeightOverride 1
+                   HeightOverride 42
+                   {
+                    OverlayWidgetClass "{6A1C5E00000000B4}" {
+                     Name "chargeTypeSelectorBox"
+                     Slot AlignableSlot "{6A1C5E00000000B5}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     {
+                      ImageWidgetClass "{6A1C5E00000000B6}" {
+                       Name "chargeTypeSelectorBoxBorder"
+                       Slot OverlayWidgetSlot "{6A1C5E00000000B7}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       Color 0.0194 0.0513 0.1144 1
+                      }
+                      ImageWidgetClass "{6A1C5E00000000B8}" {
+                       Name "chargeTypeSelectorBoxBg"
+                       Slot OverlayWidgetSlot "{6A1C5E00000000B9}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                        Padding 1 1 1 1
+                       }
+                       Color 0.0015 0.0044 0.0097 1
+                      }
+                      ButtonWidgetClass "{6A1C5E00000000BA}" : "{4B5AE6E64037FFB4}UI/layouts/WidgetLibrary/ComboBox/WLib_ComboBox.layout" {
+                       Name "chargeTypeSelector"
+                       Slot OverlayWidgetSlot "{6A1C5E00000000BB}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       components {
+                        SCR_ComboBoxComponent "{546B1D464BC32853}" {
+                         m_bUseLabel 0
+                         m_sLabel ""
+                         m_fSizeWithoutLabel 40
+                         m_BackgroundDefault 0.0015 0.0044 0.0097 1
+                        }
+                       }
+                      {
+                       SizeLayoutWidgetClass "{553AE28F8D0EA0E1}" {
+                        Prefab "{553AE28F8D0EA0E1}"
+                        {
+                         OverlayWidgetClass "{55367D8E531FD623}" {
+                          Prefab "{55367D8E531FD623}"
+                          {
+                           HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+                            Prefab "{55367D8E4592BC6E}"
+                            {
+                             ButtonWidgetClass "{553AE2894447E187}" {
+                              Prefab "{553AE2894447E187}"
+                              Slot LayoutSlot "{553AE2894447E1D1}" {
+                               SizeMode Fill
+                              }
+                              {
+                               HorizontalLayoutWidgetClass "{553AE28D25A86029}" {
+                                Prefab "{553AE28D25A86029}"
+                                {
+                                 OverlayWidgetClass "{553AE28CA1605996}" {
+                                  Prefab "{553AE28CA1605996}"
+                                  {
+                                   RichTextWidgetClass "{553AE28C8B8FC577}" {
+                                    Prefab "{553AE28C8B8FC577}"
+                                    "Font Size" 20
+                                    "Min Font Size" 20
+                                    FontProperties FontProperties "{546AF489DFD25402}" {
+                                     Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                                    }
+                                   }
+                                  }
+                                 }
+                                }
+                               }
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+              SizeLayoutWidgetClass "{6A1C5E00000000BC}" {
+               Name "chargeAreaSizer"
+               Slot LayoutSlot "{6A1C5E00000000BD}" {
+                HorizontalAlign 3
+                Padding 0 0 0 6
+               }
+               AllowHeightOverride 1
+               HeightOverride 172
+               {
+                OverlayWidgetClass "{6A1C5E00000000BE}" {
+                 Name "chargeArea"
+                 Slot AlignableSlot "{6A1C5E00000000BF}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 {
+                  VerticalLayoutWidgetClass "{6A1C5E00000000C0}" {
+                   Name "searchResults"
+                   Slot OverlayWidgetSlot "{6A1C5E00000000C1}" {
+                    HorizontalAlign 3
+                    VerticalAlign 0
+                   }
+                   "Is Visible" 0
+                   {
+                    SizeLayoutWidgetClass "{6A1C5E00000000C2}" {
+                     Name "ResultRow0Sizer"
+                     Slot LayoutSlot "{6A1C5E00000000C3}" {
+                      HorizontalAlign 3
+                      Padding 0 0 0 3
+                     }
+                     AllowHeightOverride 1
+                     HeightOverride 40
+                     {
+                      ButtonWidgetClass "{6A1C5E00000000C4}" {
+                       Name "ResultRow0"
+                       Slot AlignableSlot "{6A1C5E00000000C5}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       components {
+                        SCR_ModularButtonComponent "{6A1C5E00000000C6}" {
+                         m_aEffects {
+                          SCR_ButtonEffectColor "{6A1C5E00000000C7}" {
+                           m_eEvents 6144
+                           m_sWidgetName "ResultRow0FocusFill"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 1 1 1 0.22
+                           m_cFocusLost 0 0 0 0
+                          }
+                          SCR_ButtonEffectColor "{6A1C5E00000000C8}" {
+                           m_eEvents 6144
+                           m_sWidgetName "ResultRow0Border"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 0.8879 0.5395 0.0296 1
+                           m_cFocusLost 0.0194 0.0513 0.1144 1
+                          }
+                         }
+                         m_bFocusOnMouseEnter 1
+                        }
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass "{6A1C5E00000000C9}" {
+                         Slot ButtonWidgetSlot "{6A1C5E00000000CA}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass "{6A1C5E00000000CB}" {
+                           Name "ResultRow0Border"
+                           Slot OverlayWidgetSlot "{6A1C5E00000000CC}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0.0194 0.0513 0.1144 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass "{6A1C5E00000000CD}" {
+                           Name "ResultRow0Bg"
+                           Slot OverlayWidgetSlot "{6A1C5E00000000CE}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           Color 0.0015 0.0044 0.0097 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass "{6A1C5E00000000CF}" {
+                           Name "ResultRow0FocusFill"
+                           Slot OverlayWidgetSlot "{6A1C5E00000000D0}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0 0 0 0
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          TextWidgetClass "{6A1C5E00000000D1}" {
+                           Name "resultRowText0"
+                           Slot OverlayWidgetSlot "{6A1C5E00000000D2}" {
+                            HorizontalAlign 3
+                            VerticalAlign 1
+                            Padding 12 4 12 4
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 15
+                           "Min Font Size" 15
+                           Wrap 1
+                           FontProperties FontProperties "{6A1C5E000000000F}" {
+                            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                    SizeLayoutWidgetClass "{6A1C5E00000000D3}" {
+                     Name "ResultRow1Sizer"
+                     Slot LayoutSlot "{6A1C5E00000000D4}" {
+                      HorizontalAlign 3
+                      Padding 0 0 0 3
+                     }
+                     AllowHeightOverride 1
+                     HeightOverride 40
+                     {
+                      ButtonWidgetClass "{6A1C5E00000000D5}" {
+                       Name "ResultRow1"
+                       Slot AlignableSlot "{6A1C5E00000000D6}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       components {
+                        SCR_ModularButtonComponent "{6A1C5E00000000D7}" {
+                         m_aEffects {
+                          SCR_ButtonEffectColor "{6A1C5E00000000D8}" {
+                           m_eEvents 6144
+                           m_sWidgetName "ResultRow1FocusFill"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 1 1 1 0.22
+                           m_cFocusLost 0 0 0 0
+                          }
+                          SCR_ButtonEffectColor "{6A1C5E00000000D9}" {
+                           m_eEvents 6144
+                           m_sWidgetName "ResultRow1Border"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 0.8879 0.5395 0.0296 1
+                           m_cFocusLost 0.0194 0.0513 0.1144 1
+                          }
+                         }
+                         m_bFocusOnMouseEnter 1
+                        }
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass "{6A1C5E00000000DA}" {
+                         Slot ButtonWidgetSlot "{6A1C5E00000000DB}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass "{6A1C5E00000000DC}" {
+                           Name "ResultRow1Border"
+                           Slot OverlayWidgetSlot "{6A1C5E00000000DD}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0.0194 0.0513 0.1144 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass "{6A1C5E00000000DE}" {
+                           Name "ResultRow1Bg"
+                           Slot OverlayWidgetSlot "{6A1C5E00000000DF}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           Color 0.0015 0.0044 0.0097 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass "{6A1C5E00000000E0}" {
+                           Name "ResultRow1FocusFill"
+                           Slot OverlayWidgetSlot "{6A1C5E00000000E1}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0 0 0 0
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          TextWidgetClass "{6A1C5E00000000E2}" {
+                           Name "resultRowText1"
+                           Slot OverlayWidgetSlot "{6A1C5E00000000E3}" {
+                            HorizontalAlign 3
+                            VerticalAlign 1
+                            Padding 12 4 12 4
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 15
+                           "Min Font Size" 15
+                           Wrap 1
+                           FontProperties FontProperties "{6A1C5E0000000010}" {
+                            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                    SizeLayoutWidgetClass "{6A1C5E00000000E4}" {
+                     Name "ResultRow2Sizer"
+                     Slot LayoutSlot "{6A1C5E00000000E5}" {
+                      HorizontalAlign 3
+                      Padding 0 0 0 3
+                     }
+                     AllowHeightOverride 1
+                     HeightOverride 40
+                     {
+                      ButtonWidgetClass "{6A1C5E00000000E6}" {
+                       Name "ResultRow2"
+                       Slot AlignableSlot "{6A1C5E00000000E7}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       components {
+                        SCR_ModularButtonComponent "{6A1C5E00000000E8}" {
+                         m_aEffects {
+                          SCR_ButtonEffectColor "{6A1C5E00000000E9}" {
+                           m_eEvents 6144
+                           m_sWidgetName "ResultRow2FocusFill"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 1 1 1 0.22
+                           m_cFocusLost 0 0 0 0
+                          }
+                          SCR_ButtonEffectColor "{6A1C5E00000000EA}" {
+                           m_eEvents 6144
+                           m_sWidgetName "ResultRow2Border"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 0.8879 0.5395 0.0296 1
+                           m_cFocusLost 0.0194 0.0513 0.1144 1
+                          }
+                         }
+                         m_bFocusOnMouseEnter 1
+                        }
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass "{6A1C5E00000000EB}" {
+                         Slot ButtonWidgetSlot "{6A1C5E00000000EC}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass "{6A1C5E00000000ED}" {
+                           Name "ResultRow2Border"
+                           Slot OverlayWidgetSlot "{6A1C5E00000000EE}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0.0194 0.0513 0.1144 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass "{6A1C5E00000000EF}" {
+                           Name "ResultRow2Bg"
+                           Slot OverlayWidgetSlot "{6A1C5E00000000F0}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           Color 0.0015 0.0044 0.0097 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass "{6A1C5E00000000F1}" {
+                           Name "ResultRow2FocusFill"
+                           Slot OverlayWidgetSlot "{6A1C5E00000000F2}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0 0 0 0
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          TextWidgetClass "{6A1C5E00000000F3}" {
+                           Name "resultRowText2"
+                           Slot OverlayWidgetSlot "{6A1C5E00000000F4}" {
+                            HorizontalAlign 3
+                            VerticalAlign 1
+                            Padding 12 4 12 4
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 15
+                           "Min Font Size" 15
+                           Wrap 1
+                           FontProperties FontProperties "{6A1C5E0000000011}" {
+                            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                    SizeLayoutWidgetClass "{6A1C5E00000000F5}" {
+                     Name "ResultRow3Sizer"
+                     Slot LayoutSlot "{6A1C5E00000000F6}" {
+                      HorizontalAlign 3
+                      Padding 0 0 0 3
+                     }
+                     AllowHeightOverride 1
+                     HeightOverride 40
+                     {
+                      ButtonWidgetClass "{6A1C5E00000000F7}" {
+                       Name "ResultRow3"
+                       Slot AlignableSlot "{6A1C5E00000000F8}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       components {
+                        SCR_ModularButtonComponent "{6A1C5E00000000F9}" {
+                         m_aEffects {
+                          SCR_ButtonEffectColor "{6A1C5E00000000FA}" {
+                           m_eEvents 6144
+                           m_sWidgetName "ResultRow3FocusFill"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 1 1 1 0.22
+                           m_cFocusLost 0 0 0 0
+                          }
+                          SCR_ButtonEffectColor "{6A1C5E00000000FB}" {
+                           m_eEvents 6144
+                           m_sWidgetName "ResultRow3Border"
+                           m_fAnimationTime 0.1
+                           m_cFocusGained 0.8879 0.5395 0.0296 1
+                           m_cFocusLost 0.0194 0.0513 0.1144 1
+                          }
+                         }
+                         m_bFocusOnMouseEnter 1
+                        }
+                       }
+                       style blank
+                       {
+                        OverlayWidgetClass "{6A1C5E00000000FC}" {
+                         Slot ButtonWidgetSlot "{6A1C5E00000000FD}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         {
+                          ImageWidgetClass "{6A1C5E00000000FE}" {
+                           Name "ResultRow3Border"
+                           Slot OverlayWidgetSlot "{6A1C5E00000000FF}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0.0194 0.0513 0.1144 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass "{6A1C5E0000000100}" {
+                           Name "ResultRow3Bg"
+                           Slot OverlayWidgetSlot "{6A1C5E0000000101}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                            Padding 2 2 2 2
+                           }
+                           Color 0.0015 0.0044 0.0097 1
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          ImageWidgetClass "{6A1C5E0000000102}" {
+                           Name "ResultRow3FocusFill"
+                           Slot OverlayWidgetSlot "{6A1C5E0000000103}" {
+                            HorizontalAlign 3
+                            VerticalAlign 3
+                           }
+                           Color 0 0 0 0
+                           Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                           Image ""
+                           Size 1 1
+                          }
+                          TextWidgetClass "{6A1C5E0000000104}" {
+                           Name "resultRowText3"
+                           Slot OverlayWidgetSlot "{6A1C5E0000000105}" {
+                            HorizontalAlign 3
+                            VerticalAlign 1
+                            Padding 12 4 12 4
+                           }
+                           Color 1 1 1 1
+                           Text ""
+                           "Font Size" 15
+                           "Min Font Size" 15
+                           Wrap 1
+                           FontProperties FontProperties "{6A1C5E0000000012}" {
+                            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                    TextWidgetClass "{6A1C5E0000000106}" {
+                     Name "searchEmpty"
+                     Slot LayoutSlot "{6A1C5E0000000107}" {
+                      HorizontalAlign 3
+                      Padding 0 6 0 0
+                     }
+                     Color 0.2623 0.3372 0.4621 1
+                     Text "No matching charge. Try another word or browse the Code of Laws."
+                     "Font Size" 15
+                     "Min Font Size" 15
+                     Wrap 1
+                     FontProperties FontProperties "{6A1C5E0000000013}" {
+                      Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                     }
+                    }
+                   }
+                  }
+                  OverlayWidgetClass "{6A1C5E0000000108}" {
+                   Name "crimeCard"
+                   Slot OverlayWidgetSlot "{6A1C5E0000000109}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   {
+                    ImageWidgetClass "{6A1C5E000000010A}" {
+                     Name "crimeCardBorder"
+                     Slot OverlayWidgetSlot "{6A1C5E000000010B}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     Color 0.0194 0.0513 0.1144 1
+                    }
+                    ImageWidgetClass "{6A1C5E000000010C}" {
+                     Name "crimeCardBg"
+                     Slot OverlayWidgetSlot "{6A1C5E000000010D}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                      Padding 1 1 1 1
+                     }
+                     Color 0.0015 0.0044 0.0097 1
+                    }
+                    VerticalLayoutWidgetClass "{6A1C5E000000010E}" {
+                     Name "crimeCardContent"
+                     Slot OverlayWidgetSlot "{6A1C5E000000010F}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                      Padding 12 8 12 8
+                     }
+                     {
+                      TextWidgetClass "{6A1C5E0000000110}" {
+                       Name "crimeCardTitle"
+                       Slot LayoutSlot "{6A1C5E0000000111}" {
+                        HorizontalAlign 3
+                       }
+                       Color 0.8879 0.5395 0.0296 1
+                       Text "No charge selected"
+                       "Font Size" 17
+                       "Min Font Size" 17
+                       Wrap 1
+                       FontProperties FontProperties "{6A1C5E0000000014}" {
+                        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                       }
+                      }
+                      TextWidgetClass "{6A1C5E0000000112}" {
+                       Name "crimeCardDetails"
+                       Slot LayoutSlot "{6A1C5E0000000113}" {
+                        HorizontalAlign 3
+                        Padding 0 4 0 0
+                       }
+                       Color 0.7157 0.7682 0.8388 1
+                       Text "Search above or browse the Code of Laws."
+                       "Font Size" 14
+                       "Min Font Size" 14
+                       Wrap 1
+                       FontProperties FontProperties "{6A1C5E0000000015}" {
+                        Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                       }
+                      }
+                      TextWidgetClass "{6A1C5E0000000114}" {
+                       Name "crimeCardNote"
+                       Slot LayoutSlot "{6A1C5E0000000115}" {
+                        HorizontalAlign 3
+                        Padding 0 4 0 0
+                       }
+                       Color 0.8879 0.3185 0.0513 1
+                       Text ""
+                       "Font Size" 14
+                       "Min Font Size" 14
+                       Wrap 1
+                       FontProperties FontProperties "{6A1C5E0000000016}" {
+                        Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+              SizeLayoutWidgetClass "{6A1C5E0000000116}" {
+               Name "BrowseLawsButtonSizer"
+               Slot LayoutSlot "{6A1C5E0000000117}" {
+                HorizontalAlign 3
+                Padding 0 0 0 8
+               }
+               AllowHeightOverride 1
+               HeightOverride 38
+               {
+                ButtonWidgetClass "{6A1C5E0000000118}" {
+                 Name "BrowseLawsButton"
+                 Slot AlignableSlot "{6A1C5E0000000119}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 components {
+                  SCR_ModularButtonComponent "{6A1C5E000000011A}" {
+                   m_aEffects {
+                    SCR_ButtonEffectColor "{6A1C5E000000011B}" {
+                     m_eEvents 6144
+                     m_sWidgetName "BrowseLawsButtonFocusFill"
+                     m_fAnimationTime 0.1
+                     m_cFocusGained 1 1 1 0.22
+                     m_cFocusLost 0 0 0 0
+                    }
+                    SCR_ButtonEffectColor "{6A1C5E000000011C}" {
+                     m_eEvents 6144
+                     m_sWidgetName "BrowseLawsButtonBorder"
+                     m_fAnimationTime 0.1
+                     m_cFocusGained 0.8879 0.5395 0.0296 1
+                     m_cFocusLost 0.8879 0.5395 0.0296 1
+                    }
+                   }
+                   m_bFocusOnMouseEnter 1
+                  }
+                 }
+                 style blank
+                 {
+                  OverlayWidgetClass "{6A1C5E000000011D}" {
+                   Slot ButtonWidgetSlot "{6A1C5E000000011E}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   {
+                    ImageWidgetClass "{6A1C5E000000011F}" {
+                     Name "BrowseLawsButtonBorder"
+                     Slot OverlayWidgetSlot "{6A1C5E0000000120}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     Color 0.8879 0.5395 0.0296 1
+                     Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                     Image ""
+                     Size 1 1
+                    }
+                    ImageWidgetClass "{6A1C5E0000000121}" {
+                     Name "BrowseLawsButtonBg"
+                     Slot OverlayWidgetSlot "{6A1C5E0000000122}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                      Padding 2 2 2 2
+                     }
+                     Color 0.0033 0.0103 0.0252 1
+                     Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                     Image ""
+                     Size 1 1
+                    }
+                    ImageWidgetClass "{6A1C5E0000000123}" {
+                     Name "BrowseLawsButtonFocusFill"
+                     Slot OverlayWidgetSlot "{6A1C5E0000000124}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     Color 0 0 0 0
+                     Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                     Image ""
+                     Size 1 1
+                    }
+                    TextWidgetClass "{6A1C5E0000000125}" {
+                     Name "browseLawsText"
+                     Slot OverlayWidgetSlot "{6A1C5E0000000126}" {
+                      HorizontalAlign 1
+                      VerticalAlign 1
+                     }
+                     Color 0.8879 0.5395 0.0296 1
+                     Text "BROWSE CODE OF LAWS"
+                     "Font Size" 17
+                     "Min Font Size" 17
+                     FontProperties FontProperties "{6A1C5E0000000017}" {
+                      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+              VerticalLayoutWidgetClass "{6A1C5E0000000127}" {
+               Name "licenseGroup"
+               Slot LayoutSlot "{6A1C5E0000000128}" {
+                HorizontalAlign 3
+                Padding 0 0 0 0
+               }
+               {
+                TextWidgetClass "{6A1C5E0000000129}" {
+                 Name "licenseGroupLabel"
+                 Slot LayoutSlot "{6A1C5E000000012A}" {
+                  Padding 0 0 0 4
+                 }
+                 Color 0.7157 0.7682 0.8388 1
+                 Text "Revoke License"
+                 "Font Size" 17
+                 "Min Font Size" 17
+                 FontProperties FontProperties "{6A1C5E0000000018}" {
+                  Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                 }
+                }
+                SizeLayoutWidgetClass "{6A1C5E000000012B}" {
+                 Name "licenseSelectorSizer"
+                 Slot LayoutSlot "{6A1C5E000000012C}" {
+                  HorizontalAlign 3
+                 }
+                 AllowHeightOverride 1
+                 HeightOverride 42
+                 {
+                  OverlayWidgetClass "{6A1C5E000000012D}" {
+                   Name "licenseSelectorBox"
+                   Slot AlignableSlot "{6A1C5E000000012E}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   {
+                    ImageWidgetClass "{6A1C5E000000012F}" {
+                     Name "licenseSelectorBoxBorder"
+                     Slot OverlayWidgetSlot "{6A1C5E0000000130}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     Color 0.0194 0.0513 0.1144 1
+                    }
+                    ImageWidgetClass "{6A1C5E0000000131}" {
+                     Name "licenseSelectorBoxBg"
+                     Slot OverlayWidgetSlot "{6A1C5E0000000132}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                      Padding 1 1 1 1
+                     }
+                     Color 0.0015 0.0044 0.0097 1
+                    }
+                    ButtonWidgetClass "{6A1C5E0000000133}" : "{4B5AE6E64037FFB4}UI/layouts/WidgetLibrary/ComboBox/WLib_ComboBox.layout" {
+                     Name "licenseSelector"
+                     Slot OverlayWidgetSlot "{6A1C5E0000000134}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ComboBoxComponent "{546B1D464BC32853}" {
+                       m_bUseLabel 0
+                       m_sLabel ""
+                       m_fSizeWithoutLabel 40
+                       m_BackgroundDefault 0.0015 0.0044 0.0097 1
+                      }
+                     }
+                    {
+                     SizeLayoutWidgetClass "{553AE28F8D0EA0E1}" {
+                      Prefab "{553AE28F8D0EA0E1}"
+                      {
+                       OverlayWidgetClass "{55367D8E531FD623}" {
+                        Prefab "{55367D8E531FD623}"
+                        {
+                         HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+                          Prefab "{55367D8E4592BC6E}"
+                          {
+                           ButtonWidgetClass "{553AE2894447E187}" {
+                            Prefab "{553AE2894447E187}"
+                            Slot LayoutSlot "{553AE2894447E1D1}" {
+                             SizeMode Fill
+                            }
+                            {
+                             HorizontalLayoutWidgetClass "{553AE28D25A86029}" {
+                              Prefab "{553AE28D25A86029}"
+                              {
+                               OverlayWidgetClass "{553AE28CA1605996}" {
+                                Prefab "{553AE28CA1605996}"
+                                {
+                                 RichTextWidgetClass "{553AE28C8B8FC577}" {
+                                  Prefab "{553AE28C8B8FC577}"
+                                  "Font Size" 20
+                                  "Min Font Size" 20
+                                  FontProperties FontProperties "{546AF489DFD25402}" {
+                                   Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                                  }
+                                 }
+                                }
+                               }
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+          OverlayWidgetClass "{6A1C5E0000000135}" {
+           Name "builderPanel"
+           Slot LayoutSlot "{6A1C5E0000000136}" {
+            VerticalAlign 3
+            Padding 12 0 0 0
+            SizeMode Fill
+            FillWeight 0.32
+           }
+           {
+            ImageWidgetClass "{6A1C5E0000000137}" {
+             Name "builderPanelBorder"
+             Slot OverlayWidgetSlot "{6A1C5E0000000138}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 0.011 0.0273 0.0648 1
+            }
+            ImageWidgetClass "{6A1C5E0000000139}" {
+             Name "builderPanelBg"
+             Slot OverlayWidgetSlot "{6A1C5E000000013A}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 1 1 1 1
+             }
+             Color 0.0033 0.0103 0.0252 1
+            }
+            VerticalLayoutWidgetClass "{6A1C5E000000013B}" {
+             Name "builderPanelContent"
+             Slot OverlayWidgetSlot "{6A1C5E000000013C}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 18 12 18 14
+             }
+             {
+              HorizontalLayoutWidgetClass "{6A1C5E000000013D}" {
+               Name "builderPanelTitleRow"
+               Slot LayoutSlot "{6A1C5E000000013E}" {
+                HorizontalAlign 3
+               }
+               {
+                TextWidgetClass "{6A1C5E000000013F}" {
+                 Name "builderPanelTitle"
+                 Slot LayoutSlot "{6A1C5E0000000140}" {
+                  VerticalAlign 1
+                  SizeMode Fill
+                  FillWeight 1
+                 }
+                 Color 1 1 1 1
+                 Text "REPORT BUILDER"
+                 "Font Size" 26
+                 "Min Font Size" 26
+                 FontProperties FontProperties "{6A1C5E0000000028}" {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+               }
+              }
+              SizeLayoutWidgetClass "{6A1C5E0000000141}" {
+               Name "builderPanelDividerSizer"
+               Slot LayoutSlot "{6A1C5E0000000142}" {
+                HorizontalAlign 3
+                Padding 0 8 0 12
+               }
+               AllowHeightOverride 1
+               HeightOverride 1
+               {
+                ImageWidgetClass "{6A1C5E0000000143}" {
+                 Name "builderPanelDivider"
+                 Slot AlignableSlot "{6A1C5E0000000144}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0.011 0.0273 0.0648 1
+                }
+               }
+              }
+              HorizontalLayoutWidgetClass "{6A1C5E0000000145}" {
+               Name "officerRow"
+               Slot LayoutSlot "{6A1C5E0000000146}" {
+                HorizontalAlign 3
+                Padding 0 0 0 8
+               }
+               {
+                VerticalLayoutWidgetClass "{6A1C5E0000000147}" {
+                 Name "officerGroup"
+                 Slot LayoutSlot "{6A1C5E0000000148}" {
+                  SizeMode Fill
+                  FillWeight 0.6
+                 }
+                 {
+                  TextWidgetClass "{6A1C5E0000000149}" {
+                   Name "officerLabel"
+                   Slot LayoutSlot "{6A1C5E000000014A}" {
+                    Padding 0 0 0 4
+                   }
+                   Color 0.7157 0.7682 0.8388 1
+                   Text "Reporting Officer (auto-filled)"
+                   "Font Size" 17
+                   "Min Font Size" 17
+                   FontProperties FontProperties "{6A1C5E000000001A}" {
+                    Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                   }
+                  }
+                  SizeLayoutWidgetClass "{6A1C5E000000014B}" {
+                   Name "officerNameSizer"
+                   Slot LayoutSlot "{6A1C5E000000014C}" {
+                    HorizontalAlign 3
+                   }
+                   AllowHeightOverride 1
+                   HeightOverride 40
+                   {
+                    OverlayWidgetClass "{6A1C5E000000014D}" {
+                     Name "officerNameBox"
+                     Slot AlignableSlot "{6A1C5E000000014E}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     {
+                      ImageWidgetClass "{6A1C5E000000014F}" {
+                       Name "officerNameBoxBorder"
+                       Slot OverlayWidgetSlot "{6A1C5E0000000150}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       Color 0.0194 0.0513 0.1144 1
+                      }
+                      ImageWidgetClass "{6A1C5E0000000151}" {
+                       Name "officerNameBoxBg"
+                       Slot OverlayWidgetSlot "{6A1C5E0000000152}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                        Padding 1 1 1 1
+                       }
+                       Color 0.0015 0.0044 0.0097 1
+                      }
+                      TextWidgetClass "{6A1C5E0000000153}" {
+                       Name "officerName"
+                       Slot OverlayWidgetSlot "{6A1C5E0000000154}" {
+                        HorizontalAlign 0
+                        VerticalAlign 1
+                        Padding 11 0 10 0
+                       }
+                       Color 1 1 1 1
+                       Text ""
+                       "Font Size" 20
+                       "Min Font Size" 20
+                       FontProperties FontProperties "{6A1C5E000000001B}" {
+                        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+                VerticalLayoutWidgetClass "{6A1C5E0000000155}" {
+                 Name "timeGroup"
+                 Slot LayoutSlot "{6A1C5E0000000156}" {
+                  Padding 12 0 0 0
+                  SizeMode Fill
+                  FillWeight 0.4
+                 }
+                 {
+                  TextWidgetClass "{6A1C5E0000000157}" {
+                   Name "timeGroupLabel"
+                   Slot LayoutSlot "{6A1C5E0000000158}" {
+                    Padding 0 0 0 4
+                   }
+                   Color 0.7157 0.7682 0.8388 1
+                   Text "Incident time (HH:MM)"
+                   "Font Size" 17
+                   "Min Font Size" 17
+                   FontProperties FontProperties "{6A1C5E000000001C}" {
+                    Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                   }
+                  }
+                  ButtonWidgetClass "{6A1C5E0000000159}" : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+                   Name "IncidentTimeEditBox"
+                   Slot LayoutSlot "{6A1C5E000000015A}" {
+                    HorizontalAlign 3
+                   }
+                   Color 0 0 0 0
+                   "Left rule" Escape
+                   "Right rule" Escape
+                   components {
+                    SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+                     m_bUseLabel 0
+                     m_sLabel ""
+                     m_fSizeWithLabel 40
+                     m_fSizeWithoutLabel 40
+                     m_BackgroundDefault 0.0015 0.0044 0.0097 1
+                     m_BackgroundInteracting 0.004 0.0144 0.0395 1
+                    }
+                   }
+                  {
+                   VerticalLayoutWidgetClass "{5AA4D27F39EB2514}" {
+                    Prefab "{5AA4D27F39EB2514}"
+                    {
+                     SizeLayoutWidgetClass "{5538C205B27B0F5D}" {
+                      Prefab "{5538C205B27B0F5D}"
+                      Slot LayoutSlot "{5AA4D278E4FF4B3D}" {
+                      }
+                      HeightOverride 40
+                      {
+                       OverlayWidgetClass "{55367D8E531FD623}" {
+                        Prefab "{55367D8E531FD623}"
+                        Slot AlignableSlot "{55367D8E531FD640}" {
+                         Padding 0 0 0 0
+                        }
+                        {
+                         HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+                          Prefab "{55367D8E4592BC6E}"
+                          Slot OverlayWidgetSlot "{55367D8E4592B383}" {
+                           Padding 0 0 0 0
+                          }
+                          {
+                           OverlayWidgetClass "{5538C2059A570E94}" {
+                            Prefab "{5538C2059A570E94}"
+                            {
+                             HorizontalLayoutWidgetClass "{58D095EE846E2B93}" {
+                              Prefab "{58D095EE846E2B93}"
+                              {
+                               EditBoxWidgetClass "{5538C2058B18F877}" {
+                                Prefab "{5538C2058B18F877}"
+                                Slot LayoutSlot "{58D095EE83997D18}" {
+                                 VerticalAlign 1
+                                 Padding 10 4 10 4
+                                 SizeMode Fill
+                                }
+                                components {
+                                 EditBoxFilterComponent "{5538D70DF38310BC}" {
+                                  m_iCharacterLimit 5
+                                 }
+                                }
+                                text ""
+                                "Font Size" 20
+                                "Placeholder text" "HH:MM"
+                                FontProperties FontProperties "{554896CC8367BD77}" {
+                                 Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                                }
+                               }
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  }
+                 }
+                }
+               }
+              }
+              VerticalLayoutWidgetClass "{6A1C5E000000015B}" {
+               Name "basisGroup"
+               Slot LayoutSlot "{6A1C5E000000015C}" {
+                HorizontalAlign 3
+                Padding 0 0 0 8
+               }
+               {
+                TextWidgetClass "{6A1C5E000000015D}" {
+                 Name "basisGroupLabel"
+                 Slot LayoutSlot "{6A1C5E000000015E}" {
+                  Padding 0 0 0 4
+                 }
+                 Color 0.7157 0.7682 0.8388 1
+                 Text "Basis of knowledge"
+                 "Font Size" 17
+                 "Min Font Size" 17
+                 FontProperties FontProperties "{6A1C5E000000001D}" {
+                  Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                 }
+                }
+                SizeLayoutWidgetClass "{6A1C5E000000015F}" {
+                 Name "basisSelectorSizer"
+                 Slot LayoutSlot "{6A1C5E0000000160}" {
+                  HorizontalAlign 3
+                 }
+                 AllowHeightOverride 1
+                 HeightOverride 42
+                 {
+                  OverlayWidgetClass "{6A1C5E0000000161}" {
+                   Name "basisSelectorBox"
+                   Slot AlignableSlot "{6A1C5E0000000162}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   {
+                    ImageWidgetClass "{6A1C5E0000000163}" {
+                     Name "basisSelectorBoxBorder"
+                     Slot OverlayWidgetSlot "{6A1C5E0000000164}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     Color 0.0194 0.0513 0.1144 1
+                    }
+                    ImageWidgetClass "{6A1C5E0000000165}" {
+                     Name "basisSelectorBoxBg"
+                     Slot OverlayWidgetSlot "{6A1C5E0000000166}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                      Padding 1 1 1 1
+                     }
+                     Color 0.0015 0.0044 0.0097 1
+                    }
+                    ButtonWidgetClass "{6A1C5E0000000167}" : "{4B5AE6E64037FFB4}UI/layouts/WidgetLibrary/ComboBox/WLib_ComboBox.layout" {
+                     Name "basisSelector"
+                     Slot OverlayWidgetSlot "{6A1C5E0000000168}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ComboBoxComponent "{546B1D464BC32853}" {
+                       m_bUseLabel 0
+                       m_sLabel ""
+                       m_fSizeWithoutLabel 40
+                       m_BackgroundDefault 0.0015 0.0044 0.0097 1
+                      }
+                     }
+                    {
+                     SizeLayoutWidgetClass "{553AE28F8D0EA0E1}" {
+                      Prefab "{553AE28F8D0EA0E1}"
+                      {
+                       OverlayWidgetClass "{55367D8E531FD623}" {
+                        Prefab "{55367D8E531FD623}"
+                        {
+                         HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+                          Prefab "{55367D8E4592BC6E}"
+                          {
+                           ButtonWidgetClass "{553AE2894447E187}" {
+                            Prefab "{553AE2894447E187}"
+                            Slot LayoutSlot "{553AE2894447E1D1}" {
+                             SizeMode Fill
+                            }
+                            {
+                             HorizontalLayoutWidgetClass "{553AE28D25A86029}" {
+                              Prefab "{553AE28D25A86029}"
+                              {
+                               OverlayWidgetClass "{553AE28CA1605996}" {
+                                Prefab "{553AE28CA1605996}"
+                                {
+                                 RichTextWidgetClass "{553AE28C8B8FC577}" {
+                                  Prefab "{553AE28C8B8FC577}"
+                                  "Font Size" 20
+                                  "Min Font Size" 20
+                                  FontProperties FontProperties "{546AF489DFD25402}" {
+                                   Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                                  }
+                                 }
+                                }
+                               }
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+              VerticalLayoutWidgetClass "{6A1C5E0000000169}" {
+               Name "narrativeGroup"
+               Slot LayoutSlot "{6A1C5E000000016A}" {
+                HorizontalAlign 3
+                Padding 0 0 0 8
+               }
+               {
+                TextWidgetClass "{6A1C5E000000016B}" {
+                 Name "narrativeGroupLabel"
+                 Slot LayoutSlot "{6A1C5E000000016C}" {
+                  Padding 0 0 0 4
+                 }
+                 Color 0.7157 0.7682 0.8388 1
+                 Text "Deputy's narrative  (When... I...)"
+                 "Font Size" 17
+                 "Min Font Size" 17
+                 FontProperties FontProperties "{6A1C5E000000001E}" {
+                  Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                 }
+                }
+                ButtonWidgetClass "{6A1C5E000000016D}" : "{97C4F8AF11039BCF}UI/layouts/WidgetLibrary/EditBox/WLib_EditBoxMultiline.layout" {
+                 Name "NarrativeEditBox"
+                 Slot LayoutSlot "{6A1C5E000000016E}" {
+                  HorizontalAlign 3
+                 }
+                 components {
+                  SCR_EditBoxComponent "{59BA916B7193FCE6}" {
+                   m_bUseLabel 0
+                   m_fSizeWithoutLabel 84
+                   m_bShowInvalidInputWarning 0
+                   m_BackgroundDefault 0.0015 0.0044 0.0097 1
+                   m_BackgroundInteracting 0.004 0.0144 0.0395 1
+                  }
+                 }
+                {
+                 SizeLayoutWidgetClass "{59A89A76FD2C98F4}" {
+                  Prefab "{59A89A76FD2C98F4}"
+                  {
+                   OverlayWidgetClass "{55367D8E531FD623}" {
+                    Prefab "{55367D8E531FD623}"
+                    {
+                     HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+                      Prefab "{55367D8E4592BC6E}"
+                      {
+                       OverlayWidgetClass "{59A89A76FD2C98F3}" {
+                        Prefab "{59A89A76FD2C98F3}"
+                        {
+                         ImageWidgetClass "{59A89A76FD2CACD0}" {
+                          Prefab "{59A89A76FD2CACD0}"
+                          Opacity 1
+                         }
+                         HorizontalLayoutWidgetClass "{59A89A76FD2CACDD}" {
+                          Prefab "{59A89A76FD2CACDD}"
+                          {
+                           MultilineEditBoxWidgetClass "{59A89A76E8CE6B45}" {
+                            Prefab "{59A89A76E8CE6B45}"
+                            components {
+                             EditBoxFilterComponent "{619A866600838D50}" {
+                              m_iCharacterLimit 1000
+                             }
+                            }
+                            "Font Size" 17
+                            "Min Font Size" 17
+                            FontProperties FontProperties "{59A89A76023159DC}" {
+                             Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                            }
+                            "Line Spacing" 6
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+                }
+               }
+              }
+              VerticalLayoutWidgetClass "{6A1C5E000000016F}" {
+               Name "custodySection"
+               Slot LayoutSlot "{6A1C5E0000000170}" {
+                HorizontalAlign 3
+               }
+               {
+                VerticalLayoutWidgetClass "{6A1C5E0000000171}" {
+                 Name "pleaGroup"
+                 Slot LayoutSlot "{6A1C5E0000000172}" {
+                  HorizontalAlign 3
+                  Padding 0 0 0 8
+                 }
+                 {
+                  TextWidgetClass "{6A1C5E0000000173}" {
+                   Name "pleaGroupLabel"
+                   Slot LayoutSlot "{6A1C5E0000000174}" {
+                    Padding 0 0 0 4
+                   }
+                   Color 0.7157 0.7682 0.8388 1
+                   Text "Plea"
+                   "Font Size" 17
+                   "Min Font Size" 17
+                   FontProperties FontProperties "{6A1C5E000000001F}" {
+                    Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                   }
+                  }
+                  SizeLayoutWidgetClass "{6A1C5E0000000175}" {
+                   Name "pleaSelectorSizer"
+                   Slot LayoutSlot "{6A1C5E0000000176}" {
+                    HorizontalAlign 3
+                   }
+                   AllowHeightOverride 1
+                   HeightOverride 42
+                   {
+                    OverlayWidgetClass "{6A1C5E0000000177}" {
+                     Name "pleaSelectorBox"
+                     Slot AlignableSlot "{6A1C5E0000000178}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     {
+                      ImageWidgetClass "{6A1C5E0000000179}" {
+                       Name "pleaSelectorBoxBorder"
+                       Slot OverlayWidgetSlot "{6A1C5E000000017A}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       Color 0.0194 0.0513 0.1144 1
+                      }
+                      ImageWidgetClass "{6A1C5E000000017B}" {
+                       Name "pleaSelectorBoxBg"
+                       Slot OverlayWidgetSlot "{6A1C5E000000017C}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                        Padding 1 1 1 1
+                       }
+                       Color 0.0015 0.0044 0.0097 1
+                      }
+                      ButtonWidgetClass "{6A1C5E000000017D}" : "{4B5AE6E64037FFB4}UI/layouts/WidgetLibrary/ComboBox/WLib_ComboBox.layout" {
+                       Name "pleaSelector"
+                       Slot OverlayWidgetSlot "{6A1C5E000000017E}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       components {
+                        SCR_ComboBoxComponent "{546B1D464BC32853}" {
+                         m_bUseLabel 0
+                         m_sLabel ""
+                         m_fSizeWithoutLabel 40
+                         m_BackgroundDefault 0.0015 0.0044 0.0097 1
+                        }
+                       }
+                      {
+                       SizeLayoutWidgetClass "{553AE28F8D0EA0E1}" {
+                        Prefab "{553AE28F8D0EA0E1}"
+                        {
+                         OverlayWidgetClass "{55367D8E531FD623}" {
+                          Prefab "{55367D8E531FD623}"
+                          {
+                           HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+                            Prefab "{55367D8E4592BC6E}"
+                            {
+                             ButtonWidgetClass "{553AE2894447E187}" {
+                              Prefab "{553AE2894447E187}"
+                              Slot LayoutSlot "{553AE2894447E1D1}" {
+                               SizeMode Fill
+                              }
+                              {
+                               HorizontalLayoutWidgetClass "{553AE28D25A86029}" {
+                                Prefab "{553AE28D25A86029}"
+                                {
+                                 OverlayWidgetClass "{553AE28CA1605996}" {
+                                  Prefab "{553AE28CA1605996}"
+                                  {
+                                   RichTextWidgetClass "{553AE28C8B8FC577}" {
+                                    Prefab "{553AE28C8B8FC577}"
+                                    "Font Size" 20
+                                    "Min Font Size" 20
+                                    FontProperties FontProperties "{546AF489DFD25402}" {
+                                     Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                                    }
+                                   }
+                                  }
+                                 }
+                                }
+                               }
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+                VerticalLayoutWidgetClass "{6A1C5E000000017F}" {
+                 Name "legalGroup"
+                 Slot LayoutSlot "{6A1C5E0000000180}" {
+                  HorizontalAlign 3
+                  Padding 0 0 0 8
+                 }
+                 {
+                  TextWidgetClass "{6A1C5E0000000181}" {
+                   Name "legalGroupLabel"
+                   Slot LayoutSlot "{6A1C5E0000000182}" {
+                    Padding 0 0 0 4
+                   }
+                   Color 0.7157 0.7682 0.8388 1
+                   Text "Legal representation"
+                   "Font Size" 17
+                   "Min Font Size" 17
+                   FontProperties FontProperties "{6A1C5E0000000020}" {
+                    Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                   }
+                  }
+                  SizeLayoutWidgetClass "{6A1C5E0000000183}" {
+                   Name "legalSelectorSizer"
+                   Slot LayoutSlot "{6A1C5E0000000184}" {
+                    HorizontalAlign 3
+                   }
+                   AllowHeightOverride 1
+                   HeightOverride 42
+                   {
+                    OverlayWidgetClass "{6A1C5E0000000185}" {
+                     Name "legalSelectorBox"
+                     Slot AlignableSlot "{6A1C5E0000000186}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     {
+                      ImageWidgetClass "{6A1C5E0000000187}" {
+                       Name "legalSelectorBoxBorder"
+                       Slot OverlayWidgetSlot "{6A1C5E0000000188}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       Color 0.0194 0.0513 0.1144 1
+                      }
+                      ImageWidgetClass "{6A1C5E0000000189}" {
+                       Name "legalSelectorBoxBg"
+                       Slot OverlayWidgetSlot "{6A1C5E000000018A}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                        Padding 1 1 1 1
+                       }
+                       Color 0.0015 0.0044 0.0097 1
+                      }
+                      ButtonWidgetClass "{6A1C5E000000018B}" : "{4B5AE6E64037FFB4}UI/layouts/WidgetLibrary/ComboBox/WLib_ComboBox.layout" {
+                       Name "legalSelector"
+                       Slot OverlayWidgetSlot "{6A1C5E000000018C}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       components {
+                        SCR_ComboBoxComponent "{546B1D464BC32853}" {
+                         m_bUseLabel 0
+                         m_sLabel ""
+                         m_fSizeWithoutLabel 40
+                         m_BackgroundDefault 0.0015 0.0044 0.0097 1
+                        }
+                       }
+                      {
+                       SizeLayoutWidgetClass "{553AE28F8D0EA0E1}" {
+                        Prefab "{553AE28F8D0EA0E1}"
+                        {
+                         OverlayWidgetClass "{55367D8E531FD623}" {
+                          Prefab "{55367D8E531FD623}"
+                          {
+                           HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+                            Prefab "{55367D8E4592BC6E}"
+                            {
+                             ButtonWidgetClass "{553AE2894447E187}" {
+                              Prefab "{553AE2894447E187}"
+                              Slot LayoutSlot "{553AE2894447E1D1}" {
+                               SizeMode Fill
+                              }
+                              {
+                               HorizontalLayoutWidgetClass "{553AE28D25A86029}" {
+                                Prefab "{553AE28D25A86029}"
+                                {
+                                 OverlayWidgetClass "{553AE28CA1605996}" {
+                                  Prefab "{553AE28CA1605996}"
+                                  {
+                                   RichTextWidgetClass "{553AE28C8B8FC577}" {
+                                    Prefab "{553AE28C8B8FC577}"
+                                    "Font Size" 20
+                                    "Min Font Size" 20
+                                    FontProperties FontProperties "{546AF489DFD25402}" {
+                                     Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                                    }
+                                   }
+                                  }
+                                 }
+                                }
+                               }
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+                HorizontalLayoutWidgetClass "{6A1C5E000000018D}" {
+                 Name "medicalRow"
+                 Slot LayoutSlot "{6A1C5E000000018E}" {
+                  HorizontalAlign 3
+                  Padding 0 2 0 10
+                 }
+                 {
+                  TextWidgetClass "{6A1C5E000000018F}" {
+                   Name "medicalLabel"
+                   Slot LayoutSlot "{6A1C5E0000000190}" {
+                    VerticalAlign 1
+                    SizeMode Fill
+                    FillWeight 1
+                   }
+                   Color 0.7157 0.7682 0.8388 1
+                   Text "Medical attention provided?"
+                   "Font Size" 17
+                   "Min Font Size" 17
+                   FontProperties FontProperties "{6A1C5E0000000021}" {
+                    Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                   }
+                  }
+                  SizeLayoutWidgetClass "{6A1C5E0000000191}" {
+                   Name "MedicalYesSizer"
+                   Slot LayoutSlot "{6A1C5E0000000192}" {
+                    VerticalAlign 1
+                   }
+                   AllowWidthOverride 1
+                   WidthOverride 84
+                   AllowHeightOverride 1
+                   HeightOverride 36
+                   {
+                    ButtonWidgetClass "{6A1C5E0000000193}" {
+                     Name "MedicalYes"
+                     Slot AlignableSlot "{6A1C5E0000000194}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent "{6A1C5E0000000195}" {
+                       m_aEffects {
+                        SCR_ButtonEffectColor "{6A1C5E0000000196}" {
+                         m_eEvents 6144
+                         m_sWidgetName "MedicalYesFocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor "{6A1C5E0000000197}" {
+                         m_eEvents 6144
+                         m_sWidgetName "MedicalYesBorder"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass "{6A1C5E0000000198}" {
+                       Slot ButtonWidgetSlot "{6A1C5E0000000199}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass "{6A1C5E000000019A}" {
+                         Name "MedicalYesBorder"
+                         Slot OverlayWidgetSlot "{6A1C5E000000019B}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass "{6A1C5E000000019C}" {
+                         Name "MedicalYesBg"
+                         Slot OverlayWidgetSlot "{6A1C5E000000019D}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass "{6A1C5E000000019E}" {
+                         Name "MedicalYesFocusFill"
+                         Slot OverlayWidgetSlot "{6A1C5E000000019F}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        TextWidgetClass "{6A1C5E00000001A0}" {
+                         Name "medicalYesText"
+                         Slot OverlayWidgetSlot "{6A1C5E00000001A1}" {
+                          HorizontalAlign 1
+                          VerticalAlign 1
+                         }
+                         Color 1 1 1 1
+                         Text "YES"
+                         "Font Size" 18
+                         "Min Font Size" 18
+                         FontProperties FontProperties "{6A1C5E0000000022}" {
+                          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  SizeLayoutWidgetClass "{6A1C5E00000001A2}" {
+                   Name "MedicalNoSizer"
+                   Slot LayoutSlot "{6A1C5E00000001A3}" {
+                    VerticalAlign 1
+                    Padding 8 0 0 0
+                   }
+                   AllowWidthOverride 1
+                   WidthOverride 84
+                   AllowHeightOverride 1
+                   HeightOverride 36
+                   {
+                    ButtonWidgetClass "{6A1C5E00000001A4}" {
+                     Name "MedicalNo"
+                     Slot AlignableSlot "{6A1C5E00000001A5}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     components {
+                      SCR_ModularButtonComponent "{6A1C5E00000001A6}" {
+                       m_aEffects {
+                        SCR_ButtonEffectColor "{6A1C5E00000001A7}" {
+                         m_eEvents 6144
+                         m_sWidgetName "MedicalNoFocusFill"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 1 1 1 0.22
+                         m_cFocusLost 0 0 0 0
+                        }
+                        SCR_ButtonEffectColor "{6A1C5E00000001A8}" {
+                         m_eEvents 6144
+                         m_sWidgetName "MedicalNoBorder"
+                         m_fAnimationTime 0.1
+                         m_cFocusGained 0.8879 0.5395 0.0296 1
+                         m_cFocusLost 0.0194 0.0513 0.1144 1
+                        }
+                       }
+                       m_bFocusOnMouseEnter 1
+                      }
+                     }
+                     style blank
+                     {
+                      OverlayWidgetClass "{6A1C5E00000001A9}" {
+                       Slot ButtonWidgetSlot "{6A1C5E00000001AA}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       {
+                        ImageWidgetClass "{6A1C5E00000001AB}" {
+                         Name "MedicalNoBorder"
+                         Slot OverlayWidgetSlot "{6A1C5E00000001AC}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0.0194 0.0513 0.1144 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass "{6A1C5E00000001AD}" {
+                         Name "MedicalNoBg"
+                         Slot OverlayWidgetSlot "{6A1C5E00000001AE}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                          Padding 2 2 2 2
+                         }
+                         Color 0.0015 0.0044 0.0097 1
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        ImageWidgetClass "{6A1C5E00000001AF}" {
+                         Name "MedicalNoFocusFill"
+                         Slot OverlayWidgetSlot "{6A1C5E00000001B0}" {
+                          HorizontalAlign 3
+                          VerticalAlign 3
+                         }
+                         Color 0 0 0 0
+                         Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                         Image ""
+                         Size 1 1
+                        }
+                        TextWidgetClass "{6A1C5E00000001B1}" {
+                         Name "medicalNoText"
+                         Slot OverlayWidgetSlot "{6A1C5E00000001B2}" {
+                          HorizontalAlign 1
+                          VerticalAlign 1
+                         }
+                         Color 1 1 1 1
+                         Text "NO"
+                         "Font Size" 18
+                         "Min Font Size" 18
+                         FontProperties FontProperties "{6A1C5E0000000023}" {
+                          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+                VerticalLayoutWidgetClass "{6A1C5E00000001B3}" {
+                 Name "outcomeGroup"
+                 Slot LayoutSlot "{6A1C5E00000001B4}" {
+                  HorizontalAlign 3
+                  Padding 0 0 0 8
+                 }
+                 {
+                  TextWidgetClass "{6A1C5E00000001B5}" {
+                   Name "outcomeGroupLabel"
+                   Slot LayoutSlot "{6A1C5E00000001B6}" {
+                    Padding 0 0 0 4
+                   }
+                   Color 0.7157 0.7682 0.8388 1
+                   Text "Outcome"
+                   "Font Size" 17
+                   "Min Font Size" 17
+                   FontProperties FontProperties "{6A1C5E0000000024}" {
+                    Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                   }
+                  }
+                  SizeLayoutWidgetClass "{6A1C5E00000001B7}" {
+                   Name "outcomeSelectorSizer"
+                   Slot LayoutSlot "{6A1C5E00000001B8}" {
+                    HorizontalAlign 3
+                   }
+                   AllowHeightOverride 1
+                   HeightOverride 42
+                   {
+                    OverlayWidgetClass "{6A1C5E00000001B9}" {
+                     Name "outcomeSelectorBox"
+                     Slot AlignableSlot "{6A1C5E00000001BA}" {
+                      HorizontalAlign 3
+                      VerticalAlign 3
+                     }
+                     {
+                      ImageWidgetClass "{6A1C5E00000001BB}" {
+                       Name "outcomeSelectorBoxBorder"
+                       Slot OverlayWidgetSlot "{6A1C5E00000001BC}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       Color 0.0194 0.0513 0.1144 1
+                      }
+                      ImageWidgetClass "{6A1C5E00000001BD}" {
+                       Name "outcomeSelectorBoxBg"
+                       Slot OverlayWidgetSlot "{6A1C5E00000001BE}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                        Padding 1 1 1 1
+                       }
+                       Color 0.0015 0.0044 0.0097 1
+                      }
+                      ButtonWidgetClass "{6A1C5E00000001BF}" : "{4B5AE6E64037FFB4}UI/layouts/WidgetLibrary/ComboBox/WLib_ComboBox.layout" {
+                       Name "outcomeSelector"
+                       Slot OverlayWidgetSlot "{6A1C5E00000001C0}" {
+                        HorizontalAlign 3
+                        VerticalAlign 3
+                       }
+                       components {
+                        SCR_ComboBoxComponent "{546B1D464BC32853}" {
+                         m_bUseLabel 0
+                         m_sLabel ""
+                         m_fSizeWithoutLabel 40
+                         m_BackgroundDefault 0.0015 0.0044 0.0097 1
+                        }
+                       }
+                      {
+                       SizeLayoutWidgetClass "{553AE28F8D0EA0E1}" {
+                        Prefab "{553AE28F8D0EA0E1}"
+                        {
+                         OverlayWidgetClass "{55367D8E531FD623}" {
+                          Prefab "{55367D8E531FD623}"
+                          {
+                           HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+                            Prefab "{55367D8E4592BC6E}"
+                            {
+                             ButtonWidgetClass "{553AE2894447E187}" {
+                              Prefab "{553AE2894447E187}"
+                              Slot LayoutSlot "{553AE2894447E1D1}" {
+                               SizeMode Fill
+                              }
+                              {
+                               HorizontalLayoutWidgetClass "{553AE28D25A86029}" {
+                                Prefab "{553AE28D25A86029}"
+                                {
+                                 OverlayWidgetClass "{553AE28CA1605996}" {
+                                  Prefab "{553AE28CA1605996}"
+                                  {
+                                   RichTextWidgetClass "{553AE28C8B8FC577}" {
+                                    Prefab "{553AE28C8B8FC577}"
+                                    "Font Size" 20
+                                    "Min Font Size" 20
+                                    FontProperties FontProperties "{546AF489DFD25402}" {
+                                     Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                                    }
+                                   }
+                                  }
+                                 }
+                                }
+                               }
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+              TextWidgetClass "{6A1C5E00000001C1}" {
+               Name "custodyHint"
+               Slot LayoutSlot "{6A1C5E00000001C2}" {
+                HorizontalAlign 3
+                Padding 0 0 0 10
+               }
+               Color 0.2623 0.3372 0.4621 1
+               Text "Ticket only - plea, legal representation, medical and outcome are not needed."
+               "Font Size" 16
+               "Min Font Size" 16
+               Wrap 1
+               FontProperties FontProperties "{6A1C5E0000000025}" {
+                Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+               }
+              }
+              VerticalLayoutWidgetClass "{6A1C5E00000001C3}" {
+               Name "assistGroup"
+               Slot LayoutSlot "{6A1C5E00000001C4}" {
+                HorizontalAlign 3
+               }
+               {
+                TextWidgetClass "{6A1C5E00000001C5}" {
+                 Name "assistGroupLabel"
+                 Slot LayoutSlot "{6A1C5E00000001C6}" {
+                  Padding 0 0 0 4
+                 }
+                 Color 0.7157 0.7682 0.8388 1
+                 Text "Assisting officer"
+                 "Font Size" 17
+                 "Min Font Size" 17
+                 FontProperties FontProperties "{6A1C5E0000000026}" {
+                  Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                 }
+                }
+                HorizontalLayoutWidgetClass "{6A1C5E00000001C7}" {
+                 Name "assistRow"
+                 Slot LayoutSlot "{6A1C5E00000001C8}" {
+                  HorizontalAlign 3
+                 }
+                 {
+                  ButtonWidgetClass "{6A1C5E00000001C9}" : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+                   Name "AssistEditBox"
+                   Slot LayoutSlot "{6A1C5E00000001CA}" {
+                    SizeMode Fill
+                    FillWeight 1
+                   }
+                   Color 0 0 0 0
+                   "Left rule" Escape
+                   "Right rule" Escape
+                   components {
+                    SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+                     m_bUseLabel 0
+                     m_sLabel ""
+                     m_fSizeWithLabel 40
+                     m_fSizeWithoutLabel 40
+                     m_BackgroundDefault 0.0015 0.0044 0.0097 1
+                     m_BackgroundInteracting 0.004 0.0144 0.0395 1
+                    }
+                   }
+                  {
+                   VerticalLayoutWidgetClass "{5AA4D27F39EB2514}" {
+                    Prefab "{5AA4D27F39EB2514}"
+                    {
+                     SizeLayoutWidgetClass "{5538C205B27B0F5D}" {
+                      Prefab "{5538C205B27B0F5D}"
+                      Slot LayoutSlot "{5AA4D278E4FF4B3D}" {
+                      }
+                      HeightOverride 40
+                      {
+                       OverlayWidgetClass "{55367D8E531FD623}" {
+                        Prefab "{55367D8E531FD623}"
+                        Slot AlignableSlot "{55367D8E531FD640}" {
+                         Padding 0 0 0 0
+                        }
+                        {
+                         HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+                          Prefab "{55367D8E4592BC6E}"
+                          Slot OverlayWidgetSlot "{55367D8E4592B383}" {
+                           Padding 0 0 0 0
+                          }
+                          {
+                           OverlayWidgetClass "{5538C2059A570E94}" {
+                            Prefab "{5538C2059A570E94}"
+                            {
+                             HorizontalLayoutWidgetClass "{58D095EE846E2B93}" {
+                              Prefab "{58D095EE846E2B93}"
+                              {
+                               EditBoxWidgetClass "{5538C2058B18F877}" {
+                                Prefab "{5538C2058B18F877}"
+                                Slot LayoutSlot "{58D095EE83997D18}" {
+                                 VerticalAlign 1
+                                 Padding 10 4 10 4
+                                 SizeMode Fill
+                                }
+                                components {
+                                 EditBoxFilterComponent "{5538D70DF38310BC}" {
+                                  m_iCharacterLimit 48
+                                 }
+                                }
+                                text ""
+                                "Font Size" 20
+                                "Placeholder text" "N/A"
+                                FontProperties FontProperties "{554896CC8367BD77}" {
+                                 Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                                }
+                               }
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                  }
+                  TextWidgetClass "{6A1C5E00000001CB}" {
+                   Name "assistHint"
+                   Slot LayoutSlot "{6A1C5E00000001CC}" {
+                    VerticalAlign 1
+                    Padding 10 0 0 0
+                   }
+                   Color 0.2623 0.3372 0.4621 1
+                   Text "N/A accepted"
+                   "Font Size" 15
+                   "Min Font Size" 15
+                   FontProperties FontProperties "{6A1C5E0000000027}" {
+                    Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+          OverlayWidgetClass "{6A1C5E00000001CD}" {
+           Name "reportPanel"
+           Slot LayoutSlot "{6A1C5E00000001CE}" {
+            VerticalAlign 3
+            Padding 12 0 0 0
+            SizeMode Fill
+            FillWeight 0.41
+           }
+           {
+            ImageWidgetClass "{6A1C5E00000001CF}" {
+             Name "reportPanelBorder"
+             Slot OverlayWidgetSlot "{6A1C5E00000001D0}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 0.011 0.0273 0.0648 1
+            }
+            ImageWidgetClass "{6A1C5E00000001D1}" {
+             Name "reportPanelBg"
+             Slot OverlayWidgetSlot "{6A1C5E00000001D2}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 1 1 1 1
+             }
+             Color 0.0033 0.0103 0.0252 1
+            }
+            VerticalLayoutWidgetClass "{6A1C5E00000001D3}" {
+             Name "reportPanelContent"
+             Slot OverlayWidgetSlot "{6A1C5E00000001D4}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+              Padding 18 12 18 14
+             }
+             {
+              HorizontalLayoutWidgetClass "{6A1C5E00000001D5}" {
+               Name "reportPanelTitleRow"
+               Slot LayoutSlot "{6A1C5E00000001D6}" {
+                HorizontalAlign 3
+               }
+               {
+                TextWidgetClass "{6A1C5E00000001D7}" {
+                 Name "reportPanelTitle"
+                 Slot LayoutSlot "{6A1C5E00000001D8}" {
+                  VerticalAlign 1
+                  SizeMode Fill
+                  FillWeight 1
+                 }
+                 Color 1 1 1 1
+                 Text "ARREST REPORT"
+                 "Font Size" 26
+                 "Min Font Size" 26
+                 FontProperties FontProperties "{6A1C5E000000002C}" {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+                TextWidgetClass "{6A1C5E00000001D9}" {
+                 Name "reportModeText"
+                 Slot LayoutSlot "{6A1C5E00000001DA}" {
+                  VerticalAlign 1
+                  Padding 0 0 14 0
+                 }
+                 Color 0.2623 0.3372 0.4621 1
+                 Text "Built from your entries"
+                 "Font Size" 16
+                 "Min Font Size" 16
+                 FontProperties FontProperties "{6A1C5E0000000029}" {
+                  Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                 }
+                }
+                ButtonWidgetClass "{6A1C5E00000001DB}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+                 Name "EditReportButton"
+                 Slot LayoutSlot "{6A1C5E00000001DC}" {
+                  VerticalAlign 1
+                 }
+                 components {
+                  SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+                   m_sActionName "MenuRefresh"
+                   m_sLabel "Edit report"
+                   m_iHeightInPixel 36
+                  }
+                 }
+                }
+               }
+              }
+              SizeLayoutWidgetClass "{6A1C5E00000001DD}" {
+               Name "reportPanelDividerSizer"
+               Slot LayoutSlot "{6A1C5E00000001DE}" {
+                HorizontalAlign 3
+                Padding 0 8 0 12
+               }
+               AllowHeightOverride 1
+               HeightOverride 1
+               {
+                ImageWidgetClass "{6A1C5E00000001DF}" {
+                 Name "reportPanelDivider"
+                 Slot AlignableSlot "{6A1C5E00000001E0}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0.011 0.0273 0.0648 1
+                }
+               }
+              }
+              OverlayWidgetClass "{6A1C5E00000001E1}" {
+               Name "reportArea"
+               Slot LayoutSlot "{6A1C5E00000001E2}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+                SizeMode Fill
+                FillWeight 1
+               }
+               {
+                ImageWidgetClass "{6A1C5E00000001E3}" {
+                 Name "reportAreaBorder"
+                 Slot OverlayWidgetSlot "{6A1C5E00000001E4}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0.0194 0.0513 0.1144 1
+                }
+                ImageWidgetClass "{6A1C5E00000001E5}" {
+                 Name "reportAreaBg"
+                 Slot OverlayWidgetSlot "{6A1C5E00000001E6}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                  Padding 1 1 1 1
+                 }
+                 Color 0.0015 0.0044 0.0097 1
+                }
+                ScrollLayoutWidgetClass "{6A1C5E00000001E7}" {
+                 Name "reportScroll"
+                 Slot OverlayWidgetSlot "{6A1C5E00000001E8}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                  Padding 18 16 10 16
+                 }
+                 style Blank
+                 {
+                  VerticalLayoutWidgetClass "{6A1C5E00000001E9}" {
+                   Name "reportScrollContent"
+                   Slot AlignableSlot "{6A1C5E00000001EA}" {
+                    HorizontalAlign 3
+                    VerticalAlign 0
+                    Padding 0 0 10 0
+                   }
+                   {
+                    RichTextWidgetClass "{6A1C5E00000001EB}" {
+                     Name "reportPreview"
+                     Slot LayoutSlot "{6A1C5E00000001EC}" {
+                      HorizontalAlign 3
+                     }
+                     Color 1 1 1 1
+                     Text ""
+                     "Font Size" 19
+                     "Min Font Size" 19
+                     Wrap 1
+                     FontProperties FontProperties "{6A1C5E000000002A}" {
+                      Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+                ButtonWidgetClass "{6A1C5E00000001ED}" : "{97C4F8AF11039BCF}UI/layouts/WidgetLibrary/EditBox/WLib_EditBoxMultiline.layout" {
+                 Name "ReportEditBox"
+                 Slot OverlayWidgetSlot "{6A1C5E00000001EE}" {
+                  HorizontalAlign 3
+                  VerticalAlign 0
+                  Padding 1 1 1 1
+                 }
+                 "Is Visible" 0
+                 components {
+                  SCR_EditBoxComponent "{59BA916B7193FCE6}" {
+                   m_bUseLabel 0
+                   m_fSizeWithoutLabel 520
+                   m_bShowInvalidInputWarning 0
+                   m_BackgroundDefault 0.0015 0.0044 0.0097 1
+                   m_BackgroundInteracting 0.004 0.0144 0.0395 1
+                  }
+                 }
+                {
+                 SizeLayoutWidgetClass "{59A89A76FD2C98F4}" {
+                  Prefab "{59A89A76FD2C98F4}"
+                  {
+                   OverlayWidgetClass "{55367D8E531FD623}" {
+                    Prefab "{55367D8E531FD623}"
+                    {
+                     HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+                      Prefab "{55367D8E4592BC6E}"
+                      {
+                       OverlayWidgetClass "{59A89A76FD2C98F3}" {
+                        Prefab "{59A89A76FD2C98F3}"
+                        {
+                         ImageWidgetClass "{59A89A76FD2CACD0}" {
+                          Prefab "{59A89A76FD2CACD0}"
+                          Opacity 1
+                         }
+                         HorizontalLayoutWidgetClass "{59A89A76FD2CACDD}" {
+                          Prefab "{59A89A76FD2CACDD}"
+                          {
+                           MultilineEditBoxWidgetClass "{59A89A76E8CE6B45}" {
+                            Prefab "{59A89A76E8CE6B45}"
+                            components {
+                             EditBoxFilterComponent "{619A866600838D50}" {
+                              m_iCharacterLimit 2000
+                             }
+                            }
+                            "Font Size" 18
+                            "Min Font Size" 18
+                            FontProperties FontProperties "{59A89A76023159DC}" {
+                             Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+                            }
+                            "Line Spacing" 6
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+                }
+               }
+              }
+              TextWidgetClass "{6A1C5E00000001EF}" {
+               Name "reportFooter"
+               Slot LayoutSlot "{6A1C5E00000001F0}" {
+                HorizontalAlign 3
+                Padding 0 8 0 0
+               }
+               Color 0.2623 0.3372 0.4621 1
+               Text "Gold text comes from your entries. Use Edit report to reword it before submitting. Right stick scrolls the report."
+               "Font Size" 15
+               "Min Font Size" 15
+               Wrap 1
+               FontProperties FontProperties "{6A1C5E000000002B}" {
+                Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{6A1C5E00000001F1}" {
+         Name "footer"
+         Slot LayoutSlot "{6A1C5E00000001F2}" {
+          HorizontalAlign 3
+          Padding 14 12 14 14
+         }
+         {
+          TextWidgetClass "{6A1C5E00000001F3}" {
+           Name "footerText"
+           Slot LayoutSlot "{6A1C5E00000001F4}" {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           Color 0.7157 0.7682 0.8388 1
+           Text ""
+           "Font Size" 16
+           "Min Font Size" 16
+           FontProperties FontProperties "{6A1C5E000000002D}" {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+          ButtonWidgetClass "{6A1C5E00000001F5}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+           Name "SelectHint"
+           Slot LayoutSlot "{6A1C5E00000001F6}" {
+            VerticalAlign 1
+            Padding 0 0 18 0
+           }
+           components {
+            SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+             m_sActionName "MenuSelect"
+             m_sLabel "Select"
+             m_iHeightInPixel 36
+            }
+           }
+          }
+          SizeLayoutWidgetClass "{6A1C5E00000001F7}" {
+           Name "cancelSizer"
+           Slot LayoutSlot "{6A1C5E00000001F8}" {
+            VerticalAlign 1
+           }
+           AllowWidthOverride 1
+           WidthOverride 190
+           AllowHeightOverride 1
+           HeightOverride 48
+           {
+            OverlayWidgetClass "{6A1C5E00000001F9}" : "{C001D00DCAFE2000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Secondary.layout" {
+             Name "CancelButtonRoot"
+             Slot AlignableSlot "{6A1C5E00000001FA}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              ImageWidgetClass "{C001D00DCAFE0010}" {
+               Prefab "{C001D00DCAFE0010}"
+               Color 0.0056 0.016 0.0423 1
+              }
+              ImageWidgetClass "{C001D00DCAFE0012}" {
+               Prefab "{C001D00DCAFE0012}"
+               Color 0.0116 0.0331 0.0844 1
+              }
+              ButtonWidgetClass "{C001D00DCAFE0020}" {
+               Prefab "{C001D00DCAFE0020}"
+               components {
+                SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+                 m_sActionName "MenuBack"
+                 m_sLabel "Cancel"
+                 m_iHeightInPixel 48
+                 m_ActionDefault 0.0015 0.0044 0.0097 0.45
+                 m_ActionHovered 0.003 0.008 0.0194 0.55
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+          SizeLayoutWidgetClass "{6A1C5E00000001FB}" {
+           Name "submitSizer"
+           Slot LayoutSlot "{6A1C5E00000001FC}" {
+            VerticalAlign 1
+            Padding 12 0 0 0
+           }
+           AllowWidthOverride 1
+           WidthOverride 270
+           AllowHeightOverride 1
+           HeightOverride 48
+           {
+            OverlayWidgetClass "{6A1C5E00000001FD}" : "{C001D00DCAFE1000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Primary.layout" {
+             Name "SubmitButtonRoot"
+             Slot AlignableSlot "{6A1C5E00000001FE}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              ImageWidgetClass "{C001D00DCAFE0010}" {
+               Prefab "{C001D00DCAFE0010}"
+               Color 0.6939 0.3419 0.006 1
+              }
+              ImageWidgetClass "{C001D00DCAFE0012}" {
+               Prefab "{C001D00DCAFE0012}"
+               Color 0.8879 0.5395 0.0296 1
+              }
+              ButtonWidgetClass "{C001D00DCAFE0020}" {
+               Prefab "{C001D00DCAFE0020}"
+               components {
+                SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+                 m_sActionName "MenuResetAllKeybind"
+                 m_sLabel "Submit arrest"
+                 m_iHeightInPixel 48
+                 m_ActionDefault 0.0437 0.0232 0.0015 0.45
+                 m_ActionHovered 0.0685 0.0356 0.0021 0.55
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,119 @@
+ButtonWidgetClass {
+ Name "ListBoxElement"
+ Slot AlignableSlot "{554ADB1D2D5974C0}" {
+  HorizontalAlign 3
+ }
+ components {
+  SCR_ListBoxElementComponent "{56CB58E7628E6533}" : "{2D2F81F501855B34}Configs/UI/ListBoxElement_ModularButtonComponent.conf" {
+   m_aEffects {
+    SCR_ButtonEffectColor "{56CB3D5CE25CF07B}" {
+    }
+    SCR_ButtonEffectOpacity "{56CB58E73F3CBC38}" {
+    }
+    SCR_ButtonEffectSound "{58FCBE2548A86BC5}" {
+    }
+    SCR_ButtonEffectSound "{5A265EB057C5C82B}" {
+    }
+    SCR_ButtonEffectColor "{653133D77A9A27A0}" {
+     m_eEvents 6144
+     m_sWidgetName "Background"
+     m_cDefault 0.045 0.045 0.045 1
+     m_cHovered 0.1 0.1 0.1 1
+     m_cActivated 0.1 0.1 0.1 1
+     m_cActivatedHovered 0.1 0.1 0.1 1
+     m_cDisabled 0.1 0.1 0.1 1
+     m_cDisabledActivated 0.1 0.1 0.1 1
+     m_cClicked 0.1 0.1 0.1 1
+     m_cFocusGained 0.2 0.2 0.2 1
+     m_cFocusLost 0.045 0.045 0.045 1
+     m_cToggledOn 0.15 0.15 0.15 1
+     m_cToggledOff 0.045 0.045 0.045 1
+    }
+   }
+  }
+  RL_GangMemberWidget "{6546F1DBD0582B81}" {
+  }
+ }
+ style blank
+ {
+  SizeLayoutWidgetClass "{654501CCE0BC7640}" {
+   Name "SizeLayout"
+   Slot ButtonWidgetSlot "{5548E6E7E6AEDDC1}" {
+    HorizontalAlign 3
+   }
+   AllowHeightOverride 1
+   HeightOverride 44
+   {
+    OverlayWidgetClass "{654501CCE0BC764D}" {
+     Name "Overlay"
+     Slot ButtonWidgetSlot "{5548E6E7F213FB11}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     Clipping False
+     {
+      ImageWidgetClass "{65BB3E6EBBA4964B}" {
+       Name "Background"
+       Slot OverlayWidgetSlot "{65494640FF4EAC47}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.0452 0.0452 0.0452 1
+      }
+      ImageWidgetClass "{6A01E00000000001}" {
+       Name "BottomBorder"
+       Slot OverlayWidgetSlot "{6A01E00000000002}" {
+        HorizontalAlign 3
+        VerticalAlign 2
+       }
+       Color 0.2 0.2 0.2 1
+       Size 32 1
+      }
+      HorizontalLayoutWidgetClass "{654501CC2A7BFBDF}" {
+       Name "MainHorizontalLayout"
+       Slot OverlayWidgetSlot "{654501CC2A7BFBB3}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 8 8 8 8
+       }
+       {
+        TextWidgetClass "{654501CCE0B3F522}" {
+         Name "Text"
+         Slot LayoutSlot "{65494641EE57533C}" {
+          SizeMode Fill
+          FillWeight 0.6
+          VerticalAlign 1
+         }
+         Clipping Ancestor
+         Text ""
+         "Font Size" 14
+         "Min Font Size" 14
+         FontProperties FontProperties "{6A01E00000000003}" {
+          Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+         }
+        }
+        TextWidgetClass "{6A01E00000000010}" {
+         Name "RankText"
+         Slot LayoutSlot "{6A01E00000000011}" {
+          SizeMode Fill
+          FillWeight 0.4
+          VerticalAlign 1
+         }
+         Clipping Ancestor
+         Color 0.6 0.6 0.6 1
+         Text ""
+         "Font Size" 14
+         "Min Font Size" 14
+         "Horizontal Alignment" Right
+         FontProperties FontProperties "{6A01E00000000012}" {
+          Font "{E2CBA6F76AAA42AF}UI/Fonts/Roboto/Roboto_Regular.fnt"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,98 @@
+FrameWidgetClass {
+ Name "Entry"
+ components {
+  SCR_SelectionMenuEntryPreviewComponent "{5C92CC3F84B45F25}" {
+   m_DefaulItemColor 0.007 0.012 0.014 0.2
+   m_MedicalItemColor 0.04 0.117 0.165 0.2
+  }
+ }
+ {
+  ImageWidgetClass "{652816EA8DB83CF5}" {
+   Name "ItemShadow"
+   Slot FrameWidgetSlot "{5EC2879BE8138503}" {
+    Anchor 0.5 0.5 0.5 0.5
+    OffsetLeft 0
+    OffsetTop 0
+    SizeX 96
+    OffsetRight -96
+    SizeY 96
+    OffsetBottom -96
+    Alignment 0.5 0.5
+   }
+   Color 0.007 0.012 0.014 0.3
+   Texture "{A7ECDAE2CBBF0D60}UI/Textures/Common/radialShadow-256.edds"
+   Size 256 256
+   Mask "{09ECFF7B79A46BEB}UI/Textures/Common/SkinningTexture_Button4.edds"
+   Progress 0.5
+  }
+  SizeLayoutWidgetClass "{652816EA8DB83CF3}" {
+   Name "Size"
+   Slot FrameWidgetSlot "{5C4AA22A895E856C}" {
+    Anchor 0.5 0.5 0.5 0.5
+    PositionX 0
+    OffsetLeft 0
+    PositionY 0
+    OffsetTop 0
+    SizeX 64
+    OffsetRight -64
+    SizeY 64
+    OffsetBottom -64
+    Alignment 0.5 0.5
+   }
+   WidthOverride 48
+   HeightOverride 48
+   {
+    OverlayWidgetClass "{652816EA8DB83CF2}" {
+     Name "Overlay"
+     Slot AlignableSlot "{5C48FD09A7B2FADD}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      ItemPreviewWidgetClass "{652816EA8DB7ACCB}" {
+       Name "ItemPreview"
+       Slot OverlayWidgetSlot "{5C92CC3D493A2A74}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       offset 10
+       xscale 1
+       yscale 1
+       "Use clear color" 1
+       "Clear Color" 0 0 0 0
+       "Blend mode" Blend
+      }
+      ImageWidgetClass "{652816EA8DB7ACC8}" {
+       Name "FallbackIcon"
+       Slot OverlayWidgetSlot "{5C92CC3C98A9A31B}" {
+       }
+       "Is Visible" 0
+       Opacity 0
+       Texture "{3262679C50EF4F01}UI/Textures/Icons/icons_wrapperUI.imageset"
+       Image "cancel"
+       Size 32 32
+      }
+     }
+    }
+   }
+  }
+  ImageWidgetClass "{652816EA8DB7ACC9}" {
+   Name "PropertyIcon"
+   Slot FrameWidgetSlot "{5C90A625FFBB6639}" {
+    Anchor 0.5 0.5 0.5 0.5
+    OffsetLeft 0
+    PositionY -32
+    OffsetTop -32
+    SizeX 16
+    OffsetRight -16
+    SizeY 16
+    OffsetBottom 16
+    Alignment 0.5 0.5
+   }
+   "Is Visible" 0
+   Texture "{3262679C50EF4F01}UI/Textures/Icons/icons_wrapperUI.imageset"
+   Image "moveCommand"
+   Size 16 16
+  }
+ }
+}

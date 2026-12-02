@@ -1,0 +1,122 @@
+OverlayWidgetClass {
+ {
+  BlurWidgetClass "{4E4C524900000036}" {
+   Name "NLR_StorageCardBlur"
+   Slot OverlayWidgetSlot "{4E4C524900000037}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   Intensity 0.3
+  }
+  ImageWidgetClass "{4E4C524900000038}" {
+   Name "NLR_StorageCardGlass"
+   Slot OverlayWidgetSlot "{4E4C524900000039}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   Opacity 1
+   Color 1 1 1 1
+   Texture "{A3118663E5BD09DA}UI/Textures/Inventory/NLR_GlassPanelFill.edds"
+   Image ""
+   Size 1 1
+  }
+  ImageWidgetClass "{4E4C52490000003A}" {
+   Name "NLR_StorageCardEdge"
+   Slot OverlayWidgetSlot "{4E4C52490000003B}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   Opacity 0.14
+   Color 1 1 1 1
+   Texture "{AF857A191609BD6E}UI/Textures/Inventory/NLR_GlassPanelEdge.edds"
+   Image ""
+   Size 1 1
+  }
+  VerticalLayoutWidgetClass "{607A88061B74E5D8}" {
+   Prefab "{607A88061B74E5D8}"
+   {
+    SizeLayoutWidgetClass "{607A8805696DC976}" {
+     Prefab "{607A8805696DC976}"
+     {
+      OverlayWidgetClass "{607A8805C1A0D911}" {
+       Prefab "{607A8805C1A0D911}"
+       {
+        SmartPanelWidgetClass "{4E4C524900000030}" {
+         Name "NLR_HeaderBg"
+         Slot OverlayWidgetSlot "{4E4C524900000031}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 0.0048 0.0048 0.006 0.45
+         style rounded_4px
+        }
+        ImageWidgetClass "{4E4C524900000032}" {
+         Name "NLR_HeaderAccent"
+         Slot OverlayWidgetSlot "{4E4C524900000033}" {
+          HorizontalAlign 3
+          VerticalAlign 2
+         }
+         Color 1 1 1 1
+         Texture "{166E0B91F7651AD8}UI/Textures/Inventory/NLR_InvGradientStrip.edds"
+         Image ""
+         Size 1 2
+        }
+        ImageWidgetClass "{607A880547CC8008}" {
+         Prefab "{607A880547CC8008}"
+         Opacity 0
+        }
+        HorizontalLayoutWidgetClass "{607A8804A66DA73C}" {
+         Prefab "{607A8804A66DA73C}"
+         {
+          HorizontalLayoutWidgetClass "{607A88034A937C04}" {
+           Prefab "{607A88034A937C04}"
+           {
+            HorizontalLayoutWidgetClass "{607AE4629B639675}" {
+             Prefab "{607AE4629B639675}"
+             {
+              RichTextWidgetClass "{607AE462674420CC}" {
+               Prefab "{607AE462674420CC}"
+               Color 0.9047 0.6308 0.159 1
+               FontProperties FontProperties "{4E4C524900000034}" {
+                Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+               }
+              }
+              ImageWidgetClass "{607AE4626022036C}" {
+               Prefab "{607AE4626022036C}"
+               Color 0.9047 0.6308 0.159 1
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  OverlayWidgetClass "{607C8DA363711AD3}" {
+   Prefab "{607C8DA363711AD3}"
+   {
+    VerticalLayoutWidgetClass "{612061CB9B1BEA97}" {
+     Prefab "{612061CB9B1BEA97}"
+     {
+      HorizontalLayoutWidgetClass "{612061CB8DAD770B}" {
+       Prefab "{612061CB8DAD770B}"
+       {
+        RichTextWidgetClass "{612061C822099268}" {
+         Prefab "{612061C822099268}"
+         FontProperties FontProperties "{4E4C524900000035}" {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,292 @@
+OverlayWidgetClass {
+ Name "rootFrame"
+ Slot OverlayWidgetSlot "{5A62E39F1F2DEDD2}" {
+  HorizontalAlign 3
+  VerticalAlign 3
+ }
+ components {
+  RL_TextWidget "{64D2B8AAFECE18FB}" {
+  }
+ }
+ {
+  VerticalLayoutWidgetClass "{64D2B892244816D7}" {
+   Name "MainLayout"
+   Slot OverlayWidgetSlot "{5A62E39A8AF166D9}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+    Padding 15 15 15 15
+   }
+   {
+    VerticalLayoutWidgetClass "{64D2B892244816D6}" {
+     Name "BodyLayout"
+     Slot LayoutSlot "{5EF2A2D8FAAC01C7}" {
+      SizeMode Fill
+     }
+     {
+      HorizontalLayoutWidgetClass "{64D2B892244816D1}" {
+       Name "titleLayout"
+       Slot LayoutSlot "{630B139F2B065AD8}" {
+        Padding 0 0 0 20
+       }
+       {
+        TextWidgetClass "{64D2B892244816D0}" {
+         Name "titleText"
+         Slot LayoutSlot "{630B13897563F465}" {
+         }
+         "Z Order" 1
+         Text "TEXTS"
+         "Font Size" 40
+         "Min Font Size" 40
+         "Vertical Alignment" Center
+         FontProperties FontProperties "{630B139C98288C50}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+       }
+      }
+      OverlayWidgetClass "{5518C0A1E2000001}" {
+       Name "contactRequestBanner"
+       Slot LayoutSlot "{5518C0A1E2000002}" {
+        HorizontalAlign 3
+        Padding 0 0 0 10
+       }
+       "Is Visible" 0
+       {
+        ImageWidgetClass "{5518C0A1E2000003}" {
+         Name "bannerFill"
+         Slot OverlayWidgetSlot "{5518C0A1E2000004}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 1 1 1 1
+         Texture "{A3118663E5BD09DA}UI/Textures/Inventory/NLR_GlassPanelFill.edds"
+         Image ""
+         Size 1 1
+        }
+        ImageWidgetClass "{5518C0A1E2000005}" {
+         Name "bannerEdge"
+         Slot OverlayWidgetSlot "{5518C0A1E2000006}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Opacity 0.14
+         Color 1 1 1 1
+         Texture "{AF857A191609BD6E}UI/Textures/Inventory/NLR_GlassPanelEdge.edds"
+         Image ""
+         Size 1 1
+        }
+        VerticalLayoutWidgetClass "{5518C0A1E2000007}" {
+         Name "bannerContent"
+         Slot OverlayWidgetSlot "{5518C0A1E2000008}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+          Padding 12 10 12 10
+         }
+         {
+          TextWidgetClass "{5518C0A1E2000009}" {
+           Name "bannerText"
+           Slot LayoutSlot "{5518C0A1E200000A}" {
+            Padding 0 0 0 8
+           }
+           Color 0.807 0.8388 0.8796 1
+           Text "Share your number?"
+           "Font Size" 18
+           "Min Font Size" 18
+           FontProperties FontProperties "{5518C0A1E200000B}" {
+            Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+           }
+          }
+          HorizontalLayoutWidgetClass "{5518C0A1E200000C}" {
+           Name "bannerButtons"
+           Slot LayoutSlot "{5518C0A1E200000D}" {
+            HorizontalAlign 3
+           }
+           {
+            OverlayWidgetClass "{5518C0A1E2000010}" : "{C001D00DCAFE2000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Secondary.layout" {
+             Name "DenyContactButtonRoot"
+             Slot LayoutSlot "{5518C0A1E2000011}" {
+              SizeMode Fill
+              FillWeight 0.5
+              Padding 0 0 4 0
+             }
+             {
+              ButtonWidgetClass "{C001D00DCAFE0020}" {
+               Prefab "{C001D00DCAFE0020}"
+               Name "DenyContactButton"
+               components {
+                SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+                 m_sActionName "MenuConnectManual"
+                 m_sLabel "No"
+                 m_iHeightInPixel 40
+                }
+               }
+              }
+             }
+            }
+            OverlayWidgetClass "{5518C0A1E2000012}" : "{C001D00DCAFE1000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Primary.layout" {
+             Name "AcceptContactButtonRoot"
+             Slot LayoutSlot "{5518C0A1E2000013}" {
+              SizeMode Fill
+              FillWeight 0.5
+              Padding 4 0 0 0
+             }
+             {
+              ButtonWidgetClass "{C001D00DCAFE0020}" {
+               Prefab "{C001D00DCAFE0020}"
+               Name "AcceptContactButton"
+               components {
+                SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+                 m_sActionName "MenuJoin"
+                 m_sLabel "Yes"
+                 m_iHeightInPixel 40
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+      HorizontalLayoutWidgetClass "{64D2B8922448B29E}" {
+       Name "contentLayout"
+       Slot LayoutSlot "{630B139F39A3721F}" {
+        SizeMode Fill
+       }
+       {
+        OverlayWidgetClass "{64D95DC51DA78002}" : "{94CAAE4A601195D3}UI/layouts/ListBox/ListBox.layout" {
+         Name "conversationsList"
+         Slot LayoutSlot "{63121121E36BD453}" {
+          SizeMode Fill
+         }
+         components {
+          RL_TextListBoxComponent "{566C9415BAA54E1B}" {
+           m_sElementLayout "{6E527047F0C1209B}UI/Layouts/Phone/Apps/Text/TextConveration_ListBoxElement.layout"
+          }
+         }
+         {
+          ImageWidgetClass "{5DB6D18100D38307}" {
+           Prefab "{5DB6D18100D38307}"
+           "Is Visible" 0
+          }
+         }
+        }
+        OverlayWidgetClass "{64E741B564FC2C62}" : "{94CAAE4A601195D3}UI/layouts/ListBox/ListBox.layout" {
+         Name "textList"
+         Slot LayoutSlot "{63121121E36BD453}" {
+          SizeMode Fill
+         }
+         "Is Visible" 0
+         components {
+          RL_TextListBoxComponent "{566C9415BAA54E1B}" {
+           m_sElementLayout "{207D756EE5080B09}UI/Layouts/Phone/Apps/Text/Text_ListBoxElement.layout"
+          }
+         }
+         {
+          ImageWidgetClass "{5DB6D18100D38307}" {
+           Prefab "{5DB6D18100D38307}"
+           "Is Visible" 0
+          }
+         }
+        }
+       }
+      }
+      HorizontalLayoutWidgetClass "{64D768997F23C629}" {
+       Name "HorizontalLayout0"
+       Slot LayoutSlot "{64D768997F23C6F6}" {
+        SizeMode Fill
+        FillWeight 0.2
+       }
+       {
+        ButtonWidgetClass "{64D768995FBE6CB8}" : "{97C4F8AF11039BCF}UI/layouts/WidgetLibrary/EditBox/WLib_EditBoxMultiline.layout" {
+         Name "EditBox"
+         Slot LayoutSlot "{64D768995FBE6C83}" {
+          Padding 4 4 4 4
+          SizeMode Fill
+         }
+         components {
+          SCR_EditBoxComponent "{59BA916B7193FCE6}" {
+           m_bUseLabel 0
+          }
+         }
+         {
+          SizeLayoutWidgetClass "{59A89A76FD2C98F4}" {
+           Prefab "{59A89A76FD2C98F4}"
+           Slot ButtonWidgetSlot "{5538C205B27B0F74}" {
+            VerticalAlign 3
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+    HorizontalLayoutWidgetClass "{64D2B8922448B291}" {
+     Name "FooterLayout"
+     Slot LayoutSlot "{61485E306A203D31}" {
+     }
+     {
+      OverlayWidgetClass "{5518C0A1E2000014}" : "{C001D00DCAFE2000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Secondary.layout" {
+       Name "SetContactButtonRoot"
+       Slot LayoutSlot "{5518C0A1E2000015}" {
+        SizeMode Fill
+        FillWeight 0.5
+        Padding 0 0 8 0
+       }
+       {
+        ButtonWidgetClass "{C001D00DCAFE0020}" {
+         Prefab "{C001D00DCAFE0020}"
+         Name "SetContactButton"
+         components {
+          SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+           m_sActionName "MenuRefresh"
+           m_sLabel "Set Contact"
+           m_iHeightInPixel 40
+          }
+         }
+        }
+       }
+      }
+      ButtonWidgetClass "{64D2B8922448B290}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+       Name "SendButton"
+       Slot LayoutSlot "{630B7CD6273AC048}" {
+        HorizontalAlign 2
+        SizeMode Fill
+        FillWeight 0.5
+       }
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuSelectHold"
+         m_sLabel "Send"
+        }
+       }
+       {
+        HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+         Prefab "{5DB89B776AA9CEFF}"
+         {
+          HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+           Prefab "{5D8A71797D491473}"
+           Slot LayoutSlot "{5DB89B74C13DF965}" {
+            Padding 0 -10 -10 -10
+           }
+          }
+          RichTextWidgetClass "{5DB89B776317E2A7}" {
+           Prefab "{5DB89B776317E2A7}"
+           Slot LayoutSlot "{5DB89B776317E281}" {
+            HorizontalAlign 0
+            SizeMode Fill
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,126 @@
+ImageSetClass {
+ RefSize 2048 768
+ Textures {
+  ImageSetTextureClass "{6A995B71CDC68B38}" {
+   screenSize "2K"
+   size 2048 768
+   path "{75FB75917C72DDF8}UI/Imagesets/LVSO/lvsoInsignia.edds"
+  }
+ }
+ Groups {
+  ImageSetGroupClass "256x256" {
+   Images {
+    ImageSetDefClass DOC {
+     Pos 1792 0
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass LVSO {
+     Pos 0 0
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass LVSO_CID {
+     Pos 512 0
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass LVSO_DOC {
+     Pos 1536 0
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass LVSO_DPS {
+     Pos 0 256
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass LVSO_FTO {
+     Pos 256 0
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass LVSO_IA {
+     Pos 768 0
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass LVSO_SERT {
+     Pos 1024 0
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass RANK_CAPTAIN {
+     Pos 0 512
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass RANK_CHIEF_DEPUTY {
+     Pos 512 512
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass RANK_COMMISSIONER {
+     Pos 1280 512
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass RANK_CORPORAL {
+     Pos 1024 256
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass RANK_DEPUTY {
+     Pos 512 256
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass RANK_LIEUTENANT {
+     Pos 1792 256
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass RANK_MAJOR {
+     Pos 256 512
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass RANK_MASTER_SERGEANT {
+     Pos 1536 256
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass RANK_PROBIE {
+     Pos 256 259
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass RANK_SERGEANT {
+     Pos 1280 256
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass RANK_SHERIFF {
+     Pos 1024 512
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass RANK_SNR_DEPUTY {
+     Pos 768 256
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass RANK_UNDERSHERIFF {
+     Pos 768 512
+     Size 256 256
+     Flags 0 0
+    }
+    ImageSetDefClass USMS {
+     Pos 1280 0
+     Size 256 256
+     Flags 0 0
+    }
+   }
+  }
+ }
+}

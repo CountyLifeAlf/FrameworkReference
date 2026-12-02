@@ -1,0 +1,204 @@
+OverlayWidgetClass {
+ Name "rootFrame"
+ {
+  SizeLayoutWidgetClass "{AE6CA44E3E62C3A1}" {
+   Name "WalletSize"
+   Slot OverlayWidgetSlot "{F08AAE69D5CD500A}" {
+    Padding 0 10 0 0
+   }
+   AllowWidthOverride 1
+   WidthOverride 400
+   AllowHeightOverride 1
+   HeightOverride 680
+   {
+    OverlayWidgetClass "{065B5BC5A5742163}" {
+     Name "WalletOverlay"
+     Slot AlignableSlot "{7291C3141A4AB2F7}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      ImageWidgetClass "{4806EDC145D2BF28}" {
+       Name "WalletImage"
+       Slot OverlayWidgetSlot "{346204CE3392DC1F}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Texture "{383C8023F728DF91}UI/Layouts/Identity/Assets/id_police.edds"
+       Size 400 680
+      }
+      VerticalLayoutWidgetClass "{5337419D89CD268C}" {
+       Name "WalletContent"
+       Slot OverlayWidgetSlot "{9DD12510B49D541B}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        SizeLayoutWidgetClass "{30ACDAF2356ACD56}" {
+         Name "CardArea"
+         Slot LayoutSlot "{D3ACB0DD92C70B06}" {
+         }
+         AllowWidthOverride 1
+         WidthOverride 400
+         AllowHeightOverride 1
+         HeightOverride 348
+         {
+          HorizontalLayoutWidgetClass "{FF788C279A6CEEEF}" {
+           Name "CardRow"
+           Slot AlignableSlot "{C137A8D359BA9983}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+            Padding 36 92 26 0
+           }
+           {
+            SizeLayoutWidgetClass "{FA354270CE206449}" {
+             Name "PhotoSize"
+             Slot LayoutSlot "{925707FC7062BEAE}" {
+              VerticalAlign 0
+             }
+             Clipping True
+             AllowWidthOverride 1
+             WidthOverride 130
+             AllowHeightOverride 1
+             HeightOverride 160
+             {
+              ItemPreviewWidgetClass "{7A87B81D8DF87E38}" {
+               Name "characterPreview"
+               Slot AlignableSlot "{92888EF0B1E72A4F}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+                Padding 0 -33 -63 -467
+               }
+               "Z Order" 1
+               Clipping True
+               "Inherit Color" 1
+               "Use clear color" 1
+               "Blend mode" Blend
+              }
+             }
+            }
+            VerticalLayoutWidgetClass "{5A67E61810DC10C8}" {
+             Name "InformationVLayout"
+             Slot LayoutSlot "{9DD3D2DD5C533557}" {
+              Padding 16 6 0 0
+              SizeMode Fill
+              FillWeight 1
+             }
+             {
+              TextWidgetClass "{3234C06CC3B18429}" {
+               Name "rank"
+               Slot LayoutSlot "{DF227A876D8065B4}" {
+                Padding 0 0 0 0
+               }
+               Color 0 0 0 1
+               Text "Deputy"
+               "Font Size" 20
+               "Min Font Size" 20
+               FontProperties FontProperties "{EF88645C5C70F901}" {
+                Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                DisabledColor 0 0 0 1
+               }
+              }
+              TextWidgetClass "{442EE6B93F471AF6}" {
+               Name "department"
+               Slot LayoutSlot "{F06A0C7847AF6B5B}" {
+                Padding 0 0 0 14
+               }
+               Color 0 0 0 1
+               Text "Patrol"
+               "Font Size" 16
+               "Min Font Size" 16
+               FontProperties FontProperties "{38E2E91BA8DFC3B2}" {
+                Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+                DisabledColor 0 0 0 1
+               }
+              }
+              TextWidgetClass "{27A06D6E8E2A8C22}" {
+               Name "LastName"
+               Slot LayoutSlot "{B1A9E09921E0574B}" {
+                Padding 0 0 0 2
+               }
+               Color 0 0 0 1
+               Text "Last"
+               "Font Size" 20
+               "Min Font Size" 20
+               FontProperties FontProperties "{ECA16F147BF57F45}" {
+                Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                DisabledColor 0 0 0 1
+               }
+              }
+              TextWidgetClass "{B52989D465B491E2}" {
+               Name "FirstName"
+               Slot LayoutSlot "{80CCE1A43CCD8135}" {
+                Padding 0 0 0 10
+               }
+               Color 0 0 0 1
+               Text "First"
+               "Font Size" 20
+               "Min Font Size" 20
+               FontProperties FontProperties "{44DD5A0865570395}" {
+                Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                DisabledColor 0 0 0 1
+               }
+              }
+              TextWidgetClass "{A08F2D07C71B5387}" {
+               Name "Age"
+               Slot LayoutSlot "{3924288B839E1696}" {
+                Padding 0 0 0 0
+               }
+               Color 0 0 0 1
+               Text "DOB"
+               "Font Size" 16
+               "Min Font Size" 16
+               FontProperties FontProperties "{C1EE9DA451E56250}" {
+                Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+                DisabledColor 0 0 0 1
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass "{A6C7B2574F725DAA}" {
+         Name "BadgeArea"
+         Slot LayoutSlot "{FB4F9BC30BE8D4DF}" {
+         }
+         AllowWidthOverride 1
+         WidthOverride 400
+         AllowHeightOverride 1
+         HeightOverride 332
+         {
+          SizeLayoutWidgetClass "{A2EA80AE6E4BC156}" {
+           Name "BadgeSize"
+           Slot AlignableSlot "{2289F658AE4D39FF}" {
+            HorizontalAlign 1
+            VerticalAlign 1
+           }
+           AllowWidthOverride 1
+           WidthOverride 230
+           AllowHeightOverride 1
+           HeightOverride 230
+           {
+            ImageWidgetClass "{2066B8646B18158F}" {
+             Name "badge"
+             Slot AlignableSlot "{3A9DB4D4031FD1EC}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Texture "{7553E821326DCFC8}UI/Layouts/Identity/Assets/LVSO.edds"
+             Size 230 230
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

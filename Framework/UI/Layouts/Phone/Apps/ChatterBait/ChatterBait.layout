@@ -1,0 +1,138 @@
+OverlayWidgetClass {
+ Name "rootFrame"
+ Slot OverlayWidgetSlot "{AFA5C7615533416C}" {
+  HorizontalAlign 3
+  VerticalAlign 3
+ }
+ components {
+  RL_ChatterBaitWidget "{8302DABD6A111C18}" {
+  }
+ }
+ {
+  FrameWidgetClass "{25A96968CE36F096}" {
+   Name "chatterFrame"
+   Slot OverlayWidgetSlot "{559760A8F3771000}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   {
+    ImageWidgetClass "{98D22481D317604B}" {
+     Name "chatterBg"
+     Slot FrameWidgetSlot "{9422DB9CD338607A}" {
+      Anchor 0.0000 0.0000 1.0000 1.0000
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     Color 1 1 1 1
+     Texture "{0BDBF50A6CFBEA45}UI/Textures/Phone/ChatterBait/NLR_ChatterBaitAppBg.edds"
+     Image ""
+    }
+    ButtonWidgetClass "{C141350DD9DBA08D}" : "{97C4F8AF11039BCF}UI/layouts/WidgetLibrary/EditBox/WLib_EditBoxMultiline.layout" {
+     Name "EditBox"
+     Slot FrameWidgetSlot "{A6567ED65EDAEE99}" {
+      Anchor 0.0645 0.2280 0.9365 0.3490
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     components {
+      SCR_EditBoxComponent "{59BA916B7193FCE6}" {
+       m_bUseLabel 0
+       m_fSizeWithoutLabel 300
+       m_bShowInvalidInputWarning 0
+       m_BackgroundDefault 0 0 0 0
+       m_BackgroundInteracting 0 0 0 0
+      }
+     }
+    }
+    TextWidgetClass "{0090A6AAD0FE6C21}" {
+     Name "statusText"
+     Slot FrameWidgetSlot "{48495A71942B4D97}" {
+      Anchor 0.0645 0.3603 0.6950 0.4051
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     Color 0.78 0.82 0.9 1
+     Text ""
+     "Font Size" 18
+     "Min Font Size" 14
+     "Vertical Alignment" Center
+     FontProperties FontProperties "{0C77C35C5CB03CAF}" {
+      Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+     }
+    }
+    ButtonWidgetClass "{BFF141DD21ECB1AC}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+     Name "PostButton"
+     Slot FrameWidgetSlot "{E02C792A35C224A9}" {
+      Anchor 0.7080 0.3603 0.9424 0.4051
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     components {
+      SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+       m_sActionName "MenuFavourite"
+       m_sLabel ""
+       m_iHeightInPixel 30
+      }
+     }
+     {
+      HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+       Prefab "{5DB89B776AA9CEFF}"
+       Slot ButtonWidgetSlot "{5DB89B776AA9CEBD}" {
+        HorizontalAlign 0
+        VerticalAlign 1
+        Padding 16 0 0 0
+       }
+      }
+     }
+    }
+    ScrollLayoutWidgetClass "{9C66ABA4A87D9654}" {
+     Name "feedScroll"
+     Slot FrameWidgetSlot "{295FA0167F610FC2}" {
+      Anchor 0.0586 0.4595 0.9424 0.9659
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      VerticalLayoutWidgetClass "{92A9BE48B289B729}" {
+       Name "feedList"
+       Slot AlignableSlot "{BE34A0F780409E92}" {
+        HorizontalAlign 3
+        VerticalAlign 0
+        Padding 0 0 6 0
+       }
+      }
+     }
+    }
+    TextWidgetClass "{89F9B6EAB39401B0}" {
+     Name "emptyText"
+     Slot FrameWidgetSlot "{20FB1FBC1E84C67A}" {
+      Anchor 0.0586 0.4700 0.9424 0.5300
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     Color 0.6 0.66 0.78 1
+     Text "No posts yet. Be the first!"
+     "Font Size" 20
+     "Min Font Size" 16
+     "Horizontal Alignment" Center
+     "Vertical Alignment" Center
+     FontProperties FontProperties "{FD218CDB0A997F22}" {
+      Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,16 @@
+GenericEntity : "{7E2EC66747A3FBA3}Prefabs/Props/Crates/CrateWooden_02/CrateWooden_02_base.et" {
+ ID "F0DBA538AC2A0552"
+ components {
+  SlotManagerComponent "{694810DE7BE79A19}" {
+   Slots {
+    EntitySlotInfo Parachute {
+     Prefab "{6800A1B2C3D4E500}Prefabs/RandomEvents/HeliDrop/RL_Parachute.et"
+    }
+    EntitySlotInfo Smoke {
+     Offset 0 1.0123 0
+     Prefab "{3890E792E397A37D}Prefabs/Editor/EffectsModuleEntities/SmokeEffectCrate.et"
+    }
+   }
+  }
+ }
+}

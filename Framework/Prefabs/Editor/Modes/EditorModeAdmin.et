@@ -1,0 +1,52 @@
+SCR_EditorModeEntity : "{E56F54E533ACE527}Prefabs/Editor/Modes/EditorModeBase.et" {
+ ID "54F0F1E1D7628D32"
+ components {
+  SCR_ContextActionsEditorComponent "{5188F231CCAE1E2E}" {
+   m_ActionsLists {
+    SCR_EditorActionList "{54B2AA71A044A6FA}" {
+     m_Actions {
+      SCR_PingContextAction "{597CD5ADE9EDB78A}" {
+       m_bEnabled 0
+      }
+      SCR_PingContextAction "{54C8D2191343E82A}" {
+       m_bEnabled 0
+      }
+     }
+    }
+    SCR_EditorActionList "{54B2AA719E2EAFF8}" {
+     m_Actions {
+      SCR_KickPlayerContextAction "{58FA97DEBD9954D1}" {
+       m_bEnabled 0
+      }
+      SCR_KickPlayerContextAction "{623880A0EC9E012A}" {
+       m_bEnabled 0
+      }
+      SCR_KickPlayerContextAction "{623880A0E8E78595}" {
+       m_bEnabled 0
+      }
+      SCR_KickPlayerContextAction "{5A4AF4DC9F018B2F}" {
+       m_bEnabled 0
+      }
+     }
+    }
+   }
+  }
+  SCR_ServerInfoEditorComponent "{5A3AB683B8DDD5A1}" {
+   Enabled 0
+  }
+  SCR_StatesEditorComponent "{549E4E9053B35440}" {
+   Enabled 0
+  }
+  SCR_ToolbarActionsEditorComponent "{548A6368BC327BA1}" {
+   m_ActionsLists {
+    SCR_EditorActionList "{54B2AA70C5777647}" {
+     m_Actions {
+      SCR_EndGameToolbarAction "{59B8CBD3898F752A}" {
+       m_bEnabled 0
+      }
+     }
+    }
+   }
+  }
+ }
+}

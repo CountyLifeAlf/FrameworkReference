@@ -1,0 +1,51 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ Slot FrameWidgetSlot "{65F135CEB769E4AA}" {
+  OffsetLeft 0
+  OffsetTop 0
+  SizeX 4000
+  OffsetRight -4000
+  SizeY 4000
+  OffsetBottom -4000
+ }
+ Clipping False
+ {
+  OverlayWidgetClass "{65F1475E03458C3E}" {
+   Name "MarkerOverlay"
+   Slot FrameWidgetSlot "{65F135CE95E24E30}" {
+    SizeToContent 1
+   }
+   components {
+    RL_MapMarkerWidgetComponent "{65F135CE64DA6777}" {
+    }
+   }
+   {
+    HorizontalLayoutWidgetClass "{65F1475E03458C38}" {
+     Name "HorizontalLayout0"
+     Slot OverlayWidgetSlot "{65F135CE05726404}" {
+     }
+     {
+      ImageWidgetClass "{65F1475E03458C3B}" {
+       Name "IconImage"
+       Slot LayoutSlot "{65F1475F7754BD51}" {
+        Padding 0 0 4 0
+       }
+       Texture "{4568AC7E4EEA7A99}UI/Imagesets/MapMarkers/zoneCircle.edds"
+       Size 512 512
+      }
+      RichTextWidgetClass "{65F1475E03458C3A}" {
+       Name "MarkerText"
+       Slot LayoutSlot "{65F135CE0E059F99}" {
+        VerticalAlign 1
+       }
+       Color 0 0 0 1
+       FontProperties FontProperties "{65F135CFC6400E73}" {
+        Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,37 @@
+VerticalLayoutWidgetClass : "{D7200DA2B9A0E580}UI/layouts/Editor/Toolbar/EntityMenu/EntityMenu.layout" {
+ {
+  OverlayWidgetClass "{59DA95BD6FC32B7A}" {
+   Prefab "{59DA95BD6FC32B7A}"
+   {
+    SizeLayoutWidgetClass "{59DA95BEABE06F6D}" {
+     Prefab "{59DA95BEABE06F6D}"
+     HeightOverride 300
+     {
+      OverlayWidgetClass "{59DA95BEE2E23285}" {
+       Prefab "{59DA95BEE2E23285}"
+       {
+        VerticalLayoutWidgetClass "{59DA95BEE2E23287}" {
+         Prefab "{59DA95BEE2E23287}"
+         {
+          ButtonWidgetClass "{65F6C08CF4BCE239}" : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+           Name "CustomSearchInput"
+           Slot LayoutSlot "{65F6C08CF4BCE207}" {
+            HorizontalAlign 3
+            Padding 4 4 4 4
+           }
+           components {
+            SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+             m_bUseLabel 0
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

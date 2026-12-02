@@ -1,0 +1,89 @@
+ButtonWidgetClass {
+ Name "ListBoxElement"
+ Slot AlignableSlot "{554ADB1D2D5974C0}" {
+  HorizontalAlign 3
+  Padding 0 0 0 6
+ }
+ components {
+  RL_HoverGradientComponent "{4E4C525000000003}" {
+   m_sTextWidgetName "Text"
+  }
+  RL_ItemShopListBoxElementComponent "{56CB58E7628E6533}" : "{2D2F81F501855B34}Configs/UI/ListBoxElement_ModularButtonComponent.conf" {
+   m_aEffects {
+    SCR_ButtonEffectColor "{56CB3D5CE25CF07B}" {
+     m_cToggledOn 0.659 0.333 0.969 1
+    }
+   }
+  }
+ }
+ style blank
+ {
+  SizeLayoutWidgetClass "{64A108B98958995A}" {
+   Name "SizeLayout"
+   Slot ButtonWidgetSlot "{5548E6E7E6AEDDC1}" {
+    HorizontalAlign 3
+   }
+   AllowHeightOverride 1
+   HeightOverride 48
+   {
+    OverlayWidgetClass "{64A108B989589944}" {
+     Name "Overlay"
+     Slot ButtonWidgetSlot "{5548E6E7F213FB11}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     Clipping False
+     {
+      SmartPanelWidgetClass "{4E4C525000000001}" {
+       Name "RowBg"
+       Slot OverlayWidgetSlot "{4E4C525000000002}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.0103 0.0103 0.0137 0.92
+       style rounded_4px
+      }
+      ImageWidgetClass "{4E4C525000000004}" {
+       Name "NLR_HoverGradient"
+       Slot OverlayWidgetSlot "{4E4C525000000005}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Opacity 0
+       Color 1 1 1 1
+       Texture "{E47B17C7F737A017}UI/Textures/Respawn/NLR_HoverGradientBox.edds"
+       Image ""
+       Size 1 1
+      }
+      ImageWidgetClass "{64A108BD70326718}" {
+       Name "Border"
+       Slot OverlayWidgetSlot "{64A1089B767DD993}" {
+        HorizontalAlign 3
+        VerticalAlign 2
+       }
+       Color 0.3916 0.0908 0.9301 1
+       Tiling None
+       Mask "{099C73E0F66A5F28}UI/Textures/Common/gradientTexture_Dither_down_512.edds"
+       "Transition width" 0.83
+       Progress 0.1
+      }
+      TextWidgetClass "{6598B577B47BC664}" : "{E64DA8292CD7DBDD}UI/layouts/WidgetLibrary/TextWidgets/Text_InteractiveSmall.layout" {
+       Name "Text"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 0
+        VerticalAlign 1
+        Padding 16 0 16 0
+       }
+       "Z Order" 8
+       "Font Size" 24
+       "Min Font Size" 24
+       FontProperties FontProperties "{6598B577B47BC665}" {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

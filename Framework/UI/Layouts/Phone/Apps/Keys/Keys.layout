@@ -1,0 +1,295 @@
+OverlayWidgetClass {
+ Name "rootFrame"
+ Slot OverlayWidgetSlot "{5A62E39F1F2DEDD2}" {
+  HorizontalAlign 3
+  VerticalAlign 3
+ }
+ components {
+  RL_KeysWidget "{66060DC165B11D8B}" {
+  }
+ }
+ {
+  VerticalLayoutWidgetClass "{66060DC065B11D8B}" {
+   Name "MainLayout"
+   Slot OverlayWidgetSlot "{5A62E39A8AF166D9}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+    Padding 15 15 15 15
+   }
+   {
+    VerticalLayoutWidgetClass "{66060DC065B11D8A}" {
+     Name "BodyLayout"
+     Slot LayoutSlot "{5EF2A2D8FAAC01C7}" {
+      SizeMode Fill
+     }
+     {
+      HorizontalLayoutWidgetClass "{66060DC065B11D89}" {
+       Name "TitleLayout"
+       Slot LayoutSlot "{630B139F2B065AD8}" {
+        Padding 0 0 0 10
+       }
+       {
+        TextWidgetClass "{66060DC065BE8919}" {
+         Name "TitleText"
+         Slot LayoutSlot "{630B13897563F465}" {
+         }
+         "Z Order" 1
+         Text "KEYS"
+         "Font Size" 32
+         "Min Font Size" 32
+         "Vertical Alignment" Center
+         FontProperties FontProperties "{630B139C98288C50}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+       }
+      }
+      HorizontalLayoutWidgetClass "{66060DC065BFEE49}" {
+       Name "ContentLayout"
+       Slot LayoutSlot "{630B139F39A3721F}" {
+        SizeMode Fill
+       }
+       {
+        VerticalLayoutWidgetClass "{6606274A34318D84}" {
+         Name "VehiclesColumn"
+         Slot LayoutSlot "{6606274A34318D99}" {
+          SizeMode Fill
+          FillWeight 0.65
+          Padding 0 0 8 0
+         }
+         {
+          HorizontalLayoutWidgetClass "{66060DC065BE8906}" {
+           Name "VehicleHeaderLayout"
+           Slot LayoutSlot "{65437C00C23BADF5}" {
+            HorizontalAlign 3
+            Padding 5 0 5 8
+           }
+           {
+            TextWidgetClass "{66060DC065BE8907}" {
+             Name "HeaderVehicle"
+             Slot LayoutSlot "{66060DC065BE8908}" {
+              SizeMode Fill
+             }
+             Color 0.6 0.6 0.6 1
+             Text "MY KEYS"
+             "Font Size" 12
+             "Min Font Size" 12
+             FontProperties FontProperties "{66060DC065BE8909}" {
+              Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+             }
+            }
+           }
+          }
+          ImageWidgetClass "{66060DC065BE890A}" {
+           Name "VehicleDivider"
+           Slot LayoutSlot "{66060DC065BE890B}" {
+            HorizontalAlign 3
+            VerticalAlign 0
+           }
+           Size 1 1
+           Color 0.3 0.3 0.3 1
+          }
+          OverlayWidgetClass "{66060DC03B1EDED3}" : "{94CAAE4A601195D3}UI/layouts/ListBox/ListBox.layout" {
+           Name "MyKeys"
+           Slot LayoutSlot "{66060DC03B1EDEBB}" {
+            SizeMode Fill
+            Padding 0 5 0 0
+           }
+           components {
+            SCR_ListBoxComponent "{566C9415BAA54E1B}" {
+             m_sElementLayout "{1BB76BB60494B02A}UI/Layouts/Phone/Apps/Keys/KeyListBoxElement.layout"
+            }
+           }
+           {
+            ScrollLayoutWidgetClass "{56691148E692435A}" {
+             Prefab "{56691148E692435A}"
+             Slot OverlayWidgetSlot "{56691148E692437F}" {
+              Padding 0 0 0 0
+             }
+            }
+            ImageWidgetClass "{5DB6D18100D38307}" {
+             Prefab "{5DB6D18100D38307}"
+             "Is Visible" 0
+            }
+           }
+          }
+          TextWidgetClass "{66060DC065BE890C}" {
+           Name "NoKeysText"
+           Slot LayoutSlot "{66060DC065BE890D}" {
+            HorizontalAlign 1
+            VerticalAlign 1
+            Padding 0 20 0 0
+           }
+           "Is Visible" 0
+           Color 0.5 0.5 0.5 1
+           Text "No keys owned"
+           "Font Size" 16
+           "Min Font Size" 16
+           "Horizontal Alignment" Center
+          }
+         }
+        }
+        VerticalLayoutWidgetClass "{6606274A375D9430}" {
+         Name "NearbyColumn"
+         Slot LayoutSlot "{6606274A375D9410}" {
+          SizeMode Fill
+          FillWeight 0.35
+          Padding 8 0 0 0
+         }
+         {
+          HorizontalLayoutWidgetClass "{66060DC065BE8912}" {
+           Name "NearbyHeaderLayout"
+           Slot LayoutSlot "{66060DC065BE8913}" {
+            HorizontalAlign 3
+            Padding 5 0 5 8
+           }
+           {
+            TextWidgetClass "{6606274A077C1484}" {
+             Name "HeaderNearby"
+             Slot LayoutSlot "{6606274A077C14E5}" {
+              SizeMode Fill
+             }
+             Color 0.6 0.6 0.6 1
+             Text "NEARBY"
+             "Font Size" 12
+             "Min Font Size" 12
+             FontProperties FontProperties "{6606274A077C14E6}" {
+              Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+             }
+            }
+           }
+          }
+          ImageWidgetClass "{66060DC065BE890E}" {
+           Name "NearbyDivider"
+           Slot LayoutSlot "{66060DC065BE890F}" {
+            HorizontalAlign 3
+            VerticalAlign 0
+           }
+           Size 1 1
+           Color 0.3 0.3 0.3 1
+          }
+          OverlayWidgetClass "{66060DC1EC3355FF}" : "{94CAAE4A601195D3}UI/layouts/ListBox/ListBox.layout" {
+           Name "CharactersNearby"
+           Slot LayoutSlot "{66060DC03B1EDEBB}" {
+            SizeMode Fill
+            Padding 0 5 0 0
+           }
+           components {
+            SCR_ListBoxComponent "{566C9415BAA54E1B}" {
+             m_sElementLayout "{1BB76BB60494B02A}UI/Layouts/Phone/Apps/Keys/KeyListBoxElement.layout"
+            }
+           }
+           {
+            ScrollLayoutWidgetClass "{56691148E692435A}" {
+             Prefab "{56691148E692435A}"
+             Slot OverlayWidgetSlot "{56691148E692437F}" {
+              Padding 0 0 0 0
+             }
+            }
+            ImageWidgetClass "{5DB6D18100D38307}" {
+             Prefab "{5DB6D18100D38307}"
+             "Is Visible" 0
+            }
+           }
+          }
+          TextWidgetClass "{66060DC065BE8910}" {
+           Name "NoNearbyText"
+           Slot LayoutSlot "{66060DC065BE8911}" {
+            HorizontalAlign 1
+            VerticalAlign 1
+            Padding 0 20 0 0
+           }
+           "Is Visible" 0
+           Color 0.5 0.5 0.5 1
+           Text "No players nearby"
+           "Font Size" 16
+           "Min Font Size" 16
+           "Horizontal Alignment" Center
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+    HorizontalLayoutWidgetClass "{66060DC065BFEE4D}" {
+     Name "FooterLayout"
+     Slot LayoutSlot "{61485E306A203D31}" {
+      HorizontalAlign 3
+      Padding 0 10 0 0
+     }
+     {
+      ButtonWidgetClass "{66060DC065BFEE41}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+       Name "GiveKeys"
+       Slot LayoutSlot "{65B6D62E64C7C1E1}" {
+        SizeMode Fill
+        FillWeight 1
+        Padding 0 0 4 0
+       }
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuFavourite"
+         m_sLabel "Give Keys"
+        }
+       }
+       {
+        HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+         Prefab "{5DB89B776AA9CEFF}"
+         {
+          HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+           Prefab "{5D8A71797D491473}"
+           Slot LayoutSlot "{5DB89B74C13DF965}" {
+            Padding 0 -10 -10 -10
+           }
+          }
+          RichTextWidgetClass "{5DB89B776317E2A7}" {
+           Prefab "{5DB89B776317E2A7}"
+           Slot LayoutSlot "{5DB89B776317E281}" {
+            HorizontalAlign 0
+            SizeMode Fill
+           }
+          }
+         }
+        }
+       }
+      }
+      ButtonWidgetClass "{67B3A1C0D1E2F3A4}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+       Name "GiveAllKeys"
+       Slot LayoutSlot "{67B3A1C0D1E2F3A5}" {
+        SizeMode Fill
+        FillWeight 1
+        Padding 4 0 0 0
+       }
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuRefresh"
+         m_sLabel "Give All Keys"
+        }
+       }
+       {
+        HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+         Prefab "{5DB89B776AA9CEFF}"
+         {
+          HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+           Prefab "{5D8A71797D491473}"
+           Slot LayoutSlot "{5DB89B74C13DF965}" {
+            Padding 0 -10 -10 -10
+           }
+          }
+          RichTextWidgetClass "{5DB89B776317E2A7}" {
+           Prefab "{5DB89B776317E2A7}"
+           Slot LayoutSlot "{5DB89B776317E281}" {
+            HorizontalAlign 0
+            SizeMode Fill
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

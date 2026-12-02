@@ -1,0 +1,132 @@
+SizeLayoutWidgetClass {
+ MinDesiredWidth 48
+ MinDesiredHeight 48
+ {
+  OverlayWidgetClass "{613AB59EEB40DCCD}" {
+   Prefab "{613AB59EEB40DCCD}"
+   {
+    ImageWidgetClass "{4E4C524900000017}" {
+     Name "NLR_SlotGlass"
+     Slot OverlayWidgetSlot "{4E4C524900000018}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     Opacity 1
+     Color 1 1 1 1
+     Texture "{48F27A0C95A74FC5}UI/Textures/Inventory/NLR_GlassSlotFill.edds"
+     Image ""
+     Size 1 1
+    }
+    ImageWidgetClass "{4E4C524900000019}" {
+     Name "NLR_SlotEdge"
+     Slot OverlayWidgetSlot "{4E4C52490000001A}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     Opacity 0.14
+     Color 1 1 1 1
+     Texture "{446686766613FB71}UI/Textures/Inventory/NLR_GlassSlotEdge.edds"
+     Image ""
+     Size 1 1
+    }
+    ButtonWidgetClass "{60D8C036C6415F2A}" {
+     Prefab "{60D8C036C6415F2A}"
+     Color 0 0 0 0
+     components {
+      SCR_ButtonBaseComponent "{607CD7ECBFA7440F}" {
+       m_BackgroundDefault 0 0 0 0
+       m_BackgroundHovered 0.3916 0.0908 0.9301 0.18
+       m_BackgroundSelected 0.3916 0.0908 0.9301 0.26
+       m_BackgroundSelectedHovered 0.3916 0.0908 0.9301 0.32
+       m_BackgroundClicked 0.3916 0.0908 0.9301 0.36
+      }
+     }
+     {
+      OverlayWidgetClass "{60D8C036C6415F2D}" {
+       Prefab "{60D8C036C6415F2D}"
+       {
+        ImageWidgetClass "{60D8C036C6415F2E}" {
+         Prefab "{60D8C036C6415F2E}"
+         Opacity 0
+        }
+        ImageWidgetClass "{60D8C036C6415F2C}" {
+         Prefab "{60D8C036C6415F2C}"
+         Opacity 0
+        }
+        ImageWidgetClass "{60D8C036C6415F21}" {
+         Prefab "{60D8C036C6415F21}"
+         Opacity 0
+        }
+        ScaleWidgetClass "{60D8C036C6415F23}" {
+         Prefab "{60D8C036C6415F23}"
+         {
+          OverlayWidgetClass "{60D8C036C6415F22}" {
+           Prefab "{60D8C036C6415F22}"
+           {
+            RichTextWidgetClass "{610A63398353E12B}" {
+             Prefab "{610A63398353E12B}"
+             FontProperties FontProperties "{4E4C524900000012}" {
+              Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+             }
+            }
+           }
+          }
+         }
+        }
+        GridLayoutWidgetClass "{60D8C036C6415F26}" {
+         Prefab "{60D8C036C6415F26}"
+         {
+          RichTextWidgetClass "{60D8C036C6415F3C}" {
+           Prefab "{60D8C036C6415F3C}"
+           Color 0.9047 0.6308 0.159 1
+           FontProperties FontProperties "{4E4C524900000013}" {
+            Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{60DE6BD53F45AB93}" {
+         Prefab "{60DE6BD53F45AB93}"
+         {
+          RichTextWidgetClass "{60DE6BD500399494}" {
+           Prefab "{60DE6BD500399494}"
+           FontProperties FontProperties "{4E4C524900000014}" {
+            Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        OverlayWidgetClass "{60E4D6285DA564D2}" {
+         Prefab "{60E4D6285DA564D2}"
+         {
+          FrameWidgetClass "{567AC9B1C508220E}" {
+           Prefab "{567AC9B1C508220E}"
+           {
+            TextWidgetClass "{567AC9B18A0CA6DB}" {
+             Prefab "{567AC9B18A0CA6DB}"
+             FontProperties FontProperties "{4E4C524900000015}" {
+              Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+             }
+            }
+           }
+          }
+         }
+        }
+        RichTextWidgetClass "{60E4747B3F9311DA}" {
+         Prefab "{60E4747B3F9311DA}"
+         FontProperties FontProperties "{4E4C524900000016}" {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+         }
+        }
+        PanelWidgetClass "{60F48D2742469784}" {
+         Prefab "{60F48D2742469784}"
+         "Is Visible" 0
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

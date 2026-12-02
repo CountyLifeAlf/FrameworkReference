@@ -1,0 +1,920 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  SizeLayoutWidgetClass "{55951C00000000B2}" {
+   Name "cardSizer"
+   Slot FrameWidgetSlot "{55951C00000000B3}" {
+    Anchor 0.5 0.5 0.5 0.5
+    OffsetLeft 0
+    OffsetTop 0
+    SizeX 100
+    OffsetRight -100
+    SizeY 30
+    OffsetBottom -30
+    Alignment 0.5 0.5
+    SizeToContent 1
+   }
+   "Z Order" 2
+   AllowWidthOverride 1
+   WidthOverride 620
+   {
+    OverlayWidgetClass "{55951C00000000A8}" {
+     Name "cardRoot"
+     Slot AlignableSlot "{55951C00000000A9}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      BlurWidgetClass "{55951C00000000AA}" {
+       Name "cardBlur"
+       Slot OverlayWidgetSlot "{55951C00000000AB}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Intensity 0.3
+      }
+      ImageWidgetClass "{55951C00000000AD}" {
+       Name "cardBg"
+       Slot OverlayWidgetSlot "{55951C00000000AC}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 1 1 1 1
+       Texture "{5ABA4E111E2481F8}UI/Textures/Respawn/NLR_MotdCardFill.edds"
+       Image ""
+       Size 1 1
+      }
+      ImageWidgetClass "{55951C00000000AF}" {
+       Name "cardFrame"
+       Slot OverlayWidgetSlot "{55951C00000000AE}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 1 1 1 1
+       Texture "{7DEBEBEAFD678C25}UI/Textures/Respawn/NLR_MotdCardFrame.edds"
+       Image ""
+       Size 1 1
+      }
+      VerticalLayoutWidgetClass "{55951C00000000B0}" {
+       Name "cardContent"
+       Slot OverlayWidgetSlot "{55951C00000000B1}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 28 24 28 22
+       }
+       {
+        TextWidgetClass "{55951C0000000002}" {
+         Name "headerTitle"
+         Slot LayoutSlot "{55951C0000000001}" {
+          Padding 0 0 0 10
+         }
+         Color 1 1 1 1
+         Text "MAJOR CRIME"
+         "Font Size" 30
+         "Min Font Size" 30
+         FontProperties FontProperties "{55951C0000000003}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+        SizeLayoutWidgetClass "{55951C0000000004}" {
+         Name "headerDividerSizer"
+         Slot LayoutSlot "{55951C0000000005}" {
+          HorizontalAlign 3
+          Padding 0 0 0 12
+         }
+         AllowHeightOverride 1
+         HeightOverride 3
+         {
+          ImageWidgetClass "{55951C0000000007}" {
+           Name "headerDivider"
+           Slot AlignableSlot "{55951C0000000006}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 1 1 1 1
+           Texture "{166E0B91F7651AD8}UI/Textures/Inventory/NLR_InvGradientStrip.edds"
+           Image ""
+           Size 1 1
+          }
+         }
+        }
+        TextWidgetClass "{55951C0000000009}" {
+         Name "hintText"
+         Slot LayoutSlot "{55951C0000000008}" {
+          Padding 0 0 0 18
+         }
+         Color 0.807 0.8388 0.8796 1
+         Text "Police receive this when the alarm goes off. Refusing still starts the crime."
+         "Font Size" 15
+         "Min Font Size" 15
+         FontProperties FontProperties "{55951C000000000A}" {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+         }
+        }
+        HorizontalLayoutWidgetClass "{55951C0000000030}" {
+         Name "suspectsRow"
+         Slot LayoutSlot "{55951C0000000031}" {
+          HorizontalAlign 3
+          Padding 0 0 0 12
+         }
+         {
+          VerticalLayoutWidgetClass "{55951C0000000032}" {
+           Slot LayoutSlot "{55951C0000000033}" {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           {
+            TextWidgetClass "{55951C0000000035}" {
+             Name "suspectsLabel"
+             Slot LayoutSlot "{55951C0000000034}" {
+             }
+             Opacity 0.7
+             Color 1 1 1 1
+             Text "TOTAL SUSPECTS"
+             "Font Size" 14
+             "Min Font Size" 14
+             FontProperties FontProperties "{55951C0000000036}" {
+              Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+             }
+            }
+            TextWidgetClass "{55951C0000000038}" {
+             Name "suspectsHint"
+             Slot LayoutSlot "{55951C0000000037}" {
+              Padding 0 2 8 0
+             }
+             Color 0.9047 0.6308 0.159 1
+             Text "If you don't provide this, police can respond with full force."
+             "Font Size" 13
+             "Min Font Size" 13
+             FontProperties FontProperties "{55951C0000000039}" {
+              Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+             }
+            }
+           }
+          }
+          HorizontalLayoutWidgetClass "{55951C000000000B}" {
+           Slot LayoutSlot "{55951C000000000C}" {
+            VerticalAlign 1
+           }
+           {
+            SizeLayoutWidgetClass "{55951C000000001B}" {
+             Name "SuspectsMinusSizer"
+             Slot LayoutSlot "{55951C000000000D}" {
+              VerticalAlign 1
+             }
+             AllowWidthOverride 1
+             WidthOverride 44
+             AllowHeightOverride 1
+             HeightOverride 40
+             {
+              ButtonWidgetClass "{55951C000000000E}" {
+               Name "SuspectsMinus"
+               Slot AlignableSlot "{55951C000000000F}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               components {
+                SCR_ModularButtonComponent "{55951C0000000010}" {
+                 m_aEffects {
+                  SCR_ButtonEffectColor "{55951C0000000011}" {
+                   m_eEvents 6144
+                   m_sWidgetName "SuspectsMinusFocusFill"
+                   m_fAnimationTime 0.1
+                   m_cFocusGained 1 1 1 0.18
+                   m_cFocusLost 0 0 0 0
+                  }
+                 }
+                 m_bFocusOnMouseEnter 1
+                }
+               }
+               style blank
+               {
+                OverlayWidgetClass "{55951C0000000012}" {
+                 Slot ButtonWidgetSlot "{55951C0000000013}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 {
+                  ImageWidgetClass "{55951C0000000015}" {
+                   Name "SuspectsMinusBg"
+                   Slot OverlayWidgetSlot "{55951C0000000014}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.24 0.25 0.32 1
+                   Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                   Image ""
+                   Size 1 1
+                  }
+                  ImageWidgetClass "{55951C0000000017}" {
+                   Name "SuspectsMinusFocusFill"
+                   Slot OverlayWidgetSlot "{55951C0000000016}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0 0 0 0
+                   Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                   Image ""
+                   Size 1 1
+                  }
+                  TextWidgetClass "{55951C0000000019}" {
+                   Name "SuspectsMinusText"
+                   Slot OverlayWidgetSlot "{55951C0000000018}" {
+                    HorizontalAlign 1
+                    VerticalAlign 1
+                   }
+                   Color 1 1 1 1
+                   Text "-"
+                   "Font Size" 20
+                   "Min Font Size" 20
+                   FontProperties FontProperties "{55951C000000001A}" {
+                    Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+            SizeLayoutWidgetClass "{55951C000000001C}" {
+             Slot LayoutSlot "{55951C000000001D}" {
+              VerticalAlign 1
+             }
+             AllowWidthOverride 1
+             WidthOverride 64
+             {
+              TextWidgetClass "{55951C000000001F}" {
+               Name "suspectsValue"
+               Slot AlignableSlot "{55951C000000001E}" {
+                HorizontalAlign 1
+                VerticalAlign 1
+               }
+               Color 1 1 1 1
+               Text "-"
+               "Font Size" 24
+               "Min Font Size" 24
+               FontProperties FontProperties "{55951C0000000020}" {
+                Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+               }
+              }
+             }
+            }
+            SizeLayoutWidgetClass "{55951C000000002F}" {
+             Name "SuspectsPlusSizer"
+             Slot LayoutSlot "{55951C0000000021}" {
+              VerticalAlign 1
+             }
+             AllowWidthOverride 1
+             WidthOverride 44
+             AllowHeightOverride 1
+             HeightOverride 40
+             {
+              ButtonWidgetClass "{55951C0000000022}" {
+               Name "SuspectsPlus"
+               Slot AlignableSlot "{55951C0000000023}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               components {
+                SCR_ModularButtonComponent "{55951C0000000024}" {
+                 m_aEffects {
+                  SCR_ButtonEffectColor "{55951C0000000025}" {
+                   m_eEvents 6144
+                   m_sWidgetName "SuspectsPlusFocusFill"
+                   m_fAnimationTime 0.1
+                   m_cFocusGained 1 1 1 0.18
+                   m_cFocusLost 0 0 0 0
+                  }
+                 }
+                 m_bFocusOnMouseEnter 1
+                }
+               }
+               style blank
+               {
+                OverlayWidgetClass "{55951C0000000026}" {
+                 Slot ButtonWidgetSlot "{55951C0000000027}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 {
+                  ImageWidgetClass "{55951C0000000029}" {
+                   Name "SuspectsPlusBg"
+                   Slot OverlayWidgetSlot "{55951C0000000028}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.24 0.25 0.32 1
+                   Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                   Image ""
+                   Size 1 1
+                  }
+                  ImageWidgetClass "{55951C000000002B}" {
+                   Name "SuspectsPlusFocusFill"
+                   Slot OverlayWidgetSlot "{55951C000000002A}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0 0 0 0
+                   Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                   Image ""
+                   Size 1 1
+                  }
+                  TextWidgetClass "{55951C000000002D}" {
+                   Name "SuspectsPlusText"
+                   Slot OverlayWidgetSlot "{55951C000000002C}" {
+                    HorizontalAlign 1
+                    VerticalAlign 1
+                   }
+                   Color 1 1 1 1
+                   Text "+"
+                   "Font Size" 20
+                   "Min Font Size" 20
+                   FontProperties FontProperties "{55951C000000002E}" {
+                    Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{55951C0000000049}" {
+         Name "externalsRow"
+         Slot LayoutSlot "{55951C000000004A}" {
+          HorizontalAlign 3
+          Padding 0 0 0 12
+         }
+         {
+          VerticalLayoutWidgetClass "{55951C000000004B}" {
+           Slot LayoutSlot "{55951C000000004C}" {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           {
+            TextWidgetClass "{55951C000000004E}" {
+             Name "externalsLabel"
+             Slot LayoutSlot "{55951C000000004D}" {
+             }
+             Opacity 0.7
+             Color 1 1 1 1
+             Text "EXTERNALS (OPTIONAL)"
+             "Font Size" 14
+             "Min Font Size" 14
+             FontProperties FontProperties "{55951C000000004F}" {
+              Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+             }
+            }
+           }
+          }
+          SizeLayoutWidgetClass "{55951C0000000048}" {
+           Name "ExternalsToggleSizer"
+           Slot LayoutSlot "{55951C000000003A}" {
+            VerticalAlign 1
+           }
+           AllowWidthOverride 1
+           WidthOverride 152
+           AllowHeightOverride 1
+           HeightOverride 40
+           {
+            ButtonWidgetClass "{55951C000000003B}" {
+             Name "ExternalsToggle"
+             Slot AlignableSlot "{55951C000000003C}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             components {
+              SCR_ModularButtonComponent "{55951C000000003D}" {
+               m_aEffects {
+                SCR_ButtonEffectColor "{55951C000000003E}" {
+                 m_eEvents 6144
+                 m_sWidgetName "ExternalsToggleFocusFill"
+                 m_fAnimationTime 0.1
+                 m_cFocusGained 1 1 1 0.18
+                 m_cFocusLost 0 0 0 0
+                }
+               }
+               m_bFocusOnMouseEnter 1
+              }
+             }
+             style blank
+             {
+              OverlayWidgetClass "{55951C000000003F}" {
+               Slot ButtonWidgetSlot "{55951C0000000040}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               {
+                ImageWidgetClass "{55951C0000000042}" {
+                 Name "ExternalsToggleBg"
+                 Slot OverlayWidgetSlot "{55951C0000000041}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0.24 0.25 0.32 1
+                 Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                 Image ""
+                 Size 1 1
+                }
+                ImageWidgetClass "{55951C0000000044}" {
+                 Name "ExternalsToggleFocusFill"
+                 Slot OverlayWidgetSlot "{55951C0000000043}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0 0 0 0
+                 Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                 Image ""
+                 Size 1 1
+                }
+                TextWidgetClass "{55951C0000000046}" {
+                 Name "externalsValue"
+                 Slot OverlayWidgetSlot "{55951C0000000045}" {
+                  HorizontalAlign 1
+                  VerticalAlign 1
+                 }
+                 Color 1 1 1 1
+                 Text "Not stated"
+                 "Font Size" 18
+                 "Min Font Size" 18
+                 FontProperties FontProperties "{55951C0000000047}" {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{55951C000000005F}" {
+         Name "negotiationsRow"
+         Slot LayoutSlot "{55951C0000000060}" {
+          HorizontalAlign 3
+          Padding 0 0 0 12
+         }
+         {
+          VerticalLayoutWidgetClass "{55951C0000000061}" {
+           Slot LayoutSlot "{55951C0000000062}" {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           {
+            TextWidgetClass "{55951C0000000064}" {
+             Name "negotiationsLabel"
+             Slot LayoutSlot "{55951C0000000063}" {
+             }
+             Opacity 0.7
+             Color 1 1 1 1
+             Text "NEGOTIATIONS REQUESTED"
+             "Font Size" 14
+             "Min Font Size" 14
+             FontProperties FontProperties "{55951C0000000065}" {
+              Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+             }
+            }
+           }
+          }
+          SizeLayoutWidgetClass "{55951C000000005E}" {
+           Name "NegotiationsToggleSizer"
+           Slot LayoutSlot "{55951C0000000050}" {
+            VerticalAlign 1
+           }
+           AllowWidthOverride 1
+           WidthOverride 152
+           AllowHeightOverride 1
+           HeightOverride 40
+           {
+            ButtonWidgetClass "{55951C0000000051}" {
+             Name "NegotiationsToggle"
+             Slot AlignableSlot "{55951C0000000052}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             components {
+              SCR_ModularButtonComponent "{55951C0000000053}" {
+               m_aEffects {
+                SCR_ButtonEffectColor "{55951C0000000054}" {
+                 m_eEvents 6144
+                 m_sWidgetName "NegotiationsToggleFocusFill"
+                 m_fAnimationTime 0.1
+                 m_cFocusGained 1 1 1 0.18
+                 m_cFocusLost 0 0 0 0
+                }
+               }
+               m_bFocusOnMouseEnter 1
+              }
+             }
+             style blank
+             {
+              OverlayWidgetClass "{55951C0000000055}" {
+               Slot ButtonWidgetSlot "{55951C0000000056}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               {
+                ImageWidgetClass "{55951C0000000058}" {
+                 Name "NegotiationsToggleBg"
+                 Slot OverlayWidgetSlot "{55951C0000000057}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0.24 0.25 0.32 1
+                 Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                 Image ""
+                 Size 1 1
+                }
+                ImageWidgetClass "{55951C000000005A}" {
+                 Name "NegotiationsToggleFocusFill"
+                 Slot OverlayWidgetSlot "{55951C0000000059}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0 0 0 0
+                 Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                 Image ""
+                 Size 1 1
+                }
+                TextWidgetClass "{55951C000000005C}" {
+                 Name "negotiationsValue"
+                 Slot OverlayWidgetSlot "{55951C000000005B}" {
+                  HorizontalAlign 1
+                  VerticalAlign 1
+                 }
+                 Color 1 1 1 1
+                 Text "No"
+                 "Font Size" 18
+                 "Min Font Size" 18
+                 FontProperties FontProperties "{55951C000000005D}" {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{55951C000000008B}" {
+         Name "hostagesRow"
+         Slot LayoutSlot "{55951C000000008C}" {
+          HorizontalAlign 3
+          Padding 0 0 0 12
+         }
+         {
+          VerticalLayoutWidgetClass "{55951C000000008D}" {
+           Slot LayoutSlot "{55951C000000008E}" {
+            VerticalAlign 1
+            SizeMode Fill
+            FillWeight 1
+           }
+           {
+            TextWidgetClass "{55951C0000000090}" {
+             Name "hostagesLabel"
+             Slot LayoutSlot "{55951C000000008F}" {
+             }
+             Opacity 0.7
+             Color 1 1 1 1
+             Text "NUMBER OF HOSTAGES"
+             "Font Size" 14
+             "Min Font Size" 14
+             FontProperties FontProperties "{55951C0000000091}" {
+              Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+             }
+            }
+           }
+          }
+          HorizontalLayoutWidgetClass "{55951C0000000066}" {
+           Slot LayoutSlot "{55951C0000000067}" {
+            VerticalAlign 1
+           }
+           {
+            SizeLayoutWidgetClass "{55951C0000000076}" {
+             Name "HostagesMinusSizer"
+             Slot LayoutSlot "{55951C0000000068}" {
+              VerticalAlign 1
+             }
+             AllowWidthOverride 1
+             WidthOverride 44
+             AllowHeightOverride 1
+             HeightOverride 40
+             {
+              ButtonWidgetClass "{55951C0000000069}" {
+               Name "HostagesMinus"
+               Slot AlignableSlot "{55951C000000006A}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               components {
+                SCR_ModularButtonComponent "{55951C000000006B}" {
+                 m_aEffects {
+                  SCR_ButtonEffectColor "{55951C000000006C}" {
+                   m_eEvents 6144
+                   m_sWidgetName "HostagesMinusFocusFill"
+                   m_fAnimationTime 0.1
+                   m_cFocusGained 1 1 1 0.18
+                   m_cFocusLost 0 0 0 0
+                  }
+                 }
+                 m_bFocusOnMouseEnter 1
+                }
+               }
+               style blank
+               {
+                OverlayWidgetClass "{55951C000000006D}" {
+                 Slot ButtonWidgetSlot "{55951C000000006E}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 {
+                  ImageWidgetClass "{55951C0000000070}" {
+                   Name "HostagesMinusBg"
+                   Slot OverlayWidgetSlot "{55951C000000006F}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.24 0.25 0.32 1
+                   Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                   Image ""
+                   Size 1 1
+                  }
+                  ImageWidgetClass "{55951C0000000072}" {
+                   Name "HostagesMinusFocusFill"
+                   Slot OverlayWidgetSlot "{55951C0000000071}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0 0 0 0
+                   Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                   Image ""
+                   Size 1 1
+                  }
+                  TextWidgetClass "{55951C0000000074}" {
+                   Name "HostagesMinusText"
+                   Slot OverlayWidgetSlot "{55951C0000000073}" {
+                    HorizontalAlign 1
+                    VerticalAlign 1
+                   }
+                   Color 1 1 1 1
+                   Text "-"
+                   "Font Size" 20
+                   "Min Font Size" 20
+                   FontProperties FontProperties "{55951C0000000075}" {
+                    Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+            SizeLayoutWidgetClass "{55951C0000000077}" {
+             Slot LayoutSlot "{55951C0000000078}" {
+              VerticalAlign 1
+             }
+             AllowWidthOverride 1
+             WidthOverride 64
+             {
+              TextWidgetClass "{55951C000000007A}" {
+               Name "hostagesValue"
+               Slot AlignableSlot "{55951C0000000079}" {
+                HorizontalAlign 1
+                VerticalAlign 1
+               }
+               Color 1 1 1 1
+               Text "0"
+               "Font Size" 24
+               "Min Font Size" 24
+               FontProperties FontProperties "{55951C000000007B}" {
+                Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+               }
+              }
+             }
+            }
+            SizeLayoutWidgetClass "{55951C000000008A}" {
+             Name "HostagesPlusSizer"
+             Slot LayoutSlot "{55951C000000007C}" {
+              VerticalAlign 1
+             }
+             AllowWidthOverride 1
+             WidthOverride 44
+             AllowHeightOverride 1
+             HeightOverride 40
+             {
+              ButtonWidgetClass "{55951C000000007D}" {
+               Name "HostagesPlus"
+               Slot AlignableSlot "{55951C000000007E}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               components {
+                SCR_ModularButtonComponent "{55951C000000007F}" {
+                 m_aEffects {
+                  SCR_ButtonEffectColor "{55951C0000000080}" {
+                   m_eEvents 6144
+                   m_sWidgetName "HostagesPlusFocusFill"
+                   m_fAnimationTime 0.1
+                   m_cFocusGained 1 1 1 0.18
+                   m_cFocusLost 0 0 0 0
+                  }
+                 }
+                 m_bFocusOnMouseEnter 1
+                }
+               }
+               style blank
+               {
+                OverlayWidgetClass "{55951C0000000081}" {
+                 Slot ButtonWidgetSlot "{55951C0000000082}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 {
+                  ImageWidgetClass "{55951C0000000084}" {
+                   Name "HostagesPlusBg"
+                   Slot OverlayWidgetSlot "{55951C0000000083}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0.24 0.25 0.32 1
+                   Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                   Image ""
+                   Size 1 1
+                  }
+                  ImageWidgetClass "{55951C0000000086}" {
+                   Name "HostagesPlusFocusFill"
+                   Slot OverlayWidgetSlot "{55951C0000000085}" {
+                    HorizontalAlign 3
+                    VerticalAlign 3
+                   }
+                   Color 0 0 0 0
+                   Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                   Image ""
+                   Size 1 1
+                  }
+                  TextWidgetClass "{55951C0000000088}" {
+                   Name "HostagesPlusText"
+                   Slot OverlayWidgetSlot "{55951C0000000087}" {
+                    HorizontalAlign 1
+                    VerticalAlign 1
+                   }
+                   Color 1 1 1 1
+                   Text "+"
+                   "Font Size" 20
+                   "Min Font Size" 20
+                   FontProperties FontProperties "{55951C0000000089}" {
+                    Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{55951C0000000092}" {
+         Name "actionBar"
+         Slot LayoutSlot "{55951C0000000093}" {
+          HorizontalAlign 3
+          Padding 0 10 0 0
+         }
+         {
+          SizeLayoutWidgetClass "{55951C00000000A2}" {
+           Name "RefuseButtonSizer"
+           Slot LayoutSlot "{55951C0000000094}" {
+            Padding 0 0 4 0
+            SizeMode Fill
+            FillWeight 0.4
+           }
+           AllowHeightOverride 1
+           HeightOverride 44
+           {
+            ButtonWidgetClass "{55951C0000000095}" {
+             Name "RefuseButton"
+             Slot AlignableSlot "{55951C0000000096}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             components {
+              SCR_ModularButtonComponent "{55951C0000000097}" {
+               m_aEffects {
+                SCR_ButtonEffectColor "{55951C0000000098}" {
+                 m_eEvents 6144
+                 m_sWidgetName "RefuseButtonFocusFill"
+                 m_fAnimationTime 0.1
+                 m_cFocusGained 1 1 1 0.18
+                 m_cFocusLost 0 0 0 0
+                }
+               }
+               m_bFocusOnMouseEnter 1
+              }
+             }
+             style blank
+             {
+              OverlayWidgetClass "{55951C0000000099}" {
+               Slot ButtonWidgetSlot "{55951C000000009A}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               {
+                ImageWidgetClass "{55951C000000009C}" {
+                 Name "RefuseButtonBg"
+                 Slot OverlayWidgetSlot "{55951C000000009B}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0.72 0.14 0.16 1
+                 Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                 Image ""
+                 Size 1 1
+                }
+                ImageWidgetClass "{55951C000000009E}" {
+                 Name "RefuseButtonFocusFill"
+                 Slot OverlayWidgetSlot "{55951C000000009D}" {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 0 0 0 0
+                 Texture "{285B48AD649A5C0D}Assets/UI/button_rounded.edds"
+                 Image ""
+                 Size 1 1
+                }
+                TextWidgetClass "{55951C00000000A0}" {
+                 Name "refuseText"
+                 Slot OverlayWidgetSlot "{55951C000000009F}" {
+                  HorizontalAlign 1
+                  VerticalAlign 1
+                 }
+                 Color 1 1 1 1
+                 Text "REFUSE"
+                 "Font Size" 20
+                 "Min Font Size" 20
+                 FontProperties FontProperties "{55951C00000000A1}" {
+                  Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+          OverlayWidgetClass "{55951C00000000A3}" : "{C001D00DCAFE1000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Primary.layout" {
+           Name "SendButtonRoot"
+           Slot LayoutSlot "{55951C00000000A4}" {
+            Padding 4 0 0 0
+            SizeMode Fill
+            FillWeight 0.6
+           }
+           {
+            ButtonWidgetClass "{C001D00DCAFE0020}" {
+             Prefab "{C001D00DCAFE0020}"
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuSelectHold"
+               m_sLabel "Send Report"
+               m_iHeightInPixel 44
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        TextWidgetClass "{55951C00000000A6}" {
+         Name "footerText"
+         Slot LayoutSlot "{55951C00000000A5}" {
+          Padding 0 12 0 0
+         }
+         Color 0.5 0.53 0.6 1
+         Text "Esc to back out, nothing will start."
+         "Font Size" 13
+         "Min Font Size" 13
+         FontProperties FontProperties "{55951C00000000A7}" {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

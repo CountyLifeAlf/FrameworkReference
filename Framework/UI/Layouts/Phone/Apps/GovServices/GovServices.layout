@@ -1,0 +1,694 @@
+OverlayWidgetClass {
+ Name "rootFrame"
+ Slot OverlayWidgetSlot {
+  HorizontalAlign 3
+  VerticalAlign 3
+ }
+ components {
+  RL_GovServicesWidget {
+  }
+ }
+ {
+  FrameWidgetClass {
+   Name "govFrame"
+   Slot OverlayWidgetSlot {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   {
+    ImageWidgetClass {
+     Name "govBg"
+     Slot FrameWidgetSlot {
+      Anchor 0.0000 0.0000 1.0000 1.0000
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     Color 1 1 1 1
+     Texture "{9B3075121E3A4334}UI/Textures/Phone/GovServices/NLR_GovServicesAppBg.edds"
+     Image ""
+    }
+    HorizontalLayoutWidgetClass {
+     Name "titleRow"
+     Slot FrameWidgetSlot {
+      Anchor 0.0605 0.1898 0.9395 0.2228
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      TextWidgetClass {
+       Name "viewTitle"
+       Slot LayoutSlot {
+        VerticalAlign 1
+        SizeMode Fill
+       }
+       Color 0.871 0.906 0.955 1
+       Text "SERVICES"
+       "Font Size" 24
+       "Min Font Size" 16
+       "Vertical Alignment" Center
+       FontProperties FontProperties {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+      TextWidgetClass {
+       Name "viewCount"
+       Slot LayoutSlot {
+        VerticalAlign 1
+       }
+       Color 0.955 0.604 0.061 1
+       Text ""
+       "Font Size" 16
+       "Min Font Size" 12
+       "Horizontal Alignment" Right
+       "Vertical Alignment" Center
+       FontProperties FontProperties {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+     }
+    }
+    ImageWidgetClass {
+     Name "accentLine"
+     Slot FrameWidgetSlot {
+      Anchor 0.0605 0.2262 0.9395 0.2278
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     Color 0.955 0.604 0.061 1
+    }
+    FrameWidgetClass {
+     Name "homeView"
+     Slot FrameWidgetSlot {
+      Anchor 0.0547 0.2380 0.9453 0.8780
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      VerticalLayoutWidgetClass {
+       Name "tileList"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.0000 1.0000 1.0000
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+      }
+     }
+    }
+    FrameWidgetClass {
+     Name "requestView"
+     Slot FrameWidgetSlot {
+      Anchor 0.0547 0.2380 0.9453 0.8780
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     "Is Visible" 0
+     {
+      TextWidgetClass {
+       Name "labelType"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.0046 1.0000 0.0312
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       Color 0.402 0.479 0.617 1
+       Text "WHAT DO YOU NEED?"
+       "Font Size" 13
+       "Min Font Size" 11
+       "Vertical Alignment" Center
+       FontProperties FontProperties {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+      ButtonWidgetClass : "{4B5AE6E64037FFB4}UI/layouts/WidgetLibrary/ComboBox/WLib_ComboBox.layout" {
+       Name "TypeBox"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.0329 1.0000 0.0845
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       components {
+        SCR_ComboBoxComponent "{546B1D464BC32853}" {
+         m_bUseLabel 0
+         m_sLabel ""
+         m_fSizeWithoutLabel 40
+         m_BackgroundDefault 0.0015 0.0044 0.0097 1
+        }
+       }
+       {
+        SizeLayoutWidgetClass "{553AE28F8D0EA0E1}" {
+         Prefab "{553AE28F8D0EA0E1}"
+         {
+          OverlayWidgetClass "{55367D8E531FD623}" {
+           Prefab "{55367D8E531FD623}"
+           {
+            HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+             Prefab "{55367D8E4592BC6E}"
+             {
+              ButtonWidgetClass "{553AE2894447E187}" {
+               Prefab "{553AE2894447E187}"
+               Slot LayoutSlot "{553AE2894447E1D1}" {
+                SizeMode Fill
+               }
+               {
+                HorizontalLayoutWidgetClass "{553AE28D25A86029}" {
+                 Prefab "{553AE28D25A86029}"
+                 {
+                  OverlayWidgetClass "{553AE28CA1605996}" {
+                   Prefab "{553AE28CA1605996}"
+                   {
+                    RichTextWidgetClass "{553AE28C8B8FC577}" {
+                     Prefab "{553AE28C8B8FC577}"
+                     "Font Size" 16
+                     "Min Font Size" 14
+                     FontProperties FontProperties "{546AF489DFD25402}" {
+                      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+      TextWidgetClass {
+       Name "labelAbout"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.1029 1.0000 0.1295
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       Color 0.402 0.479 0.617 1
+       Text "WHAT IS IT ABOUT?"
+       "Font Size" 13
+       "Min Font Size" 11
+       "Vertical Alignment" Center
+       FontProperties FontProperties {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+      ButtonWidgetClass : "{4B5AE6E64037FFB4}UI/layouts/WidgetLibrary/ComboBox/WLib_ComboBox.layout" {
+       Name "AboutBox"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.1312 1.0000 0.1828
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       components {
+        SCR_ComboBoxComponent "{546B1D464BC32853}" {
+         m_bUseLabel 0
+         m_sLabel ""
+         m_fSizeWithoutLabel 40
+         m_BackgroundDefault 0.0015 0.0044 0.0097 1
+        }
+       }
+       {
+        SizeLayoutWidgetClass "{553AE28F8D0EA0E1}" {
+         Prefab "{553AE28F8D0EA0E1}"
+         {
+          OverlayWidgetClass "{55367D8E531FD623}" {
+           Prefab "{55367D8E531FD623}"
+           {
+            HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+             Prefab "{55367D8E4592BC6E}"
+             {
+              ButtonWidgetClass "{553AE2894447E187}" {
+               Prefab "{553AE2894447E187}"
+               Slot LayoutSlot "{553AE2894447E1D1}" {
+                SizeMode Fill
+               }
+               {
+                HorizontalLayoutWidgetClass "{553AE28D25A86029}" {
+                 Prefab "{553AE28D25A86029}"
+                 {
+                  OverlayWidgetClass "{553AE28CA1605996}" {
+                   Prefab "{553AE28CA1605996}"
+                   {
+                    RichTextWidgetClass "{553AE28C8B8FC577}" {
+                     Prefab "{553AE28C8B8FC577}"
+                     "Font Size" 16
+                     "Min Font Size" 14
+                     FontProperties FontProperties "{546AF489DFD25402}" {
+                      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+      TextWidgetClass {
+       Name "labelWhen"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.2011 1.0000 0.2278
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       Color 0.402 0.479 0.617 1
+       Text "WHEN?"
+       "Font Size" 13
+       "Min Font Size" 11
+       "Vertical Alignment" Center
+       FontProperties FontProperties {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+      ButtonWidgetClass : "{4B5AE6E64037FFB4}UI/layouts/WidgetLibrary/ComboBox/WLib_ComboBox.layout" {
+       Name "WhenBox"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.2295 1.0000 0.2811
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       components {
+        SCR_ComboBoxComponent "{546B1D464BC32853}" {
+         m_bUseLabel 0
+         m_sLabel ""
+         m_fSizeWithoutLabel 40
+         m_BackgroundDefault 0.0015 0.0044 0.0097 1
+        }
+       }
+       {
+        SizeLayoutWidgetClass "{553AE28F8D0EA0E1}" {
+         Prefab "{553AE28F8D0EA0E1}"
+         {
+          OverlayWidgetClass "{55367D8E531FD623}" {
+           Prefab "{55367D8E531FD623}"
+           {
+            HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+             Prefab "{55367D8E4592BC6E}"
+             {
+              ButtonWidgetClass "{553AE2894447E187}" {
+               Prefab "{553AE2894447E187}"
+               Slot LayoutSlot "{553AE2894447E1D1}" {
+                SizeMode Fill
+               }
+               {
+                HorizontalLayoutWidgetClass "{553AE28D25A86029}" {
+                 Prefab "{553AE28D25A86029}"
+                 {
+                  OverlayWidgetClass "{553AE28CA1605996}" {
+                   Prefab "{553AE28CA1605996}"
+                   {
+                    RichTextWidgetClass "{553AE28C8B8FC577}" {
+                     Prefab "{553AE28C8B8FC577}"
+                     "Font Size" 16
+                     "Min Font Size" 14
+                     FontProperties FontProperties "{546AF489DFD25402}" {
+                      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+      TextWidgetClass {
+       Name "labelWhere"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.2994 1.0000 0.3261
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       Color 0.402 0.479 0.617 1
+       Text "WHERE?"
+       "Font Size" 13
+       "Min Font Size" 11
+       "Vertical Alignment" Center
+       FontProperties FontProperties {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+      ButtonWidgetClass : "{4B5AE6E64037FFB4}UI/layouts/WidgetLibrary/ComboBox/WLib_ComboBox.layout" {
+       Name "WhereBox"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.3278 1.0000 0.3794
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       components {
+        SCR_ComboBoxComponent "{546B1D464BC32853}" {
+         m_bUseLabel 0
+         m_sLabel ""
+         m_fSizeWithoutLabel 40
+         m_BackgroundDefault 0.0015 0.0044 0.0097 1
+        }
+       }
+       {
+        SizeLayoutWidgetClass "{553AE28F8D0EA0E1}" {
+         Prefab "{553AE28F8D0EA0E1}"
+         {
+          OverlayWidgetClass "{55367D8E531FD623}" {
+           Prefab "{55367D8E531FD623}"
+           {
+            HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+             Prefab "{55367D8E4592BC6E}"
+             {
+              ButtonWidgetClass "{553AE2894447E187}" {
+               Prefab "{553AE2894447E187}"
+               Slot LayoutSlot "{553AE2894447E1D1}" {
+                SizeMode Fill
+               }
+               {
+                HorizontalLayoutWidgetClass "{553AE28D25A86029}" {
+                 Prefab "{553AE28D25A86029}"
+                 {
+                  OverlayWidgetClass "{553AE28CA1605996}" {
+                   Prefab "{553AE28CA1605996}"
+                   {
+                    RichTextWidgetClass "{553AE28C8B8FC577}" {
+                     Prefab "{553AE28C8B8FC577}"
+                     "Font Size" 16
+                     "Min Font Size" 14
+                     FontProperties FontProperties "{546AF489DFD25402}" {
+                      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+      TextWidgetClass {
+       Name "labelPeople"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.3977 1.0000 0.4244
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       Color 0.402 0.479 0.617 1
+       Text "HOW MANY PEOPLE?"
+       "Font Size" 13
+       "Min Font Size" 11
+       "Vertical Alignment" Center
+       FontProperties FontProperties {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+      ButtonWidgetClass : "{4B5AE6E64037FFB4}UI/layouts/WidgetLibrary/ComboBox/WLib_ComboBox.layout" {
+       Name "PeopleBox"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.4260 1.0000 0.4777
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       components {
+        SCR_ComboBoxComponent "{546B1D464BC32853}" {
+         m_bUseLabel 0
+         m_sLabel ""
+         m_fSizeWithoutLabel 40
+         m_BackgroundDefault 0.0015 0.0044 0.0097 1
+        }
+       }
+       {
+        SizeLayoutWidgetClass "{553AE28F8D0EA0E1}" {
+         Prefab "{553AE28F8D0EA0E1}"
+         {
+          OverlayWidgetClass "{55367D8E531FD623}" {
+           Prefab "{55367D8E531FD623}"
+           {
+            HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+             Prefab "{55367D8E4592BC6E}"
+             {
+              ButtonWidgetClass "{553AE2894447E187}" {
+               Prefab "{553AE2894447E187}"
+               Slot LayoutSlot "{553AE2894447E1D1}" {
+                SizeMode Fill
+               }
+               {
+                HorizontalLayoutWidgetClass "{553AE28D25A86029}" {
+                 Prefab "{553AE28D25A86029}"
+                 {
+                  OverlayWidgetClass "{553AE28CA1605996}" {
+                   Prefab "{553AE28CA1605996}"
+                   {
+                    RichTextWidgetClass "{553AE28C8B8FC577}" {
+                     Prefab "{553AE28C8B8FC577}"
+                     "Font Size" 16
+                     "Min Font Size" 14
+                     FontProperties FontProperties "{546AF489DFD25402}" {
+                      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+      TextWidgetClass {
+       Name "labelNote"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.4960 1.0000 0.5227
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       Color 0.402 0.479 0.617 1
+       Text "NOTE (OPTIONAL)"
+       "Font Size" 13
+       "Min Font Size" 11
+       "Vertical Alignment" Center
+       FontProperties FontProperties {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+      ButtonWidgetClass : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+       Name "NoteBox"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.5243 1.0000 0.5760
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       components {
+        SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+         m_bUseLabel 0
+         m_bShowInvalidInputWarning 0
+        }
+       }
+      }
+      TextWidgetClass {
+       Name "labelPreview"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.5943 1.0000 0.6209
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       Color 0.402 0.479 0.617 1
+       Text "PREVIEW"
+       "Font Size" 13
+       "Min Font Size" 11
+       "Vertical Alignment" Center
+       FontProperties FontProperties {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+      ImageWidgetClass {
+       Name "previewBg"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.6226 1.0000 0.8691
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       Color 0.0018 0.0044 0.0130 0.92
+      }
+      TextWidgetClass {
+       Name "previewText"
+       Slot FrameWidgetSlot {
+        Anchor 0.0250 0.6343 0.9750 0.8592
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       Color 0.716 0.768 0.871 1
+       Text ""
+       "Font Size" 15
+       "Min Font Size" 12
+       Wrap 1
+       FontProperties FontProperties {
+        Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+       }
+      }
+      TextWidgetClass {
+       Name "requestStatus"
+       Slot FrameWidgetSlot {
+        Anchor 0.0000 0.8775 1.0000 0.9108
+        OffsetLeft 0
+        OffsetTop 0
+        OffsetRight 0
+        OffsetBottom 0
+       }
+       Color 1 1 1 1
+       Text ""
+       "Font Size" 15
+       "Min Font Size" 12
+       "Horizontal Alignment" Center
+       "Vertical Alignment" Center
+       Wrap 1
+       FontProperties FontProperties {
+        Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+       }
+      }
+     }
+    }
+    TextWidgetClass {
+     Name "noticeText"
+     Slot FrameWidgetSlot {
+      Anchor 0.0605 0.8810 0.9395 0.9100
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     Color 1 1 1 1
+     Text ""
+     "Font Size" 15
+     "Min Font Size" 11
+     "Is Visible" 0
+     "Horizontal Alignment" Center
+     "Vertical Alignment" Center
+     Wrap 1
+     FontProperties FontProperties {
+      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+     }
+    }
+    HorizontalLayoutWidgetClass {
+     Name "footer"
+     Slot FrameWidgetSlot {
+      Anchor 0.0600 0.9180 0.9400 0.9730
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      ButtonWidgetClass : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+       Name "SelectHint"
+       Slot LayoutSlot {
+        VerticalAlign 1
+        Padding 0 0 16 0
+       }
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuSelect"
+         m_sLabel "Open"
+         m_iHeightInPixel 32
+        }
+       }
+      }
+      ButtonWidgetClass : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+       Name "SendButton"
+       Slot LayoutSlot {
+        VerticalAlign 1
+        Padding 0 0 16 0
+       }
+       "Is Visible" 0
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuFavourite"
+         m_sLabel "Send request"
+         m_iHeightInPixel 32
+        }
+       }
+      }
+      ButtonWidgetClass : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+       Name "BackHint"
+       Slot LayoutSlot {
+        VerticalAlign 1
+       }
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuTabLeft"
+         m_sLabel "Back"
+         m_iHeightInPixel 32
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,252 @@
+OverlayWidgetClass {
+ Name "rootFrame"
+ Slot OverlayWidgetSlot "{5A62E39F1F2DEDD2}" {
+  HorizontalAlign 3
+  VerticalAlign 3
+ }
+ components {
+  RL_RadioWidget "{66160552652312B5}" {
+  }
+ }
+ {
+  VerticalLayoutWidgetClass "{6616054FB52716FC}" {
+   Name "MainLayout"
+   Slot OverlayWidgetSlot "{5A62E39A8AF166D9}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+    Padding 15 15 15 15
+   }
+   {
+    VerticalLayoutWidgetClass "{6616054FB52716E7}" {
+     Name "BodyLayout"
+     Slot LayoutSlot "{5EF2A2D8FAAC01C7}" {
+      SizeMode Fill
+     }
+     {
+      TextWidgetClass "{6616054FB52716E0}" {
+       Name "title"
+       Slot LayoutSlot "{630B13897563F465}" {
+        VerticalAlign 0
+        Padding 0 0 0 50
+       }
+       Text "SETTINGS"
+       "Font Size" 40
+       "Min Font Size" 40
+       "Vertical Alignment" Center
+       FontProperties FontProperties "{630B139C98288C50}" {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+        ShadowOffset 0 0
+       }
+      }
+      ScrollLayoutWidgetClass "{C90DC3031869862C}" {
+       Name "SettingsScroll"
+       Slot LayoutSlot "{9FAD1E6049EE43DD}" {
+        SizeMode Fill
+       }
+       {
+        VerticalLayoutWidgetClass "{645B811D6D51BCBE}" {
+         Name "SettingsList"
+         Slot AlignableSlot "{C405AC624C78C9C0}" {
+          HorizontalAlign 3
+          VerticalAlign 0
+          Padding 0 0 6 0
+         }
+         {
+          TextWidgetClass "{66760E025724CFE5}" {
+           Name "title1"
+           Slot LayoutSlot "{630B13897563F465}" {
+            VerticalAlign 0
+           }
+           Opacity 0.66
+           Text "RADIO"
+           "Vertical Alignment" Center
+           FontProperties FontProperties "{630B139C98288C50}" {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+            ShadowOffset 0 0
+           }
+          }
+          VerticalLayoutWidgetClass "{6616054F2C4457AB}" {
+           Name "VerticalLayout0"
+           Slot LayoutSlot "{6616054F2C44A876}" {
+           }
+          }
+          ButtonWidgetClass "{6866F189CE133C1F}" : "{4A41296C0E9A889F}UI/layouts/WidgetLibrary/WLib_Slider.layout" {
+           Name "SliderRoot0"
+           Slot LayoutSlot "{6866F189CE133C0D}" {
+            HorizontalAlign 3
+            Padding 4 4 4 4
+           }
+           components {
+            SCR_SliderComponent "{548294960C7399D9}" {
+             m_sLabel "Volume"
+            }
+           }
+          }
+          TextWidgetClass "{D069C3B669356680}" {
+           Name "titleChatterBait"
+           Slot LayoutSlot "{AEDA6C542CECDA93}" {
+            VerticalAlign 0
+            Padding 0 30 0 0
+           }
+           Opacity 0.66
+           Text "CHATTER-BAIT"
+           "Vertical Alignment" Center
+           FontProperties FontProperties "{630B139C98288C50}" {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+            ShadowOffset 0 0
+           }
+          }
+          ButtonWidgetClass "{68D0EDDC0D9AA337}" : "{5D5055E10FD00549}UI/layouts/WidgetLibrary/ToolBoxes/WLib_Checkbox.layout" {
+           Name "DepartmentBadgeCheckbox"
+           Slot LayoutSlot "{99D9F5AA3550672A}" {
+            HorizontalAlign 3
+            Padding 4 4 4 4
+           }
+           components {
+            SCR_CheckboxComponent "{546A9B7B0A8AD927}" {
+             m_sLabel "Show my department badge"
+             m_aElementNames {
+              "Off" "On"
+             }
+            }
+           }
+          }
+          TextWidgetClass "{DFE37867F8C68164}" {
+           Name "titleMapCallsign"
+           Slot LayoutSlot "{38C55FAB5A307C7E}" {
+            VerticalAlign 0
+            Padding 0 30 0 0
+           }
+           Opacity 0.66
+           Text "MAP CALLSIGN"
+           "Vertical Alignment" Center
+           FontProperties FontProperties "{B185BEBBC16112C4}" {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+            ShadowOffset 0 0
+           }
+          }
+          ButtonWidgetClass "{4FC86F0EC7D64D91}" : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+           Name "MapPrefixEditBox"
+           Slot LayoutSlot "{23BBF0B2B2C9DB8F}" {
+            HorizontalAlign 3
+            Padding 4 4 4 4
+           }
+           {
+            VerticalLayoutWidgetClass "{5AA4D27F39EB2514}" {
+             Prefab "{5AA4D27F39EB2514}"
+             {
+              SizeLayoutWidgetClass "{5538C205B27B0F5D}" {
+               Prefab "{5538C205B27B0F5D}"
+               {
+                OverlayWidgetClass "{55367D8E531FD623}" {
+                 Prefab "{55367D8E531FD623}"
+                 {
+                  HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+                   Prefab "{55367D8E4592BC6E}"
+                   {
+                    OverlayWidgetClass "{5538C2059A570E94}" {
+                     Prefab "{5538C2059A570E94}"
+                     {
+                      HorizontalLayoutWidgetClass "{58D095EE846E2B93}" {
+                       Prefab "{58D095EE846E2B93}"
+                       {
+                        EditBoxWidgetClass "{5538C2058B18F877}" {
+                         Prefab "{5538C2058B18F877}"
+                         components {
+                          EditBoxFilterComponent "{5538D70DF38310BC}" {
+                           m_iCharacterLimit 5
+                           m_bUTFMultibyte 0
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+          TextWidgetClass "{5EE8882E9584C910}" {
+           Name "titleMdtRank"
+           Slot LayoutSlot "{82BF4C5982762AF7}" {
+            VerticalAlign 0
+            Padding 0 30 0 0
+           }
+           Opacity 0.66
+           Text "MDT RANK"
+           "Vertical Alignment" Center
+           FontProperties FontProperties "{6AE093DFD6972548}" {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+            ShadowOffset 0 0
+           }
+          }
+          ButtonWidgetClass "{8AFEA37FA9C7DE22}" : "{4B5AE6E64037FFB4}UI/layouts/WidgetLibrary/ComboBox/WLib_ComboBox.layout" {
+           Name "MdtRankCombo"
+           Slot LayoutSlot "{6FBCE9CFB9DA8715}" {
+            HorizontalAlign 3
+            Padding 4 4 4 4
+           }
+           components {
+            SCR_ComboBoxComponent "{546B1D464BC32853}" {
+             m_sLabel "Show me as"
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+    HorizontalLayoutWidgetClass "{6616B8960842B685}" {
+     Name "FooterLayout0"
+     Slot LayoutSlot "{61485E306A203D31}" {
+     }
+     {
+      ButtonWidgetClass "{6616B8960842B684}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+       Name "SetButton"
+       Slot LayoutSlot "{630B7CD6273AC048}" {
+        HorizontalAlign 2
+        SizeMode Fill
+        FillWeight 0.5
+       }
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuSelectHold"
+         m_sLabel "Set"
+        }
+       }
+       {
+        HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+         Prefab "{5DB89B776AA9CEFF}"
+         {
+          HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+           Prefab "{5D8A71797D491473}"
+           Slot LayoutSlot "{5DB89B74C13DF965}" {
+            Padding 0 -10 -10 -10
+           }
+          }
+          RichTextWidgetClass "{5DB89B776317E2A7}" {
+           Prefab "{5DB89B776317E2A7}"
+           Slot LayoutSlot "{5DB89B776317E281}" {
+            HorizontalAlign 0
+            SizeMode Fill
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

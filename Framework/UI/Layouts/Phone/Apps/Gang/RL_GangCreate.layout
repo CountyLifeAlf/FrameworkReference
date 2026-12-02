@@ -1,0 +1,34 @@
+OverlayWidgetClass {
+ Name "rootFrame"
+ {
+  VerticalLayoutWidgetClass "{65FD32494C202AD1}" {
+   Name "VerticalLayout0"
+   Slot OverlayWidgetSlot "{65FD32494C202A1B}" {
+    HorizontalAlign 3
+   }
+   {
+    HorizontalLayoutWidgetClass "{6572F2CF390223B6}" {
+     Name "HorizontalLayout0"
+     Slot LayoutSlot "{65FD3256798DAD68}" {
+     }
+     {
+      ButtonWidgetClass "{6572F2CF09BEFBEE}" : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+       Name "GangNameEditBox"
+       Slot LayoutSlot "{6572F2CF09BEFBF0}" {
+        HorizontalAlign 3
+        Padding 4 4 4 4
+        SizeMode Fill
+       }
+       components {
+        SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+         m_bUseLabel 0
+         m_sLabel "Create Gang"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

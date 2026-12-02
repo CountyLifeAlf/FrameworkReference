@@ -1,0 +1,464 @@
+OverlayWidgetClass {
+ Name "rootFrame"
+ Slot OverlayWidgetSlot "{5A62E39F1F2DEDD2}" {
+  HorizontalAlign 3
+  VerticalAlign 3
+ }
+ components {
+  RL_GangWidget "{654366CA2C574082}" {
+  }
+ }
+ {
+  VerticalLayoutWidgetClass "{5EF2A2C493CE0923}" {
+   Name "MainLayout"
+   Slot OverlayWidgetSlot "{5A62E39A8AF166D9}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+    Padding 15 15 15 15
+   }
+   {
+    VerticalLayoutWidgetClass "{5EF2A2D8FAAC0121}" {
+     Name "BodyLayout"
+     Slot LayoutSlot "{5EF2A2D8FAAC01C7}" {
+      SizeMode Fill
+     }
+     {
+      HorizontalLayoutWidgetClass "{648F7D6419FBCEDB}" {
+       Name "TitleLayout"
+       Slot LayoutSlot "{630B139F2B065AD8}" {
+        Padding 0 0 0 10
+       }
+       {
+        TextWidgetClass "{648F7D6419FBCEC4}" {
+         Name "TitleText"
+         Slot LayoutSlot "{630B13897563F465}" {
+         }
+         "Z Order" 1
+         Text "GANG"
+         "Font Size" 32
+         "Min Font Size" 32
+         "Vertical Alignment" Center
+         FontProperties FontProperties "{630B139C98288C50}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+       }
+      }
+      VerticalLayoutWidgetClass "{65437C00C23BAD9D}" {
+       Name "InfoLayout"
+       Slot LayoutSlot "{65437C00C23BADF5}" {
+        Padding 0 0 0 5
+       }
+       {
+        HorizontalLayoutWidgetClass "{654501E95258ADE8}" {
+         Name "GangNameRow"
+         Slot LayoutSlot "{654501E95258ADD1}" {
+         }
+         {
+          TextWidgetClass "{65437C00C59E8804}" {
+           Name "gangName"
+           Slot LayoutSlot "{65437C00C59E8818}" {
+            SizeMode Fill
+           }
+           Clipping True
+           Text "You are not in a gang."
+           "Font Size" 16
+           "Min Font Size" 16
+           FontProperties FontProperties "{65437C00C59E8899}" {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+          TextWidgetClass "{654501E95560D84B}" {
+           Name "gangCount"
+           Slot LayoutSlot "{654501E95560DFA0}" {
+            HorizontalAlign 2
+           }
+           Clipping True
+           Color 0.6 0.6 0.6 1
+           Text ""
+           "Font Size" 13
+           "Min Font Size" 13
+          }
+         }
+        }
+        TextWidgetClass "{654501C16A6C2624}" {
+         Name "gangBankExp"
+         Slot LayoutSlot "{654501C16A6C2699}" {
+          Padding 0 2 0 0
+         }
+         Clipping True
+         Color 0.5 0.8 0.5 1
+         Text ""
+         "Font Size" 13
+         "Min Font Size" 13
+        }
+       }
+      }
+      ImageWidgetClass "{6A01A00000000001}" {
+       Name "InfoDivider"
+       Slot LayoutSlot "{6A01A00000000002}" {
+        HorizontalAlign 3
+        Padding 0 5 0 5
+       }
+       Size 1 1
+       Color 0.3 0.3 0.3 1
+      }
+      OverlayWidgetClass "{6546F1EFA21F44E0}" : "{94CAAE4A601195D3}UI/layouts/ListBox/ListBox.layout" {
+       Name "inviteList"
+       Slot LayoutSlot "{6546F1EFA21F4719}" {
+       }
+       components {
+        SCR_ListBoxComponent "{566C9415BAA54E1B}" {
+         m_sElementLayout "{BBB75948C9F796CA}UI/Layouts/Phone/Apps/Gang/RL_GangInviteElement.layout"
+        }
+       }
+       {
+        ImageWidgetClass "{5DB6D18100D38307}" {
+         Prefab "{5DB6D18100D38307}"
+         "Is Visible" 0
+        }
+       }
+      }
+      HorizontalLayoutWidgetClass "{6546F1E5F1F7AC31}" {
+       Name "inviteHLayout"
+       Slot LayoutSlot "{6546F1E5F1F7AC59}" {
+        Padding 0 5 0 5
+       }
+       "Is Visible" 0
+       {
+        ButtonWidgetClass "{6546F1F80D7D4B5A}" : "{21240704F4F140A5}UI/Layouts/Phone/Apps/Gang/RL_GangInviteCombo.layout" {
+         Name "invitePlayer"
+         Slot LayoutSlot "{6546F1F80D7D4B4D}" {
+          HorizontalAlign 3
+          SizeMode Fill
+         }
+         components {
+          SCR_ComboBoxComponent "{546B1D464BC32853}" {
+           m_sLabel "Invite"
+          }
+         }
+        }
+        ButtonWidgetClass "{6546F1E5B54EE5DF}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+         Name "invitePlayerButton"
+         Slot LayoutSlot "{6546F1E5B54EE5F7}" {
+          Padding 5 0 0 0
+         }
+         components {
+          SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+           m_sActionName "MenuRefresh"
+           m_sLabel "Invite"
+          }
+         }
+        }
+       }
+      }
+      VerticalLayoutWidgetClass "{6572F2CA9E6D17B8}" {
+       Name "createHLayout"
+       Slot LayoutSlot "{6572F2CA9E6D1799}" {
+        Padding 0 0 0 5
+       }
+       {
+        OverlayWidgetClass "{6572F2CA0021066C}" : "{4990DE6F405E8FD0}UI/Layouts/Phone/Apps/Gang/RL_GangCreate.layout" {
+         Name "rootFrame0"
+         Slot LayoutSlot "{6572F2CA00210642}" {
+          SizeMode Fill
+         }
+        }
+       }
+      }
+      HorizontalLayoutWidgetClass "{6A01B00000000001}" {
+       Name "ColumnHeaderLayout"
+       Slot LayoutSlot "{6A01B00000000002}" {
+        HorizontalAlign 3
+        Padding 8 0 8 8
+       }
+       {
+        TextWidgetClass "{6A01B00000000003}" {
+         Name "HeaderMember"
+         Slot LayoutSlot "{6A01B00000000004}" {
+          SizeMode Fill
+          FillWeight 0.6
+         }
+         Color 0.6 0.6 0.6 1
+         Text "MEMBER"
+         "Font Size" 12
+         "Min Font Size" 12
+         FontProperties FontProperties "{6A01B00000000005}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+        TextWidgetClass "{6A01B00000000006}" {
+         Name "HeaderRank"
+         Slot LayoutSlot "{6A01B00000000007}" {
+          SizeMode Fill
+          FillWeight 0.4
+         }
+         Color 0.6 0.6 0.6 1
+         Text "RANK"
+         "Font Size" 12
+         "Min Font Size" 12
+         "Horizontal Alignment" Right
+         FontProperties FontProperties "{6A01B00000000008}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+       }
+      }
+      ImageWidgetClass "{6A01C00000000001}" {
+       Name "HeaderDivider"
+       Slot LayoutSlot "{6A01C00000000002}" {
+        HorizontalAlign 3
+        VerticalAlign 0
+       }
+       Size 1 1
+       Color 0.3 0.3 0.3 1
+      }
+      HorizontalLayoutWidgetClass "{648F7D6419FBCEC7}" {
+       Name "ContentLayout"
+       Slot LayoutSlot "{630B139F39A3721F}" {
+        SizeMode Fill
+        Padding 0 5 0 0
+       }
+       {
+        OverlayWidgetClass "{648F7D6419FBCEC0}" : "{94CAAE4A601195D3}UI/layouts/ListBox/ListBox.layout" {
+         Name "gangList"
+         Slot LayoutSlot "{63121121E36BD453}" {
+          SizeMode Fill
+         }
+         components {
+          SCR_ListBoxComponent "{566C9415BAA54E1B}" {
+           m_sElementLayout "{3121BDD71C35E46E}UI/Layouts/Phone/Apps/Gang/RL_GangMemberElement.layout"
+          }
+         }
+         {
+          ImageWidgetClass "{5DB6D18100D38307}" {
+           Prefab "{5DB6D18100D38307}"
+           "Is Visible" 0
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+    VerticalLayoutWidgetClass "{61485E306A203D17}" {
+     Name "FooterLayout"
+     Slot LayoutSlot "{61485E306A203D31}" {
+      HorizontalAlign 3
+      Padding 0 10 0 0
+     }
+     {
+      HorizontalLayoutWidgetClass "{6A02B00000000001}" {
+       Name "FooterTopRow"
+       Slot LayoutSlot "{6A02B00000000002}" {
+        HorizontalAlign 3
+       }
+       {
+        ButtonWidgetClass "{6572F2CBF1B931C7}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+         Name "createGangButton"
+         Slot LayoutSlot "{6A01D00000000001}" {
+          SizeMode Fill
+          FillWeight 1
+         }
+         components {
+          SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+           m_sActionName "MenuSelectHold"
+           m_sLabel "Create gang for $30,000"
+          }
+         }
+        }
+        ButtonWidgetClass "{648F7D67B08EB265}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+         Name "LeaveButton"
+         Slot LayoutSlot "{6A01D00000000002}" {
+          SizeMode Fill
+          FillWeight 1
+          Padding 0 0 5 0
+         }
+         components {
+          SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+           m_sActionName "MenuNavLeft_NoScroll"
+           m_sLabel "Leave"
+          }
+         }
+         {
+          HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+           Prefab "{5DB89B776AA9CEFF}"
+           {
+            HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+             Prefab "{5D8A71797D491473}"
+             Slot LayoutSlot "{5DB89B74C13DF965}" {
+              Padding 0 -10 -10 -10
+             }
+            }
+            RichTextWidgetClass "{5DB89B776317E2A7}" {
+             Prefab "{5DB89B776317E2A7}"
+             Slot LayoutSlot "{5DB89B776317E281}" {
+              HorizontalAlign 0
+              SizeMode Fill
+             }
+            }
+           }
+          }
+         }
+        }
+        ButtonWidgetClass "{6A02A00000000001}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+         Name "TransferOwnerButton"
+         Slot LayoutSlot "{6A02A00000000002}" {
+          SizeMode Fill
+          FillWeight 1
+          Padding 5 0 0 0
+         }
+         components {
+          SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+           m_sActionName "MenuSelectHold"
+           m_sLabel "Transfer"
+          }
+         }
+         {
+          HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+           Prefab "{5DB89B776AA9CEFF}"
+           Slot ButtonWidgetSlot "{5DB89B776AA9CEBD}" {
+           }
+           {
+            HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+             Prefab "{5D8A71797D491473}"
+             Slot LayoutSlot "{5DB89B74C13DF965}" {
+              Padding 0 -10 -10 -10
+             }
+            }
+            RichTextWidgetClass "{5DB89B776317E2A7}" {
+             Prefab "{5DB89B776317E2A7}"
+             Slot LayoutSlot "{5DB89B776317E281}" {
+              HorizontalAlign 0
+              SizeMode Fill
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+      HorizontalLayoutWidgetClass "{6A02C00000000001}" {
+       Name "FooterBottomRow"
+       Slot LayoutSlot "{6A02C00000000002}" {
+        HorizontalAlign 3
+        Padding 0 5 0 0
+       }
+       {
+        ButtonWidgetClass "{65BB3E68B782763F}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+         Name "PromoteButton"
+         Slot LayoutSlot "{6A01D00000000003}" {
+          SizeMode Fill
+          FillWeight 1
+          Padding 0 0 5 0
+         }
+         components {
+          SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+           m_sActionName "MenuFavourite"
+           m_sLabel "Promote"
+          }
+         }
+         {
+          HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+           Prefab "{5DB89B776AA9CEFF}"
+           Slot ButtonWidgetSlot "{5DB89B776AA9CEBD}" {
+           }
+           {
+            HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+             Prefab "{5D8A71797D491473}"
+             Slot LayoutSlot "{5DB89B74C13DF965}" {
+              Padding 0 -10 -10 -10
+             }
+            }
+            RichTextWidgetClass "{5DB89B776317E2A7}" {
+             Prefab "{5DB89B776317E2A7}"
+             Slot LayoutSlot "{5DB89B776317E281}" {
+              HorizontalAlign 0
+              SizeMode Fill
+             }
+            }
+           }
+          }
+         }
+        }
+        ButtonWidgetClass "{65BB3E6889C654F7}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+         Name "DemoteButton"
+         Slot LayoutSlot "{6A01D00000000004}" {
+          SizeMode Fill
+          FillWeight 1
+          Padding 5 0 5 0
+         }
+         components {
+          SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+           m_sActionName "MenuNavRight_NoScroll"
+           m_sLabel "Demote"
+          }
+         }
+         {
+          HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+           Prefab "{5DB89B776AA9CEFF}"
+           Slot ButtonWidgetSlot "{5DB89B776AA9CEBD}" {
+           }
+           {
+            HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+             Prefab "{5D8A71797D491473}"
+             Slot LayoutSlot "{5DB89B74C13DF965}" {
+              Padding 0 -10 -10 -10
+             }
+            }
+            RichTextWidgetClass "{5DB89B776317E2A7}" {
+             Prefab "{5DB89B776317E2A7}"
+             Slot LayoutSlot "{5DB89B776317E281}" {
+              HorizontalAlign 0
+              SizeMode Fill
+             }
+            }
+           }
+          }
+         }
+        }
+        ButtonWidgetClass "{65BB3E689AE45134}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+         Name "Kick"
+         Slot LayoutSlot "{6A01D00000000005}" {
+          SizeMode Fill
+          FillWeight 1
+          Padding 5 0 0 0
+         }
+         components {
+          SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+           m_sActionName "MenuUnsubscribeAll"
+           m_sLabel "Kick"
+          }
+         }
+         {
+          HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+           Prefab "{5DB89B776AA9CEFF}"
+           Slot ButtonWidgetSlot "{5DB89B776AA9CEBD}" {
+           }
+           {
+            HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+             Prefab "{5D8A71797D491473}"
+             Slot LayoutSlot "{5DB89B74C13DF965}" {
+              Padding 0 -10 -10 -10
+             }
+            }
+            RichTextWidgetClass "{5DB89B776317E2A7}" {
+             Prefab "{5DB89B776317E2A7}"
+             Slot LayoutSlot "{5DB89B776317E281}" {
+              HorizontalAlign 0
+              SizeMode Fill
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

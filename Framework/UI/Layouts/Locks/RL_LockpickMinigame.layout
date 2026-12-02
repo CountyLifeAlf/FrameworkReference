@@ -1,0 +1,390 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  ImageWidgetClass {
+   Name "dimBg"
+   Slot FrameWidgetSlot {
+    Anchor 0 0 1 1
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Color 0 0 0 0.5
+  }
+  SizeLayoutWidgetClass {
+   Name "windowSizer"
+   Slot FrameWidgetSlot {
+    Anchor 0.5 0.5 0.5 0.5
+    OffsetLeft 0
+    OffsetTop 0
+    SizeX 100
+    OffsetRight -100
+    SizeY 30
+    OffsetBottom -30
+    Alignment 0.5 0.5
+    SizeToContent 1
+   }
+   "Z Order" 2
+   AllowWidthOverride 1
+   WidthOverride 760
+   AllowHeightOverride 1
+   HeightOverride 470
+   {
+    OverlayWidgetClass {
+     Name "window"
+     Slot AlignableSlot {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      ImageWidgetClass {
+       Name "windowBg"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 1 1 1 1
+       Texture "{1E0E0FA55A85F1E8}UI/Textures/Lockpick/lockpick_window.edds"
+       Image ""
+       Size 1 1
+      }
+      VerticalLayoutWidgetClass {
+       Name "windowContent"
+       Slot OverlayWidgetSlot {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        HorizontalLayoutWidgetClass {
+         Name "header"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+          Padding 26 16 26 0
+         }
+         {
+          VerticalLayoutWidgetClass {
+           Name "titleBlock"
+           Slot LayoutSlot {
+            VerticalAlign 0
+            SizeMode Fill
+            FillWeight 1
+           }
+           {
+            TextWidgetClass {
+             Name "Title"
+             Slot LayoutSlot {
+              HorizontalAlign 0
+             }
+             Color 0.8308 0.8308 0.8714 1
+             Text "PICK THE LOCK"
+             "Font Size" 32
+             "Min Font Size" 32
+             FontProperties FontProperties {
+              Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+             }
+            }
+            TextWidgetClass {
+             Name "Bonus"
+             Slot LayoutSlot {
+              HorizontalAlign 0
+              Padding 0 2 0 0
+             }
+             Color 0.4851 0.3813 0.9131 1
+             Text ""
+             "Font Size" 16
+             "Min Font Size" 16
+             FontProperties FontProperties {
+              Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+             }
+            }
+           }
+          }
+          VerticalLayoutWidgetClass {
+           Name "statusBlock"
+           Slot LayoutSlot {
+            VerticalAlign 0
+            Padding 0 4 0 0
+           }
+           {
+            TextWidgetClass {
+             Name "Difficulty"
+             Slot LayoutSlot {
+              HorizontalAlign 2
+             }
+             Color 0.8308 0.8308 0.8714 1
+             Text ""
+             "Font Size" 20
+             "Min Font Size" 20
+             FontProperties FontProperties {
+              Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+             }
+            }
+            HorizontalLayoutWidgetClass {
+             Name "Pips"
+             Slot LayoutSlot {
+              HorizontalAlign 2
+              Padding 0 6 0 0
+             }
+             {
+              SizeLayoutWidgetClass {
+               Name "PipSizer0"
+               Slot LayoutSlot {
+                VerticalAlign 1
+                Padding 6 0 0 0
+               }
+               AllowWidthOverride 1
+               WidthOverride 16
+               AllowHeightOverride 1
+               HeightOverride 16
+               {
+                ImageWidgetClass {
+                 Name "Pip0"
+                 Slot AlignableSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 1 1 1 1
+                 Texture "{57C2B446B1729378}UI/Textures/Lockpick/lockpick_pip_on.edds"
+                 Image ""
+                 Size 1 1
+                }
+               }
+              }
+              SizeLayoutWidgetClass {
+               Name "PipSizer1"
+               Slot LayoutSlot {
+                VerticalAlign 1
+                Padding 6 0 0 0
+               }
+               AllowWidthOverride 1
+               WidthOverride 16
+               AllowHeightOverride 1
+               HeightOverride 16
+               {
+                ImageWidgetClass {
+                 Name "Pip1"
+                 Slot AlignableSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 1 1 1 1
+                 Texture "{57C2B446B1729378}UI/Textures/Lockpick/lockpick_pip_on.edds"
+                 Image ""
+                 Size 1 1
+                }
+               }
+              }
+              SizeLayoutWidgetClass {
+               Name "PipSizer2"
+               Slot LayoutSlot {
+                VerticalAlign 1
+                Padding 6 0 0 0
+               }
+               AllowWidthOverride 1
+               WidthOverride 16
+               AllowHeightOverride 1
+               HeightOverride 16
+               {
+                ImageWidgetClass {
+                 Name "Pip2"
+                 Slot AlignableSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 1 1 1 1
+                 Texture "{57C2B446B1729378}UI/Textures/Lockpick/lockpick_pip_on.edds"
+                 Image ""
+                 Size 1 1
+                }
+               }
+              }
+              SizeLayoutWidgetClass {
+               Name "PipSizer3"
+               Slot LayoutSlot {
+                VerticalAlign 1
+                Padding 6 0 0 0
+               }
+               AllowWidthOverride 1
+               WidthOverride 16
+               AllowHeightOverride 1
+               HeightOverride 16
+               {
+                ImageWidgetClass {
+                 Name "Pip3"
+                 Slot AlignableSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 1 1 1 1
+                 Texture "{57C2B446B1729378}UI/Textures/Lockpick/lockpick_pip_on.edds"
+                 Image ""
+                 Size 1 1
+                }
+               }
+              }
+              SizeLayoutWidgetClass {
+               Name "PipSizer4"
+               Slot LayoutSlot {
+                VerticalAlign 1
+                Padding 6 0 0 0
+               }
+               AllowWidthOverride 1
+               WidthOverride 16
+               AllowHeightOverride 1
+               HeightOverride 16
+               {
+                ImageWidgetClass {
+                 Name "Pip4"
+                 Slot AlignableSlot {
+                  HorizontalAlign 3
+                  VerticalAlign 3
+                 }
+                 Color 1 1 1 1
+                 Texture "{57C2B446B1729378}UI/Textures/Lockpick/lockpick_pip_on.edds"
+                 Image ""
+                 Size 1 1
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass {
+         Name "TimerSizer"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+          Padding 26 12 26 0
+         }
+         AllowHeightOverride 1
+         HeightOverride 6
+         {
+          FrameWidgetClass {
+           Name "TimerTrack"
+           Slot AlignableSlot {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           {
+            ImageWidgetClass {
+             Name "TimerBg"
+             Slot FrameWidgetSlot {
+              Anchor 0 0 1 1
+              OffsetLeft 0
+              OffsetTop 0
+              OffsetRight 0
+              OffsetBottom 0
+             }
+             Color 1 1 1 1
+             Texture "{CEE0391F59AB5078}UI/Textures/Lockpick/lockpick_timer_track.edds"
+             Image ""
+             Size 1 1
+            }
+            ImageWidgetClass {
+             Name "TimerFill"
+             Slot FrameWidgetSlot {
+              Anchor 0 0 1 1
+              OffsetLeft 0
+              OffsetTop 0
+              OffsetRight 0
+              OffsetBottom 0
+             }
+             Color 1 1 1 1
+             Texture "{7EBAF012452FD411}UI/Textures/Lockpick/lockpick_timer_fill.edds"
+             Image ""
+             Size 1 1
+            }
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass {
+         Name "LockSizer"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+          Padding 26 16 26 0
+         }
+         AllowWidthOverride 1
+         WidthOverride 708
+         AllowHeightOverride 1
+         HeightOverride 260
+         {
+          FrameWidgetClass {
+           Name "LockFrame"
+           Slot AlignableSlot {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           {
+            ImageWidgetClass {
+             Name "LockBody"
+             Slot FrameWidgetSlot {
+              Anchor 0 0 1 1
+              OffsetLeft 0
+              OffsetTop 0
+              OffsetRight 0
+              OffsetBottom 0
+             }
+             Color 1 1 1 1
+             Texture "{5DAADD192D9413B8}UI/Textures/Lockpick/lockpick_body.edds"
+             Image ""
+             Size 1 1
+            }
+            ImageWidgetClass {
+             Name "LockBorder"
+             Slot FrameWidgetSlot {
+              Anchor 0 0 1 1
+              OffsetLeft 0
+              OffsetTop 0
+              OffsetRight 0
+              OffsetBottom 0
+             }
+             "Z Order" 20
+             Color 1 1 1 1
+             Texture "{CD7D8F2821B3B0A3}UI/Textures/Lockpick/lockpick_frame.edds"
+             Image ""
+             Size 1 1
+            }
+           }
+          }
+         }
+        }
+        TextWidgetClass {
+         Name "Message"
+         Slot LayoutSlot {
+          HorizontalAlign 1
+          Padding 26 14 26 0
+         }
+         Color 0.8308 0.8308 0.8714 1
+         Text ""
+         "Font Size" 21
+         "Min Font Size" 21
+         FontProperties FontProperties {
+          Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+         }
+        }
+        TextWidgetClass {
+         Name "Hints"
+         Slot LayoutSlot {
+          HorizontalAlign 1
+          Padding 26 8 26 16
+         }
+         Color 0.3231 0.3231 0.3813 1
+         Text ""
+         "Font Size" 16
+         "Min Font Size" 16
+         FontProperties FontProperties {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

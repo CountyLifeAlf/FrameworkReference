@@ -1,0 +1,146 @@
+AudioClass {
+ sounds {
+  SoundClass "5129" {
+   id 5129
+   name "SOUND_HAUNTED_MAZEMUSIC"
+   version 5
+   tl -84 400
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "6162:65" {
+       id 6162
+       port 65
+      }
+     }
+    }
+   }
+   outState 1035
+   outStatePort 22535
+  }
+  SoundClass "3081" {
+   id 3081
+   name "SOUND_LOADING_MUSIC"
+   version 5
+   tl -84 198
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "2066:65" {
+       id 2066
+       port 65
+      }
+     }
+    }
+   }
+   outState 1035
+   outStatePort 22535
+  }
+ }
+ mixers {
+  MixerClass "1035" {
+   id 1035
+   name "OutputState 1"
+   version 4
+   tl 171 387
+   res "{AF08E302CF8BA2E6}Sounds/FinalMix_UI_Music.afm"
+   ins {
+    ConnectionsClass "con:22535" {
+     id 22535
+     links {
+      ConnectionClass "5129:65" {
+       id 5129
+       port 65
+      }
+      ConnectionClass "3081:65" {
+       id 3081
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    1 0
+   }
+   inputs {
+    "Music" "UI"
+   }
+   visiblePorts {
+    22535
+   }
+  }
+ }
+ shaders {
+  ShaderClass "6162" {
+   id 6162
+   name "haunted maze music"
+   version 5
+   tl -281 400
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "7172:65" {
+       id 7172
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+  }
+  ShaderClass "2066" {
+   id 2066
+   name "Shader"
+   version 5
+   tl -281 198
+   ins {
+    ConnectionsClass "con:64" {
+     id 64
+     links {
+      ConnectionClass "4100:65" {
+       id 4100
+       port 65
+      }
+     }
+    }
+   }
+   pi {
+    3 0
+   }
+  }
+ }
+ banks_local {
+  BankLocalClass "7172" {
+   id 7172
+   name "haunted maze music"
+   version 7
+   tl -505 400
+   Volume -8
+   "Loop count" 255
+   "Infinite loop" 1
+   Samples {
+    AudioBankSampleClass "HauntedHouse_MazeMusic.wav" {
+     Filename "{040FED1A3341A6AF}Assets/Sounds/HauntedHouse/HauntedHouse_MazeMusic.wav"
+    }
+   }
+  }
+  BankLocalClass "4100" {
+   id 4100
+   name "loading_music"
+   version 7
+   tl -505 198
+   Volume -8
+   Samples {
+    AudioBankSampleClass "NARCOSINTRO.wav" {
+     Filename "{04C727FA99A902CF}Assets/Sounds/NARCOSINTRO.wav"
+    }
+   }
+  }
+ }
+ version 2
+}

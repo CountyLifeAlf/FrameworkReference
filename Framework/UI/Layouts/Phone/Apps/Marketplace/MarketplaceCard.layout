@@ -1,0 +1,275 @@
+ButtonWidgetClass {
+ Name "cardRoot"
+ Slot LayoutSlot {
+  HorizontalAlign 3
+  Padding 0 0 0 8
+ }
+ components {
+  RL_MarketplaceCardComponent {
+  }
+ }
+ style blank
+ {
+  OverlayWidgetClass {
+   Name "cardOverlay"
+   Slot ButtonWidgetSlot {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   {
+    VerticalLayoutWidgetClass {
+     Name "fill"
+     Slot OverlayWidgetSlot {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      ImageWidgetClass {
+       Name "fillTop"
+       Slot LayoutSlot {
+        HorizontalAlign 3
+       }
+       Image ""
+       Size 1 15
+      }
+      ImageWidgetClass {
+       Name "fillMid"
+       Slot LayoutSlot {
+        HorizontalAlign 3
+        SizeMode Fill
+       }
+       Image ""
+       Size 1 1
+      }
+      ImageWidgetClass {
+       Name "fillBot"
+       Slot LayoutSlot {
+        HorizontalAlign 3
+       }
+       Image ""
+       Size 1 15
+      }
+     }
+    }
+    VerticalLayoutWidgetClass {
+     Name "line"
+     Slot OverlayWidgetSlot {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      ImageWidgetClass {
+       Name "lineTop"
+       Slot LayoutSlot {
+        HorizontalAlign 3
+       }
+       Image ""
+       Size 1 15
+      }
+      ImageWidgetClass {
+       Name "lineMid"
+       Slot LayoutSlot {
+        HorizontalAlign 3
+        SizeMode Fill
+       }
+       Image ""
+       Size 1 1
+      }
+      ImageWidgetClass {
+       Name "lineBot"
+       Slot LayoutSlot {
+        HorizontalAlign 3
+       }
+       Image ""
+       Size 1 15
+      }
+     }
+    }
+    HorizontalLayoutWidgetClass {
+     Name "content"
+     Slot OverlayWidgetSlot {
+      HorizontalAlign 3
+      VerticalAlign 3
+      Padding 12 11 14 12
+     }
+     {
+      OverlayWidgetClass {
+       Name "iconBox"
+       Slot LayoutSlot {
+        VerticalAlign 0
+        Padding 0 2 10 0
+       }
+       {
+        ImageWidgetClass {
+         Name "iconBg"
+         Slot OverlayWidgetSlot {
+          HorizontalAlign 1
+          VerticalAlign 1
+         }
+         Image ""
+         Size 32 32
+        }
+        ImageWidgetClass {
+         Name "iconGlyph"
+         Slot OverlayWidgetSlot {
+          HorizontalAlign 1
+          VerticalAlign 1
+         }
+         Image ""
+         Size 32 32
+        }
+       }
+      }
+      VerticalLayoutWidgetClass {
+       Name "textColumn"
+       Slot LayoutSlot {
+        VerticalAlign 1
+        SizeMode Fill
+       }
+       {
+        HorizontalLayoutWidgetClass {
+         Name "header"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+         }
+         {
+          TextWidgetClass {
+           Name "titleText"
+           Slot LayoutSlot {
+            VerticalAlign 1
+            SizeMode Fill
+            Padding 0 0 8 0
+           }
+           Color 1 1 1 1
+           Text "Title"
+           "Font Size" 19
+           "Min Font Size" 15
+           Wrap 1
+           FontProperties FontProperties {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+          TextWidgetClass {
+           Name "priceText"
+           Slot LayoutSlot {
+            VerticalAlign 0
+           }
+           Color 0.107 0.791 0.216 1
+           Text "$0"
+           "Font Size" 19
+           "Min Font Size" 15
+           "Horizontal Alignment" Right
+           FontProperties FontProperties {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+         }
+        }
+        TextWidgetClass {
+         Name "itemText"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+          Padding 0 1 0 0
+         }
+         Color 1 1 1 1
+         Text ""
+         "Font Size" 14
+         "Min Font Size" 12
+         FontProperties FontProperties {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+        TextWidgetClass {
+         Name "locationText"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+          Padding 0 2 0 0
+         }
+         Color 0.262 0.515 1 1
+         Text ""
+         "Font Size" 14
+         "Min Font Size" 12
+         Wrap 1
+         FontProperties FontProperties {
+          Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+         }
+        }
+        TextWidgetClass {
+         Name "descriptionText"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+          Padding 0 3 0 0
+         }
+         Color 0.716 0.753 0.831 1
+         Text ""
+         "Font Size" 15
+         "Min Font Size" 13
+         Wrap 1
+         FontProperties FontProperties {
+          Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+         }
+        }
+        HorizontalLayoutWidgetClass {
+         Name "footer"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+          Padding 0 7 0 0
+         }
+         {
+          TextWidgetClass {
+           Name "phoneText"
+           Slot LayoutSlot {
+            VerticalAlign 1
+            SizeMode Fill
+            Padding 0 0 8 0
+           }
+           Color 0.462 0.491 0.578 1
+           Text "Phone:"
+           "Font Size" 14
+           "Min Font Size" 12
+           FontProperties FontProperties {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+          OverlayWidgetClass {
+           Name "pill"
+           Slot LayoutSlot {
+            VerticalAlign 1
+           }
+           {
+            ImageWidgetClass {
+             Name "pillBg"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Image ""
+             Size 1 1
+            }
+            TextWidgetClass {
+             Name "pillText"
+             Slot OverlayWidgetSlot {
+              HorizontalAlign 1
+              VerticalAlign 1
+              Padding 12 4 12 4
+             }
+             Color 1 1 1 1
+             Text "TEXT SELLER"
+             "Font Size" 13
+             "Min Font Size" 11
+             FontProperties FontProperties {
+              Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

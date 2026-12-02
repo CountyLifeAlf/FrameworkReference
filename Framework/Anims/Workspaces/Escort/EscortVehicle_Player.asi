@@ -1,0 +1,319 @@
+AnimSetInstanceSource "{5F24D582577D8FB8}" {
+ Template "{8377D7D82C4EA8B1}Assets/Vehicles/Wheeled/S105/workspace/S105.ast"
+ Lines {
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.Death" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.Idle" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.GetIn" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.GetOut" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.SwitchIn" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.SwitchOut" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.UnconsciousIdle" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.UnconsciousIn" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.UnconsciousOut" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.Brake" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.Clutch" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.Death" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.HandBrakeIn" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.HandBrakeLoop" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.HandBrakeoff" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.HandBrakeOn" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.HandBrakeOut" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.HornIn" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.HornLoop" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.HornOut" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.Idle" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.GetIn" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.LightsOn" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.LightsOff" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.GetOut" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.ShiftGear" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.SwitchIn" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.SwitchOut" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.Throttle" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.EngineStartIn" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.EngineStartLoop" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.EngineStartOut" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.EngineStop" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.UnconsciousIdle" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.UnconsciousIn" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.UnconsciousOut" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.Death" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.Death" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.Idle" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.Idle" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.SwitchIn" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.SwitchIn" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.SwitchOut" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.SwitchOut" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.UnconsciousIdle" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.UnconsciousIdle" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.UnconsciousIn" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.UnconsciousIn" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.UnconsciousOut" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.UnconsciousOut" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.GetIn" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.GetIn" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.GetOut" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.GetOut" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.SteeringExtreme" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.SteeringMain" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.AccelerationSpine" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.AccelerationSpine" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.AccelerationSpine" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.AccelerationSpine" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.SpineBrakeHard" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.SpineBrakeSoft" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.SpineBrakeHard" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.SpineBrakeSoft" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.SpineBrakeHard" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.SpineBrakeHard" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.SpineBrakeSoft" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.SpineBrakeSoft" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.Wobble" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.Wobble" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.Wobble" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.Wobble" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.01_CloseDoor_In" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.01_CloseDoor_Out" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.01_GetIn_NoDoor" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.01_GetOut_NoDoor" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.01_OpenDoor_In" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.01_OpenDoor_Out" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.01_CloseDoor_In" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.01_CloseDoor_Out" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.01_GetIn_NoDoor" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.01_GetOut_NoDoor" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.01_OpenDoor_In" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.01_OpenDoor_Out" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.01_CloseDoor_In" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.01_CloseDoor_Out" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.01_GetIn_NoDoor" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.01_GetOut_NoDoor" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.01_OpenDoor_In" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.01_OpenDoor_Out" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.01_CloseDoor_In" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.01_CloseDoor_Out" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.01_GetIn_NoDoor" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.01_GetOut_NoDoor" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.01_OpenDoor_In" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.01_OpenDoor_Out" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.01_CloseDoor_Out_Back" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.01_CloseDoor_Out_Back" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.01_CloseDoor_Out_Back" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.01_CloseDoor_Out_Back" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.HeadLook" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.HeadLook" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerL.HeadLook" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.PassengerR.HeadLook" {
+   Resource "{8F931F2701FE5DA1}Anims/Anm/handcuff.anm"
+  }
+ }
+ RBF AnimSetInstanceSourceRBFArray "{5E14AA381CC61436}" {
+ }
+}

@@ -1,0 +1,157 @@
+OverlayWidgetClass {
+ Name "rootFrame"
+ Slot OverlayWidgetSlot "{68762BA3FAF9C76F}" {
+  HorizontalAlign 3
+  VerticalAlign 3
+ }
+ components {
+  RL_MarketWidget "{68762BA3FAF9C744}" {
+  }
+ }
+ {
+  VerticalLayoutWidgetClass "{68762BA3FAF9C74B}" {
+   Name "MainLayout"
+   Slot OverlayWidgetSlot "{68762BA3FAF9C73E}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+    Padding 15 15 15 15
+   }
+   {
+    VerticalLayoutWidgetClass "{68762BA3FAF9C721}" {
+     Name "BodyLayout"
+     Slot LayoutSlot "{68762BA3FAF9C72A}" {
+      SizeMode Fill
+     }
+     {
+      HorizontalLayoutWidgetClass "{648F7D6419FBCEDB}" {
+       Name "TitleLayout"
+       Slot LayoutSlot "{630B139F2B065AD8}" {
+        Padding 0 0 0 10
+       }
+       {
+        TextWidgetClass "{648F7D6419FBCEC4}" {
+         Name "TitleText"
+         Slot LayoutSlot "{630B13897563F465}" {
+         }
+         "Z Order" 1
+         Text "MARKET"
+         "Font Size" 32
+         "Min Font Size" 32
+         "Vertical Alignment" Center
+         FontProperties FontProperties "{630B139C98288C50}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+       }
+      }
+      HorizontalLayoutWidgetClass "{648F7D6419FBC001}" {
+       Name "ColumnHeaderLayout"
+       Slot LayoutSlot "{648F7D6419FBC002}" {
+        HorizontalAlign 3
+        Padding 5 0 5 8
+       }
+       {
+        TextWidgetClass "{648F7D6419FBC003}" {
+         Name "HeaderItem"
+         Slot LayoutSlot "{648F7D6419FBC004}" {
+          SizeMode Fill
+          FillWeight 0.35
+         }
+         Color 0.6 0.6 0.6 1
+         Text "ITEM"
+         "Font Size" 12
+         "Min Font Size" 12
+         FontProperties FontProperties "{648F7D6419FBC005}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+        TextWidgetClass "{648F7D6419FBC012}" {
+         Name "HeaderBase"
+         Slot LayoutSlot "{648F7D6419FBC013}" {
+          SizeMode Fill
+          FillWeight 0.2
+         }
+         Color 0.6 0.6 0.6 1
+         Text "BASE"
+         "Font Size" 12
+         "Min Font Size" 12
+         "Horizontal Alignment" Center
+         FontProperties FontProperties "{648F7D6419FBC014}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+        TextWidgetClass "{648F7D6419FBC006}" {
+         Name "HeaderMultiplier"
+         Slot LayoutSlot "{648F7D6419FBC007}" {
+          SizeMode Fill
+          FillWeight 0.2
+         }
+         Color 0.6 0.6 0.6 1
+         Text "X"
+         "Font Size" 12
+         "Min Font Size" 12
+         "Horizontal Alignment" Center
+         FontProperties FontProperties "{648F7D6419FBC008}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+        TextWidgetClass "{648F7D6419FBC009}" {
+         Name "HeaderPrice"
+         Slot LayoutSlot "{648F7D6419FBC00A}" {
+          SizeMode Fill
+          FillWeight 0.25
+         }
+         Color 0.6 0.6 0.6 1
+         Text "PRICE"
+         "Font Size" 12
+         "Min Font Size" 12
+         "Horizontal Alignment" Right
+         FontProperties FontProperties "{648F7D6419FBC00B}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+       }
+      }
+      ImageWidgetClass "{648F7D6419FBC00C}" {
+       Name "HeaderDivider"
+       Slot LayoutSlot "{648F7D6419FBC00D}" {
+        HorizontalAlign 3
+        VerticalAlign 0
+       }
+       Size 1 1
+       Color 0.3 0.3 0.3 1
+      }
+      VerticalLayoutWidgetClass "{648F7D6419FBCEC7}" {
+       Name "ContentLayout"
+       Slot LayoutSlot "{630B139F39A3721F}" {
+        SizeMode Fill
+        Padding 0 5 0 0
+       }
+      }
+      TextWidgetClass "{648F7D6419FBC010}" {
+       Name "NoItemsText"
+       Slot LayoutSlot "{648F7D6419FBC011}" {
+        HorizontalAlign 1
+        VerticalAlign 1
+        Padding 0 20 0 0
+       }
+       "Is Visible" 0
+       Color 0.5 0.5 0.5 1
+       Text "No market data available"
+       "Font Size" 16
+       "Min Font Size" 16
+       "Horizontal Alignment" Center
+      }
+     }
+    }
+    HorizontalLayoutWidgetClass "{68762BA3FAF9C7A3}" {
+     Name "FooterLayout"
+     Slot LayoutSlot "{61485E306A203D31}" {
+      HorizontalAlign 3
+      Padding 0 10 0 0
+     }
+    }
+   }
+  }
+ }
+}

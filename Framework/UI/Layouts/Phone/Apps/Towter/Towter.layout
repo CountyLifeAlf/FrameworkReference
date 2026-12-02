@@ -1,0 +1,129 @@
+OverlayWidgetClass {
+ Name "rootFrame"
+ Slot OverlayWidgetSlot "{5A62E39F1F2DEDD2}" {
+  HorizontalAlign 3
+  VerticalAlign 3
+ }
+ components {
+  RL_TowterWidget "{654366CA2C574082}" {
+  }
+ }
+ {
+  FrameWidgetClass "{6F54C6133FA29C9C}" {
+   Name "dpwFrame"
+   Slot OverlayWidgetSlot "{C86C62DA26BB7FFF}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   {
+    ImageWidgetClass "{20A51AF3A69CA7D7}" {
+     Name "dpwBg"
+     Slot FrameWidgetSlot "{634D419C7B2567A7}" {
+      Anchor 0.0000 0.0000 1.0000 1.0000
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     Color 1 1 1 1
+     Texture "{0C2765178ACFCFDF}UI/Textures/Phone/DPW/NLR_DpwAppBg.edds"
+     Image ""
+    }
+    ButtonWidgetClass "{65B6D62E4CC5A848}" : "{97C4F8AF11039BCF}UI/layouts/WidgetLibrary/EditBox/WLib_EditBoxMultiline.layout" {
+     Name "EditBox"
+     Slot FrameWidgetSlot "{0D8D0A09563697F3}" {
+      Anchor 0.0669 0.5510 0.8738 0.8085
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     components {
+      SCR_EditBoxComponent "{59BA916B7193FCE6}" {
+       m_bUseLabel 0
+       m_fSizeWithoutLabel 300
+       m_bShowInvalidInputWarning 0
+       m_BackgroundDefault 0 0 0 0
+       m_BackgroundInteracting 0 0 0 0
+      }
+     }
+    }
+    OverlayWidgetClass "{B35A48CDB7CCB310}" {
+     Name "notifyLabelArea"
+     Slot FrameWidgetSlot "{40F00FE08A72FEB0}" {
+      Anchor 0.0399 0.8491 0.9579 0.9269
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     {
+      TextWidgetClass "{9712390945819EBC}" {
+       Name "notifyLabel"
+       Slot OverlayWidgetSlot "{F2458238B88078D7}" {
+        HorizontalAlign 0
+        VerticalAlign 1
+        Padding 173 0 0 0
+       }
+       Color 0.07 0.07 0.07 1
+       Text "Notify DPW"
+       "Font Size" 30
+       "Min Font Size" 30
+       FontProperties FontProperties "{8761D1FB276DCBB6}" {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+     }
+    }
+    ButtonWidgetClass "{65B6D62E64C7C18D}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+     Name "NotifyDPW"
+     Slot FrameWidgetSlot "{EF0D2B93922D4168}" {
+      Anchor 0.0399 0.8491 0.9579 0.9269
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     components {
+      SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+       m_sActionName "MenuFavourite"
+       m_sLabel ""
+       m_iHeightInPixel 40
+       m_ActionDefault 0.07 0.07 0.07 1
+       m_ActionHovered 1 1 1 1
+      }
+     }
+     {
+      HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+       Prefab "{5DB89B776AA9CEFF}"
+       Slot ButtonWidgetSlot "{5DB89B776AA9CEBD}" {
+        HorizontalAlign 0
+        VerticalAlign 1
+        Padding 122 0 0 0
+       }
+      }
+     }
+    }
+    TextWidgetClass "{DD6166C0D1E57AE0}" {
+     Name "dpwCountText"
+     Slot FrameWidgetSlot "{09B1E6522DFE9557}" {
+      Anchor 0.0399 0.9370 0.9579 0.9900
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     Color 0.988 0.816 0.059 1
+     Text "DPW on duty: 0"
+     "Font Size" 24
+     "Min Font Size" 24
+     "Horizontal Alignment" Center
+     "Vertical Alignment" Center
+     FontProperties FontProperties "{348FB339AAF8AE04}" {
+      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+     }
+    }
+   }
+  }
+ }
+}

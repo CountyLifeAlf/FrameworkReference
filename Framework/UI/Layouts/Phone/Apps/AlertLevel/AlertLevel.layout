@@ -1,0 +1,245 @@
+OverlayWidgetClass {
+ Name "rootFrame"
+ Slot OverlayWidgetSlot "{5A62E39F1F2DEDD2}" {
+  HorizontalAlign 3
+  VerticalAlign 3
+ }
+ components {
+  RL_AlertLevelWidget "{7A1B3C4D5E6F70C2}" {
+  }
+ }
+ {
+  VerticalLayoutWidgetClass "{7A1B3C4D5E6F7082}" {
+   Name "MainLayout"
+   Slot OverlayWidgetSlot "{5A62E39A8AF166D9}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+    Padding 15 15 15 15
+   }
+   {
+    VerticalLayoutWidgetClass "{7A1B3C4D5E6F7083}" {
+     Name "BodyLayout"
+     Slot LayoutSlot "{5EF2A2D8FAAC01C7}" {
+      SizeMode Fill
+     }
+     {
+      HorizontalLayoutWidgetClass "{7A1B3C4D5E6F7084}" {
+       Name "TitleLayout"
+       Slot LayoutSlot "{630B139F2B065AD8}" {
+        Padding 0 0 0 10
+       }
+       {
+        TextWidgetClass "{7A1B3C4D5E6F7085}" {
+         Name "TitleText"
+         Slot LayoutSlot "{630B13897563F465}" {
+         }
+         "Z Order" 1
+         Text "ALERT LEVEL"
+         "Font Size" 32
+         "Min Font Size" 32
+         "Vertical Alignment" Center
+         FontProperties FontProperties "{630B139C98288C50}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+       }
+      }
+      VerticalLayoutWidgetClass "{7A1B3C4D5E6F7086}" {
+       Name "StatusContainer"
+       Slot LayoutSlot "{7A1B3C4D5E6F7087}" {
+        HorizontalAlign 1
+        VerticalAlign 1
+        SizeMode Fill
+       }
+       {
+        VerticalLayoutWidgetClass "{7A1B3C4D5E6F708A}" {
+         Name "StatusContent"
+         Slot LayoutSlot "{7A1B3C4D5E6F708B}" {
+          HorizontalAlign 1
+          VerticalAlign 1
+          Padding 15 15 15 15
+         }
+         {
+          TextWidgetClass "{7A1B3C4D5E6F708C}" {
+           Name "CurrentLevelLabel"
+           Slot LayoutSlot "{7A1B3C4D5E6F708D}" {
+            HorizontalAlign 1
+            Padding 0 0 0 5
+           }
+           Color 0.6 0.6 0.6 1
+           Text "CURRENT STATUS"
+           "Font Size" 14
+           "Min Font Size" 14
+           "Horizontal Alignment" Center
+           FontProperties FontProperties "{7A1B3C4D5E6F708E}" {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+          HorizontalLayoutWidgetClass "{7A1B3C4D5E6F70B0}" {
+           Name "LevelSelectorRow"
+           Slot LayoutSlot "{7A1B3C4D5E6F70B1}" {
+            HorizontalAlign 1
+            Padding 0 5 0 5
+           }
+           {
+            ButtonWidgetClass "{7A1B3C4D5E6F70B2}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+             Name "LeftLevelButton"
+             Slot LayoutSlot "{7A1B3C4D5E6F70B3}" {
+              HorizontalAlign 0
+              SizeMode Fill
+              FillWeight 0.15
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuNavLeft_NoScroll"
+               m_sLabel ""
+              }
+             }
+            }
+            VerticalLayoutWidgetClass "{7A1B3C4D5E6F70B4}" {
+             Name "LevelTextContainer"
+             Slot LayoutSlot "{7A1B3C4D5E6F70B8}" {
+              SizeMode Fill
+              FillWeight 0.7
+             }
+             "Fill Origin" Center
+             {
+              TextWidgetClass "{7A1B3C4D5E6F708F}" {
+               Name "AlertLevelText"
+               Slot LayoutSlot "{7A1B3C4D5E6F7090}" {
+                FillWeight 0.4
+               }
+               Color 0.2 0.8 0.2 1
+               Text "CODE GREEN"
+               "Font Size" 28
+               "Min Font Size" 28
+               "Horizontal Alignment" Center
+               "Vertical Alignment" Center
+               FontProperties FontProperties "{7A1B3C4D5E6F7091}" {
+                Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+               }
+              }
+             }
+            }
+            ButtonWidgetClass "{7A1B3C4D5E6F70B5}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+             Name "RightLevelButton"
+             Slot LayoutSlot "{7A1B3C4D5E6F70B6}" {
+              HorizontalAlign 2
+              SizeMode Fill
+              FillWeight 0.15
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuNavRight_NoScroll"
+               m_sLabel ""
+              }
+             }
+            }
+           }
+          }
+          HorizontalLayoutWidgetClass "{7A1B3C4D5E6F7092}" {
+           Name "ChangedByRow"
+           Slot LayoutSlot "{7A1B3C4D5E6F7093}" {
+            HorizontalAlign 1
+            Padding 0 8 0 0
+           }
+           {
+            TextWidgetClass "{7A1B3C4D5E6F7094}" {
+             Name "ChangedByLabel"
+             Slot LayoutSlot "{7A1B3C4D5E6F7095}" {
+             }
+             Color 0.6 0.6 0.6 1
+             Text "Changed by: "
+             "Font Size" 13
+             "Min Font Size" 13
+            }
+            TextWidgetClass "{7A1B3C4D5E6F7096}" {
+             Name "ChangedByValue"
+             Slot LayoutSlot "{7A1B3C4D5E6F7097}" {
+              SizeMode Fill
+             }
+             Text "---"
+             "Font Size" 13
+             "Min Font Size" 13
+            }
+           }
+          }
+          HorizontalLayoutWidgetClass "{7A1B3C4D5E6F7098}" {
+           Name "LastUpdatedRow"
+           Slot LayoutSlot "{7A1B3C4D5E6F7099}" {
+            HorizontalAlign 1
+            Padding 0 4 0 0
+           }
+           {
+            TextWidgetClass "{7A1B3C4D5E6F709A}" {
+             Name "LastUpdatedLabel"
+             Slot LayoutSlot "{7A1B3C4D5E6F709B}" {
+             }
+             Color 0.6 0.6 0.6 1
+             Text "Last updated: "
+             "Font Size" 13
+             "Min Font Size" 13
+            }
+            TextWidgetClass "{7A1B3C4D5E6F709C}" {
+             Name "LastUpdatedValue"
+             Slot LayoutSlot "{7A1B3C4D5E6F709D}" {
+              SizeMode Fill
+             }
+             Text "---"
+             "Font Size" 13
+             "Min Font Size" 13
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+    HorizontalLayoutWidgetClass "{7A1B3C4D5E6F709E}" {
+     Name "FooterLayout"
+     Slot LayoutSlot "{61485E306A203D31}" {
+      HorizontalAlign 3
+      Padding 0 10 0 0
+     }
+     {
+      ButtonWidgetClass "{7A1B3C4D5E6F70A0}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+       Name "SetLevelButton"
+       Slot LayoutSlot "{630B7CD6273AC048}" {
+        SizeMode Fill
+        FillWeight 1
+       }
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuSelectHold"
+         m_sLabel "Set Level"
+        }
+       }
+       {
+        HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+         Prefab "{5DB89B776AA9CEFF}"
+         {
+          HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+           Prefab "{5D8A71797D491473}"
+           Slot LayoutSlot "{5DB89B74C13DF965}" {
+            Padding 0 -10 -10 -10
+           }
+          }
+          RichTextWidgetClass "{5DB89B776317E2A7}" {
+           Prefab "{5DB89B776317E2A7}"
+           Slot LayoutSlot "{5DB89B776317E281}" {
+            HorizontalAlign 0
+            SizeMode Fill
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

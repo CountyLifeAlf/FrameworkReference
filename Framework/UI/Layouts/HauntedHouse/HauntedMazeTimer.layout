@@ -1,0 +1,48 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  VerticalLayoutWidgetClass "{6A96086AA680720D}" {
+   Name "mazeTimer"
+   Slot FrameWidgetSlot "{24CAC9A019B10924}" {
+    Anchor 0.5 0 0.5 0
+    PositionX -200
+    OffsetLeft -200
+    PositionY 40
+    OffsetTop 40
+    SizeX 400
+    OffsetRight -200
+    SizeY 110
+    OffsetBottom -150
+   }
+   "Z Order" 50
+   {
+    TextWidgetClass "{234F56CE6EEA6D55}" {
+     Name "mazeTitle"
+     Slot LayoutSlot "{510E85736DF42269}" {
+      HorizontalAlign 1
+     }
+     Color 1 0.55 0.1 1
+     Text "HAUNTED MAZE"
+     "Font Size" 26
+     "Min Font Size" 26
+     FontProperties FontProperties "{889C36E8E8657BD5}" {
+      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+     }
+    }
+    TextWidgetClass "{86F055EC4371F2BF}" {
+     Name "mazeTime"
+     Slot LayoutSlot "{3B9D36E9953A2F4B}" {
+      HorizontalAlign 1
+      Padding 0 4 0 0
+     }
+     Text "10:00"
+     "Font Size" 44
+     "Min Font Size" 44
+     FontProperties FontProperties "{777002A10F3465AF}" {
+      Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+     }
+    }
+   }
+  }
+ }
+}

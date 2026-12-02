@@ -1,0 +1,22 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ "Is Visible" 0
+ {
+  BlurWidgetClass "{68695488EFF4A7F8}" {
+   Name "StunBlur"
+   Slot FrameWidgetSlot "{68695488EFF4A7D0}" {
+    Anchor 0 0 1 1
+    PositionX 0
+    OffsetLeft 0
+    PositionY 0
+    OffsetTop 0
+    SizeX 0
+    OffsetRight 0
+    SizeY 0
+    OffsetBottom 0
+   }
+   "Z Order" 100
+   Intensity 0.8
+  }
+ }
+}

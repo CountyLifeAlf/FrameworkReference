@@ -1,0 +1,83 @@
+SizeLayoutWidgetClass {
+ Name "CartItemRoot"
+ Slot AlignableSlot "{DD01000000000001}" {
+  HorizontalAlign 3
+ }
+ AllowHeightOverride 1
+ HeightOverride 42
+ {
+  OverlayWidgetClass "{DD01000000000002}" {
+   Name "CartItemOverlay"
+   Slot AlignableSlot "{DD01000000000003}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   {
+    ImageWidgetClass "{DD01000000000004}" {
+     Name "CartItemBg"
+     Slot OverlayWidgetSlot "{DD01000000000005}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     Color 0.02 0.015 0.04 0.5
+    }
+    HorizontalLayoutWidgetClass "{DD01000000000006}" {
+     Name "CartItemContent"
+     Slot OverlayWidgetSlot "{DD01000000000007}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+      Padding 0 0 0 0
+     }
+     {
+      SizeLayoutWidgetClass "{DD01000000000008}" {
+       Name "AccentBarSize"
+       Slot LayoutSlot "{DD01000000000009}" {
+        VerticalAlign 3
+       }
+       AllowWidthOverride 1
+       WidthOverride 4
+       {
+        ImageWidgetClass "{DD0100000000000A}" {
+         Name "AccentBar"
+         Slot AlignableSlot "{DD0100000000000B}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 0 0.85 1 1
+        }
+       }
+      }
+      TextWidgetClass "{DD0100000000000C}" {
+       Name "CartItemName"
+       Slot LayoutSlot "{DD0100000000000D}" {
+        VerticalAlign 1
+        Padding 10 0 8 0
+        SizeMode Fill
+        FillWeight 1
+       }
+       Opacity 0.85
+       Text "Item Name"
+       Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+       "Font Size" 13
+       "Vertical Alignment" Center
+      }
+      TextWidgetClass "{DD0100000000000E}" {
+       Name "CartItemPrice"
+       Slot LayoutSlot "{DD0100000000000F}" {
+        VerticalAlign 1
+        HorizontalAlign 2
+        Padding 0 0 12 0
+       }
+       Color 0.78 0.93 1 1
+       Text "$0"
+       Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+       "Font Size" 13
+       "Font Weight" Bold
+       "Vertical Alignment" Center
+      }
+     }
+    }
+   }
+  }
+ }
+}

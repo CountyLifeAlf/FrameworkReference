@@ -1,0 +1,439 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  ImageWidgetClass "{A08AA28D30AB9047}" {
+   Name "BaseDim"
+   Slot FrameWidgetSlot "{91066F4E57AEECAB}" {
+    Anchor 0 0 1 1
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   Color 0.0037 0.004 0.0052 0.7
+   "Z Order" -8
+  }
+  FrameWidgetClass "{35AB29E952B1F3B4}" {
+   Name "Machine"
+   Slot FrameWidgetSlot "{437B7DC3FA2B9773}" {
+    Anchor 0.5 0.5 0.5 0.5
+    OffsetLeft 0
+    OffsetTop 0
+    SizeX 1100
+    OffsetRight -1100
+    SizeY 918
+    OffsetBottom -918
+    Alignment 0.5 0.5
+   }
+   {
+    ImageWidgetClass "{2E6B26DC2132F10B}" {
+     Name "MachineArt"
+     Slot FrameWidgetSlot "{7B89EB4250DAA68E}" {
+      Anchor 0 0 1 1
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     "Z Order" 0
+     Texture "{7569C03BC6827898}Assets/UI/Casino/slots_machine_art_v2.edds"
+    }
+    ImageWidgetClass "{E525AE8AF5DA4DF7}" {
+     Name "slotOne"
+     Slot FrameWidgetSlot "{C43F0C3F514024E4}" {
+      Anchor 0.1817 0.3284 0.3343 0.5113
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     "Z Order" 1
+     Texture "{0A09C46D79C6D698}UI/Imagesets/MapMarkers/mapMarkerIcons.imageset"
+     Image "DIAMOND"
+    }
+    ImageWidgetClass "{22CFC431BA43E207}" {
+     Name "slotTwo"
+     Slot FrameWidgetSlot "{0D4F174CB79A1B61}" {
+      Anchor 0.4211 0.3284 0.5738 0.5113
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     "Z Order" 1
+     Texture "{0A09C46D79C6D698}UI/Imagesets/MapMarkers/mapMarkerIcons.imageset"
+     Image "DIAMOND"
+    }
+    ImageWidgetClass "{12067F9C2B56971B}" {
+     Name "slotThree"
+     Slot FrameWidgetSlot "{29DB4CCAFF0F13A5}" {
+      Anchor 0.6624 0.3284 0.8150 0.5113
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     "Z Order" 1
+     Texture "{0A09C46D79C6D698}UI/Imagesets/MapMarkers/mapMarkerIcons.imageset"
+     Image "DIAMOND"
+    }
+    OverlayWidgetClass "{1E54E4695E20417B}" {
+     Name "cashArea"
+     Slot FrameWidgetSlot "{5D4B5F875AC05994}" {
+      Anchor 0.3547 0.0531 0.5741 0.1228
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     "Z Order" 2
+     {
+      TextWidgetClass "{EEF1104B3B028A1F}" {
+       Name "cash"
+      Slot OverlayWidgetSlot "{CA4B7B8046FD2824}" {
+       HorizontalAlign 0
+       VerticalAlign 1
+      }
+       Color 1 0.6514 0.107 1
+       Text "$ 0"
+       "Font Size" 38
+       "Min Font Size" 38
+       "Horizontal Alignment" Left
+       FontProperties FontProperties "{3CE084D248DBCDF4}" {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+        OutlineSize 3
+        OutlineColor 0 0 0 0.9
+        ShadowSize 12
+        ShadowOffset 0 3
+       }
+      }
+     }
+    }
+    OverlayWidgetClass "{2BB8FD60179B9F89}" {
+     Name "spinAmountArea"
+     Slot FrameWidgetSlot "{DB029DC66EE364B2}" {
+      Anchor 0.5741 0.0470 0.8256 0.1289
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     "Z Order" 2
+     {
+      TextWidgetClass "{4420C9A15D05DEC7}" {
+       Name "spinAmount"
+      Slot OverlayWidgetSlot "{7E57300466D2A3E5}" {
+       HorizontalAlign 2
+       VerticalAlign 1
+      }
+       Color 1 0.6514 0.107 1
+       Text "BET $ 0"
+       "Font Size" 48
+       "Min Font Size" 48
+       "Horizontal Alignment" Right
+       FontProperties FontProperties "{5003F666B5390571}" {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+        OutlineSize 3
+        OutlineColor 0 0 0 0.9
+        ShadowSize 12
+        ShadowOffset 0 3
+       }
+      }
+     }
+    }
+    ButtonWidgetClass "{8063AB334354F31A}" {
+     Name "quitButton"
+     Slot FrameWidgetSlot "{6D9323D02204A179}" {
+      Anchor 0.1933 0.7125 0.2907 0.8171
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     components {
+      RL_SlotsHotspotComponent "{EF03B04623E5DF08}" {
+      }
+     }
+     style blank
+     "Z Order" 3
+     {
+      OverlayWidgetClass "{D9C1B66542C619B8}" {
+       Name "quitButtonOverlay"
+       Slot ButtonWidgetSlot "{7B5F7928D6B03362}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        ImageWidgetClass "{95791ABC2A620B41}" {
+         Name "Highlight"
+         Slot OverlayWidgetSlot "{932E54D2DF39D5F8}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 1 1 1 0
+         Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+        }
+       }
+      }
+     }
+    }
+    ButtonWidgetClass "{13B02B82D1E18933}" {
+     Name "spinDecrease"
+     Slot FrameWidgetSlot "{9D52ABA8D7591780}" {
+      Anchor 0.2929 0.7134 0.3794 0.8171
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     components {
+      RL_SlotsHotspotComponent "{AD9B24B7A31C1BD2}" {
+      }
+     }
+     style blank
+     "Z Order" 3
+     {
+      OverlayWidgetClass "{111D9F96BCEDEC48}" {
+       Name "spinDecreaseOverlay"
+       Slot ButtonWidgetSlot "{D3A0F0AA55D1A306}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        ImageWidgetClass "{1AB7295E49A46A40}" {
+         Name "Highlight"
+         Slot OverlayWidgetSlot "{761549537E02896F}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 1 1 1 0
+         Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+        }
+       }
+      }
+     }
+    }
+    ButtonWidgetClass "{3E982E0B692FE99B}" {
+     Name "spinIncrease"
+     Slot FrameWidgetSlot "{B670F4555999C296}" {
+      Anchor 0.3830 0.7125 0.4724 0.8145
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     components {
+      RL_SlotsHotspotComponent "{6FD39DC4D4E48008}" {
+      }
+     }
+     style blank
+     "Z Order" 3
+     {
+      OverlayWidgetClass "{470ECF475D611AD4}" {
+       Name "spinIncreaseOverlay"
+       Slot ButtonWidgetSlot "{6977797D49F59F68}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        ImageWidgetClass "{F652F34BEE055B66}" {
+         Name "Highlight"
+         Slot OverlayWidgetSlot "{6A2D55003300080D}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 1 1 1 0
+         Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+        }
+       }
+      }
+     }
+    }
+    ButtonWidgetClass "{D9C2BC5BDC783059}" {
+     Name "spinButton"
+     Slot FrameWidgetSlot "{D0FA1453D097954E}" {
+      Anchor 0.6279 0.7047 0.8125 0.8423
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     components {
+      RL_SlotsHotspotComponent "{361B801A25AEFD28}" {
+      }
+     }
+     style blank
+     "Z Order" 3
+     {
+      OverlayWidgetClass "{1AD7F5599755D637}" {
+       Name "spinButtonOverlay"
+       Slot ButtonWidgetSlot "{60309747DD939D18}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        ImageWidgetClass "{700F8994A4CA90AA}" {
+         Name "Highlight"
+         Slot OverlayWidgetSlot "{7D115C8C8F845F91}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 1 1 1 0
+         Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+        }
+       }
+      }
+     }
+    }
+    ButtonWidgetClass "{3E87BB3F42D27010}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+     Name "quitHint"
+     Slot FrameWidgetSlot "{622152D062F84250}" {
+      Anchor 0.2420 0.6490 0.2420 0.6490
+      OffsetLeft 0
+      OffsetTop 0
+      SizeX 60
+      OffsetRight -60
+      SizeY 100
+      OffsetBottom -100
+      Alignment 0.5 0.5
+      SizeToContent 1
+     }
+     components {
+      SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+       m_sActionName "MenuBack"
+       m_sLabel ""
+       m_iHeightInPixel 100
+      }
+     }
+     "Z Order" 4
+    }
+    ButtonWidgetClass "{7DF6BB4940A7E011}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+     Name "decreaseHint"
+     Slot FrameWidgetSlot "{E9B845EA5F7541CE}" {
+      Anchor 0.3358 0.6490 0.3358 0.6490
+      OffsetLeft 0
+      OffsetTop 0
+      SizeX 60
+      OffsetRight -60
+      SizeY 100
+      OffsetBottom -100
+      Alignment 0.5 0.5
+      SizeToContent 1
+     }
+     components {
+      SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+       m_sActionName "MenuTabLeft"
+       m_sLabel ""
+       m_iHeightInPixel 100
+      }
+     }
+     "Z Order" 4
+    }
+    ButtonWidgetClass "{A59BC215CAE4D3B5}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+     Name "increaseHint"
+     Slot FrameWidgetSlot "{BC921BD51D917B85}" {
+      Anchor 0.4273 0.6490 0.4273 0.6490
+      OffsetLeft 0
+      OffsetTop 0
+      SizeX 60
+      OffsetRight -60
+      SizeY 100
+      OffsetBottom -100
+      Alignment 0.5 0.5
+      SizeToContent 1
+     }
+     components {
+      SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+       m_sActionName "MenuTabRight"
+       m_sLabel ""
+       m_iHeightInPixel 100
+      }
+     }
+     "Z Order" 4
+    }
+    ButtonWidgetClass "{3C5F39D91FFA79D9}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+     Name "spinHint"
+     Slot FrameWidgetSlot "{5F96A6D5531F455D}" {
+      Anchor 0.7202 0.6490 0.7202 0.6490
+      OffsetLeft 0
+      OffsetTop 0
+      SizeX 60
+      OffsetRight -60
+      SizeY 100
+      OffsetBottom -100
+      Alignment 0.5 0.5
+      SizeToContent 1
+     }
+     components {
+      SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+       m_sActionName "MenuSelect"
+       m_sLabel ""
+       m_iHeightInPixel 100
+      }
+     }
+     "Z Order" 4
+    }
+    OverlayWidgetClass "{D06674E87714310C}" {
+     Name "statusArea"
+     Slot FrameWidgetSlot "{8CFAE875C26EB871}" {
+      Anchor 0.1017 0.8711 0.8968 0.9477
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     "Z Order" 2
+     {
+      TextWidgetClass "{9B686FEF63F37FAA}" {
+       Name "status"
+      Slot OverlayWidgetSlot "{0EC9CBFA4707F110}" {
+       HorizontalAlign 1
+       VerticalAlign 1
+      }
+       Color 0.9047 0.8796 0.807 1
+       Text "Ready"
+       "Font Size" 30
+       "Min Font Size" 30
+       "Horizontal Alignment" Center
+       FontProperties FontProperties "{5930D5647EB3695C}" {
+        Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+       }
+      }
+     }
+    }
+    OverlayWidgetClass "{346579C073288D49}" {
+     Name "resultTextArea"
+     Slot FrameWidgetSlot "{B2361299558F9667}" {
+      Anchor 0.0436 0.3397 0.9564 0.5009
+      OffsetLeft 0
+      OffsetTop 0
+      OffsetRight 0
+      OffsetBottom 0
+     }
+     "Z Order" 10
+     {
+      TextWidgetClass "{3CE5E6E4E9DCD6E7}" {
+       Name "resultText"
+      Slot OverlayWidgetSlot "{E440A26ECCE8A9A0}" {
+       HorizontalAlign 1
+       VerticalAlign 1
+      }
+       Color 1 0.6514 0.107 1
+       Text ""
+       "Font Size" 84
+       "Min Font Size" 84
+       "Horizontal Alignment" Center
+       FontProperties FontProperties "{ECCE4A299795A4F2}" {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+        OutlineSize 3
+        OutlineColor 0 0 0 0.9
+        ShadowSize 12
+        ShadowOffset 0 3
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

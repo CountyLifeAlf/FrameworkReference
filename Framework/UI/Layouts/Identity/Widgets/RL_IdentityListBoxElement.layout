@@ -1,0 +1,57 @@
+ButtonWidgetClass {
+ Name "ListBoxElement"
+ Slot AlignableSlot "{554ADB1D2D5974C0}" {
+  HorizontalAlign 3
+  VerticalAlign 3
+ }
+ components {
+  SCR_ListBoxElementComponent "{56CB58E7628E6533}" : "{2D2F81F501855B34}Configs/UI/ListBoxElement_ModularButtonComponent.conf" {
+   m_aEffects {
+    SCR_ButtonEffectColor "{56CB3D5CE25CF07B}" {
+     m_cToggledOff 0 0 0 1
+    }
+   }
+   m_eEventReturnValue 2147483584
+   m_bIgnoreStandardInputs 1
+  }
+ }
+ style blank
+ {
+  SizeLayoutWidgetClass "{653AD5EB5CC39CC7}" {
+   Name "SizeLayout"
+   Slot ButtonWidgetSlot "{5548E6E7E6AEDDC1}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   AllowHeightOverride 1
+   HeightOverride 36
+   {
+    OverlayWidgetClass "{653AD5EB5CC39CC5}" {
+     Name "Overlay"
+     Slot ButtonWidgetSlot "{5548E6E7F213FB11}" {
+      HorizontalAlign 0
+     }
+     Clipping False
+     {
+      TextWidgetClass "{653AD5EB5CCC65E8}" : "{E64DA8292CD7DBDD}UI/layouts/WidgetLibrary/TextWidgets/Text_InteractiveSmall.layout" {
+       Name "Text"
+       Slot OverlayWidgetSlot "{569519C7FDE79DBD}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 0 0 0 5
+       }
+       "Z Order" 1
+       Color 0 0 0 1
+       Text "License"
+       "Font Size" 24
+       "Min Font Size" 20
+       FontProperties FontProperties "{546AF489DFD25402}" {
+       }
+       "Line Spacing" 0
+      }
+     }
+    }
+   }
+  }
+ }
+}

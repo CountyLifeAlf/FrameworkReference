@@ -1,0 +1,181 @@
+OverlayWidgetClass {
+ Name "rootFrame"
+ Slot OverlayWidgetSlot "{5A62E39F1F2DEDD2}" {
+  HorizontalAlign 3
+  VerticalAlign 3
+ }
+ components {
+  RL_CallWidget "{6492CC110AA7CE72}" {
+  }
+ }
+ {
+  VerticalLayoutWidgetClass "{5EF2A2C493CE0923}" {
+   Name "MainLayout"
+   Slot OverlayWidgetSlot "{5A62E39A8AF166D9}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+    Padding 15 15 15 15
+   }
+   {
+    VerticalLayoutWidgetClass "{5EF2A2D8FAAC0121}" {
+     Name "BodyLayout"
+     Slot LayoutSlot "{5EF2A2D8FAAC01C7}" {
+      SizeMode Fill
+     }
+     {
+      HorizontalLayoutWidgetClass "{648F7D6419FBCEDB}" {
+       Name "titleLayout"
+       Slot LayoutSlot "{630B139F2B065AD8}" {
+        HorizontalAlign 1
+        Padding 0 0 0 20
+       }
+       {
+        TextWidgetClass "{648F7D6419FBCEC4}" {
+         Name "titleText"
+         Slot LayoutSlot "{630B13897563F465}" {
+          HorizontalAlign 1
+         }
+         "Z Order" 1
+         Text "Johnny Appleseed"
+         "Font Size" 40
+         "Min Font Size" 40
+         "Vertical Alignment" Center
+         FontProperties FontProperties "{630B139C98288C50}" {
+          Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+         }
+        }
+       }
+      }
+      HorizontalLayoutWidgetClass "{6490CB58619C8619}" {
+       Name "subtitleLayout"
+       Slot LayoutSlot "{630B139F2B065AD8}" {
+        HorizontalAlign 1
+        Padding 0 20 0 20
+       }
+       {
+        TextWidgetClass "{6490CB58619C861B}" {
+         Name "subtitleText"
+         Slot LayoutSlot "{630B13897563F465}" {
+          HorizontalAlign 1
+         }
+         "Z Order" 1
+         Text "Incoming Call"
+         "Font Size" 40
+         "Min Font Size" 40
+         "Vertical Alignment" Center
+         FontProperties FontProperties "{630B139C98288C50}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+       }
+      }
+      HorizontalLayoutWidgetClass "{648F7D6419FBCEC7}" {
+       Name "contentLayout"
+       Slot LayoutSlot "{630B139F39A3721F}" {
+        SizeMode Fill
+       }
+       {
+        OverlayWidgetClass "{648F7D6419FBCEC0}" : "{94CAAE4A601195D3}UI/layouts/ListBox/ListBox.layout" {
+         Name "contactsList"
+         Slot LayoutSlot "{63121121E36BD453}" {
+          SizeMode Fill
+         }
+         components {
+          SCR_ListBoxComponent "{566C9415BAA54E1B}" {
+           m_sElementLayout "{BE635F44351278D8}UI/Layouts/Respawn/Respawn_ListBoxElement_Text.layout"
+          }
+         }
+         {
+          ImageWidgetClass "{5DB6D18100D38307}" {
+           Prefab "{5DB6D18100D38307}"
+           Slot OverlayWidgetSlot "{5D4689B6AE06DFBA}" {
+            HorizontalAlign 3
+            VerticalAlign 2
+           }
+           "Is Visible" 0
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+    HorizontalLayoutWidgetClass "{61485E306A203D17}" {
+     Name "FooterLayout"
+     Slot LayoutSlot "{61485E306A203D31}" {
+     }
+     {
+      ButtonWidgetClass "{648F7D67B08EB265}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+       Name "EndCall"
+       Slot LayoutSlot "{630B7CD6273AC048}" {
+        HorizontalAlign 0
+        SizeMode Fill
+        FillWeight 0.5
+       }
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuFavourite"
+         m_sLabel "End Call"
+        }
+       }
+       {
+        HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+         Prefab "{5DB89B776AA9CEFF}"
+         {
+          HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+           Prefab "{5D8A71797D491473}"
+           Slot LayoutSlot "{5DB89B74C13DF965}" {
+            Padding 0 -10 -10 -10
+           }
+          }
+          RichTextWidgetClass "{5DB89B776317E2A7}" {
+           Prefab "{5DB89B776317E2A7}"
+           Slot LayoutSlot "{5DB89B776317E281}" {
+            HorizontalAlign 0
+            SizeMode Fill
+           }
+          }
+         }
+        }
+       }
+      }
+      ButtonWidgetClass "{6490CB58258C8645}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+       Name "AcceptCall"
+       Slot LayoutSlot "{630B7CD6273AC048}" {
+        HorizontalAlign 2
+        SizeMode Fill
+        FillWeight 0.5
+       }
+       components {
+        SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+         m_sActionName "MenuSelectHold"
+         m_sLabel "Accept Call"
+        }
+       }
+       {
+        HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+         Prefab "{5DB89B776AA9CEFF}"
+         {
+          HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+           Prefab "{5D8A71797D491473}"
+           Slot LayoutSlot "{5DB89B74C13DF965}" {
+            Padding 0 -10 -10 -10
+           }
+          }
+          RichTextWidgetClass "{5DB89B776317E2A7}" {
+           Prefab "{5DB89B776317E2A7}"
+           Slot LayoutSlot "{5DB89B776317E281}" {
+            HorizontalAlign 0
+            SizeMode Fill
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

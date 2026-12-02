@@ -1,0 +1,114 @@
+FrameWidgetClass {
+ Name "AppGridItem"
+ Slot GridWidgetSlot "{5A616DD65A44888A}" {
+  HorizontalAlign 1
+  VerticalAlign 1
+ }
+ Clipping True
+ {
+  SizeLayoutWidgetClass "{5A616DD7CAFE516B}" {
+   Name "AppSize"
+   Slot FrameWidgetSlot "{5A616DD956855E86}" {
+    PositionX 0
+    OffsetLeft 0
+    PositionY 0
+    OffsetTop 0
+    OffsetRight -100
+    SizeY 120
+    OffsetBottom -120
+   }
+   WidthOverride 240
+   HeightOverride 240
+   MinDesiredWidth 240
+   MinDesiredHeight 240
+   MaxDesiredWidth 240
+   MaxDesiredHeight 240
+   {
+    ButtonWidgetClass "{5A616DD68D17041F}" {
+     Name "AppButton"
+     Slot AlignableSlot "{5A616DD95014DA0B}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     Clipping False
+     Color 1 1 1 0
+     components {
+      SCR_ModularButtonComponent "{65BAD1B72AEA2F8D}" {
+       m_aEffects {
+        SCR_ButtonEffectPosition "{65BAD340694E3F8A}" {
+         m_eEvents 6144
+         m_sWidgetName "AppImage"
+         m_vDefault 0 0 0
+         m_vFocusGained 0 0 0
+         m_vFocusLost 5 5 0
+        }
+        SCR_ButtonEffectSize "{65BAD34033FA29F7}" {
+         m_eEvents 6144
+         m_sWidgetName "AppImage"
+         m_vDefault 0 0 0
+         m_vHovered 0 0 0
+         m_vFocusGained 100 100 0
+         m_vFocusLost 90 90 0
+        }
+        SCR_ButtonEffectOpacity "{65BAD66A40A54FD4}" {
+         m_eEvents 6144
+         m_sWidgetName "AppLabel"
+         m_fDefault 0
+         m_fHovered 0
+         m_fFocusGained 1
+         m_fFocusLost 0.5
+        }
+       }
+       m_bFocusOnMouseEnter 1
+      }
+     }
+     {
+      FrameWidgetClass "{5A616DD80F5D154A}" {
+       Name "AppOverlay"
+       Slot ButtonWidgetSlot "{5A616DD80F5D1576}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        ImageWidgetClass "{5A616DD83D1B7CEA}" {
+         Name "AppImage"
+         Slot FrameWidgetSlot "{65BAD340B47B820A}" {
+          PositionX 5
+          OffsetLeft 5
+          PositionY 5
+          OffsetTop 5
+          SizeX 90
+          OffsetRight -95
+          SizeY 90
+          OffsetBottom -95
+         }
+         Texture "{F5A85B3176986520}UI/Imagesets/PhoneIcons/phoneAppIcons.imageset"
+         Image "TEXT"
+         Size 89 89
+        }
+        TextWidgetClass "{5A62D6F8F141EE8B}" {
+         Name "AppLabel"
+         Slot FrameWidgetSlot "{65BAD66A8460A35B}" {
+          OffsetLeft 0
+          PositionY 100
+          OffsetTop 100
+          OffsetRight -100
+          OffsetBottom -130
+         }
+         Text ""
+         "Font Size" 16
+         "Min Font Size" 16
+         "Horizontal Alignment" Center
+         FontProperties FontProperties "{5A630A59700EDFD1}" {
+          Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+          OutlineSize 1
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

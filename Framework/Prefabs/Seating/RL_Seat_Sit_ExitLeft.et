@@ -1,0 +1,14 @@
+GenericEntity : "{62ABEF55616E5B74}Prefabs/Seating/RL_Seat_Sit.et" {
+ ID "4B42E71698F5739C"
+ components {
+  SCR_BaseCompartmentManagerComponent "{2CD4A765A7D52986}" {
+   DoorInfoList {
+    CompartmentDoorInfo "{66E34196A09431C0}" {
+     ExitPositionInfo PointInfo "{66E34196A09431C3}" {
+      Offset -1 0 0
+     }
+    }
+   }
+  }
+ }
+}

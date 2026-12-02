@@ -1,0 +1,132 @@
+EffectDef {
+ Version 2
+ Emitters {
+  EmitterDef jet_core {
+   ShapeType Sphere
+   ShapeSize 0.12 0.05 0.12
+   ConeAngle 360 0 7
+   MaxNum 70
+   BirthRate 55
+   BirthRateRND 6
+   LocalTransform 0
+   LodMin 0
+   LodMax 2
+   Material "{C37333E9B220BDA9}Particles/_Materials/Fire/Flame_Loop_02.emat"
+   SizeMultiplier 3.5
+   SizeRND 1.5
+   ScaleX 0.2
+   ScaleY 0.2
+   RotMultiplier 40
+   RotRND 10
+   RandomRotDir 1
+   BillboardingType Full
+   RandomAngle 1
+   FlipU Random
+   Velocity 6.5
+   VelocityRND 0.6
+   AirResistance 1
+   GravityMultiply -0.05
+   AnimFPS 40
+   LifetimeByAnim 0
+   Lifetime 0.55
+   LifetimeRND 0.08
+   Color {
+    0 1 0.671 0.332
+   }
+   Alpha {
+    0 0 0.08 1 0.55 0.85 1 0
+   }
+   Emissivity {
+    0 0.6 0.2 0.8 0.6 0.5 1 0
+   }
+   Size {
+    0 0.35 0.3 0.8 1 1.1
+   }
+   EmittingTime 8
+   Repeat 1
+   BRateMast {
+    0 1 0.17 1 0.19 0 1 0
+   }
+  }
+  EmitterDef jet_base {
+   ShapeType Box
+   ShapeSize 0.25 0 0.25
+   ConeAngle 360 0 30
+   MaxNum 30
+   BirthRate 24
+   BirthRateRND 4
+   LocalTransform 0
+   LodMin 0
+   LodMax 1
+   Material "{0A79C8BB1C2F111C}Particles/_Materials/Fire/Flame_anim_01.emat"
+   SizeMultiplier 3
+   SizeRND 1.5
+   ScaleX 0.2
+   ScaleY 0.2
+   CenterY -1
+   BillboardingType Full
+   FlipU Random
+   Velocity 1.5
+   VelocityRND 0.4
+   AirResistance 1
+   GravityMultiply -0.1
+   AnimFPS 60
+   LifetimeByAnim 0
+   Lifetime 0.4
+   LifetimeRND 0.08
+   Color {
+    0 1 1 1
+   }
+   Alpha {
+    0 0 0.2 1 0.6 1 1 0
+   }
+   Size {
+    0 1 1 1
+   }
+   EmittingTime 8
+   Repeat 1
+   BRateMast {
+    0 1 0.17 1 0.19 0 1 0
+   }
+  }
+  EmitterDef sparks {
+   ShapeType Sphere
+   ShapeSize 0.15 0.05 0.15
+   ConeAngle 360 0 18
+   MaxNum 50
+   BirthRate 40
+   BirthRateRND 8
+   LocalTransform 0
+   LodMin 0
+   LodMax 1
+   Material "{D9FC42124DBB8845}Particles/_Materials/Fire/Base_Sparks_06.emat"
+   SizeMultiplier 0.2
+   SizeRND 0.15
+   ScaleX 0.2
+   ScaleY 0.3
+   RotMultiplier 150
+   Velocity 6
+   VelocityRND 1.5
+   AirResistance 0.8
+   GravityMultiply 0.25
+   RandomFrame 1
+   Lifetime 0.8
+   LifetimeRND 0.3
+   Color {
+    0 1 1 1 0.4 0.963 0.67 0.247 1 0.986 0.415 0.415
+   }
+   Alpha {
+    0 0 0.1 1 0.7 1 1 0
+   }
+   Size {
+    0 0.5 0.4 1 1 0.8
+   }
+   EmittingTime 8
+   Repeat 1
+   BRateMast {
+    0 1 0.17 1 0.19 0 1 0
+   }
+  }
+ }
+ MinFPS 30
+}

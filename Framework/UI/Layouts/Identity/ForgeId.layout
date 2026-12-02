@@ -1,0 +1,719 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  SizeLayoutWidgetClass "{E86E95F4BBBFE923}" {
+   Name "cardSizer"
+   Slot FrameWidgetSlot "{A01F5AE1F6F899CE}" {
+    Anchor 0.5 0.5 0.5 0.5
+    OffsetLeft 0
+    OffsetTop 0
+    SizeX 100
+    OffsetRight -100
+    SizeY 30
+    OffsetBottom -30
+    Alignment 0.5 0.5
+    SizeToContent 1
+   }
+   "Z Order" 2
+   AllowWidthOverride 1
+   WidthOverride 680
+   {
+    OverlayWidgetClass "{60D1E77EF25413C9}" {
+     Name "cardRoot"
+     Slot AlignableSlot "{FF1163CD23EB13FB}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      ImageWidgetClass "{C94F7469225DA99F}" {
+       Name "cardBg"
+       Slot OverlayWidgetSlot "{3875C5C23C541B7D}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.0091 0.0116 0.0168 1
+       Image ""
+       Size 1 1
+      }
+      VerticalLayoutWidgetClass "{0565F202FE18B395}" {
+       Name "cardContent"
+       Slot OverlayWidgetSlot "{567ED43E54CA94EB}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 28 24 28 26
+       }
+       {
+        TextWidgetClass "{9165EA114661E38D}" {
+         Name "headerTitle"
+         Slot LayoutSlot "{99412E4A988C00AF}" {
+          Padding 0 0 0 10
+         }
+         Color 0.8879 0.9047 0.9387 1
+         Text "FORGE ID"
+         "Font Size" 30
+         "Min Font Size" 30
+         FontProperties FontProperties "{D2570BF3266A580C}" {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+        SizeLayoutWidgetClass "{47ABEBE674BD7EB4}" {
+         Name "headerDividerSizer"
+         Slot LayoutSlot "{0210D058D3BF8B51}" {
+          HorizontalAlign 3
+          Padding 0 0 0 14
+         }
+         AllowHeightOverride 1
+         HeightOverride 3
+         {
+          ImageWidgetClass "{A6FDA2024A0B2FB2}" {
+           Name "headerDivider"
+           Slot AlignableSlot "{B3D89E88BE881EE7}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 0.0423 0.0545 0.0802 1
+           Image ""
+           Size 1 1
+          }
+         }
+        }
+        TextWidgetClass "{27E200251BC6A8CF}" {
+         Name "hintText"
+         Slot LayoutSlot "{7A057F51898DC465}" {
+          Padding 0 0 0 14
+         }
+         Color 0.4233 0.4735 0.5520 1
+         Text "Uses one Blank ID Card. Leave the DL number blank for a random one."
+         "Font Size" 14
+         "Min Font Size" 14
+         FontProperties FontProperties "{8891357FCA479C70}" {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+         }
+        }
+        TextWidgetClass "{0301D33219D6802D}" {
+         Name "firstNameLabel"
+         Slot LayoutSlot "{F86F06B3938F14F6}" {
+          Padding 0 0 0 6
+         }
+         Color 0.5776 0.6240 0.7011 1
+         Text "FIRST NAME"
+         "Font Size" 11
+         "Min Font Size" 11
+         FontProperties FontProperties "{9DA5C73C567D73E0}" {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+         }
+        }
+        OverlayWidgetClass "{B74DEE87A033783B}" {
+         Name "FirstNameEditBoxWell"
+         Slot LayoutSlot "{56776894FCBE9307}" {
+          HorizontalAlign 3
+          Padding 0 0 0 10
+         }
+         {
+          ImageWidgetClass "{93862DAD3D13B6F6}" {
+           Name "FirstNameEditBoxWellFill"
+           Slot OverlayWidgetSlot "{6A7540BD8B7943C5}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 0.0203 0.0262 0.0382 1
+           Image ""
+           Size 1 1
+          }
+          ButtonWidgetClass "{D56949F0B3C0570A}" : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+           Name "FirstNameEditBox"
+           Slot OverlayWidgetSlot "{B6AFFF70E73E751F}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+            Padding 8 0 8 0
+           }
+           Color 0.0078 0.0118 0.0157 0
+           components {
+            SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+             m_bUseLabel 0
+             m_sLabel ""
+             m_fSizeWithoutLabel 100
+             m_BackgroundDefault 0 0 0 0
+             m_BackgroundInteracting 0.109 0.109 0.109 0.4
+            }
+           }
+           {
+            VerticalLayoutWidgetClass "{5AA4D27F39EB2514}" {
+             Prefab "{5AA4D27F39EB2514}"
+             {
+              SizeLayoutWidgetClass "{5538C205B27B0F5D}" {
+               Prefab "{5538C205B27B0F5D}"
+               {
+                OverlayWidgetClass "{55367D8E531FD623}" {
+                 Prefab "{55367D8E531FD623}"
+                 {
+                  HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+                   Prefab "{55367D8E4592BC6E}"
+                   Slot OverlayWidgetSlot "{55367D8E4592B383}" {
+                    Padding 0 8 0 8
+                   }
+                   {
+                    OverlayWidgetClass "{5538C2059A570E94}" {
+                     Prefab "{5538C2059A570E94}"
+                     {
+                      HorizontalLayoutWidgetClass "{58D095EE846E2B93}" {
+                       Prefab "{58D095EE846E2B93}"
+                       {
+                        EditBoxWidgetClass "{5538C2058B18F877}" {
+                         Prefab "{5538C2058B18F877}"
+                         components {
+                          EditBoxFilterComponent "{5538D70DF38310BC}" {
+                           m_iCharacterLimit 32
+                          }
+                         }
+                         text ""
+                         "Font Size" 24
+                         "Placeholder text" "First name"
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        TextWidgetClass "{E34905F8BFACE92E}" {
+         Name "lastNameLabel"
+         Slot LayoutSlot "{AEBE5A2014996EC1}" {
+          Padding 0 0 0 6
+         }
+         Color 0.5776 0.6240 0.7011 1
+         Text "LAST NAME"
+         "Font Size" 11
+         "Min Font Size" 11
+         FontProperties FontProperties "{5DF8FACAC66DA6EA}" {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+         }
+        }
+        OverlayWidgetClass "{9579830C2BD651A5}" {
+         Name "LastNameEditBoxWell"
+         Slot LayoutSlot "{387CF99C1C2FA756}" {
+          HorizontalAlign 3
+          Padding 0 0 0 10
+         }
+         {
+          ImageWidgetClass "{B355482849BF9B7F}" {
+           Name "LastNameEditBoxWellFill"
+           Slot OverlayWidgetSlot "{E1D04989C9828602}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 0.0203 0.0262 0.0382 1
+           Image ""
+           Size 1 1
+          }
+          ButtonWidgetClass "{73D8EE37BFAAB395}" : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+           Name "LastNameEditBox"
+           Slot OverlayWidgetSlot "{20A18177443440B8}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+            Padding 8 0 8 0
+           }
+           Color 0.0078 0.0118 0.0157 0
+           components {
+            SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+             m_bUseLabel 0
+             m_sLabel ""
+             m_fSizeWithoutLabel 100
+             m_BackgroundDefault 0 0 0 0
+             m_BackgroundInteracting 0.109 0.109 0.109 0.4
+            }
+           }
+           {
+            VerticalLayoutWidgetClass "{5AA4D27F39EB2514}" {
+             Prefab "{5AA4D27F39EB2514}"
+             {
+              SizeLayoutWidgetClass "{5538C205B27B0F5D}" {
+               Prefab "{5538C205B27B0F5D}"
+               {
+                OverlayWidgetClass "{55367D8E531FD623}" {
+                 Prefab "{55367D8E531FD623}"
+                 {
+                  HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+                   Prefab "{55367D8E4592BC6E}"
+                   Slot OverlayWidgetSlot "{55367D8E4592B383}" {
+                    Padding 0 8 0 8
+                   }
+                   {
+                    OverlayWidgetClass "{5538C2059A570E94}" {
+                     Prefab "{5538C2059A570E94}"
+                     {
+                      HorizontalLayoutWidgetClass "{58D095EE846E2B93}" {
+                       Prefab "{58D095EE846E2B93}"
+                       {
+                        EditBoxWidgetClass "{5538C2058B18F877}" {
+                         Prefab "{5538C2058B18F877}"
+                         components {
+                          EditBoxFilterComponent "{5538D70DF38310BC}" {
+                           m_iCharacterLimit 32
+                          }
+                         }
+                         text ""
+                         "Font Size" 24
+                         "Placeholder text" "Last name"
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        TextWidgetClass "{3933E2DC57371D87}" {
+         Name "cardNumberLabel"
+         Slot LayoutSlot "{EC1C95B2A1DC873E}" {
+          Padding 0 0 0 6
+         }
+         Color 0.5776 0.6240 0.7011 1
+         Text "DL NUMBER (DIGITS, OPTIONAL)"
+         "Font Size" 11
+         "Min Font Size" 11
+         FontProperties FontProperties "{E436F83EC27B39F8}" {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+         }
+        }
+        OverlayWidgetClass "{BB981D3A763F8CB8}" {
+         Name "CardNumberEditBoxWell"
+         Slot LayoutSlot "{E1027EAE3F6EFC99}" {
+          HorizontalAlign 3
+          Padding 0 0 0 10
+         }
+         {
+          ImageWidgetClass "{D91262F5415E7D4F}" {
+           Name "CardNumberEditBoxWellFill"
+           Slot OverlayWidgetSlot "{BD08E1271E174689}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 0.0203 0.0262 0.0382 1
+           Image ""
+           Size 1 1
+          }
+          ButtonWidgetClass "{45474F736488DA04}" : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+           Name "CardNumberEditBox"
+           Slot OverlayWidgetSlot "{E2751BE8838F4B33}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+            Padding 8 0 8 0
+           }
+           Color 0.0078 0.0118 0.0157 0
+           components {
+            SCR_EditBoxComponent "{547290FFBD5B33E9}" {
+             m_bUseLabel 0
+             m_sLabel ""
+             m_fSizeWithoutLabel 100
+             m_BackgroundDefault 0 0 0 0
+             m_BackgroundInteracting 0.109 0.109 0.109 0.4
+            }
+           }
+           {
+            VerticalLayoutWidgetClass "{5AA4D27F39EB2514}" {
+             Prefab "{5AA4D27F39EB2514}"
+             {
+              SizeLayoutWidgetClass "{5538C205B27B0F5D}" {
+               Prefab "{5538C205B27B0F5D}"
+               {
+                OverlayWidgetClass "{55367D8E531FD623}" {
+                 Prefab "{55367D8E531FD623}"
+                 {
+                  HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+                   Prefab "{55367D8E4592BC6E}"
+                   Slot OverlayWidgetSlot "{55367D8E4592B383}" {
+                    Padding 0 8 0 8
+                   }
+                   {
+                    OverlayWidgetClass "{5538C2059A570E94}" {
+                     Prefab "{5538C2059A570E94}"
+                     {
+                      HorizontalLayoutWidgetClass "{58D095EE846E2B93}" {
+                       Prefab "{58D095EE846E2B93}"
+                       {
+                        EditBoxWidgetClass "{5538C2058B18F877}" {
+                         Prefab "{5538C2058B18F877}"
+                         components {
+                          EditBoxFilterComponent "{5538D70DF38310BC}" {
+                           m_iCharacterLimit 9
+                          }
+                         }
+                         text ""
+                         "Font Size" 24
+                         "Placeholder text" "4/20/1995"
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        TextWidgetClass "{F49A2BA5ADE04702}" {
+         Name "licensesLabel"
+         Slot LayoutSlot "{0C2F0532B201691D}" {
+          Padding 0 0 0 6
+         }
+         Color 0.5776 0.6240 0.7011 1
+         Text "LICENSES PRINTED ON THE CARD"
+         "Font Size" 11
+         "Min Font Size" 11
+         FontProperties FontProperties "{25B3926D95F89BE3}" {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+         }
+        }
+        HorizontalLayoutWidgetClass "{546BF385C3BE8079}" {
+         Name "licenseGrid"
+         Slot LayoutSlot "{C18FE332240646A1}" {
+          HorizontalAlign 3
+          Padding 0 0 0 6
+         }
+         {
+          VerticalLayoutWidgetClass "{2E02AE3E9B38782C}" {
+           Name "licenseColumnLeft"
+           Slot LayoutSlot "{4FA12A7E752D0DD3}" {
+            SizeMode Fill
+            FillWeight 0.5
+            Padding 0 0 6 0
+           }
+           {
+            ButtonWidgetClass "{D9973269B81F4C29}" : "{5D5055E10FD00549}UI/layouts/WidgetLibrary/ToolBoxes/WLib_Checkbox.layout" {
+             Name "License_1"
+             Slot LayoutSlot "{6166846EAF8EEF5A}" {
+              HorizontalAlign 3
+              Padding 2 2 2 2
+             }
+             components {
+              SCR_CheckboxComponent "{546A9B7B0A8AD927}" {
+               m_sLabel "Driving (D)"
+               m_aElementNames {
+                "No" "Yes"
+               }
+              }
+             }
+            }
+            ButtonWidgetClass "{14807EBB679ED6B7}" : "{5D5055E10FD00549}UI/layouts/WidgetLibrary/ToolBoxes/WLib_Checkbox.layout" {
+             Name "License_3"
+             Slot LayoutSlot "{143C53AB51534C79}" {
+              HorizontalAlign 3
+              Padding 2 2 2 2
+             }
+             components {
+              SCR_CheckboxComponent "{546A9B7B0A8AD927}" {
+               m_sLabel "Iron Proc. (IP)"
+               m_aElementNames {
+                "No" "Yes"
+               }
+              }
+             }
+            }
+            ButtonWidgetClass "{52D82EDFE09D0CFF}" : "{5D5055E10FD00549}UI/layouts/WidgetLibrary/ToolBoxes/WLib_Checkbox.layout" {
+             Name "License_5"
+             Slot LayoutSlot "{49D4A5512BCCFCC6}" {
+              HorizontalAlign 3
+              Padding 2 2 2 2
+             }
+             components {
+              SCR_CheckboxComponent "{546A9B7B0A8AD927}" {
+               m_sLabel "Diamond Proc. (DP)"
+               m_aElementNames {
+                "No" "Yes"
+               }
+              }
+             }
+            }
+            ButtonWidgetClass "{0AF1E2299BAA1753}" : "{5D5055E10FD00549}UI/layouts/WidgetLibrary/ToolBoxes/WLib_Checkbox.layout" {
+             Name "License_8"
+             Slot LayoutSlot "{B4B2925FA8F15CC6}" {
+              HorizontalAlign 3
+              Padding 2 2 2 2
+             }
+             components {
+              SCR_CheckboxComponent "{546A9B7B0A8AD927}" {
+               m_sLabel "Fishing (F)"
+               m_aElementNames {
+                "No" "Yes"
+               }
+              }
+             }
+            }
+            ButtonWidgetClass "{707FDD4BF2BC9CF5}" : "{5D5055E10FD00549}UI/layouts/WidgetLibrary/ToolBoxes/WLib_Checkbox.layout" {
+             Name "License_10"
+             Slot LayoutSlot "{61E529C5899CA4D6}" {
+              HorizontalAlign 3
+              Padding 2 2 2 2
+             }
+             components {
+              SCR_CheckboxComponent "{546A9B7B0A8AD927}" {
+               m_sLabel "Truck (CDL)"
+               m_aElementNames {
+                "No" "Yes"
+               }
+              }
+             }
+            }
+            ButtonWidgetClass "{9A5E405B6509B521}" : "{5D5055E10FD00549}UI/layouts/WidgetLibrary/ToolBoxes/WLib_Checkbox.layout" {
+             Name "License_12"
+             Slot LayoutSlot "{E1C03CEBBC3EAF7C}" {
+              HorizontalAlign 3
+              Padding 2 2 2 2
+             }
+             components {
+              SCR_CheckboxComponent "{546A9B7B0A8AD927}" {
+               m_sLabel "Hunting (H)"
+               m_aElementNames {
+                "No" "Yes"
+               }
+              }
+             }
+            }
+            ButtonWidgetClass "{2D5EFEBA435A52A3}" : "{5D5055E10FD00549}UI/layouts/WidgetLibrary/ToolBoxes/WLib_Checkbox.layout" {
+             Name "License_14"
+             Slot LayoutSlot "{2733AB1DFDE0C6EF}" {
+              HorizontalAlign 3
+              Padding 2 2 2 2
+             }
+             components {
+              SCR_CheckboxComponent "{546A9B7B0A8AD927}" {
+               m_sLabel "HazMat (HME)"
+               m_aElementNames {
+                "No" "Yes"
+               }
+              }
+             }
+            }
+            ButtonWidgetClass "{138299B1C0E0B88B}" : "{5D5055E10FD00549}UI/layouts/WidgetLibrary/ToolBoxes/WLib_Checkbox.layout" {
+             Name "License_16"
+             Slot LayoutSlot "{6C8D9CA4CCD67C3D}" {
+              HorizontalAlign 3
+              Padding 2 2 2 2
+             }
+             components {
+              SCR_CheckboxComponent "{546A9B7B0A8AD927}" {
+               m_sLabel "Boating (B)"
+               m_aElementNames {
+                "No" "Yes"
+               }
+              }
+             }
+            }
+           }
+          }
+          VerticalLayoutWidgetClass "{811C43647632902D}" {
+           Name "licenseColumnRight"
+           Slot LayoutSlot "{8618060CB5311450}" {
+            SizeMode Fill
+            FillWeight 0.5
+            Padding 0 0 6 0
+           }
+           {
+            ButtonWidgetClass "{0B07CF13920C8BD3}" : "{5D5055E10FD00549}UI/layouts/WidgetLibrary/ToolBoxes/WLib_Checkbox.layout" {
+             Name "License_2"
+             Slot LayoutSlot "{88AFE60C6444DB3C}" {
+              HorizontalAlign 3
+              Padding 2 2 2 2
+             }
+             components {
+              SCR_CheckboxComponent "{546A9B7B0A8AD927}" {
+               m_sLabel "Guns (G)"
+               m_aElementNames {
+                "No" "Yes"
+               }
+              }
+             }
+            }
+            ButtonWidgetClass "{EE8CC619DFE936A7}" : "{5D5055E10FD00549}UI/layouts/WidgetLibrary/ToolBoxes/WLib_Checkbox.layout" {
+             Name "License_4"
+             Slot LayoutSlot "{9964C694177B7AD9}" {
+              HorizontalAlign 3
+              Padding 2 2 2 2
+             }
+             components {
+              SCR_CheckboxComponent "{546A9B7B0A8AD927}" {
+               m_sLabel "Copper Proc. (CP)"
+               m_aElementNames {
+                "No" "Yes"
+               }
+              }
+             }
+            }
+            ButtonWidgetClass "{1778350412439BDE}" : "{5D5055E10FD00549}UI/layouts/WidgetLibrary/ToolBoxes/WLib_Checkbox.layout" {
+             Name "License_6"
+             Slot LayoutSlot "{CFA30B034CD38E66}" {
+              HorizontalAlign 3
+              Padding 2 2 2 2
+             }
+             components {
+              SCR_CheckboxComponent "{546A9B7B0A8AD927}" {
+               m_sLabel "Sand Proc. (SP)"
+               m_aElementNames {
+                "No" "Yes"
+               }
+              }
+             }
+            }
+            ButtonWidgetClass "{B90D28B6EB6D1028}" : "{5D5055E10FD00549}UI/layouts/WidgetLibrary/ToolBoxes/WLib_Checkbox.layout" {
+             Name "License_9"
+             Slot LayoutSlot "{2649157182DC0925}" {
+              HorizontalAlign 3
+              Padding 2 2 2 2
+             }
+             components {
+              SCR_CheckboxComponent "{546A9B7B0A8AD927}" {
+               m_sLabel "Cotton (C)"
+               m_aElementNames {
+                "No" "Yes"
+               }
+              }
+             }
+            }
+            ButtonWidgetClass "{FB1447488D4024EB}" : "{5D5055E10FD00549}UI/layouts/WidgetLibrary/ToolBoxes/WLib_Checkbox.layout" {
+             Name "License_11"
+             Slot LayoutSlot "{234B887CAFC9A54D}" {
+              HorizontalAlign 3
+              Padding 2 2 2 2
+             }
+             components {
+              SCR_CheckboxComponent "{546A9B7B0A8AD927}" {
+               m_sLabel "Security (S)"
+               m_aElementNames {
+                "No" "Yes"
+               }
+              }
+             }
+            }
+            ButtonWidgetClass "{BC5BDE40BCA7CCC8}" : "{5D5055E10FD00549}UI/layouts/WidgetLibrary/ToolBoxes/WLib_Checkbox.layout" {
+             Name "License_13"
+             Slot LayoutSlot "{E65DFF5BD7526B4A}" {
+              HorizontalAlign 3
+              Padding 2 2 2 2
+             }
+             components {
+              SCR_CheckboxComponent "{546A9B7B0A8AD927}" {
+               m_sLabel "Weapons Mfg (WM)"
+               m_aElementNames {
+                "No" "Yes"
+               }
+              }
+             }
+            }
+            ButtonWidgetClass "{AD913542A9359C6E}" : "{5D5055E10FD00549}UI/layouts/WidgetLibrary/ToolBoxes/WLib_Checkbox.layout" {
+             Name "License_15"
+             Slot LayoutSlot "{194D3763E94B840D}" {
+              HorizontalAlign 3
+              Padding 2 2 2 2
+             }
+             components {
+              SCR_CheckboxComponent "{546A9B7B0A8AD927}" {
+               m_sLabel "Pilot (P)"
+               m_aElementNames {
+                "No" "Yes"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        TextWidgetClass "{0CDDEDB44607F177}" {
+         Name "errorText"
+         Slot LayoutSlot "{700BB958654D7EC0}" {
+          Padding 0 0 0 4
+         }
+         Color 0.9047 0.6308 0.159 1
+         Text ""
+         "Font Size" 14
+         "Min Font Size" 14
+         FontProperties FontProperties "{639FA449080E5C6E}" {
+          Font "{1781D85974F62CDD}Assets/FOnts/librefranklin.fnt"
+         }
+        }
+        HorizontalLayoutWidgetClass "{C51AD2E36EEF636B}" {
+         Name "actionBar"
+         Slot LayoutSlot "{896AD74934A2D489}" {
+          HorizontalAlign 3
+          Padding 0 14 0 0
+         }
+         {
+          OverlayWidgetClass "{5C57FE3EA0918608}" : "{C001D00DCAFE2000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Secondary.layout" {
+           Name "CancelButtonRoot"
+           Slot LayoutSlot "{858C861EF52B50DC}" {
+            SizeMode Fill
+            FillWeight 0.4
+            Padding 0 0 4 0
+           }
+           {
+            ButtonWidgetClass "{C001D00DCAFE0020}" {
+             Prefab "{C001D00DCAFE0020}"
+             Name "CancelButton"
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuBack"
+               m_sLabel "Cancel"
+               m_iHeightInPixel 44
+              }
+             }
+            }
+           }
+          }
+          OverlayWidgetClass "{74792411C04B31C9}" : "{C001D00DCAFE1000}UI/Layouts/WidgetLibrary/Buttons/RL_CoolButton_Primary.layout" {
+           Name "ConfirmButtonRoot"
+           Slot LayoutSlot "{C0C20663EC52C295}" {
+            SizeMode Fill
+            FillWeight 0.6
+            Padding 4 0 0 0
+           }
+           {
+            ButtonWidgetClass "{C001D00DCAFE0020}" {
+             Prefab "{C001D00DCAFE0020}"
+             Name "ConfirmButton"
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuSelectHold"
+               m_sLabel "Forge (30 s)"
+               m_iHeightInPixel 44
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,57 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ "Is Visible" 0
+ {
+  ImageWidgetClass "{68695488EFF4A800}" {
+   Name "FlashWhiteOverlay"
+   Slot FrameWidgetSlot "{68695488EFF4A801}" {
+    Anchor 0 0 1 1
+    PositionX 0
+    OffsetLeft 0
+    PositionY 0
+    OffsetTop 0
+    SizeX 0
+    OffsetRight 0
+    SizeY 0
+    OffsetBottom 0
+   }
+   "Z Order" 150
+   "Is Visible" 0
+   Color 1 1 1 1
+  }
+  BlurWidgetClass "{68695488EFF4A7F8}" {
+   Name "FlashBlur"
+   Slot FrameWidgetSlot "{68695488EFF4A7D0}" {
+    Anchor 0 0 1 1
+    PositionX 0
+    OffsetLeft 0
+    PositionY 0
+    OffsetTop 0
+    SizeX 0
+    OffsetRight 0
+    SizeY 0
+    OffsetBottom 0
+   }
+   "Z Order" 100
+   "Is Visible" 0
+   Intensity 1
+  }
+  ImageWidgetClass "{69CF12075F462DD7}" {
+   Name "FlashBlackOverlay"
+   Slot FrameWidgetSlot "{68695488EFF4A801}" {
+    Anchor 0 0 1 1
+    PositionX 0
+    OffsetLeft 0
+    PositionY 0
+    OffsetTop 0
+    SizeX 0
+    OffsetRight 0
+    SizeY 0
+    OffsetBottom 0
+   }
+   "Z Order" 150
+   "Is Visible" 0
+   Color 0 0 0 1
+  }
+ }
+}

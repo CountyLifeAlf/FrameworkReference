@@ -1,0 +1,165 @@
+ButtonWidgetClass {
+ Name "tileRoot"
+ Slot LayoutSlot {
+  HorizontalAlign 3
+  VerticalAlign 3
+  SizeMode Fill
+  Padding 3 3 3 3
+ }
+ components {
+  RL_MarketplaceTileComponent {
+  }
+ }
+ style blank
+ {
+  OverlayWidgetClass {
+   Name "tileOverlay"
+   Slot ButtonWidgetSlot {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   {
+    VerticalLayoutWidgetClass {
+     Name "fill"
+     Slot OverlayWidgetSlot {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      ImageWidgetClass {
+       Name "fillTop"
+       Slot LayoutSlot {
+        HorizontalAlign 3
+       }
+       Image ""
+       Size 1 12
+      }
+      ImageWidgetClass {
+       Name "fillMid"
+       Slot LayoutSlot {
+        HorizontalAlign 3
+        SizeMode Fill
+       }
+       Image ""
+       Size 1 1
+      }
+      ImageWidgetClass {
+       Name "fillBot"
+       Slot LayoutSlot {
+        HorizontalAlign 3
+       }
+       Image ""
+       Size 1 12
+      }
+     }
+    }
+    VerticalLayoutWidgetClass {
+     Name "line"
+     Slot OverlayWidgetSlot {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      ImageWidgetClass {
+       Name "lineTop"
+       Slot LayoutSlot {
+        HorizontalAlign 3
+       }
+       Image ""
+       Size 1 12
+      }
+      ImageWidgetClass {
+       Name "lineMid"
+       Slot LayoutSlot {
+        HorizontalAlign 3
+        SizeMode Fill
+       }
+       Image ""
+       Size 1 1
+      }
+      ImageWidgetClass {
+       Name "lineBot"
+       Slot LayoutSlot {
+        HorizontalAlign 3
+       }
+       Image ""
+       Size 1 12
+      }
+     }
+    }
+    HorizontalLayoutWidgetClass {
+     Name "content"
+     Slot OverlayWidgetSlot {
+      HorizontalAlign 3
+      VerticalAlign 3
+      Padding 10 10 10 10
+     }
+     {
+      OverlayWidgetClass {
+       Name "iconBox"
+       Slot LayoutSlot {
+        VerticalAlign 1
+        Padding 0 0 9 0
+       }
+       {
+        ImageWidgetClass {
+         Name "iconBg"
+         Slot OverlayWidgetSlot {
+          HorizontalAlign 1
+          VerticalAlign 1
+         }
+         Image ""
+         Size 34 34
+        }
+        ImageWidgetClass {
+         Name "iconGlyph"
+         Slot OverlayWidgetSlot {
+          HorizontalAlign 1
+          VerticalAlign 1
+         }
+         Image ""
+         Size 34 34
+        }
+       }
+      }
+      VerticalLayoutWidgetClass {
+       Name "textColumn"
+       Slot LayoutSlot {
+        VerticalAlign 1
+        SizeMode Fill
+       }
+       {
+        TextWidgetClass {
+         Name "nameText"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+         }
+         Color 1 1 1 1
+         Text "Category"
+         "Font Size" 17
+         "Min Font Size" 12
+         FontProperties FontProperties {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+        TextWidgetClass {
+         Name "countText"
+         Slot LayoutSlot {
+          HorizontalAlign 3
+          Padding 0 1 0 0
+         }
+         Text "Nothing yet"
+         "Font Size" 13
+         "Min Font Size" 11
+         FontProperties FontProperties {
+          Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

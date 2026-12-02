@@ -1,0 +1,253 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ {
+  SizeLayoutWidgetClass "{67A1B2C3D4E5F601}" {
+   Name "SizeLayout0"
+   Slot FrameWidgetSlot "{67A1B2C3D4E5F602}" {
+    Anchor 0.5 0.5 0.5 0.5
+    OffsetLeft 0
+    OffsetTop 0
+    SizeX 100
+    OffsetRight -100
+    SizeY 30
+    OffsetBottom -30
+    Alignment 0.5 0.5
+    SizeToContent 1
+   }
+   "Z Order" 2
+   AllowWidthOverride 1
+   WidthOverride 600
+   AllowHeightOverride 1
+   HeightOverride 400
+   {
+    VerticalLayoutWidgetClass "{67A1B2C3D4E5F603}" {
+     Name "VerticalLayout0"
+     Slot AlignableSlot "{67A1B2C3D4E5F604}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      OverlayWidgetClass "{67A1B2C3D4E5F605}" {
+       Name "Overlay0"
+       Slot LayoutSlot "{67A1B2C3D4E5F606}" {
+        SizeMode Fill
+       }
+       {
+        ImageWidgetClass "{67A1B2C3D4E5F607}" {
+         Name "Background"
+         Slot OverlayWidgetSlot "{67A1B2C3D4E5F608}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 0.007 0.012 0.014 0.95
+        }
+        VerticalLayoutWidgetClass "{67A1B2C3D4E5F609}" {
+         Name "ContentLayout"
+         Slot OverlayWidgetSlot "{67A1B2C3D4E5F60A}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+          Padding 30 30 30 30
+         }
+         {
+          TextWidgetClass "{67A1B2C3D4E5F60B}" {
+           Name "Title"
+           Slot LayoutSlot "{67A1B2C3D4E5F60C}" {
+            HorizontalAlign 1
+            Padding 0 0 0 15
+           }
+           Text "CALIBRATE DRILL PRESSURE"
+           "Font Size" 28
+           "Min Font Size" 28
+           "Horizontal Alignment" Center
+           FontProperties FontProperties "{67A1B2C3D4E5F60D}" {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+          SizeLayoutWidgetClass "{67A1B2C3D4E5F60E}" {
+           Name "TimerSize"
+           Slot LayoutSlot "{67A1B2C3D4E5F60F}" {
+            HorizontalAlign 1
+            Padding 0 0 0 20
+           }
+           AllowWidthOverride 1
+           WidthOverride 500
+           AllowHeightOverride 1
+           HeightOverride 20
+           {
+            OverlayWidgetClass "{67A1B2C3D4E5F610}" {
+             Name "TimerOverlay"
+             Slot AlignableSlot "{67A1B2C3D4E5F611}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              ImageWidgetClass "{67A1B2C3D4E5F612}" {
+               Name "TimerBackground"
+               Slot OverlayWidgetSlot "{67A1B2C3D4E5F613}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 0.1 0.1 0.1 1
+              }
+              ImageWidgetClass "{67A1B2C3D4E5F614}" {
+               Name "TimerBar"
+               Slot OverlayWidgetSlot "{67A1B2C3D4E5F615}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 0.8 0.4 0 1
+               Mask "{E51397FF913CA498}UI/Textures/Common/GradientTexture_Dither_Linear_LeftToRight_1024x64.edds"
+               "Transition width" 0.05
+               Progress 0
+              }
+             }
+            }
+           }
+          }
+          SizeLayoutWidgetClass "{67A1B2C3D4E5F616}" {
+           Name "BarContainerSize"
+           Slot LayoutSlot "{67A1B2C3D4E5F617}" {
+            HorizontalAlign 1
+            Padding 0 10 0 10
+           }
+           AllowWidthOverride 1
+           WidthOverride 500
+           AllowHeightOverride 1
+           HeightOverride 50
+           {
+            OverlayWidgetClass "{67A1B2C3D4E5F618}" {
+             Name "BarOverlay"
+             Slot AlignableSlot "{67A1B2C3D4E5F619}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             {
+              ImageWidgetClass "{67A1B2C3D4E5F61A}" {
+               Name "BarBackground"
+               Slot OverlayWidgetSlot "{67A1B2C3D4E5F61B}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 0.15 0.15 0.15 1
+              }
+              ImageWidgetClass "{67A1B2C3D4E5F61C}" {
+               Name "SweetSpot"
+               Slot OverlayWidgetSlot "{67A1B2C3D4E5F61D}" {
+                HorizontalAlign 1
+                VerticalAlign 3
+               }
+               Color 0 0.6 0.2 0.8
+               Size 100 50
+              }
+              ImageWidgetClass "{67A1B2C3D4E5F61E}" {
+               Name "Indicator"
+               Slot OverlayWidgetSlot "{67A1B2C3D4E5F61F}" {
+                HorizontalAlign 0
+                VerticalAlign 3
+               }
+               Color 1 1 1 1
+               Size 6 50
+              }
+             }
+            }
+           }
+          }
+          TextWidgetClass "{67A1B2C3D4E5F620}" {
+           Name "RoundsText"
+           Slot LayoutSlot "{67A1B2C3D4E5F621}" {
+            HorizontalAlign 1
+            Padding 0 15 0 10
+           }
+           Text "Rounds: 0/3"
+           "Font Size" 22
+           "Min Font Size" 22
+           "Horizontal Alignment" Center
+           FontProperties FontProperties "{67A1B2C3D4E5F622}" {
+            Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+           }
+          }
+          TextWidgetClass "{67A1B2C3D4E5F623}" {
+           Name "FeedbackText"
+           Slot LayoutSlot "{67A1B2C3D4E5F624}" {
+            HorizontalAlign 1
+            Padding 0 5 0 15
+           }
+           Color 1 1 1 1
+           Text ""
+           "Font Size" 26
+           "Min Font Size" 26
+           "Horizontal Alignment" Center
+           FontProperties FontProperties "{67A1B2C3D4E5F625}" {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+          HorizontalLayoutWidgetClass "{67A1B2C3D4E5F626}" {
+           Name "ButtonsLayout"
+           Slot LayoutSlot "{67A1B2C3D4E5F627}" {
+            HorizontalAlign 1
+            Padding 0 10 0 0
+           }
+           {
+            ButtonWidgetClass "{67A1B2C3D4E5F628}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+             Name "ActionButton"
+             Slot LayoutSlot "{67A1B2C3D4E5F629}" {
+              HorizontalAlign 1
+              Padding 0 0 10 0
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sActionName "MenuSelect"
+               m_sLabel "RELEASE VALVE"
+              }
+             }
+             {
+              HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+               Prefab "{5DB89B776AA9CEFF}"
+               {
+                HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+                 Prefab "{5D8A71797D491473}"
+                 Slot LayoutSlot "{5DB89B74C13DF965}" {
+                  Padding 0 -10 -10 -10
+                 }
+                }
+                RichTextWidgetClass "{5DB89B776317E2A7}" {
+                 Prefab "{5DB89B776317E2A7}"
+                 Slot LayoutSlot "{5DB89B776317E281}" {
+                  HorizontalAlign 0
+                  SizeMode Fill
+                 }
+                }
+               }
+              }
+             }
+            }
+            ButtonWidgetClass "{67A1B2C3D4E5F62A}" : "{08CF3B69CB1ACBC4}UI/layouts/WidgetLibrary/Buttons/WLib_NavigationButton.layout" {
+             Name "CancelButton"
+             Slot LayoutSlot "{67A1B2C3D4E5F62B}" {
+              HorizontalAlign 1
+             }
+             components {
+              SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+               m_sSoundClicked "SOUND_FE_BUTTON_CANCEL"
+               m_sActionName "MenuBack"
+               m_sLabel "Cancel"
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  OverlayWidgetClass "{67A1B2C3D4E5F62C}" {
+   Name "BackgroundOverlay0"
+   Slot FrameWidgetSlot "{67A1B2C3D4E5F62D}" {
+   }
+  }
+ }
+}

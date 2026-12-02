@@ -1,0 +1,28 @@
+FrameWidgetClass {
+ {
+  ImageWidgetClass {
+   Name "RL_MapBackdrop"
+   Slot FrameWidgetSlot {
+    Anchor 0 0 1 1
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight 0
+    OffsetBottom 0
+   }
+   "Z Order" -100
+   "Ignore Cursor" 1
+   Color 1 1 1 1
+   Texture "{3FBFB89BDBC11A52}UI/Textures/MapLegend/map_backdrop.edds"
+   Image ""
+  }
+  FrameWidgetClass "{58731DB204D94385}" {
+   Prefab "{58731DB204D94385}"
+   {
+    MapWidgetClass "{000000009C582FB6}" {
+     Prefab "{000000009C582FB6}"
+     ClearColor 0 0 0 0
+    }
+   }
+  }
+ }
+}

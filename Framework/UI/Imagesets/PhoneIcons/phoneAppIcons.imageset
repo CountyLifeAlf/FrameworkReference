@@ -1,0 +1,391 @@
+ImageSetClass {
+ RefSize 2048 2048
+ Textures {
+  ImageSetTextureClass {
+   screenSize "2K"
+   size 2048 2048
+   path "{FBC9DFF4E7A61221}UI/Imagesets/PhoneIcons/phoneAppIcons.edds"
+  }
+ }
+ Groups {
+  ImageSetGroupClass "180x180" {
+   Images {
+    ImageSetDefClass "911" {
+     Pos 0 0
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass AXEMAN1 {
+     Pos 180 0
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass AXEMAN2 {
+     Pos 360 0
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass BANK {
+     Pos 540 0
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass BETTER_HEALING {
+     Pos 720 0
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass BLACK_MARKET_PERK {
+     Pos 900 0
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass BOFA {
+     Pos 1080 0
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass CHOP_SHOP_SPECIALIST {
+     Pos 1260 0
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass CLEAN_SWING {
+     Pos 1440 0
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass CLEAN_SWING1 {
+     Pos 1620 0
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass CLEAN_SWING2 {
+     Pos 1800 0
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass COLD_TRAIL {
+     Pos 0 180
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass CONTACTS {
+     Pos 180 180
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass CONTROLLER {
+     Pos 360 180
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass CPR3 {
+     Pos 540 180
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass CRAFTING_PERK {
+     Pos 720 180
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass CRAFTING_PERK1 {
+     Pos 900 180
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass CRAFTING_PERK2 {
+     Pos 1080 180
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass CRASH_READY1 {
+     Pos 1260 180
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass CRASH_READY2 {
+     Pos 1440 180
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass DEALER {
+     Pos 1620 180
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass DEAL_PERK {
+     Pos 1800 180
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass DPW {
+     Pos 0 360
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass DUMPSTER_DIVER {
+     Pos 180 360
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass DUSTMITE1 {
+     Pos 360 360
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass DUSTMITE2 {
+     Pos 540 360
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass EFFICIENT_REPAIRS {
+     Pos 720 360
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass FARMING_PERK {
+     Pos 900 360
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass FASTER_CRAFTING {
+     Pos 1080 360
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass FASTER_MINING {
+     Pos 1260 360
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass FUEL_DISCOUNT1 {
+     Pos 1440 360
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass FUEL_DISCOUNT2 {
+     Pos 1620 360
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass GRAND_THEFT {
+     Pos 1800 360
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass HEIST_PLANNER {
+     Pos 0 540
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass KEYS {
+     Pos 180 540
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass KNOCKOUT_SPECIALIST {
+     Pos 360 540
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass LAWS {
+     Pos 540 540
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass LUCKY_MINER {
+     Pos 720 540
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass MANUFACTURE_PERK {
+     Pos 900 540
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass MANUFACTURE_PERK1 {
+     Pos 1080 540
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass MANUFACTURE_PERK2 {
+     Pos 1260 540
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass MARKET {
+     Pos 1440 540
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass MINIGAME_BYPASS1 {
+     Pos 1620 540
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass MINIGAME_BYPASS2 {
+     Pos 1800 540
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass MINING_PERK {
+     Pos 0 720
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass MINING_PERK1 {
+     Pos 180 720
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass MINING_PERK2 {
+     Pos 360 720
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass OIL_INVESTOR {
+     Pos 540 720
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass PANIC {
+     Pos 720 720
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass PATROL_READY {
+     Pos 900 720
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass PERKS {
+     Pos 1080 720
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass PICKLOCK1 {
+     Pos 1260 720
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass PICKLOCK2 {
+     Pos 1440 720
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass PICKLOCK3 {
+     Pos 1620 720
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass REBEL_CONTACT {
+     Pos 1800 720
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass REPAIR_KIT_EXPERT {
+     Pos 0 900
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass REPAIR_KIT_SAVER {
+     Pos 180 900
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass REPAIR_PERK {
+     Pos 360 900
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass ROBBERY_PERK {
+     Pos 540 900
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass SETTINGS {
+     Pos 720 900
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass SHANKER {
+     Pos 900 900
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass SKILLS {
+     Pos 1080 900
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass STORE_ROBBERY_REWARDS {
+     Pos 1260 900
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass STORE_ROBBERY_SPEED {
+     Pos 1440 900
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass TEXT {
+     Pos 1620 900
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass WEEDMAPS {
+     Pos 1800 900
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass ZIP_TIE_SAVER {
+     Pos 0 1080
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass ALERT {
+     Pos 180 1080
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass BOLOAPP {
+     Pos 360 1080
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass CPR {
+     Pos 540 1080
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass CPR1 {
+     Pos 720 1080
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass CPR2 {
+     Pos 900 1080
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass DISPATCH {
+     Pos 1080 1080
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass FITNESS {
+     Pos 1260 1080
+     Size 180 180
+     Flags 0 0
+    }
+    ImageSetDefClass TRACKER {
+     Pos 1440 1080
+     Size 180 180
+     Flags 0 0
+    }
+   }
+  }
+ }
+}

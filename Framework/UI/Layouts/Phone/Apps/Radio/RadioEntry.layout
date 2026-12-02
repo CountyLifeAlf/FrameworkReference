@@ -1,0 +1,80 @@
+OverlayWidgetClass {
+ Name "rootFrame"
+ Slot OverlayWidgetSlot "{5A62E39F1F2DEDD2}" {
+  HorizontalAlign 3
+  VerticalAlign 3
+ }
+ components {
+  RL_RadioEntry "{6616B89125330E7C}" {
+  }
+ }
+ {
+  VerticalLayoutWidgetClass "{6616054F53DFBE11}" {
+   Name "MainLayout"
+   Slot OverlayWidgetSlot "{5A62E39A8AF166D9}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   {
+    VerticalLayoutWidgetClass "{6616054F53DFBE13}" {
+     Name "BodyLayout"
+     Slot LayoutSlot "{5EF2A2D8FAAC01C7}" {
+      SizeMode Fill
+     }
+     {
+      ButtonWidgetClass "{6616054F53DFBE1F}" : "{0022F0B45ADBC5AC}UI/layouts/WidgetLibrary/EditBox/WLib_EditBox.layout" {
+       Name "EditBoxRoot0"
+       Slot LayoutSlot "{6616054F6AD6663F}" {
+        HorizontalAlign 3
+        Padding 4 4 4 4
+       }
+       {
+        VerticalLayoutWidgetClass "{5AA4D27F39EB2514}" {
+         Prefab "{5AA4D27F39EB2514}"
+         {
+          SizeLayoutWidgetClass "{5538C205B27B0F5D}" {
+           Prefab "{5538C205B27B0F5D}"
+           {
+            OverlayWidgetClass "{55367D8E531FD623}" {
+             Prefab "{55367D8E531FD623}"
+             {
+              HorizontalLayoutWidgetClass "{55367D8E4592BC6E}" {
+               Prefab "{55367D8E4592BC6E}"
+               {
+                OverlayWidgetClass "{5538C2059A570E94}" {
+                 Prefab "{5538C2059A570E94}"
+                 {
+                  HorizontalLayoutWidgetClass "{58D095EE846E2B93}" {
+                   Prefab "{58D095EE846E2B93}"
+                   {
+                    EditBoxWidgetClass "{5538C2058B18F877}" {
+                     Prefab "{5538C2058B18F877}"
+                     components {
+                      EditBoxFilterComponent "{5538D70DF38310BC}" {
+                       m_iCharacterLimit 4
+                       m_bPunctuation 0
+                       m_bASCIIchars 0
+                       m_bUTFMultibyte 0
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

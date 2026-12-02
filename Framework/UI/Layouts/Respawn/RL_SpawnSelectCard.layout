@@ -1,0 +1,179 @@
+FrameWidgetClass {
+ Name "selectSpawnFrame"
+ Slot FrameWidgetSlot "{AB01BC01DE010001}" {
+  PositionX 80
+  OffsetLeft 80
+  PositionY 80
+  OffsetTop 80
+  OffsetRight -200
+  OffsetBottom -130
+  SizeToContent 1
+ }
+ "Is Visible" 0
+ {
+  SizeLayoutWidgetClass "{AB01BC01DE010002}" {
+   Name "sizeLayout"
+   Slot FrameWidgetSlot "{AB01BC01DE010003}" {
+    OffsetLeft 0
+    OffsetTop 0
+    OffsetRight -100
+    OffsetBottom -30
+    SizeToContent 1
+   }
+   AllowWidthOverride 1
+   WidthOverride 420
+   AllowHeightOverride 1
+   HeightOverride 480
+   {
+    OverlayWidgetClass "{AB01BC01DE010004}" {
+     Name "cardRoot"
+     Slot AlignableSlot "{AB01BC01DE010005}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     {
+      BlurWidgetClass "{AB01BC01DE010006}" {
+       Name "cardBlur"
+       Slot OverlayWidgetSlot "{AB01BC01DE010007}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Intensity 0.2
+      }
+      ImageWidgetClass "{AB01BC01DE010008}" {
+       Name "cardBg"
+       Slot OverlayWidgetSlot "{AB01BC01DE010009}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       Color 0.08 0.08 0.09 0.85
+       Texture "{E43CF2DB8771E3F2}Assets/UI/rounded_rect_mask.edds"
+      }
+      VerticalLayoutWidgetClass "{AB01BC01DE01000A}" {
+       Name "cardContent"
+       Slot OverlayWidgetSlot "{AB01BC01DE01000B}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+        Padding 24 24 24 24
+       }
+       {
+        HorizontalLayoutWidgetClass "{AB01BC01DE01000C}" {
+         Name "cardHeader"
+         Slot LayoutSlot "{AB01BC01DE01000D}" {
+          Padding 0 0 0 16
+         }
+         {
+          ImageWidgetClass "{AB01BC01DE01000E}" {
+           Name "cardIcon"
+           Slot LayoutSlot "{AB01BC01DE01000F}" {
+            VerticalAlign 1
+            Padding 0 0 12 0
+           }
+           Color 0.18 0.91 0.35 1
+           Texture "{6980E83C053C9B5D}UI/Textures/Icons/icons_wrapperUI-128-glow.imageset"
+           Image "detailsCircle"
+           Size 36 36
+          }
+          TextWidgetClass "{AB01BC01DE010010}" {
+           Name "cardTitle"
+           Slot LayoutSlot "{AB01BC01DE010011}" {
+            VerticalAlign 1
+            SizeMode Fill
+           }
+           Text "SELECT SPAWN"
+           "Font Size" 32
+           "Min Font Size" 32
+           FontProperties FontProperties "{AB01BC01DE010012}" {
+            Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+           }
+          }
+         }
+        }
+        SizeLayoutWidgetClass "{AB01BC01DE010013}" {
+         Name "cardDividerSizer"
+         Slot LayoutSlot "{AB01BC01DE010014}" {
+          HorizontalAlign 3
+          Padding 0 0 0 16
+         }
+         AllowHeightOverride 1
+         HeightOverride 2
+         {
+          ImageWidgetClass "{AB01BC01DE010015}" {
+           Name "cardDivider"
+           Slot AlignableSlot "{AB01BC01DE010016}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Opacity 0.25
+           Color 1 1 1 1
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{AB01BC01DE010017}" {
+         Name "bodyLayout"
+         Slot LayoutSlot "{AB01BC01DE010018}" {
+          SizeMode Fill
+         }
+         {
+          OverlayWidgetClass "{AB01BC01DE010019}" : "{94CAAE4A601195D3}UI/layouts/ListBox/ListBox.layout" {
+           Name "spawnList"
+           Slot LayoutSlot "{AB01BC01DE01001A}" {
+            SizeMode Fill
+           }
+           components {
+            SCR_ListBoxComponent "{566C9415BAA54E1B}" {
+             m_sElementLayout "{BE635F44351278D8}UI/Layouts/Respawn/Respawn_ListBoxElement_Text.layout"
+             m_sSeparatorLayout "{6F2238B8D9FDB169}UI/layouts/ListBox/ListBox_Separator.layout"
+            }
+           }
+           {
+            ImageWidgetClass "{5DB6D18100D38307}" {
+             Prefab "{5DB6D18100D38307}"
+             "Is Visible" 0
+            }
+           }
+          }
+         }
+        }
+        HorizontalLayoutWidgetClass "{AB01BC01DE01001B}" {
+         Name "bottomLayout"
+         Slot LayoutSlot "{AB01BC01DE01001C}" {
+          Padding 0 16 0 0
+         }
+         "Fill Origin" Right
+         {
+          ButtonWidgetClass "{AB01BC01DE01001D}" : "{C42847838185932E}UI/Layouts/WidgetLibrary/Buttons/WLib_InputButton.layout" {
+           Name "Spawn"
+           Slot LayoutSlot "{AB01BC01DE01001E}" {
+           }
+           components {
+            SCR_InputButtonComponent "{5D346C3DD81D95CD}" {
+             m_sActionName "MenuSelectHold"
+             m_sLabel "Spawn"
+            }
+           }
+           {
+            HorizontalLayoutWidgetClass "{5DB89B776AA9CEFF}" {
+             Prefab "{5DB89B776AA9CEFF}"
+             "Fill Origin" Right
+             {
+              HorizontalLayoutWidgetClass "{5D8A71797D491473}" {
+               Prefab "{5D8A71797D491473}"
+               Slot LayoutSlot "{5DB89B74C13DF965}" {
+                Padding 0 -10 -10 -10
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

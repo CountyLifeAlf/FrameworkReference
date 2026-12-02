@@ -1,0 +1,226 @@
+ButtonWidgetClass {
+ Name "CardRoot"
+ components {
+  RL_ItemShopCardComponent "{A32B42F730670F22}" {
+  }
+ }
+ style blank
+ {
+  OverlayWidgetClass "{AE43BDA26B9FF7D8}" {
+   Name "CardMargin"
+   Slot ButtonWidgetSlot "{D14786B0A3B0BA62}" {
+    HorizontalAlign 3
+    VerticalAlign 3
+   }
+   {
+    SizeLayoutWidgetClass "{EEE7FC3D99BA6A95}" {
+     Name "CardSize"
+     Slot OverlayWidgetSlot "{5E087655593CAD8D}" {
+      HorizontalAlign 0
+      VerticalAlign 0
+      Padding 0 0 12 0
+     }
+     AllowWidthOverride 1
+     WidthOverride 196
+     AllowHeightOverride 1
+     HeightOverride 150
+     {
+      OverlayWidgetClass "{895F9F368C5A2376}" {
+       Name "CardRootOverlay"
+       Slot AlignableSlot "{EFD22A7097545980}" {
+        HorizontalAlign 3
+        VerticalAlign 3
+       }
+       {
+        ImageWidgetClass "{BD922E308F7038A0}" {
+         Name "CardBg"
+         Slot OverlayWidgetSlot "{92C5ABC103D1843F}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 0.0103 0.0123 0.016 0.92
+         Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+        }
+        ImageWidgetClass "{BEF790AB560B6C2D}" {
+         Name "CardDonatorGlow"
+         Slot OverlayWidgetSlot "{AC76B5A961882E8E}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 1 0.6514 0.107 0.14
+         Texture "{CB8587B6CCCFCA1D}Assets/UI/Shops/shop_spotlight_glow.edds"
+         "Is Visible" 0
+        }
+        ImageWidgetClass "{2356E5E82977D568}" {
+         Name "CardSelectedGlow"
+         Slot OverlayWidgetSlot "{1F981C1BF5E87FF6}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 0.9131 0.3813 0.0168 0.16
+         Texture "{CB8587B6CCCFCA1D}Assets/UI/Shops/shop_spotlight_glow.edds"
+         "Is Visible" 0
+        }
+        ImageWidgetClass "{0FA4F0B8F9F31E22}" {
+         Name "CardHover"
+         Slot OverlayWidgetSlot "{DA70819E6B667E13}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 1 1 1 0.06
+         Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+        }
+        VerticalLayoutWidgetClass "{D860621275A29D63}" {
+         Name "CardContent"
+         Slot OverlayWidgetSlot "{2AC28C0BBA204212}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+          Padding 10 10 10 10
+         }
+         {
+          SizeLayoutWidgetClass "{236D9DF298884F3A}" {
+           Name "CardPreviewSize"
+           Slot LayoutSlot "{1580F887FB9D342C}" {
+            HorizontalAlign 1
+            Padding 0 2 0 8
+           }
+           AllowWidthOverride 1
+           WidthOverride 64
+           AllowHeightOverride 1
+           HeightOverride 64
+           {
+            ImageWidgetClass "{4F1139BE57B7F66D}" {
+             Name "CardIcon"
+             Slot AlignableSlot "{B502A2AC17E8CF42}" {
+              HorizontalAlign 3
+              VerticalAlign 3
+             }
+             Color 0.3419 0.3763 0.4342 0.55
+             Texture "{AAF19A67D2666625}Assets/UI/Shops/icon_car.edds"
+            }
+           }
+          }
+          HorizontalLayoutWidgetClass "{536FF32EBE22CD52}" {
+           Name "CardNameRow"
+           Slot LayoutSlot "{14E34E0FC2B8B00D}" {
+            HorizontalAlign 3
+           }
+           {
+            TextWidgetClass "{6D9811A1E061D46E}" {
+             Name "CardName"
+             Slot LayoutSlot "{3AE6A55DE1AC2FE2}" {
+              VerticalAlign 1
+              SizeMode Fill
+              FillWeight 1
+             }
+             Color 0.8469 0.8632 0.8963 1
+             Text "Item"
+             "Font Size" 13
+             "Min Font Size" 13
+             Clipping True
+             Wrap 1
+             FontProperties FontProperties "{8229DE4F1AC57A78}" {
+              Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+             }
+            }
+            SizeLayoutWidgetClass "{F4988A33D8F4B15B}" {
+             Name "CardStarSize"
+             Slot LayoutSlot "{41D4841B1495DBB8}" {
+              VerticalAlign 1
+              Padding 4 0 0 0
+             }
+             AllowWidthOverride 1
+             WidthOverride 14
+             AllowHeightOverride 1
+             HeightOverride 14
+             {
+              ImageWidgetClass "{7C7AF1EFD1A54A9B}" {
+               Name "CardStar"
+               Slot AlignableSlot "{2A9CFECE778C81A0}" {
+                HorizontalAlign 3
+                VerticalAlign 3
+               }
+               Color 1 0.6514 0.107 1
+               Texture "{82E6C9BB9BDB160A}Assets/UI/Shops/shop_star.edds"
+               "Is Visible" 0
+              }
+             }
+            }
+           }
+          }
+          TextWidgetClass "{FD4A481AC58B5414}" {
+           Name "CardPrice"
+           Slot LayoutSlot "{91A852F339962F21}" {
+            Padding 0 3 0 0
+           }
+           Color 0.9131 0.3813 0.0168 1
+           Text "$0"
+           "Font Size" 14
+           "Min Font Size" 14
+           FontProperties FontProperties "{3C2C0B1A30A1557D}" {
+            Font "{1781D85974F62CDD}Assets/Fonts/librefranklin.fnt"
+           }
+          }
+         }
+        }
+        ImageWidgetClass "{677F4BAE664DAAE1}" {
+         Name "CardLockDim"
+         Slot OverlayWidgetSlot "{46590984F4E88A13}" {
+          HorizontalAlign 3
+          VerticalAlign 3
+         }
+         Color 0.0037 0.004 0.0052 0.45
+         Texture "{E3E5025DF3B4D063}Assets/UI/Respawn/rounded_rect.edds"
+         "Is Visible" 0
+        }
+        SizeLayoutWidgetClass "{97E155715A9AE246}" {
+         Name "CardLockSize"
+         Slot OverlayWidgetSlot "{B057B22744FE723F}" {
+          HorizontalAlign 2
+          VerticalAlign 0
+          Padding 0 8 8 0
+         }
+         AllowWidthOverride 1
+         WidthOverride 18
+         AllowHeightOverride 1
+         HeightOverride 18
+         {
+          ImageWidgetClass "{8274E0316A516A93}" {
+           Name "CardLock"
+           Slot AlignableSlot "{F3FB405B7FB54CFE}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 1 0.6514 0.107 1
+           Texture "{3C3957502D2D6E1C}UI/Imagesets/PerkIcons/lock.edds"
+           "Is Visible" 0
+          }
+         }
+        }
+        SizeLayoutWidgetClass "{CC5B627B345F3B4E}" {
+         Name "CardSelectedBarSize"
+         Slot OverlayWidgetSlot "{992D26F5B180B97A}" {
+          HorizontalAlign 3
+          VerticalAlign 2
+         }
+         AllowHeightOverride 1
+         HeightOverride 3
+         {
+          ImageWidgetClass "{16AD702D1694FC96}" {
+           Name "CardSelectedBar"
+           Slot AlignableSlot "{253BF2B9A3CF9513}" {
+            HorizontalAlign 3
+            VerticalAlign 3
+           }
+           Color 0.9131 0.3813 0.0168 1
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

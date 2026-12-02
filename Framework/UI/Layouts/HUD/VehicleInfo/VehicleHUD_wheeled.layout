@@ -1,0 +1,21 @@
+FrameWidgetClass {
+ {
+  OverlayWidgetClass "{5E2F07B16FAD4F9A}" {
+   Prefab "{5E2F07B16FAD4F9A}"
+   {
+    HorizontalLayoutWidgetClass "{5A6A7D88B0F4ABAC}" {
+     Prefab "{5A6A7D88B0F4ABAC}"
+     Slot OverlayWidgetSlot "{5E2F07B153CEC01B}" {
+      HorizontalAlign 0
+      VerticalAlign 2
+      Padding 500 0 0 6
+     }
+     components {
+      SCR_SlotLabelsComponent "{50E8AA0DAD0C13B4}" {
+      }
+     }
+    }
+   }
+  }
+ }
+}
